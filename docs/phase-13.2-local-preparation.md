@@ -1,0 +1,72 @@
+# EcoWatt — Preparação local da prova de conceito (13.2)
+
+Data: 26/11/2026. Base: `f980760`, branch `fase-13`, pasta Linux estabelecida em 12.2. Planejamento inicial autorizado pelo usuário: inventariar as quatro pastas fornecidas, conferir duplicidades/períodos/modalidades/formato e separar geração de padrões da avaliação. **13.2 iniciada, não concluída. Plano B permanece preferencial e não homologado.**
+
+## Resultado da inspeção local
+
+Foram inspecionados **46 PDFs distintos**, totalizando **92 páginas e 27.255.408 bytes**, sem cópias de conteúdo idêntico. A inspeção estrutural anterior confirmou duas páginas e ausência de senha em todos. O inventário reproduzível usa Smalot 2.13.1, com a mesma configuração de limite de decodificação do leitor atual, sem iniciar Laravel, banco, fila ou serviços externos.
+
+As unidades foram agrupadas somente em memória; os códigos abaixo não contêm seus identificadores. Modalidade e período são **indícios extraídos do texto**, não referência manual homologada. As modalidades vieram dos rótulos de demanda faturada, porque o rótulo explícito do cabeçalho não apareceu no texto selecionável. Todos os documentos indicam subgrupo A4; não se comprova cobertura de AS.
+
+| Origem anônima | PDFs | Grupo provisório | Modalidade indicada | Referências indicadas | Geração / desenvolvimento / avaliação |
+| --- | ---: | --- | --- | --- | --- |
+| source-01 | 12 | consumer-01 | Verde | jul/2025–jun/2026 | 1 / 2 / 9 |
+| source-02 | 12 | consumer-03 | Verde | fev/2025–jan/2026 | 1 / 2 / 9 |
+| source-03 | 12 | consumer-02 | Azul | jan/2025–dez/2025 | 1 / 2 / 9 |
+| source-04 | 10 | consumer-02 | Azul | jan/2026–out/2026 | 0 / 0 / 10 |
+| **Total** | **46** | **3 grupos** | **24 Verde / 22 Azul** | | **3 / 6 / 37** |
+
+Os códigos source seguem a ordem das quatro pastas fornecidas pelo usuário, sem registrar caminhos ou nomes de clientes. As duas últimas pastas aparentam continuar a mesma unidade Azul, portanto não são tratadas como dois clientes independentes. Não há repetição de unidade/mês nos metadados inferidos. A comparação de hashes detecta duplicatas exatas; cópias regravadas ou representações diferentes do mesmo documento dependem também da conferência de unidade/mês e visual. Valores ainda não foram conferidos com referência manual.
+
+Três unidades consumidoras não equivalem a três famílias de layout. Nenhuma assinatura estrutural foi homologada nesta preparação; a quantidade de layouts independentes ainda precisa ser conferida.
+
+Todos os PDFs têm texto selecionável nas duas páginas e entre três e seis objetos de imagem. Imagens podem ser logotipos, cabeçalhos ou quadros; sua presença não comprova PDF híbrido. Texto disponível tampouco comprova que toda a medição/tabela seja legível. Por isso, **nenhum formato foi marcado como homologado** e não se presume cobertura de digitalizados, híbridos ou imagens diretas apenas com estas séries. Não foi executado OCR nesta preparação.
+
+## Separação congelada para os documentos reais
+
+Artefato: [phase-13.2-local-inventory.json](phase-13.2-local-inventory.json). Impressão digital agregada do corpus: `4f21c0c3f2d53d56f026baa5f5069dfda8f76d5924a8a163f4e12de9b420fa13`. Os hashes de documentos individuais não são publicados; são usados em memória para deduplicação e para produzir a impressão digital agregada. Os IDs de documento são ordenados pelo hash, sem carregar nome ou unidade do cliente.
+
+Política fixa anterior a qualquer geração/ajuste de padrão: primeiro mês de cada unidade/modalidade para geração, dois seguintes para desenvolvimento, demais para avaliação. Versões da mesma unidade/mês ficam juntas; modalidade conflitante ou unidade/mês não identificados causam quarentena, sem completar dados por suposição.
+
+| Grupo provisório | Geração | Desenvolvimento | Avaliação reservada |
+| --- | --- | --- | --- |
+| consumer-01, Verde | document-041, jul/2025 | document-026, ago/2025; document-013, set/2025 | 9 documentos de out/2025 a jun/2026 |
+| consumer-03, Verde | document-039, fev/2025 | document-031, mar/2025; document-029, abr/2025 | 9 documentos de mai/2025 a jan/2026 |
+| consumer-02, Azul | document-028, jan/2025 | document-006, fev/2025; document-027, mar/2025 | 19 documentos de abr/2025 a out/2026 |
+
+A leitura realizada até agora examinou metadados nativos para inventariar; não executou geração de padrões, não pontuou precisão de extração, não ajustou o leitor e não conferiu os campos de avaliação contra uma referência financeira. Os documentos de avaliação não podem orientar ajustes antes da primeira medição. Depois de congelados os resultados, eventual ajuste exige versão nova e outra amostra independente. Mudanças nos arquivos, metadados confirmados ou política de separação precisam ser registradas e revisadas, sem substituição silenciosa.
+
+O corpus real é **complementar**: não substitui as 48 faturas sintéticas legíveis e os 12 negativos aprovados na 13.1, nem altera seus denominadores e critérios. As métricas reais devem ser relatadas separadamente das sintéticas. Não foram criadas referências de valores a partir da saída do leitor para usá-las como se fossem referência manual.
+
+## Ferramenta e reprodução
+
+[invoice_corpus_inventory.py](invoice_corpus_inventory.py) usa apenas a biblioteca padrão do Python e o PHP/Smalot já instalado. Lê os PDFs no local original, inspeciona somente arquivos PDF no primeiro nível de cada pasta, rejeita symlinks, verifica novamente os hashes após a leitura e não copia originais. Saída padrão: JSON com IDs opacos, agrupamentos provisórios, referências, modalidade/subgrupo indicados, contagens de texto/imagens e separação. Não grava texto, dados financeiros, unidades, nomes de arquivos ou caminhos dos documentos. Erros de subprocesso são descartados, sem expor stderr ou conteúdo privado. Há limite de 20 MiB por documento, 20 s por subprocesso, 384 MiB de memória PHP, 100 MiB de decodificação e 8 MiB de saída nativa recebida; falha fica indisponível/quarentenada.
+
+Crie fora do Git um JSON privado, com permissões 0600, contendo a lista das quatro pastas locais na ordem informada pelo usuário. Não colocar esse arquivo ou originais no repositório. Exemplo de execução na pasta Linux, usando o arquivo privado preparado durante esta sessão:
+
+```bash
+cd /home/vpr/projetos/EcoWatt
+PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s docs -p 'test_invoice_corpus_inventory.py' -v
+python3 docs/invoice_corpus_inventory.py \
+  --sources-json /tmp/ecowatt-13.2-sources.json \
+  --expected-fingerprint 4f21c0c3f2d53d56f026baa5f5069dfda8f76d5924a8a163f4e12de9b420fa13
+```
+
+O JSON privado de origens é temporário, não um artefato de entrega; recriá-lo se não existir em outra sessão. A execução não precisa de `.env` ou credenciais. O parâmetro `--expected-fingerprint` impede publicar resultado quando o conteúdo do corpus mudou. O inventário registra também a versão do protocolo e o hash da ferramenta usada; o hash agregado não detecta mudança do algoritmo, portanto versões de ferramenta/Smalot e a separação congelada devem ser comparadas antes da reprodução.
+
+Validação desta preparação: **13 testes automatizados aprovados**, incluindo Smalot real com PDF sintético existente, agrupamento de cópias idênticas, versões da mesma unidade/mês, modalidades conflitantes, metadados ausentes/ambíguos, ausência de vazamento na saída, falha/timeout, assinatura inválida, symlink, alteração durante inspeção e recusa de corpus divergente. Nenhum teste usa fatura privada como fixture versionada. O código de produção e as regras RC permanecem iguais ao commit validado na 13.1; testes de regressão de API/frontend/E2E dessa etapa continuam registrados em [phase-13.1-baseline.json](phase-13.1-baseline.json). Não se afirma nova execução dessas suítes na preparação documental/local de 13.2; sua execução continua obrigatória para o fechamento da tarefa.
+
+## Privacidade, orçamento e dependências para continuar
+
+Processamento realizado inteiramente local, sem envio externo, sem gravar texto integral e sem copiar/excluir os arquivos originais fornecidos pelo usuário. A regra de limpeza de temporários da aplicação não significa apagar os arquivos pessoais na pasta Downloads. A biblioteca de padrões da aplicação não foi criada nem alterada. Nenhum administrador recebeu acesso aos originais pelo produto.
+
+**Gasto em APIs: US$ 0,00; chamadas de extração externas: 0.** O teto de US$ 20 aprovado na 13.1 continua vigente, com os mesmos limites por provedor/braço/tentativa. Não foi feita compra, contratação ou chamada paga. A verificação de disponibilidade de credenciais examinou somente presença/ausência das variáveis convencionais de OpenAI, Anthropic e Gemini no processo e no `.env` do backend, sem exibir valores; nenhuma estava configurada. Isso não permite concluir que o usuário não possua contas externas; foi solicitada apenas a informação de quais provedores estão disponíveis, sem pedir chaves no chat.
+
+Pendências necessárias para o teste de 13.2:
+
+1. Conferir visualmente unidade, mês, modalidade e integridade dos quadros, começando pelos documentos de geração/desenvolvimento; ajustar apenas metadados comprovados, com registro da revisão do inventário. Preservar os 37 documentos de avaliação de qualquer ajuste de padrão.
+2. Preparar referência manual revisada de todos os campos críticos, itens eventuais, estados de ausência/ilegibilidade e resultados financeiros com o motor determinístico. Congelar referência e versões antes da medição dos documentos de avaliação.
+3. Construir/conferir as fixtures sintéticas aprovadas: 48 legíveis nas seis famílias e quatro grupos de formato, além de 12 negativos, incluindo mudança de layout e cobranças não presentes na geração. Não transformar versões do mesmo documento em amostras independentes.
+4. Preparar PoC isolada, sem implantar ou alterar o fluxo atual, para leitor existente, LLM integral e Plano B. Confirmar provedores disponíveis, credenciais por mecanismo privado e quotas. Avaliar termos/retenção/minimização antes de uso externo; enviar somente entradas sintéticas ou efetivamente anonimizadas conforme protocolo. Os originais reais não têm autorização automática de envio a terceiros.
+5. Medir todos os critérios aprovados por campo/documento, reutilização, chamadas, custo completo e latência, inclusive rejeições e falhas. Registrar limitações e executar a regressão completa. Sem comparação externa, referência manual ou corpus exigido, os critérios permanecem **não avaliados**, nunca aprovados por ausência de erro observado.
+6. Submeter resultados e decisão de arquitetura ao usuário. **13.2 continua `[ ]`; não iniciar 13.3, não homologar Plano B nem remover o leitor atual.**

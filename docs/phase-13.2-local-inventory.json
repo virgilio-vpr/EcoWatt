@@ -1,0 +1,1270 @@
+{
+  "schema_version": 1,
+  "task": "13.2",
+  "status": "local_inventory_only",
+  "corpus_fingerprint": "4f21c0c3f2d53d56f026baa5f5069dfda8f76d5924a8a163f4e12de9b420fa13",
+  "source_counts": {
+    "source-01": {
+      "pdf_files": 12,
+      "other_files": 0,
+      "subdirectories_not_scanned": 0
+    },
+    "source-02": {
+      "pdf_files": 12,
+      "other_files": 0,
+      "subdirectories_not_scanned": 0
+    },
+    "source-03": {
+      "pdf_files": 12,
+      "other_files": 0,
+      "subdirectories_not_scanned": 0
+    },
+    "source-04": {
+      "pdf_files": 10,
+      "other_files": 0,
+      "subdirectories_not_scanned": 0
+    }
+  },
+  "summary": {
+    "file_copies": 46,
+    "unique_documents": 46,
+    "exact_duplicate_copies": 0,
+    "consumer_groups_provisional": 3,
+    "splits": {
+      "evaluation": 37,
+      "development": 6,
+      "generation": 3
+    },
+    "modalities_provisional": {
+      "green": 24,
+      "blue": 22
+    }
+  },
+  "split_policy": "sha256 ordering for opaque IDs; earliest known consumer/modality month for generation, next two for development, later for evaluation; unresolved metadata quarantined; same consumer/month cannot cross splits",
+  "privacy": {
+    "external_calls": 0,
+    "originals_copied": false,
+    "text_saved": false,
+    "paths_names_units_content_hashes_exported": false
+  },
+  "limitations": [
+    "Native metadata hints are not manually verified reference data.",
+    "Image objects may be logos; selectable text does not prove a complete native invoice.",
+    "No pattern, extraction accuracy, calculation impact or provider comparison was evaluated.",
+    "Original file hashes and consumer identifiers are kept in process memory only.",
+    "Freeze and archive the sanitized inventory before any pattern experiments; changed corpus must be reviewed."
+  ],
+  "documents": [
+    {
+      "id": "document-001",
+      "sources": [
+        "source-01"
+      ],
+      "copies": 1,
+      "bytes": 840970,
+      "inspection": "ok",
+      "month_hint": "2026-02",
+      "month_source": "standalone_month",
+      "month_ambiguous": false,
+      "modality_hint": "green",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-01",
+      "pages": 2,
+      "native_characters_per_page": [
+        6043,
+        218
+      ],
+      "image_objects": 4,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "evaluation"
+    },
+    {
+      "id": "document-002",
+      "sources": [
+        "source-03"
+      ],
+      "copies": 1,
+      "bytes": 560355,
+      "inspection": "ok",
+      "month_hint": "2025-12",
+      "month_source": "standalone_month",
+      "month_ambiguous": false,
+      "modality_hint": "blue",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-02",
+      "pages": 2,
+      "native_characters_per_page": [
+        6647,
+        231
+      ],
+      "image_objects": 6,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "evaluation"
+    },
+    {
+      "id": "document-003",
+      "sources": [
+        "source-02"
+      ],
+      "copies": 1,
+      "bytes": 363502,
+      "inspection": "ok",
+      "month_hint": "2025-07",
+      "month_source": "standalone_month",
+      "month_ambiguous": false,
+      "modality_hint": "green",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-03",
+      "pages": 2,
+      "native_characters_per_page": [
+        6672,
+        237
+      ],
+      "image_objects": 3,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "evaluation"
+    },
+    {
+      "id": "document-004",
+      "sources": [
+        "source-04"
+      ],
+      "copies": 1,
+      "bytes": 845425,
+      "inspection": "ok",
+      "month_hint": "2026-01",
+      "month_source": "standalone_month",
+      "month_ambiguous": false,
+      "modality_hint": "blue",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-02",
+      "pages": 2,
+      "native_characters_per_page": [
+        6350,
+        231
+      ],
+      "image_objects": 4,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "evaluation"
+    },
+    {
+      "id": "document-005",
+      "sources": [
+        "source-01"
+      ],
+      "copies": 1,
+      "bytes": 840566,
+      "inspection": "ok",
+      "month_hint": "2026-04",
+      "month_source": "standalone_month",
+      "month_ambiguous": false,
+      "modality_hint": "green",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-01",
+      "pages": 2,
+      "native_characters_per_page": [
+        5731,
+        218
+      ],
+      "image_objects": 4,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "evaluation"
+    },
+    {
+      "id": "document-006",
+      "sources": [
+        "source-03"
+      ],
+      "copies": 1,
+      "bytes": 352236,
+      "inspection": "ok",
+      "month_hint": "2025-02",
+      "month_source": "standalone_month",
+      "month_ambiguous": false,
+      "modality_hint": "blue",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-02",
+      "pages": 2,
+      "native_characters_per_page": [
+        6146,
+        231
+      ],
+      "image_objects": 3,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "development"
+    },
+    {
+      "id": "document-007",
+      "sources": [
+        "source-01"
+      ],
+      "copies": 1,
+      "bytes": 555574,
+      "inspection": "ok",
+      "month_hint": "2025-10",
+      "month_source": "standalone_month",
+      "month_ambiguous": false,
+      "modality_hint": "green",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-01",
+      "pages": 2,
+      "native_characters_per_page": [
+        6125,
+        218
+      ],
+      "image_objects": 6,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "evaluation"
+    },
+    {
+      "id": "document-008",
+      "sources": [
+        "source-04"
+      ],
+      "copies": 1,
+      "bytes": 847550,
+      "inspection": "ok",
+      "month_hint": "2026-09",
+      "month_source": "standalone_month",
+      "month_ambiguous": false,
+      "modality_hint": "blue",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-02",
+      "pages": 2,
+      "native_characters_per_page": [
+        6751,
+        231
+      ],
+      "image_objects": 4,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "evaluation"
+    },
+    {
+      "id": "document-009",
+      "sources": [
+        "source-03"
+      ],
+      "copies": 1,
+      "bytes": 304275,
+      "inspection": "ok",
+      "month_hint": "2025-06",
+      "month_source": "standalone_month",
+      "month_ambiguous": false,
+      "modality_hint": "blue",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-02",
+      "pages": 2,
+      "native_characters_per_page": [
+        6434,
+        231
+      ],
+      "image_objects": 3,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "evaluation"
+    },
+    {
+      "id": "document-010",
+      "sources": [
+        "source-01"
+      ],
+      "copies": 1,
+      "bytes": 887733,
+      "inspection": "ok",
+      "month_hint": "2026-06",
+      "month_source": "standalone_month",
+      "month_ambiguous": false,
+      "modality_hint": "green",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-01",
+      "pages": 2,
+      "native_characters_per_page": [
+        5952,
+        218
+      ],
+      "image_objects": 4,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "evaluation"
+    },
+    {
+      "id": "document-011",
+      "sources": [
+        "source-04"
+      ],
+      "copies": 1,
+      "bytes": 896531,
+      "inspection": "ok",
+      "month_hint": "2026-06",
+      "month_source": "standalone_month",
+      "month_ambiguous": false,
+      "modality_hint": "blue",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-02",
+      "pages": 2,
+      "native_characters_per_page": [
+        6227,
+        231
+      ],
+      "image_objects": 4,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "evaluation"
+    },
+    {
+      "id": "document-012",
+      "sources": [
+        "source-02"
+      ],
+      "copies": 1,
+      "bytes": 366451,
+      "inspection": "ok",
+      "month_hint": "2025-05",
+      "month_source": "standalone_month",
+      "month_ambiguous": false,
+      "modality_hint": "green",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-03",
+      "pages": 2,
+      "native_characters_per_page": [
+        6454,
+        237
+      ],
+      "image_objects": 3,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "evaluation"
+    },
+    {
+      "id": "document-013",
+      "sources": [
+        "source-01"
+      ],
+      "copies": 1,
+      "bytes": 299200,
+      "inspection": "ok",
+      "month_hint": "2025-09",
+      "month_source": "standalone_month",
+      "month_ambiguous": false,
+      "modality_hint": "green",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-01",
+      "pages": 2,
+      "native_characters_per_page": [
+        5547,
+        218
+      ],
+      "image_objects": 3,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "development"
+    },
+    {
+      "id": "document-014",
+      "sources": [
+        "source-04"
+      ],
+      "copies": 1,
+      "bytes": 909681,
+      "inspection": "ok",
+      "month_hint": "2026-10",
+      "month_source": "standalone_month",
+      "month_ambiguous": false,
+      "modality_hint": "blue",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-02",
+      "pages": 2,
+      "native_characters_per_page": [
+        6832,
+        231
+      ],
+      "image_objects": 4,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "evaluation"
+    },
+    {
+      "id": "document-015",
+      "sources": [
+        "source-01"
+      ],
+      "copies": 1,
+      "bytes": 838936,
+      "inspection": "ok",
+      "month_hint": "2026-05",
+      "month_source": "standalone_month",
+      "month_ambiguous": false,
+      "modality_hint": "green",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-01",
+      "pages": 2,
+      "native_characters_per_page": [
+        5414,
+        218
+      ],
+      "image_objects": 4,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "evaluation"
+    },
+    {
+      "id": "document-016",
+      "sources": [
+        "source-04"
+      ],
+      "copies": 1,
+      "bytes": 899913,
+      "inspection": "ok",
+      "month_hint": "2026-05",
+      "month_source": "standalone_month",
+      "month_ambiguous": false,
+      "modality_hint": "blue",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-02",
+      "pages": 2,
+      "native_characters_per_page": [
+        6325,
+        231
+      ],
+      "image_objects": 4,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "evaluation"
+    },
+    {
+      "id": "document-017",
+      "sources": [
+        "source-04"
+      ],
+      "copies": 1,
+      "bytes": 841601,
+      "inspection": "ok",
+      "month_hint": "2026-04",
+      "month_source": "reference_label",
+      "month_ambiguous": false,
+      "modality_hint": "blue",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-02",
+      "pages": 2,
+      "native_characters_per_page": [
+        5748,
+        231
+      ],
+      "image_objects": 4,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "evaluation"
+    },
+    {
+      "id": "document-018",
+      "sources": [
+        "source-01"
+      ],
+      "copies": 1,
+      "bytes": 603082,
+      "inspection": "ok",
+      "month_hint": "2025-11",
+      "month_source": "standalone_month",
+      "month_ambiguous": false,
+      "modality_hint": "green",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-01",
+      "pages": 2,
+      "native_characters_per_page": [
+        5872,
+        218
+      ],
+      "image_objects": 6,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "evaluation"
+    },
+    {
+      "id": "document-019",
+      "sources": [
+        "source-01"
+      ],
+      "copies": 1,
+      "bytes": 843542,
+      "inspection": "ok",
+      "month_hint": "2026-01",
+      "month_source": "standalone_month",
+      "month_ambiguous": false,
+      "modality_hint": "green",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-01",
+      "pages": 2,
+      "native_characters_per_page": [
+        5811,
+        218
+      ],
+      "image_objects": 4,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "evaluation"
+    },
+    {
+      "id": "document-020",
+      "sources": [
+        "source-04"
+      ],
+      "copies": 1,
+      "bytes": 843534,
+      "inspection": "ok",
+      "month_hint": "2026-02",
+      "month_source": "standalone_month",
+      "month_ambiguous": false,
+      "modality_hint": "blue",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-02",
+      "pages": 2,
+      "native_characters_per_page": [
+        6518,
+        231
+      ],
+      "image_objects": 4,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "evaluation"
+    },
+    {
+      "id": "document-021",
+      "sources": [
+        "source-03"
+      ],
+      "copies": 1,
+      "bytes": 302632,
+      "inspection": "ok",
+      "month_hint": "2025-04",
+      "month_source": "standalone_month",
+      "month_ambiguous": false,
+      "modality_hint": "blue",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-02",
+      "pages": 2,
+      "native_characters_per_page": [
+        5885,
+        231
+      ],
+      "image_objects": 3,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "evaluation"
+    },
+    {
+      "id": "document-022",
+      "sources": [
+        "source-03"
+      ],
+      "copies": 1,
+      "bytes": 300415,
+      "inspection": "ok",
+      "month_hint": "2025-09",
+      "month_source": "standalone_month",
+      "month_ambiguous": false,
+      "modality_hint": "blue",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-02",
+      "pages": 2,
+      "native_characters_per_page": [
+        5921,
+        231
+      ],
+      "image_objects": 3,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "evaluation"
+    },
+    {
+      "id": "document-023",
+      "sources": [
+        "source-01"
+      ],
+      "copies": 1,
+      "bytes": 840558,
+      "inspection": "ok",
+      "month_hint": "2026-03",
+      "month_source": "standalone_month",
+      "month_ambiguous": false,
+      "modality_hint": "green",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-01",
+      "pages": 2,
+      "native_characters_per_page": [
+        5725,
+        218
+      ],
+      "image_objects": 4,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "evaluation"
+    },
+    {
+      "id": "document-024",
+      "sources": [
+        "source-02"
+      ],
+      "copies": 1,
+      "bytes": 906681,
+      "inspection": "ok",
+      "month_hint": "2025-12",
+      "month_source": "reference_label",
+      "month_ambiguous": false,
+      "modality_hint": "green",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-03",
+      "pages": 2,
+      "native_characters_per_page": [
+        5814,
+        237
+      ],
+      "image_objects": 3,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "evaluation"
+    },
+    {
+      "id": "document-025",
+      "sources": [
+        "source-02"
+      ],
+      "copies": 1,
+      "bytes": 360077,
+      "inspection": "ok",
+      "month_hint": "2025-08",
+      "month_source": "standalone_month",
+      "month_ambiguous": false,
+      "modality_hint": "green",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-03",
+      "pages": 2,
+      "native_characters_per_page": [
+        6328,
+        237
+      ],
+      "image_objects": 3,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "evaluation"
+    },
+    {
+      "id": "document-026",
+      "sources": [
+        "source-01"
+      ],
+      "copies": 1,
+      "bytes": 347297,
+      "inspection": "ok",
+      "month_hint": "2025-08",
+      "month_source": "standalone_month",
+      "month_ambiguous": false,
+      "modality_hint": "green",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-01",
+      "pages": 2,
+      "native_characters_per_page": [
+        5972,
+        218
+      ],
+      "image_objects": 3,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "development"
+    },
+    {
+      "id": "document-027",
+      "sources": [
+        "source-03"
+      ],
+      "copies": 1,
+      "bytes": 349062,
+      "inspection": "ok",
+      "month_hint": "2025-03",
+      "month_source": "standalone_month",
+      "month_ambiguous": false,
+      "modality_hint": "blue",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-02",
+      "pages": 2,
+      "native_characters_per_page": [
+        5747,
+        231
+      ],
+      "image_objects": 3,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "development"
+    },
+    {
+      "id": "document-028",
+      "sources": [
+        "source-03"
+      ],
+      "copies": 1,
+      "bytes": 299940,
+      "inspection": "ok",
+      "month_hint": "2025-01",
+      "month_source": "reference_label",
+      "month_ambiguous": false,
+      "modality_hint": "blue",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-02",
+      "pages": 2,
+      "native_characters_per_page": [
+        5267,
+        231
+      ],
+      "image_objects": 3,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "generation"
+    },
+    {
+      "id": "document-029",
+      "sources": [
+        "source-02"
+      ],
+      "copies": 1,
+      "bytes": 366363,
+      "inspection": "ok",
+      "month_hint": "2025-04",
+      "month_source": "standalone_month",
+      "month_ambiguous": false,
+      "modality_hint": "green",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-03",
+      "pages": 2,
+      "native_characters_per_page": [
+        6202,
+        237
+      ],
+      "image_objects": 3,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "development"
+    },
+    {
+      "id": "document-030",
+      "sources": [
+        "source-04"
+      ],
+      "copies": 1,
+      "bytes": 840900,
+      "inspection": "ok",
+      "month_hint": "2026-07",
+      "month_source": "reference_label",
+      "month_ambiguous": false,
+      "modality_hint": "blue",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-02",
+      "pages": 2,
+      "native_characters_per_page": [
+        5750,
+        231
+      ],
+      "image_objects": 4,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "evaluation"
+    },
+    {
+      "id": "document-031",
+      "sources": [
+        "source-02"
+      ],
+      "copies": 1,
+      "bytes": 366314,
+      "inspection": "ok",
+      "month_hint": "2025-03",
+      "month_source": "standalone_month",
+      "month_ambiguous": false,
+      "modality_hint": "green",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-03",
+      "pages": 2,
+      "native_characters_per_page": [
+        6195,
+        237
+      ],
+      "image_objects": 3,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "development"
+    },
+    {
+      "id": "document-032",
+      "sources": [
+        "source-01"
+      ],
+      "copies": 1,
+      "bytes": 558420,
+      "inspection": "ok",
+      "month_hint": "2025-12",
+      "month_source": "standalone_month",
+      "month_ambiguous": false,
+      "modality_hint": "green",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-01",
+      "pages": 2,
+      "native_characters_per_page": [
+        6097,
+        218
+      ],
+      "image_objects": 6,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "evaluation"
+    },
+    {
+      "id": "document-033",
+      "sources": [
+        "source-03"
+      ],
+      "copies": 1,
+      "bytes": 608090,
+      "inspection": "ok",
+      "month_hint": "2025-11",
+      "month_source": "standalone_month",
+      "month_ambiguous": false,
+      "modality_hint": "blue",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-02",
+      "pages": 2,
+      "native_characters_per_page": [
+        6283,
+        231
+      ],
+      "image_objects": 6,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "evaluation"
+    },
+    {
+      "id": "document-034",
+      "sources": [
+        "source-03"
+      ],
+      "copies": 1,
+      "bytes": 301637,
+      "inspection": "ok",
+      "month_hint": "2025-07",
+      "month_source": "standalone_month",
+      "month_ambiguous": false,
+      "modality_hint": "blue",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-02",
+      "pages": 2,
+      "native_characters_per_page": [
+        6080,
+        231
+      ],
+      "image_objects": 3,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "evaluation"
+    },
+    {
+      "id": "document-035",
+      "sources": [
+        "source-03"
+      ],
+      "copies": 1,
+      "bytes": 558162,
+      "inspection": "ok",
+      "month_hint": "2025-10",
+      "month_source": "standalone_month",
+      "month_ambiguous": false,
+      "modality_hint": "blue",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-02",
+      "pages": 2,
+      "native_characters_per_page": [
+        6532,
+        231
+      ],
+      "image_objects": 6,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "evaluation"
+    },
+    {
+      "id": "document-036",
+      "sources": [
+        "source-03"
+      ],
+      "copies": 1,
+      "bytes": 303758,
+      "inspection": "ok",
+      "month_hint": "2025-05",
+      "month_source": "standalone_month",
+      "month_ambiguous": false,
+      "modality_hint": "blue",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-02",
+      "pages": 2,
+      "native_characters_per_page": [
+        6023,
+        231
+      ],
+      "image_objects": 3,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "evaluation"
+    },
+    {
+      "id": "document-037",
+      "sources": [
+        "source-03"
+      ],
+      "copies": 1,
+      "bytes": 352300,
+      "inspection": "ok",
+      "month_hint": "2025-08",
+      "month_source": "standalone_month",
+      "month_ambiguous": false,
+      "modality_hint": "blue",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-02",
+      "pages": 2,
+      "native_characters_per_page": [
+        6360,
+        231
+      ],
+      "image_objects": 3,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "evaluation"
+    },
+    {
+      "id": "document-038",
+      "sources": [
+        "source-02"
+      ],
+      "copies": 1,
+      "bytes": 366441,
+      "inspection": "ok",
+      "month_hint": "2025-06",
+      "month_source": "standalone_month",
+      "month_ambiguous": false,
+      "modality_hint": "green",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-03",
+      "pages": 2,
+      "native_characters_per_page": [
+        6448,
+        237
+      ],
+      "image_objects": 3,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "evaluation"
+    },
+    {
+      "id": "document-039",
+      "sources": [
+        "source-02"
+      ],
+      "copies": 1,
+      "bytes": 366324,
+      "inspection": "ok",
+      "month_hint": "2025-02",
+      "month_source": "standalone_month",
+      "month_ambiguous": false,
+      "modality_hint": "green",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-03",
+      "pages": 2,
+      "native_characters_per_page": [
+        6195,
+        237
+      ],
+      "image_objects": 3,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "generation"
+    },
+    {
+      "id": "document-040",
+      "sources": [
+        "source-02"
+      ],
+      "copies": 1,
+      "bytes": 616178,
+      "inspection": "ok",
+      "month_hint": "2025-09",
+      "month_source": "standalone_month",
+      "month_ambiguous": false,
+      "modality_hint": "green",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-03",
+      "pages": 2,
+      "native_characters_per_page": [
+        6726,
+        237
+      ],
+      "image_objects": 6,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "evaluation"
+    },
+    {
+      "id": "document-041",
+      "sources": [
+        "source-01"
+      ],
+      "copies": 1,
+      "bytes": 300726,
+      "inspection": "ok",
+      "month_hint": "2025-07",
+      "month_source": "standalone_month",
+      "month_ambiguous": false,
+      "modality_hint": "green",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-01",
+      "pages": 2,
+      "native_characters_per_page": [
+        5737,
+        218
+      ],
+      "image_objects": 3,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "generation"
+    },
+    {
+      "id": "document-042",
+      "sources": [
+        "source-04"
+      ],
+      "copies": 1,
+      "bytes": 843263,
+      "inspection": "ok",
+      "month_hint": "2026-03",
+      "month_source": "standalone_month",
+      "month_ambiguous": false,
+      "modality_hint": "blue",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-02",
+      "pages": 2,
+      "native_characters_per_page": [
+        6202,
+        231
+      ],
+      "image_objects": 4,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "evaluation"
+    },
+    {
+      "id": "document-043",
+      "sources": [
+        "source-04"
+      ],
+      "copies": 1,
+      "bytes": 906582,
+      "inspection": "ok",
+      "month_hint": "2026-08",
+      "month_source": "standalone_month",
+      "month_ambiguous": false,
+      "modality_hint": "blue",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-02",
+      "pages": 2,
+      "native_characters_per_page": [
+        6750,
+        231
+      ],
+      "image_objects": 4,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "evaluation"
+    },
+    {
+      "id": "document-044",
+      "sources": [
+        "source-02"
+      ],
+      "copies": 1,
+      "bytes": 910853,
+      "inspection": "ok",
+      "month_hint": "2026-01",
+      "month_source": "standalone_month",
+      "month_ambiguous": false,
+      "modality_hint": "green",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-03",
+      "pages": 2,
+      "native_characters_per_page": [
+        6637,
+        237
+      ],
+      "image_objects": 4,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "evaluation"
+    },
+    {
+      "id": "document-045",
+      "sources": [
+        "source-02"
+      ],
+      "copies": 1,
+      "bytes": 622579,
+      "inspection": "ok",
+      "month_hint": "2025-11",
+      "month_source": "standalone_month",
+      "month_ambiguous": false,
+      "modality_hint": "green",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-03",
+      "pages": 2,
+      "native_characters_per_page": [
+        7099,
+        237
+      ],
+      "image_objects": 6,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "evaluation"
+    },
+    {
+      "id": "document-046",
+      "sources": [
+        "source-02"
+      ],
+      "copies": 1,
+      "bytes": 619199,
+      "inspection": "ok",
+      "month_hint": "2025-10",
+      "month_source": "standalone_month",
+      "month_ambiguous": false,
+      "modality_hint": "green",
+      "modality_source": "billing_labels_inference",
+      "subgroup_hint": "A4",
+      "consumer_group": "consumer-03",
+      "pages": 2,
+      "native_characters_per_page": [
+        6540,
+        237
+      ],
+      "image_objects": 6,
+      "text_layer": "present",
+      "format_confirmed": false,
+      "reference_manually_verified": false,
+      "split": "evaluation"
+    }
+  ],
+  "execution": {
+    "measured_on": "2026-11-26",
+    "code_base": "f980760",
+    "python": "3.14.0",
+    "php": "8.5.12",
+    "smalot_pdfparser": "2.13.1",
+    "inventory_tool_sha256": "088f75e0d8529bfbd4babddec212a5a424db74bb26c38de31dba1ebd4e601ba8",
+    "automated_tests": {
+      "run": 13,
+      "passed": 13,
+      "skipped": 0
+    },
+    "external_api_cost_usd": "0.00",
+    "raw_document_paths_in_artifact": false
+  }
+}
