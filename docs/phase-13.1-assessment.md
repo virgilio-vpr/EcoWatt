@@ -1,6 +1,6 @@
 # EcoWatt — Diagnóstico e avaliação tecnológica (13.1)
 
-Data: 26/11/2026. Referência: PROJECT_SPEC 1.11, seção 0, Fase 13 e suas referências. Código avaliado: `a90b269`, branch `fase-13`. **Estado: diagnóstico preparado; critérios e orçamento propostos, aguardando aprovação do usuário.** Nenhuma execução da PoC 13.2 ou integração externa realizada.
+Data: 26/11/2026. Referência: PROJECT_SPEC 1.11, seção 0, Fase 13 e suas referências. Código avaliado: `a90b269`, branch `fase-13`. **Estado: 13.1 concluída; critérios, corpus e orçamento aprovados explicitamente pelo usuário em 26/11/2026.** Nenhuma execução da PoC 13.2 ou integração externa realizada.
 
 ## Ambiente e inconsistências corrigidas
 
@@ -111,8 +111,10 @@ Custo total de cada braço = geração de padrões + todas as inferências/tenta
 Validação executada na cópia Linux: baseline 1 teste/264 asserções aprovada; suíte API 385 casos, 384 aprovados/5.035 asserções e 1 skip esperado da baseline opt-in; frontend 20 arquivos/140 testes aprovados; ESLint, build de produção e 2 E2E (1/12 faturas) aprovados. A baseline foi executada separadamente antes das demais suítes. A geração Scribe feita pelos testes alterou arquivos gerados; somente esses efeitos desta execução foram revertidos, sem incluir documentação de API incidental na entrega. O teste automatizado específico é a baseline existente: valida campos, métricas e limpeza sem testar documentação por espelhamento. Não há código de produção alterado.
 
 - Aprovação do planejamento de trabalho: autorizada pelo usuário em 26/11/2026 para corrigir a inconsistência e executar o planejamento.
-- Aprovação destes critérios quantitativos, corpus e orçamento de US$ 20: **pendente**; não foi presumida a partir da autorização de trabalho.
+- Aprovação destes critérios quantitativos, corpus, rateio e orçamento de US$ 20: **registrada em 26/11/2026**, na resposta do usuário “Sim aprovo”. Os valores apresentados anteriormente como propostos passam a ser o protocolo aprovado; isso não inicia automaticamente a PoC.
 - Avaliação de privacidade da conta/provedor, incluindo termos, treinamento, retenção e transferência, para qualquer documento real: **pendente**; nesta proposta, somente corpus inteiramente sintético, com revisão de ausência de dados pessoais antes do envio.
 - Aprovação de arquitetura após resultados de 13.2: **pendente e separada**. Plano B preferencial; leitor existente continua operacional.
 
-Condição para marcar 13.1 concluída: plano reproduzível aceito, critérios e orçamento aprovados pelo usuário, verificação dos arquivos versionados e regressão aprovada. Até então manter `[ ]`, sem iniciar 13.2.
+Fechamento de 13.1: plano reproduzível, critérios e orçamento aprovados pelo usuário; baseline e regressão aprovadas; arquivos da entrega verificados sem segredos ou documentos privados novos versionados. Desde os testes, somente documentação foi alterada. A tarefa foi marcada `[x]`; 13.2 não iniciada.
+
+O usuário ofereceu 36 faturas reais: uma série de 12 ENEL Azul e duas de 12 Verde de clientes distintos. Ainda não foram recebidas ou analisadas. Na 13.2, podem complementar a avaliação de variação mensal, entre clientes e de cobranças eventuais, com separação prévia entre geração e validação. Não substituem automaticamente o corpus aprovado nem comprovam cobertura de formatos/layouts ainda não inspecionados. Planejar eventual análise local em temporário privado e derivação de fixtures sintéticas/anonimizadas. Nenhum envio real a terceiros fica autorizado por essa oferta; a avaliação e autorização pertinentes permanecem necessárias.
