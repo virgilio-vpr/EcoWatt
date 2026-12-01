@@ -85,3 +85,32 @@ Os [termos dos serviços gratuitos do Google](https://ai.google.dev/gemini-api/t
 A pasta `docs/` do ambiente Linux contém seis PDFs de faturas, além do PDF regulatório excluído desta contagem: todos têm duas páginas; cinco têm texto selecionável e um tem zero caracteres extraídos nas duas páginas, com objetos de imagem. Essa última observação identifica um candidato local a caso digitalizado, sem comprovar legibilidade/OCR. Não foi executado OCR, copiado original nem registrada informação identificadora dos documentos. Esses PDFs não foram adicionados ao inventário congelado nem usados para ajustar padrões ou como referência manual. Seu eventual uso exige preservar a separação independente e registrar a revisão do protocolo.
 
 O próximo teste externo será uma entrada inteiramente sintética, com resposta e limites definidos antes da chamada, depois de confirmado o Free tier. A PoC permanece isolada; o leitor existente, a aplicação, a fila e as regras RC não foram alterados. **13.2 continua aberta e 13.3 não iniciada.**
+
+
+## Primeiro teste sintético — 30/11/2026
+
+O usuário confirmou que o projeto aparece como **Free tier** no Google AI Studio. Com essa confirmação, foram realizadas três chamadas sequenciais ao `gemini-3.5-flash-lite`, sem mudar modelo, prompt ou referência entre as medições por formato. A referência foi escrita antes das chamadas: mês, identificador fictício, subgrupo, modalidade, total pago, demandas contratadas ponta/fora de ponta, crédito negativo e estado `not_identified` da demanda ociosa não informada. Os valores são strings decimais; nenhuma economia ou fórmula regulatória foi solicitada à LLM.
+
+| Entrada sintética | Campos iguais à referência | Tempo HTTP + validação | Tokens de entrada / saída / total |
+| --- | ---: | ---: | ---: |
+| Texto | 9/9 | 1.414,034 ms | 241 / 141 / 382 |
+| PDF nativo gerado localmente | 9/9 | 1.418,818 ms | 624 / 141 / 765 |
+| PNG renderizado desse PDF | 9/9 | 2.301,806 ms | 1.206 / 141 / 1.347 |
+
+[Resultados reproduzíveis e hashes](phase-13.2-gemini-synthetic-results.json). Uma fatura pequena e inteiramente sintética, em três representações, **não são três documentos independentes** nem a execução do corpus aprovado. Os tempos não incluem preparação/renderização, não estimam p95 e não comprovam capacidade concorrente ou precisão em faturas reais. Não foram medidos leitura convencional, geração/reutilização de padrão ou impacto nos cálculos. A confirmação de Free tier veio do usuário, sem verificação independente de faturamento. Custo de inferência esperado nesse tier: **US$ 0,00**. Foram reportados 2.494 tokens totais em três requisições; não houve chamada paga autorizada ou fallback para outro modelo.
+
+A ferramenta [gemini_synthetic_probe.py](gemini_synthetic_probe.py) envia somente seu próprio conteúdo sintético embutido. Não aceita documento externo, não lê faturas reais, não cria biblioteca nem altera Laravel/React. O padrão é dry-run, que não lê credenciais ou acessa rede. Live exige `--live --free-tier-confirmed --env-file /caminho/privado/.env`. A chave é enviada em cabeçalho ao endpoint oficial, sem aparecer em argumentos, URL, saída, logs ou resultados. O PDF é determinístico; o PNG vem do Poppler local, com temporários excluídos inclusive em falha. Não é a integração definitiva prevista na 13.4 nem o contrato universal de 13.3.
+
+Limites do teste: candidato único, 1.024 tokens máximos de saída, 25 s de timeout HTTP, uma tentativa, sem ferramentas, Batch, cache explícito ou retries automáticos. PNG usa até 15 s na renderização e lado maior de 1.800 pixels; saída recebida da API limitada a 1 MiB. Campos extras/ausentes, dinheiro numérico em float, sinal incorreto, resposta truncada/bloqueada ou desconhecido convertido em zero não são aceitos. O uso reportado de entrada é conferido contra o teto de 12 mil tokens. Para a PoC completa, continuarão necessários reserva conservadora antes da chamada, controle persistente de consumo e de tentativas, além de métricas de OCR/renderização e financeiro; uma tentativa por invocação não impõe teto cumulativo entre execuções manuais.
+
+Testes locais: **20 aprovados**, sendo 7 da nova ferramenta e 13 do inventário; todos sem rede e sem documentos privados. A renderização real do PDF sintético em PNG e a limpeza de temporários passaram. Casos simulados conferem ausência de chamadas sem opt-in/confirmacão/chave, sucesso, quota 429 sem retry, timeout sem retry, JSON inválido, campos extras, valores incorretos, dinheiro float, sinal de crédito e rejeição de truncamento. Nenhum código de produção foi alterado; regressão completa da aplicação permanece obrigatória para encerrar 13.2.
+
+Reprodução sem rede:
+
+```bash
+cd /home/vpr/projetos/EcoWatt
+PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s docs -p 'test_*.py' -v
+python3 docs/gemini_synthetic_probe.py
+```
+
+Para repetir live, selecionar explicitamente `--input-format text`, `pdf` ou `png`, fornecer o arquivo privado de ambiente e contabilizar a chamada no orçamento da PoC. Não repetir automaticamente esta medição ou trocar o conteúdo depois de ver resultados para inflar sucesso. O estado atual é **conectividade/extração sintética inicial aprovada; arquitetura ainda não homologada**. A 13.2 continua aberta, preservando o corpus real congelado e o leitor atual; não avançar a 13.3.

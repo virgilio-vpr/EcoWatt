@@ -1,0 +1,160 @@
+{
+  "task": "13.2",
+  "measured_on": "2026-11-30",
+  "code_base": "e274fb3",
+  "status": "initial_synthetic_probe_passed_not_architecture_homologation",
+  "scope": "One deliberately small embedded synthetic text, also represented as native PDF and rendered PNG. Not independent invoices or the full 13.1 corpus.",
+  "synthetic_source_sha256": "de1255796cd2abab69d96bd0b8ebb129994d14e76e12997b030a236d7a05675d",
+  "tool_sha256": "4c74491a6cbfecb55de5ad49f203169e79249c3a9920531ba59da4ce769ffab8",
+  "summary": {
+    "independent_synthetic_documents": 1,
+    "representations": 3,
+    "generation_attempts": 3,
+    "successful_responses": 3,
+    "real_documents_sent": 0,
+    "expected_fields_per_representation": 9,
+    "exact_field_checks_passed": 27,
+    "prompt_tokens_reported": 2071,
+    "candidate_tokens_reported": 423,
+    "total_tokens_reported": 2494,
+    "automatic_retries": 0,
+    "free_tier_confirmed_by_user": true,
+    "inference_cost_usd_under_confirmed_free_tier": "0.00",
+    "billing_receipt_verified": false
+  },
+  "automated_tests": {
+    "new_probe_tests_passed": 7,
+    "inventory_tests_passed": 13,
+    "total_passed": 20,
+    "skipped": 0
+  },
+  "limitations": [
+    "No p95, provider comparison, production capacity or invoice accuracy estimate from three representations of one synthetic document.",
+    "Reported duration measures HTTP exchange and response validation, not rendering or full workflow.",
+    "Local reader, adaptive pattern generation/reuse, financial impact and complete billing fields were not evaluated.",
+    "Free-tier cost follows user-confirmed tier and published rates, not independent billing verification.",
+    "A single transport attempt per invocation is not a persistent budget/usage controller for the full PoC."
+  ],
+  "results": [
+    {
+      "task": "13.2",
+      "test": "synthetic_connectivity_probe",
+      "model_requested": "gemini-3.5-flash-lite",
+      "request_sha256": "0c81b7d19a1e15455195a3e6d370801aff9d4d528935ccded21461c8534cf5e6",
+      "reference_sha256": "19cb3e9a1a50717489f125266ecf2a13b8b45bc8c3094a7c0a09209f36cfbef1",
+      "limits": {
+        "timeout_seconds": 25,
+        "max_output_tokens": 1024,
+        "max_input_tokens_protocol": 12000,
+        "request_bytes": 1674,
+        "max_attempts": 1
+      },
+      "real_documents_sent": 0,
+      "generation_attempts": 1,
+      "free_tier_user_confirmed": true,
+      "billing_receipt_verified": false,
+      "http_status": 200,
+      "status": "passed",
+      "field_checks": {
+        "reference_month": true,
+        "consumer_unit": true,
+        "subgroup": true,
+        "tariff_modality": true,
+        "total_paid": true,
+        "contracted_demand_peak": true,
+        "contracted_demand_off_peak": true,
+        "credit_amount": true,
+        "idle_demand_status": true
+      },
+      "usage": {
+        "promptTokenCount": 241,
+        "candidatesTokenCount": 141,
+        "totalTokenCount": 382
+      },
+      "model_version_returned": "gemini-3.5-flash-lite",
+      "duration_ms": 1414.034,
+      "inference_cost_usd_under_confirmed_free_tier": "0.00",
+      "input_format": "text"
+    },
+    {
+      "task": "13.2",
+      "test": "synthetic_connectivity_probe",
+      "input_format": "pdf",
+      "model_requested": "gemini-3.5-flash-lite",
+      "request_sha256": "07ce10af79c3c34b9170474b4470b80d21a274cdb1c446eee473d2e62565a4a2",
+      "reference_sha256": "19cb3e9a1a50717489f125266ecf2a13b8b45bc8c3094a7c0a09209f36cfbef1",
+      "limits": {
+        "timeout_seconds": 25,
+        "max_output_tokens": 1024,
+        "max_input_tokens_protocol": 12000,
+        "request_bytes": 2721,
+        "max_attempts": 1
+      },
+      "real_documents_sent": 0,
+      "generation_attempts": 1,
+      "free_tier_user_confirmed": true,
+      "billing_receipt_verified": false,
+      "http_status": 200,
+      "status": "passed",
+      "field_checks": {
+        "reference_month": true,
+        "consumer_unit": true,
+        "subgroup": true,
+        "tariff_modality": true,
+        "total_paid": true,
+        "contracted_demand_peak": true,
+        "contracted_demand_off_peak": true,
+        "credit_amount": true,
+        "idle_demand_status": true
+      },
+      "usage": {
+        "promptTokenCount": 624,
+        "candidatesTokenCount": 141,
+        "totalTokenCount": 765
+      },
+      "model_version_returned": "gemini-3.5-flash-lite",
+      "duration_ms": 1418.818,
+      "inference_cost_usd_under_confirmed_free_tier": "0.00"
+    },
+    {
+      "task": "13.2",
+      "test": "synthetic_connectivity_probe",
+      "input_format": "png",
+      "model_requested": "gemini-3.5-flash-lite",
+      "request_sha256": "4f108cc7ff0265c80f50b36dfb4b1b319368546c0d4c942ffc51ea5bed9f689c",
+      "reference_sha256": "19cb3e9a1a50717489f125266ecf2a13b8b45bc8c3094a7c0a09209f36cfbef1",
+      "limits": {
+        "timeout_seconds": 25,
+        "max_output_tokens": 1024,
+        "max_input_tokens_protocol": 12000,
+        "request_bytes": 94367,
+        "max_attempts": 1
+      },
+      "real_documents_sent": 0,
+      "generation_attempts": 1,
+      "free_tier_user_confirmed": true,
+      "billing_receipt_verified": false,
+      "http_status": 200,
+      "status": "passed",
+      "field_checks": {
+        "reference_month": true,
+        "consumer_unit": true,
+        "subgroup": true,
+        "tariff_modality": true,
+        "total_paid": true,
+        "contracted_demand_peak": true,
+        "contracted_demand_off_peak": true,
+        "credit_amount": true,
+        "idle_demand_status": true
+      },
+      "usage": {
+        "promptTokenCount": 1206,
+        "candidatesTokenCount": 141,
+        "totalTokenCount": 1347
+      },
+      "model_version_returned": "gemini-3.5-flash-lite",
+      "duration_ms": 2301.806,
+      "inference_cost_usd_under_confirmed_free_tier": "0.00"
+    }
+  ]
+}
