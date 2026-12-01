@@ -1,0 +1,11 @@
+{
+  "task": "13.2",
+  "reviewed_on": "2026-11-30",
+  "reviewer": "user",
+  "confirmation": "Revisei e confirmo a referência",
+  "corpus_sha256": "0efea7a7b9289e244f97bd2cff412ed5152e00a8e9222ac273a1652762c2a392",
+  "references_file_sha256": "8adb7a6bd10a87a25f0ec7ef79a9a4ee504243ad3726b56af16dbce7d2688d70",
+  "approved_for_comparative_measurement": true,
+  "architecture_approved": false,
+  "real_documents_external_processing_approved": false
+}

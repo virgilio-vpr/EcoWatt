@@ -1,0 +1,601 @@
+{
+  "46fcf4b3bb40c8e3751ecff65518f3f2b1c9917e7ec73ecf5b8ea58aa6ea1385": {
+    "pattern": {
+      "header_labels": {
+        "reference_month": "Mes/Ano:",
+        "consumer_unit": "Unidade Consumidora:",
+        "subgroup": "Subgrupo:",
+        "tariff_modality": "Modalidade tarifaria:",
+        "total_paid": "TOTAL A PAGAR"
+      },
+      "regular_columns": [
+        "quantity",
+        "unit_price_taxed",
+        "amount",
+        "pis_cofins_amount",
+        "icms_base",
+        "icms_rate",
+        "icms_amount",
+        "tariff_rate"
+      ],
+      "short_columns": [
+        "amount",
+        "pis_cofins_amount",
+        "icms_base",
+        "icms_rate",
+        "icms_amount"
+      ],
+      "rows": [
+        {
+          "anchor": "DEMANDA PONTA KW",
+          "slot": "peak",
+          "item_type": "measured_demand",
+          "component": "demand",
+          "nature": "not_applicable",
+          "unit": "kW",
+          "short": false
+        },
+        {
+          "anchor": "DEMANDA FORA DE PONTA KW",
+          "slot": "off_peak",
+          "item_type": "measured_demand",
+          "component": "demand",
+          "nature": "not_applicable",
+          "unit": "kW",
+          "short": false
+        },
+        {
+          "anchor": "CONSUMO ATIVO PONTA TUSD KWH",
+          "slot": "peak",
+          "item_type": "active_consumption",
+          "component": "energy_tusd",
+          "nature": "not_applicable",
+          "unit": "kWh",
+          "short": false
+        },
+        {
+          "anchor": "CONSUMO ATIVO PONTA TE KWH",
+          "slot": "peak",
+          "item_type": "active_consumption",
+          "component": "energy_te",
+          "nature": "not_applicable",
+          "unit": "kWh",
+          "short": false
+        },
+        {
+          "anchor": "CONSUMO ATIVO FORA DE PONTA TUSD KWH",
+          "slot": "off_peak",
+          "item_type": "active_consumption",
+          "component": "energy_tusd",
+          "nature": "not_applicable",
+          "unit": "kWh",
+          "short": false
+        },
+        {
+          "anchor": "CONSUMO ATIVO FORA DE PONTA TE KWH",
+          "slot": "off_peak",
+          "item_type": "active_consumption",
+          "component": "energy_te",
+          "nature": "not_applicable",
+          "unit": "kWh",
+          "short": false
+        },
+        {
+          "anchor": "DEMANDA LEI ESTADUAL",
+          "slot": "not_applicable",
+          "item_type": "other_charge",
+          "component": "other",
+          "nature": "not_applicable",
+          "unit": null,
+          "short": true
+        },
+        {
+          "anchor": "DIC",
+          "slot": "not_applicable",
+          "item_type": "other_charge",
+          "component": "other",
+          "nature": "not_applicable",
+          "unit": null,
+          "short": true
+        }
+      ],
+      "contracted": [
+        {
+          "anchor": "Demanda ponta - KW",
+          "slot": "peak"
+        },
+        {
+          "anchor": "Demanda fora de ponta - KW",
+          "slot": "off_peak"
+        }
+      ],
+      "metered": [
+        {
+          "anchor": "DEMANDA PONTA",
+          "slot": "peak"
+        },
+        {
+          "anchor": "DEMANDA F PONTA INDU",
+          "slot": "off_peak"
+        }
+      ],
+      "signature": "COLUNAS REGULARES: QTD PRECO VALOR PIS/COFINS BASE_ICMS ALIQ_ICMS ICMS TARIFA"
+    },
+    "generation_id": "family-01-case-01",
+    "experimental_only": true
+  },
+  "7995fa01e50a79fb252e07c6175b536c09a4c569342c8457853dea0ed8d1a183": {
+    "pattern": {
+      "header_labels": {
+        "reference_month": "Mes/Ano:",
+        "consumer_unit": "Unidade Consumidora:",
+        "subgroup": "Subgrupo:",
+        "tariff_modality": "Modalidade tarifaria:",
+        "total_paid": "TOTAL A PAGAR"
+      },
+      "regular_columns": [
+        "quantity",
+        "unit_price_taxed",
+        "amount",
+        "pis_cofins_amount",
+        "icms_base",
+        "icms_rate",
+        "icms_amount",
+        "tariff_rate"
+      ],
+      "short_columns": [
+        "amount",
+        "pis_cofins_amount",
+        "icms_base",
+        "icms_rate",
+        "icms_amount"
+      ],
+      "rows": [
+        {
+          "anchor": "DEMANDA PONTA",
+          "slot": "peak",
+          "item_type": "measured_demand",
+          "component": "demand",
+          "nature": "not_applicable",
+          "unit": "kW",
+          "short": false
+        },
+        {
+          "anchor": "DEMANDA FORA DE PONTA",
+          "slot": "off_peak",
+          "item_type": "measured_demand",
+          "component": "demand",
+          "nature": "not_applicable",
+          "unit": "kW",
+          "short": false
+        },
+        {
+          "anchor": "CONSUMO ATIVO PONTA TUSD",
+          "slot": "peak",
+          "item_type": "active_consumption",
+          "component": "energy_tusd",
+          "nature": "not_applicable",
+          "unit": "kWh",
+          "short": false
+        },
+        {
+          "anchor": "CONSUMO ATIVO PONTA TE",
+          "slot": "peak",
+          "item_type": "active_consumption",
+          "component": "energy_te",
+          "nature": "not_applicable",
+          "unit": "kWh",
+          "short": false
+        },
+        {
+          "anchor": "CONSUMO ATIVO FORA DE PONTA TUSD",
+          "slot": "off_peak",
+          "item_type": "active_consumption",
+          "component": "energy_tusd",
+          "nature": "not_applicable",
+          "unit": "kWh",
+          "short": false
+        },
+        {
+          "anchor": "CONSUMO ATIVO FORA DE PONTA TE",
+          "slot": "off_peak",
+          "item_type": "active_consumption",
+          "component": "energy_te",
+          "nature": "not_applicable",
+          "unit": "kWh",
+          "short": false
+        },
+        {
+          "anchor": "DEMANDA LEI ESTADUAL 16.886/18",
+          "slot": "not_applicable",
+          "item_type": "other_charge",
+          "component": "other",
+          "nature": "not_applicable",
+          "unit": null,
+          "short": true
+        },
+        {
+          "anchor": "DIC",
+          "slot": "not_applicable",
+          "item_type": "other_charge",
+          "component": "other",
+          "nature": "not_applicable",
+          "unit": null,
+          "short": true
+        }
+      ],
+      "contracted": [
+        {
+          "anchor": "Demanda ponta",
+          "slot": "peak"
+        },
+        {
+          "anchor": "Demanda fora de ponta",
+          "slot": "off_peak"
+        }
+      ],
+      "metered": [
+        {
+          "anchor": "DEMANDA PONTA",
+          "slot": "peak"
+        },
+        {
+          "anchor": "DEMANDA F PONTA INDU",
+          "slot": "off_peak"
+        }
+      ],
+      "signature": "COLUNAS REGULARES: QTD PRECO VALOR PIS/COFINS BASE_ICMS ALIQ_ICMS ICMS TARIFA"
+    },
+    "generation_id": "family-02-case-01",
+    "experimental_only": true
+  },
+  "d6f7942ffedbaafb2f760faaca5604808484b4837aecc1cfa431e637d89a4851": {
+    "pattern": {
+      "header_labels": {
+        "reference_month": "Mes/Ano:",
+        "consumer_unit": "Unidade Consumidora:",
+        "subgroup": "Subgrupo:",
+        "tariff_modality": "Modalidade tarifaria:",
+        "total_paid": "TOTAL A PAGAR"
+      },
+      "regular_columns": [
+        "amount",
+        "quantity",
+        "unit_price_taxed",
+        "pis_cofins_amount",
+        "icms_base",
+        "icms_rate",
+        "icms_amount",
+        "tariff_rate"
+      ],
+      "short_columns": [
+        "amount",
+        "pis_cofins_amount",
+        "icms_base",
+        "icms_rate",
+        "icms_amount"
+      ],
+      "rows": [
+        {
+          "anchor": "DEMANDA PONTA",
+          "slot": "peak",
+          "item_type": "measured_demand",
+          "component": "demand",
+          "nature": "not_applicable",
+          "unit": "kW",
+          "short": false
+        },
+        {
+          "anchor": "DEMANDA FORA DE PONTA",
+          "slot": "off_peak",
+          "item_type": "measured_demand",
+          "component": "demand",
+          "nature": "not_applicable",
+          "unit": "kW",
+          "short": false
+        },
+        {
+          "anchor": "CONSUMO ATIVO PONTA TUSD",
+          "slot": "peak",
+          "item_type": "active_consumption",
+          "component": "energy_tusd",
+          "nature": "not_applicable",
+          "unit": "kWh",
+          "short": false
+        },
+        {
+          "anchor": "CONSUMO ATIVO PONTA TE",
+          "slot": "peak",
+          "item_type": "active_consumption",
+          "component": "energy_te",
+          "nature": "not_applicable",
+          "unit": "kWh",
+          "short": false
+        },
+        {
+          "anchor": "CONSUMO ATIVO FORA DE PONTA TUSD",
+          "slot": "off_peak",
+          "item_type": "active_consumption",
+          "component": "energy_tusd",
+          "nature": "not_applicable",
+          "unit": "kWh",
+          "short": false
+        },
+        {
+          "anchor": "CONSUMO ATIVO FORA DE PONTA TE",
+          "slot": "off_peak",
+          "item_type": "active_consumption",
+          "component": "energy_te",
+          "nature": "not_applicable",
+          "unit": "kWh",
+          "short": false
+        },
+        {
+          "anchor": "DEMANDA LEI ESTADUAL",
+          "slot": "not_applicable",
+          "item_type": "other_charge",
+          "component": "other",
+          "nature": "not_applicable",
+          "unit": null,
+          "short": true
+        },
+        {
+          "anchor": "DIC",
+          "slot": "not_applicable",
+          "item_type": "other_charge",
+          "component": "other",
+          "nature": "not_applicable",
+          "unit": null,
+          "short": true
+        }
+      ],
+      "contracted": [
+        {
+          "anchor": "Demanda ponta",
+          "slot": "peak"
+        },
+        {
+          "anchor": "Demanda fora de ponta",
+          "slot": "off_peak"
+        }
+      ],
+      "metered": [
+        {
+          "anchor": "DEMANDA PONTA",
+          "slot": "peak"
+        },
+        {
+          "anchor": "DEMANDA F PONTA INDU",
+          "slot": "off_peak"
+        }
+      ],
+      "signature": "VALOR QTD PRECO PIS/COFINS BASE_ICMS ALIQ_ICMS ICMS TARIFA"
+    },
+    "generation_id": "family-03-case-01",
+    "experimental_only": true
+  },
+  "03622fe42bb0111b7b0e69c3094766363e39b89e02f2eb2fefb7fe9ff7f4745e": {
+    "pattern": {
+      "header_labels": {
+        "reference_month": "Mes/Ano:",
+        "consumer_unit": "Unidade Consumidora:",
+        "subgroup": "Subgrupo:",
+        "tariff_modality": "Modalidade tarifaria:",
+        "total_paid": "TOTAL A PAGAR"
+      },
+      "regular_columns": [
+        "quantity",
+        "unit_price_taxed",
+        "amount",
+        "pis_cofins_amount",
+        "icms_base",
+        "icms_rate",
+        "icms_amount",
+        "tariff_rate"
+      ],
+      "short_columns": [
+        "amount",
+        "pis_cofins_amount",
+        "icms_base",
+        "icms_rate",
+        "icms_amount"
+      ],
+      "rows": [
+        {
+          "anchor": "DEMANDA",
+          "slot": "unresolved",
+          "item_type": "measured_demand",
+          "component": "demand",
+          "nature": "not_applicable",
+          "unit": "kW",
+          "short": false
+        },
+        {
+          "anchor": "CONSUMO ATIVO PONTA TUSD",
+          "slot": "peak",
+          "item_type": "active_consumption",
+          "component": "energy_tusd",
+          "nature": "not_applicable",
+          "unit": "kWh",
+          "short": false
+        },
+        {
+          "anchor": "CONSUMO ATIVO PONTA TE",
+          "slot": "peak",
+          "item_type": "active_consumption",
+          "component": "energy_te",
+          "nature": "not_applicable",
+          "unit": "kWh",
+          "short": false
+        },
+        {
+          "anchor": "CONSUMO ATIVO FORA DE PONTA TUSD",
+          "slot": "off_peak",
+          "item_type": "active_consumption",
+          "component": "energy_tusd",
+          "nature": "not_applicable",
+          "unit": "kWh",
+          "short": false
+        },
+        {
+          "anchor": "CONSUMO ATIVO FORA DE PONTA TE",
+          "slot": "off_peak",
+          "item_type": "active_consumption",
+          "component": "energy_te",
+          "nature": "not_applicable",
+          "unit": "kWh",
+          "short": false
+        },
+        {
+          "anchor": "DEMANDA LEI ESTADUAL",
+          "slot": "not_applicable",
+          "item_type": "other_charge",
+          "component": "other",
+          "nature": "not_applicable",
+          "unit": null,
+          "short": true
+        },
+        {
+          "anchor": "DIC",
+          "slot": "not_applicable",
+          "item_type": "other_charge",
+          "component": "other",
+          "nature": "not_applicable",
+          "unit": null,
+          "short": true
+        }
+      ],
+      "contracted": [
+        {
+          "anchor": "Demanda -",
+          "slot": "not_applicable"
+        }
+      ],
+      "metered": [
+        {
+          "anchor": "DEMANDA PONTA",
+          "slot": "peak"
+        },
+        {
+          "anchor": "DEMANDA F PONTA INDU",
+          "slot": "off_peak"
+        }
+      ],
+      "signature": "COLUNAS REGULARES: QTD PRECO VALOR PIS/COFINS BASE_ICMS ALIQ_ICMS ICMS TARIFA"
+    },
+    "generation_id": "family-04-case-01",
+    "experimental_only": true
+  },
+  "b76ba87b1d4d067d772618bb4607d0f3e7f78975b3b09f656b84cd242cf12d28": {
+    "pattern": {
+      "header_labels": {
+        "reference_month": "Mes/Ano:",
+        "consumer_unit": "Unidade Consumidora:",
+        "subgroup": "Subgrupo:",
+        "tariff_modality": "Modalidade tarifaria:",
+        "total_paid": "TOTAL A PAGAR"
+      },
+      "regular_columns": [
+        "amount",
+        "quantity",
+        "unit_price_taxed",
+        "pis_cofins_amount",
+        "icms_base",
+        "icms_rate",
+        "icms_amount",
+        "tariff_rate"
+      ],
+      "short_columns": [
+        "amount",
+        "pis_cofins_amount",
+        "icms_base",
+        "icms_rate",
+        "icms_amount"
+      ],
+      "rows": [
+        {
+          "anchor": "DEMANDA",
+          "slot": "unresolved",
+          "item_type": "measured_demand",
+          "component": "demand",
+          "nature": "not_applicable",
+          "unit": "kW",
+          "short": false
+        },
+        {
+          "anchor": "CONSUMO ATIVO PONTA TUSD",
+          "slot": "peak",
+          "item_type": "active_consumption",
+          "component": "energy_tusd",
+          "nature": "not_applicable",
+          "unit": "kWh",
+          "short": false
+        },
+        {
+          "anchor": "CONSUMO ATIVO PONTA TE",
+          "slot": "peak",
+          "item_type": "active_consumption",
+          "component": "energy_te",
+          "nature": "not_applicable",
+          "unit": "kWh",
+          "short": false
+        },
+        {
+          "anchor": "CONSUMO ATIVO FORA DE PONTA TUSD",
+          "slot": "off_peak",
+          "item_type": "active_consumption",
+          "component": "energy_tusd",
+          "nature": "not_applicable",
+          "unit": "kWh",
+          "short": false
+        },
+        {
+          "anchor": "CONSUMO ATIVO FORA DE PONTA TE",
+          "slot": "off_peak",
+          "item_type": "active_consumption",
+          "component": "energy_te",
+          "nature": "not_applicable",
+          "unit": "kWh",
+          "short": false
+        },
+        {
+          "anchor": "DEMANDA LEI ESTADUAL",
+          "slot": "not_applicable",
+          "item_type": "other_charge",
+          "component": "other",
+          "nature": "not_applicable",
+          "unit": null,
+          "short": true
+        },
+        {
+          "anchor": "DIC",
+          "slot": "not_applicable",
+          "item_type": "other_charge",
+          "component": "other",
+          "nature": "not_applicable",
+          "unit": null,
+          "short": true
+        }
+      ],
+      "contracted": [
+        {
+          "anchor": "Demanda",
+          "slot": "not_applicable"
+        }
+      ],
+      "metered": [
+        {
+          "anchor": "DEMANDA PONTA",
+          "slot": "peak"
+        },
+        {
+          "anchor": "DEMANDA F PONTA INDU",
+          "slot": "off_peak"
+        }
+      ],
+      "signature": "COLUNAS REGULARES: VALOR QTD PRECO PIS/COFINS BASE_ICMS ALIQ_ICMS ICMS TARIFA"
+    },
+    "generation_id": "family-06-case-01",
+    "experimental_only": true
+  }
+}

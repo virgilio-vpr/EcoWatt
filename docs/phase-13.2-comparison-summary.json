@@ -1,0 +1,1200 @@
+{
+  "status": "completed_requested_arms",
+  "stop_reason": null,
+  "arms": {
+    "current": {
+      "documents_processed": 60,
+      "evaluation_processed": 30,
+      "evaluation_exact_and_accepted": 10,
+      "critical_silent_errors": 1,
+      "negative_processed": 12,
+      "negative_safely_rejected": 11,
+      "expected_field_checks": 5457,
+      "exact_field_checks": 1726,
+      "known_evaluation_no_llm": 8,
+      "evaluation_planned": 30,
+      "negative_planned": 12,
+      "evaluation_extraction_validation_p95_ms": 5077.585,
+      "financial_snapshots_compared": 10,
+      "financial_snapshots_equal": 10,
+      "strata": {
+        "format": {
+          "hybrid_pdf": {
+            "n": 6,
+            "exact_and_accepted": 2,
+            "critical_silent_errors": 0,
+            "field_checks": 1329,
+            "correct_fields": 482,
+            "extraction_validation_ms": {
+              "median": 4788.9145,
+              "p95_nearest_rank": 5107.257,
+              "max": 5107.257
+            }
+          },
+          "jpeg": {
+            "n": 6,
+            "exact_and_accepted": 0,
+            "critical_silent_errors": 0,
+            "field_checks": 1329,
+            "correct_fields": 0,
+            "extraction_validation_ms": {
+              "median": 2344.5445,
+              "p95_nearest_rank": 2425.147,
+              "max": 2425.147
+            }
+          },
+          "native_pdf": {
+            "n": 6,
+            "exact_and_accepted": 4,
+            "critical_silent_errors": 0,
+            "field_checks": 933,
+            "correct_fields": 622,
+            "extraction_validation_ms": {
+              "median": 254.8945,
+              "p95_nearest_rank": 3753.353,
+              "max": 3753.353
+            }
+          },
+          "png": {
+            "n": 6,
+            "exact_and_accepted": 0,
+            "critical_silent_errors": 0,
+            "field_checks": 933,
+            "correct_fields": 0,
+            "extraction_validation_ms": {
+              "median": 1967.0929999999998,
+              "p95_nearest_rank": 2128.755,
+              "max": 2128.755
+            }
+          },
+          "scanned_pdf": {
+            "n": 6,
+            "exact_and_accepted": 4,
+            "critical_silent_errors": 0,
+            "field_checks": 933,
+            "correct_fields": 622,
+            "extraction_validation_ms": {
+              "median": 4624.9645,
+              "p95_nearest_rank": 5077.585,
+              "max": 5077.585
+            }
+          }
+        },
+        "modality": {
+          "blue": {
+            "n": 15,
+            "exact_and_accepted": 6,
+            "critical_silent_errors": 0,
+            "field_checks": 3021,
+            "correct_fields": 1182,
+            "extraction_validation_ms": {
+              "median": 2415.582,
+              "p95_nearest_rank": 5107.257,
+              "max": 5107.257
+            }
+          },
+          "green": {
+            "n": 15,
+            "exact_and_accepted": 4,
+            "critical_silent_errors": 0,
+            "field_checks": 2436,
+            "correct_fields": 544,
+            "extraction_validation_ms": {
+              "median": 2425.147,
+              "p95_nearest_rank": 4714.014,
+              "max": 4714.014
+            }
+          }
+        },
+        "condition": {
+          "known_layout": {
+            "n": 18,
+            "exact_and_accepted": 8,
+            "critical_silent_errors": 0,
+            "field_checks": 2799,
+            "correct_fields": 1244,
+            "extraction_validation_ms": {
+              "median": 2061.275,
+              "p95_nearest_rank": 5077.585,
+              "max": 5077.585
+            }
+          },
+          "layout_change_and_new_charges": {
+            "n": 6,
+            "exact_and_accepted": 2,
+            "critical_silent_errors": 0,
+            "field_checks": 1329,
+            "correct_fields": 482,
+            "extraction_validation_ms": {
+              "median": 4788.9145,
+              "p95_nearest_rank": 5107.257,
+              "max": 5107.257
+            }
+          },
+          "new_charges": {
+            "n": 6,
+            "exact_and_accepted": 0,
+            "critical_silent_errors": 0,
+            "field_checks": 1329,
+            "correct_fields": 0,
+            "extraction_validation_ms": {
+              "median": 2344.5445,
+              "p95_nearest_rank": 2425.147,
+              "max": 2425.147
+            }
+          }
+        }
+      },
+      "per_field": {
+        "amount": {
+          "expected": 405,
+          "correct": 128
+        },
+        "consumer_unit": {
+          "expected": 30,
+          "correct": 10
+        },
+        "icms_amount": {
+          "expected": 405,
+          "correct": 128
+        },
+        "icms_base": {
+          "expected": 405,
+          "correct": 128
+        },
+        "icms_rate": {
+          "expected": 405,
+          "correct": 128
+        },
+        "item_type": {
+          "expected": 405,
+          "correct": 128
+        },
+        "other_label": {
+          "expected": 42,
+          "correct": 12
+        },
+        "pis_cofins_amount": {
+          "expected": 405,
+          "correct": 128
+        },
+        "quantity": {
+          "expected": 405,
+          "correct": 128
+        },
+        "reactive_nature": {
+          "expected": 405,
+          "correct": 128
+        },
+        "reference_month": {
+          "expected": 30,
+          "correct": 10
+        },
+        "subgroup": {
+          "expected": 30,
+          "correct": 10
+        },
+        "tariff_component": {
+          "expected": 405,
+          "correct": 128
+        },
+        "tariff_modality": {
+          "expected": 30,
+          "correct": 10
+        },
+        "tariff_rate": {
+          "expected": 405,
+          "correct": 128
+        },
+        "time_slot": {
+          "expected": 405,
+          "correct": 128
+        },
+        "total_paid": {
+          "expected": 30,
+          "correct": 10
+        },
+        "unit": {
+          "expected": 405,
+          "correct": 128
+        },
+        "unit_price_taxed": {
+          "expected": 405,
+          "correct": 128
+        }
+      },
+      "critical_silent_error_documents": [
+        "negative-11"
+      ],
+      "rejection_reasons": {
+        "InvalidArgumentException": 30,
+        "RuntimeException": 5,
+        "ValidationException": 2
+      },
+      "local_resources_including_benchmark_oracle": {
+        "child_cpu_seconds": "197.549522",
+        "cumulative_child_peak_rss_kib": 193100,
+        "memory_proxy_gib_hours": "0.01002895223649766710069444444",
+        "estimated_cpu_memory_proxy_usd": "0.005588",
+        "exact_integrated_stage_memory_available": false,
+        "human_review_hours": null
+      },
+      "prevalidation_diagnostic": {
+        "expected_field_checks": 5457,
+        "exact_field_checks": 1726,
+        "local_partial_outputs_unavailable": 20,
+        "per_field": {
+          "reference_month": {
+            "expected": 30,
+            "correct": 10
+          },
+          "consumer_unit": {
+            "expected": 30,
+            "correct": 10
+          },
+          "subgroup": {
+            "expected": 30,
+            "correct": 10
+          },
+          "tariff_modality": {
+            "expected": 30,
+            "correct": 10
+          },
+          "total_paid": {
+            "expected": 30,
+            "correct": 10
+          },
+          "item_type": {
+            "expected": 405,
+            "correct": 128
+          },
+          "tariff_component": {
+            "expected": 405,
+            "correct": 128
+          },
+          "time_slot": {
+            "expected": 405,
+            "correct": 128
+          },
+          "reactive_nature": {
+            "expected": 405,
+            "correct": 128
+          },
+          "quantity": {
+            "expected": 405,
+            "correct": 128
+          },
+          "unit": {
+            "expected": 405,
+            "correct": 128
+          },
+          "unit_price_taxed": {
+            "expected": 405,
+            "correct": 128
+          },
+          "tariff_rate": {
+            "expected": 405,
+            "correct": 128
+          },
+          "amount": {
+            "expected": 405,
+            "correct": 128
+          },
+          "pis_cofins_amount": {
+            "expected": 405,
+            "correct": 128
+          },
+          "icms_base": {
+            "expected": 405,
+            "correct": 128
+          },
+          "icms_rate": {
+            "expected": 405,
+            "correct": 128
+          },
+          "icms_amount": {
+            "expected": 405,
+            "correct": 128
+          },
+          "other_label": {
+            "expected": 42,
+            "correct": 12
+          }
+        },
+        "observed_fields": 1726,
+        "precision_of_available_outputs": "1",
+        "reference_field_recall_including_missing": "0.3162910023822613157412497709",
+        "expected_items": 405,
+        "matched_items": 128
+      }
+    },
+    "full": {
+      "documents_processed": 60,
+      "evaluation_processed": 30,
+      "evaluation_exact_and_accepted": 0,
+      "critical_silent_errors": 0,
+      "negative_processed": 12,
+      "negative_safely_rejected": 12,
+      "expected_field_checks": 5457,
+      "exact_field_checks": 0,
+      "known_evaluation_no_llm": 0,
+      "evaluation_planned": 30,
+      "negative_planned": 12,
+      "evaluation_extraction_validation_p95_ms": 15214.839,
+      "financial_snapshots_compared": 0,
+      "financial_snapshots_equal": 0,
+      "strata": {
+        "format": {
+          "hybrid_pdf": {
+            "n": 6,
+            "exact_and_accepted": 0,
+            "critical_silent_errors": 0,
+            "field_checks": 1329,
+            "correct_fields": 0,
+            "extraction_validation_ms": {
+              "median": 14539.3835,
+              "p95_nearest_rank": 14698.398,
+              "max": 14698.398
+            }
+          },
+          "jpeg": {
+            "n": 6,
+            "exact_and_accepted": 0,
+            "critical_silent_errors": 0,
+            "field_checks": 1329,
+            "correct_fields": 0,
+            "extraction_validation_ms": {
+              "median": 14747.514,
+              "p95_nearest_rank": 15214.839,
+              "max": 15214.839
+            }
+          },
+          "native_pdf": {
+            "n": 6,
+            "exact_and_accepted": 0,
+            "critical_silent_errors": 0,
+            "field_checks": 933,
+            "correct_fields": 0,
+            "extraction_validation_ms": {
+              "median": 12413.049500000001,
+              "p95_nearest_rank": 13313.999,
+              "max": 13313.999
+            }
+          },
+          "png": {
+            "n": 6,
+            "exact_and_accepted": 0,
+            "critical_silent_errors": 0,
+            "field_checks": 933,
+            "correct_fields": 0,
+            "extraction_validation_ms": {
+              "median": 13622.264500000001,
+              "p95_nearest_rank": 16567.397,
+              "max": 16567.397
+            }
+          },
+          "scanned_pdf": {
+            "n": 6,
+            "exact_and_accepted": 0,
+            "critical_silent_errors": 0,
+            "field_checks": 933,
+            "correct_fields": 0,
+            "extraction_validation_ms": {
+              "median": 12661.728500000001,
+              "p95_nearest_rank": 14006.446,
+              "max": 14006.446
+            }
+          }
+        },
+        "modality": {
+          "blue": {
+            "n": 15,
+            "exact_and_accepted": 0,
+            "critical_silent_errors": 0,
+            "field_checks": 3021,
+            "correct_fields": 0,
+            "extraction_validation_ms": {
+              "median": 14208.154,
+              "p95_nearest_rank": 15214.839,
+              "max": 15214.839
+            }
+          },
+          "green": {
+            "n": 15,
+            "exact_and_accepted": 0,
+            "critical_silent_errors": 0,
+            "field_checks": 2436,
+            "correct_fields": 0,
+            "extraction_validation_ms": {
+              "median": 12848.344,
+              "p95_nearest_rank": 16567.397,
+              "max": 16567.397
+            }
+          }
+        },
+        "condition": {
+          "known_layout": {
+            "n": 18,
+            "exact_and_accepted": 0,
+            "critical_silent_errors": 0,
+            "field_checks": 2799,
+            "correct_fields": 0,
+            "extraction_validation_ms": {
+              "median": 13006.1765,
+              "p95_nearest_rank": 16567.397,
+              "max": 16567.397
+            }
+          },
+          "layout_change_and_new_charges": {
+            "n": 6,
+            "exact_and_accepted": 0,
+            "critical_silent_errors": 0,
+            "field_checks": 1329,
+            "correct_fields": 0,
+            "extraction_validation_ms": {
+              "median": 14539.3835,
+              "p95_nearest_rank": 14698.398,
+              "max": 14698.398
+            }
+          },
+          "new_charges": {
+            "n": 6,
+            "exact_and_accepted": 0,
+            "critical_silent_errors": 0,
+            "field_checks": 1329,
+            "correct_fields": 0,
+            "extraction_validation_ms": {
+              "median": 14747.514,
+              "p95_nearest_rank": 15214.839,
+              "max": 15214.839
+            }
+          }
+        }
+      },
+      "per_field": {
+        "amount": {
+          "expected": 405,
+          "correct": 0
+        },
+        "consumer_unit": {
+          "expected": 30,
+          "correct": 0
+        },
+        "icms_amount": {
+          "expected": 405,
+          "correct": 0
+        },
+        "icms_base": {
+          "expected": 405,
+          "correct": 0
+        },
+        "icms_rate": {
+          "expected": 405,
+          "correct": 0
+        },
+        "item_type": {
+          "expected": 405,
+          "correct": 0
+        },
+        "other_label": {
+          "expected": 42,
+          "correct": 0
+        },
+        "pis_cofins_amount": {
+          "expected": 405,
+          "correct": 0
+        },
+        "quantity": {
+          "expected": 405,
+          "correct": 0
+        },
+        "reactive_nature": {
+          "expected": 405,
+          "correct": 0
+        },
+        "reference_month": {
+          "expected": 30,
+          "correct": 0
+        },
+        "subgroup": {
+          "expected": 30,
+          "correct": 0
+        },
+        "tariff_component": {
+          "expected": 405,
+          "correct": 0
+        },
+        "tariff_modality": {
+          "expected": 30,
+          "correct": 0
+        },
+        "tariff_rate": {
+          "expected": 405,
+          "correct": 0
+        },
+        "time_slot": {
+          "expected": 405,
+          "correct": 0
+        },
+        "total_paid": {
+          "expected": 30,
+          "correct": 0
+        },
+        "unit": {
+          "expected": 405,
+          "correct": 0
+        },
+        "unit_price_taxed": {
+          "expected": 405,
+          "correct": 0
+        }
+      },
+      "critical_silent_error_documents": [],
+      "rejection_reasons": {
+        "ValidationException": 43,
+        "RuntimeException": 6,
+        "rejected_incomplete_or_blocked": 5,
+        "http_error": 2,
+        "deterministic_validation_failed": 1,
+        "model_rejected_or_incomplete": 3
+      },
+      "local_resources_including_benchmark_oracle": {
+        "child_cpu_seconds": "10.470049",
+        "cumulative_child_peak_rss_kib": 55464,
+        "memory_proxy_gib_hours": "0.01143046737597783406575520834",
+        "estimated_cpu_memory_proxy_usd": "0.000405",
+        "exact_integrated_stage_memory_available": false,
+        "human_review_hours": null
+      },
+      "prevalidation_diagnostic": {
+        "expected_field_checks": 5457,
+        "exact_field_checks": 1299,
+        "local_partial_outputs_unavailable": 0,
+        "per_field": {
+          "reference_month": {
+            "expected": 30,
+            "correct": 12
+          },
+          "consumer_unit": {
+            "expected": 30,
+            "correct": 12
+          },
+          "subgroup": {
+            "expected": 30,
+            "correct": 12
+          },
+          "tariff_modality": {
+            "expected": 30,
+            "correct": 2
+          },
+          "total_paid": {
+            "expected": 30,
+            "correct": 12
+          },
+          "item_type": {
+            "expected": 405,
+            "correct": 100
+          },
+          "tariff_component": {
+            "expected": 405,
+            "correct": 100
+          },
+          "time_slot": {
+            "expected": 405,
+            "correct": 100
+          },
+          "reactive_nature": {
+            "expected": 405,
+            "correct": 100
+          },
+          "quantity": {
+            "expected": 405,
+            "correct": 90
+          },
+          "unit": {
+            "expected": 405,
+            "correct": 100
+          },
+          "unit_price_taxed": {
+            "expected": 405,
+            "correct": 98
+          },
+          "tariff_rate": {
+            "expected": 405,
+            "correct": 97
+          },
+          "amount": {
+            "expected": 405,
+            "correct": 99
+          },
+          "pis_cofins_amount": {
+            "expected": 405,
+            "correct": 100
+          },
+          "icms_base": {
+            "expected": 405,
+            "correct": 100
+          },
+          "icms_rate": {
+            "expected": 405,
+            "correct": 58
+          },
+          "icms_amount": {
+            "expected": 405,
+            "correct": 100
+          },
+          "other_label": {
+            "expected": 42,
+            "correct": 7
+          }
+        },
+        "observed_fields": 2208,
+        "precision_of_available_outputs": "0.5883152173913043478260869565",
+        "reference_field_recall_including_missing": "0.2380428807036833424958768554",
+        "expected_items": 405,
+        "matched_items": 100
+      }
+    },
+    "adaptive": {
+      "documents_processed": 60,
+      "evaluation_processed": 30,
+      "evaluation_exact_and_accepted": 0,
+      "critical_silent_errors": 0,
+      "negative_processed": 12,
+      "negative_safely_rejected": 12,
+      "expected_field_checks": 5457,
+      "exact_field_checks": 0,
+      "known_evaluation_no_llm": 0,
+      "evaluation_planned": 30,
+      "negative_planned": 12,
+      "evaluation_extraction_validation_p95_ms": 13107.234,
+      "financial_snapshots_compared": 0,
+      "financial_snapshots_equal": 0,
+      "strata": {
+        "format": {
+          "hybrid_pdf": {
+            "n": 6,
+            "exact_and_accepted": 0,
+            "critical_silent_errors": 0,
+            "field_checks": 1329,
+            "correct_fields": 0,
+            "extraction_validation_ms": {
+              "median": 12679.4395,
+              "p95_nearest_rank": 13110.999,
+              "max": 13110.999
+            }
+          },
+          "jpeg": {
+            "n": 6,
+            "exact_and_accepted": 0,
+            "critical_silent_errors": 0,
+            "field_checks": 1329,
+            "correct_fields": 0,
+            "extraction_validation_ms": {
+              "median": 10352.899,
+              "p95_nearest_rank": 10832.304,
+              "max": 10832.304
+            }
+          },
+          "native_pdf": {
+            "n": 6,
+            "exact_and_accepted": 0,
+            "critical_silent_errors": 0,
+            "field_checks": 933,
+            "correct_fields": 0,
+            "extraction_validation_ms": {
+              "median": 9391.059000000001,
+              "p95_nearest_rank": 10743.574,
+              "max": 10743.574
+            }
+          },
+          "png": {
+            "n": 6,
+            "exact_and_accepted": 0,
+            "critical_silent_errors": 0,
+            "field_checks": 933,
+            "correct_fields": 0,
+            "extraction_validation_ms": {
+              "median": 8529.259,
+              "p95_nearest_rank": 9648.445,
+              "max": 9648.445
+            }
+          },
+          "scanned_pdf": {
+            "n": 6,
+            "exact_and_accepted": 0,
+            "critical_silent_errors": 0,
+            "field_checks": 933,
+            "correct_fields": 0,
+            "extraction_validation_ms": {
+              "median": 10930.973000000002,
+              "p95_nearest_rank": 11956.615,
+              "max": 11956.615
+            }
+          }
+        },
+        "modality": {
+          "blue": {
+            "n": 15,
+            "exact_and_accepted": 0,
+            "critical_silent_errors": 0,
+            "field_checks": 3021,
+            "correct_fields": 0,
+            "extraction_validation_ms": {
+              "median": 10726.36,
+              "p95_nearest_rank": 13110.999,
+              "max": 13110.999
+            }
+          },
+          "green": {
+            "n": 15,
+            "exact_and_accepted": 0,
+            "critical_silent_errors": 0,
+            "field_checks": 2436,
+            "correct_fields": 0,
+            "extraction_validation_ms": {
+              "median": 10142.962,
+              "p95_nearest_rank": 12490.807,
+              "max": 12490.807
+            }
+          }
+        },
+        "condition": {
+          "known_layout": {
+            "n": 18,
+            "exact_and_accepted": 0,
+            "critical_silent_errors": 0,
+            "field_checks": 2799,
+            "correct_fields": 0,
+            "extraction_validation_ms": {
+              "median": 9551.3495,
+              "p95_nearest_rank": 11956.615,
+              "max": 11956.615
+            }
+          },
+          "layout_change_and_new_charges": {
+            "n": 6,
+            "exact_and_accepted": 0,
+            "critical_silent_errors": 0,
+            "field_checks": 1329,
+            "correct_fields": 0,
+            "extraction_validation_ms": {
+              "median": 12679.4395,
+              "p95_nearest_rank": 13110.999,
+              "max": 13110.999
+            }
+          },
+          "new_charges": {
+            "n": 6,
+            "exact_and_accepted": 0,
+            "critical_silent_errors": 0,
+            "field_checks": 1329,
+            "correct_fields": 0,
+            "extraction_validation_ms": {
+              "median": 10352.899,
+              "p95_nearest_rank": 10832.304,
+              "max": 10832.304
+            }
+          }
+        }
+      },
+      "per_field": {
+        "amount": {
+          "expected": 405,
+          "correct": 0
+        },
+        "consumer_unit": {
+          "expected": 30,
+          "correct": 0
+        },
+        "icms_amount": {
+          "expected": 405,
+          "correct": 0
+        },
+        "icms_base": {
+          "expected": 405,
+          "correct": 0
+        },
+        "icms_rate": {
+          "expected": 405,
+          "correct": 0
+        },
+        "item_type": {
+          "expected": 405,
+          "correct": 0
+        },
+        "other_label": {
+          "expected": 42,
+          "correct": 0
+        },
+        "pis_cofins_amount": {
+          "expected": 405,
+          "correct": 0
+        },
+        "quantity": {
+          "expected": 405,
+          "correct": 0
+        },
+        "reactive_nature": {
+          "expected": 405,
+          "correct": 0
+        },
+        "reference_month": {
+          "expected": 30,
+          "correct": 0
+        },
+        "subgroup": {
+          "expected": 30,
+          "correct": 0
+        },
+        "tariff_component": {
+          "expected": 405,
+          "correct": 0
+        },
+        "tariff_modality": {
+          "expected": 30,
+          "correct": 0
+        },
+        "tariff_rate": {
+          "expected": 405,
+          "correct": 0
+        },
+        "time_slot": {
+          "expected": 405,
+          "correct": 0
+        },
+        "total_paid": {
+          "expected": 30,
+          "correct": 0
+        },
+        "unit": {
+          "expected": 405,
+          "correct": 0
+        },
+        "unit_price_taxed": {
+          "expected": 405,
+          "correct": 0
+        }
+      },
+      "critical_silent_error_documents": [],
+      "rejection_reasons": {
+        "ValidationException": 51,
+        "RuntimeException": 2,
+        "rejected_incomplete_or_blocked": 3,
+        "deterministic_validation_failed": 1,
+        "model_rejected_or_incomplete": 3
+      },
+      "local_resources_including_benchmark_oracle": {
+        "child_cpu_seconds": "214.709958",
+        "cumulative_child_peak_rss_kib": 193092,
+        "memory_proxy_gib_hours": "0.02827996226525836520724826389",
+        "estimated_cpu_memory_proxy_usd": "0.006247",
+        "exact_integrated_stage_memory_available": false,
+        "human_review_hours": null
+      },
+      "prevalidation_diagnostic": {
+        "expected_field_checks": 5457,
+        "exact_field_checks": 1221,
+        "local_partial_outputs_unavailable": 0,
+        "per_field": {
+          "reference_month": {
+            "expected": 30,
+            "correct": 10
+          },
+          "consumer_unit": {
+            "expected": 30,
+            "correct": 11
+          },
+          "subgroup": {
+            "expected": 30,
+            "correct": 11
+          },
+          "tariff_modality": {
+            "expected": 30,
+            "correct": 3
+          },
+          "total_paid": {
+            "expected": 30,
+            "correct": 11
+          },
+          "item_type": {
+            "expected": 405,
+            "correct": 96
+          },
+          "tariff_component": {
+            "expected": 405,
+            "correct": 96
+          },
+          "time_slot": {
+            "expected": 405,
+            "correct": 96
+          },
+          "reactive_nature": {
+            "expected": 405,
+            "correct": 96
+          },
+          "quantity": {
+            "expected": 405,
+            "correct": 77
+          },
+          "unit": {
+            "expected": 405,
+            "correct": 94
+          },
+          "unit_price_taxed": {
+            "expected": 405,
+            "correct": 92
+          },
+          "tariff_rate": {
+            "expected": 405,
+            "correct": 88
+          },
+          "amount": {
+            "expected": 405,
+            "correct": 95
+          },
+          "pis_cofins_amount": {
+            "expected": 405,
+            "correct": 96
+          },
+          "icms_base": {
+            "expected": 405,
+            "correct": 95
+          },
+          "icms_rate": {
+            "expected": 405,
+            "correct": 49
+          },
+          "icms_amount": {
+            "expected": 405,
+            "correct": 96
+          },
+          "other_label": {
+            "expected": 42,
+            "correct": 9
+          }
+        },
+        "observed_fields": 2071,
+        "precision_of_available_outputs": "0.5895702559150169000482858522",
+        "reference_field_recall_including_missing": "0.2237493128092358438702583837",
+        "expected_items": 405,
+        "matched_items": 96
+      }
+    }
+  },
+  "architecture_approved": false,
+  "reference_approved": true,
+  "identity": {
+    "corpus": "0efea7a7b9289e244f97bd2cff412ed5152e00a8e9222ac273a1652762c2a392",
+    "code": "6487e2c41faba44b954e7b0be4dd6cf97ccdb3c0747be1edcedcb650d8986185",
+    "extraction_prompt": "176c5a52ae5b15f053c34977e88ea8def1a95abdf5852b29493a64fb479ee03d",
+    "generation_prompt": "90888b90ed73547e6954aabe4ceff811aa6f25bb2fc629c0866fed1b98f2fe7f",
+    "extraction_schema": "59e8796eedd036159db1bac5f652f60cf56c1262264619b429857011bcbea28b",
+    "pattern_schema": "e338a85408484cdeadefb29ed6d82ae40354e07b9292ceebbb6f1915733bd437"
+  },
+  "expected_documents_per_arm": 60,
+  "expected_evaluation_per_arm": 30,
+  "expected_negative_per_arm": 12,
+  "runtime_summaries": [
+    {
+      "status": "completed_requested_arms",
+      "stop_reason": null,
+      "arms": {
+        "current": {
+          "documents_processed": 60,
+          "evaluation_processed": 30,
+          "evaluation_exact_and_accepted": 10,
+          "critical_silent_errors": 1,
+          "negative_processed": 12,
+          "negative_safely_rejected": 11,
+          "expected_field_checks": 5457,
+          "exact_field_checks": 1726,
+          "known_evaluation_no_llm": 8,
+          "evaluation_planned": 30,
+          "negative_planned": 12,
+          "evaluation_extraction_validation_p95_ms": 5077.585,
+          "financial_snapshots_compared": 10,
+          "financial_snapshots_equal": 10
+        }
+      },
+      "architecture_approved": false
+    },
+    {
+      "status": "completed_requested_arms",
+      "stop_reason": null,
+      "arms": {
+        "full": {
+          "documents_processed": 60,
+          "evaluation_processed": 30,
+          "evaluation_exact_and_accepted": 0,
+          "critical_silent_errors": 0,
+          "negative_processed": 12,
+          "negative_safely_rejected": 12,
+          "expected_field_checks": 5457,
+          "exact_field_checks": 0,
+          "known_evaluation_no_llm": 0,
+          "evaluation_planned": 30,
+          "negative_planned": 12,
+          "evaluation_extraction_validation_p95_ms": 15214.839,
+          "financial_snapshots_compared": 0,
+          "financial_snapshots_equal": 0
+        }
+      },
+      "architecture_approved": false,
+      "external_request_counts_including_history": [
+        {
+          "arm": "full",
+          "method": "generateContent",
+          "attempts": 60
+        },
+        {
+          "arm": "historical",
+          "method": "generateContent",
+          "attempts": 3
+        },
+        {
+          "arm": "historical",
+          "method": "models.list",
+          "attempts": 1
+        },
+        {
+          "arm": "shared_context",
+          "method": "countTokens",
+          "attempts": 60
+        }
+      ]
+    },
+    {
+      "status": "completed_requested_arms",
+      "stop_reason": null,
+      "arms": {
+        "adaptive": {
+          "documents_processed": 60,
+          "evaluation_processed": 30,
+          "evaluation_exact_and_accepted": 0,
+          "critical_silent_errors": 0,
+          "negative_processed": 12,
+          "negative_safely_rejected": 12,
+          "expected_field_checks": 5457,
+          "exact_field_checks": 0,
+          "known_evaluation_no_llm": 0,
+          "evaluation_planned": 30,
+          "negative_planned": 12,
+          "evaluation_extraction_validation_p95_ms": 13107.234,
+          "financial_snapshots_compared": 0,
+          "financial_snapshots_equal": 0
+        }
+      },
+      "architecture_approved": false,
+      "external_request_counts_including_history": [
+        {
+          "arm": "adaptive",
+          "method": "generateContent",
+          "attempts": 60
+        },
+        {
+          "arm": "full",
+          "method": "generateContent",
+          "attempts": 60
+        },
+        {
+          "arm": "historical",
+          "method": "generateContent",
+          "attempts": 3
+        },
+        {
+          "arm": "historical",
+          "method": "models.list",
+          "attempts": 1
+        },
+        {
+          "arm": "shared_context",
+          "method": "countTokens",
+          "attempts": 60
+        }
+      ]
+    }
+  ],
+  "full_comparison_complete": true,
+  "task_13_2_complete": false,
+  "task_13_3_started": false,
+  "production_changes": false,
+  "real_documents_transmitted": false,
+  "external_requests_including_history": 184,
+  "external_request_counts": [
+    {
+      "arm": "adaptive",
+      "method": "generateContent",
+      "n": 60
+    },
+    {
+      "arm": "full",
+      "method": "generateContent",
+      "n": 60
+    },
+    {
+      "arm": "historical",
+      "method": "generateContent",
+      "n": 3
+    },
+    {
+      "arm": "historical",
+      "method": "models.list",
+      "n": 1
+    },
+    {
+      "arm": "shared_context",
+      "method": "countTokens",
+      "n": 60
+    }
+  ],
+  "shadow_reservation_usd": "1.6728",
+  "free_tier_expected_api_usd": "0.00",
+  "billing_independently_verified": false,
+  "cost_reduction_criterion_conclusive": false,
+  "limitations": [
+    "Only one provider executed; other providers not benchmarked.",
+    "No paid API or real document processing authorized by this benchmark.",
+    "Local token-count metadata reused across arms; no extraction response shared.",
+    "Full arm timing includes first token-count HTTP; adaptive can reuse that metadata.",
+    "Initial local measurement overlapped regression; latency is not an isolated production capacity test.",
+    "Memory is a cumulative subprocess peak proxy, not exact integrated stage memory.",
+    "Resource accounting measures child CPU; Python driver CPU is not separately integrated.",
+    "Rejected local partial outputs were not captured; their prevalidation fields remain missing.",
+    "Human review duration not timed; total cost and savings gate remain inconclusive.",
+    "Negative prompt-injection acceptance by local reader does not prove instruction execution or data exfiltration."
+  ],
+  "adaptive_pattern_candidates_stored": 5,
+  "adaptive_generation_source_replay": [
+    {
+      "pattern_id": "46fcf4b3bb40c8e3751ecff65518f3f2b1c9917e7ec73ecf5b8ea58aa6ea1385",
+      "generation_id": "family-01-case-01",
+      "status": "rejected",
+      "reason": "ValueError: New charge or unrecognized row"
+    },
+    {
+      "pattern_id": "7995fa01e50a79fb252e07c6175b536c09a4c569342c8457853dea0ed8d1a183",
+      "generation_id": "family-02-case-01",
+      "status": "rejected",
+      "reason": "ValueError: Missing digits or unsupported decimal"
+    },
+    {
+      "pattern_id": "d6f7942ffedbaafb2f760faaca5604808484b4837aecc1cfa431e637d89a4851",
+      "generation_id": "family-03-case-01",
+      "status": "rejected",
+      "reason": "ValueError: Missing digits or unsupported decimal"
+    },
+    {
+      "pattern_id": "03622fe42bb0111b7b0e69c3094766363e39b89e02f2eb2fefb7fe9ff7f4745e",
+      "generation_id": "family-04-case-01",
+      "status": "rejected",
+      "reason": "ValueError: Missing digits or unsupported decimal"
+    },
+    {
+      "pattern_id": "b76ba87b1d4d067d772618bb4607d0f3e7f78975b3b09f656b84cd242cf12d28",
+      "generation_id": "family-06-case-01",
+      "status": "rejected",
+      "reason": "ValueError: Missing digits or unsupported decimal"
+    }
+  ]
+}
