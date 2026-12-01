@@ -992,6 +992,7 @@
     "extraction_schema": "59e8796eedd036159db1bac5f652f60cf56c1262264619b429857011bcbea28b",
     "pattern_schema": "e338a85408484cdeadefb29ed6d82ae40354e07b9292ceebbb6f1915733bd437"
   },
+  "measured_code_commit": "132b8a18651057493425788a487d3d63b828eae4",
   "expected_documents_per_arm": 60,
   "expected_evaluation_per_arm": 30,
   "expected_negative_per_arm": 12,

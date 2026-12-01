@@ -7,11 +7,12 @@ import json
 from pathlib import Path
 import tempfile
 import time
+from types import SimpleNamespace
 import unittest
 import urllib.error
 
 import extraction_poc_corpus as corpus
-from extraction_poc_compare import Bridge, candidate, field_map, score
+from extraction_poc_compare import Bridge, Experiment, candidate, field_map, score
 from extraction_poc_patterns import REGULAR, SHORT, interpret, validate_pattern
 from extraction_poc_runtime import Corpus, Gemini, Ledger, StopRun, strict_json
 
@@ -185,6 +186,20 @@ class ComparisonTest(unittest.TestCase):
     def test_malformed_model_root_is_rejected_before_bridge_access(self):
         for value in [None, [], 'extracted', 123]:
             self.assertEqual(candidate(value, None)['status'], 'rejected')
+
+    def test_changed_experiment_cannot_overwrite_or_reuse_previous_measurement(self):
+        data = SimpleNamespace(root=self.root, manifest={'corpus_sha256': 'test-only'})
+        with tempfile.TemporaryDirectory() as directory:
+            runtime = Path(directory)
+            Experiment(data, None, runtime, None)
+            identity = runtime / 'identity.json'
+            altered = json.loads(identity.read_text())
+            altered['code'] = 'different-experiment'
+            identity.write_text(json.dumps(altered))
+            preserved = identity.read_bytes()
+            with self.assertRaisesRegex(StopRun, 'experiment_code_or_input_changed'):
+                Experiment(data, None, runtime, None)
+            self.assertEqual(identity.read_bytes(), preserved)
 
     def test_real_bridge_keeps_current_reader_validation_and_finance_in_memory(self):
         if not (self.root / 'backend/vendor/autoload.php').is_file():

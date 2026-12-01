@@ -27,7 +27,8 @@ if len({(row['arm'], row['document_id']) for row in results}) != len(results):
     raise ValueError('Duplicate observations')
 complete = len(results) == 180
 summary = summarize(results, None if complete else 'incomplete_comparative_coverage')
-summary.update(reference_approved=True, identity=identities[0], expected_documents_per_arm=60,
+summary.update(reference_approved=True, identity=identities[0],
+               measured_code_commit='132b8a18651057493425788a487d3d63b828eae4', expected_documents_per_arm=60,
                expected_evaluation_per_arm=30, expected_negative_per_arm=12,
                runtime_summaries=runtime_summaries, full_comparison_complete=complete,
                task_13_2_complete=False, task_13_3_started=False,

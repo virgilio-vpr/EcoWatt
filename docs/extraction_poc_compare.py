@@ -147,7 +147,7 @@ class Experiment:
                          'extraction_schema': corpus.sha(corpus.canonical(EXTRACTION_SCHEMA)), 'pattern_schema': corpus.sha(corpus.canonical(GENERATION_SCHEMA))}
         identity_path = self.runtime / 'identity.json'
         if identity_path.exists() and strict_json(identity_path.read_text()) != self.identity:
-            raise ValueError('Experiment code or input changed; previous results cannot be silently reused')
+            raise StopRun('experiment_code_or_input_changed_previous_results_preserved')
         identity_path.write_text(json.dumps(self.identity, indent=2) + '\n')
         self.patterns = {}
         self.pattern_path = self.runtime / 'patterns.json'
@@ -305,7 +305,8 @@ def main():
     parser = argparse.ArgumentParser(description='Comparação experimental isolada de 13.2; padrão dry-run.')
     parser.add_argument('--corpus', type=Path, default=Path('/tmp/ecowatt-13.2-synthetic-corpus-v1'))
     parser.add_argument('--runtime', type=Path, default=Path('/tmp/ecowatt-13.2-comparison-v1'))
-    parser.add_argument('--usage-ledger', type=Path, default=Path('/tmp/ecowatt-13.2-usage.sqlite'))
+    parser.add_argument('--usage-ledger', type=Path,
+                        default=Path(__file__).resolve().parent.parent / 'backend/storage/app/private/phase-13.2/usage.sqlite')
     parser.add_argument('--arm', choices=['current', 'full', 'adaptive', 'all'], default='all')
     parser.add_argument('--execute', action='store_true')
     parser.add_argument('--live', action='store_true')
