@@ -1,0 +1,56 @@
+{
+  "task": "13.2",
+  "validated_on": "2026-11-30",
+  "code_base": "013fb51",
+  "status": "corpus_materialized_and_automatically_validated_pending_independent_reference_review",
+  "corpus_sha256": "0efea7a7b9289e244f97bd2cff412ed5152e00a8e9222ac273a1652762c2a392",
+  "generator_sha256": "99527eba5db369aade892d4fdadeaa4711754a38b0259f444ba6b427f56a3aa8",
+  "references_file_sha256": "8adb7a6bd10a87a25f0ec7ef79a9a4ee504243ad3726b56af16dbce7d2688d70",
+  "summary": {
+    "documents": 60,
+    "splits": {
+      "generation": 6,
+      "development": 12,
+      "evaluation": 30,
+      "negative": 12
+    },
+    "positive_formats": {
+      "native_pdf": 12,
+      "scanned_pdf": 12,
+      "hybrid_pdf": 12,
+      "png": 6,
+      "jpeg": 6
+    }
+  },
+  "validation": {
+    "automated_tests_passed": 29,
+    "skipped": 0,
+    "positive_dto_validation_passed": 48,
+    "positive_decimal_checks_passed": 48,
+    "reactive_calculation_reference_checks_passed": 48,
+    "assets_hashed": 60,
+    "native_scanned_hybrid_layers_checked_with_real_smalot": true,
+    "selected_asset_bytes_reproduced": true,
+    "all_asset_byte_rebuilds_tested": false
+  },
+  "environment": {
+    "python": "3.14.0",
+    "php": "8.5.12",
+    "poppler": "24.02.0",
+    "smalot_pdfparser": "2.13.1"
+  },
+  "privacy": {
+    "real_documents_used": 0,
+    "external_calls_this_stage": 0,
+    "application_database_accessed": false
+  },
+  "methodology": {
+    "independent_manual_reference_reviewed": false,
+    "references_derived_from_reader_output": false,
+    "production_reader_run_on_evaluation_documents": false,
+    "llm_or_pattern_generator_run_on_corpus": false,
+    "real_corpus_or_split_modified": false,
+    "full_financial_engine_compared": false,
+    "architecture_homologated": false
+  }
+}
