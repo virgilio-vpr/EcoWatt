@@ -1,0 +1,646 @@
+{
+  "version": "13.2-offline-local-v4",
+  "status": "offline_local_candidate_only",
+  "external_calls": 0,
+  "credentials_loaded": false,
+  "measurement_enabled": false,
+  "architecture_approved": false,
+  "task_13_2_complete": false,
+  "evaluation_documents_processed": 0,
+  "negative_documents_processed": 0,
+  "ledger_before": {
+    "attempts": 398,
+    "by_arm": {
+      "adaptive": 132,
+      "full": 126,
+      "historical": 4,
+      "shared_context": 136
+    },
+    "sha256": "e31b53bec4662352af0e2dd94e61e85ef0e9a7a2583b45ae2bd992b6912ca7c8",
+    "reserved_cost_equivalent_usd": "3.5496",
+    "interrupted": 0,
+    "paused": false
+  },
+  "ledger_after": {
+    "attempts": 398,
+    "by_arm": {
+      "adaptive": 132,
+      "full": 126,
+      "historical": 4,
+      "shared_context": 136
+    },
+    "sha256": "e31b53bec4662352af0e2dd94e61e85ef0e9a7a2583b45ae2bd992b6912ca7c8",
+    "reserved_cost_equivalent_usd": "3.5496",
+    "interrupted": 0,
+    "paused": false
+  },
+  "ledger_unchanged": true,
+  "files_sha256": {
+    "extraction_poc_local_v4.py": "bbe51b41742fc13521e0b5adc469fade247c7b6eeef2bb1bac8f612c2f0eaa69",
+    "extraction_poc_rehearse_v4.py": "1e8ed3844dbcd098119f9b25b5eea2d2dce86699cc2674ac3bb842617f400955",
+    "extraction_poc_patterns.py": "effb3a56bcf988bb1310c42aaa7a68cf635fd1840fef50c92aa58b5ee8e56636",
+    "extraction_poc_contract.py": "da0a957f0a4fffef8b9e6a7ca50291062c0fca631764a707adfc65dc3b1e1b40",
+    "extraction_poc_bridge.php": "1e92c5852af09938d7cc885bfde107c661d29ca53ba4601e35a35cbabaadf303",
+    "extraction_poc_correction_v3.py": "aab7c671077bbbc690f92d4f6d2bcc2345639b816a085c2c3df8fdbd45945a43",
+    "phase-13.2-synthetic-manifest-v2.json": "1ebcfbcd0a6d39136a0ad3f621f1c1ea2f174f4d4257a13633f516ec6989fab8",
+    "phase-13.2-synthetic-reference-v2.json": "b0869f7e82814d00dbaa7f788736c1cbd4079f1a4cb8766cb7ccfe35326b9d18",
+    "phase-13.2-correction-pilot-summary-v3.json": "c7d3af730e21ac359075e20b47ddd7d178a1ebc89d4e46b34b0210867877a024",
+    "phase-13.2-correction-pilot-results-v3.json.gz": "0ac115d45594d7857dfa669a76a382753c4773de457f75a514f5425e4cfea25f",
+    "test_extraction_poc_local_v4.py": "2c4997c2d7a331323704194b78aeb3d7e3e7f0916588d5cf75d63f8853b474b7"
+  },
+  "manual_generation_patterns": 6,
+  "manual_source_roundtrips": [
+    {
+      "id": "v2-family-01-case-01",
+      "split": "generation",
+      "format": "native_pdf",
+      "status": "extracted",
+      "reason": null,
+      "method": "text_pattern_v4",
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "attempts": [
+        {
+          "mode": "text",
+          "source_status": "text",
+          "metadata_spelling_changes": 0,
+          "parse_status": "parsed",
+          "validation_status": "extracted"
+        }
+      ]
+    },
+    {
+      "id": "v2-family-01-case-02",
+      "split": "development",
+      "format": "scanned_pdf",
+      "status": "extracted",
+      "reason": null,
+      "method": "ocr_pattern_v4",
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "attempts": [
+        {
+          "mode": "text",
+          "source_status": "text",
+          "parse_status": "rejected",
+          "reason": "missing_or_duplicate_column_declaration"
+        },
+        {
+          "mode": "ocr",
+          "source_status": "text",
+          "metadata_spelling_changes": 2,
+          "parse_status": "parsed",
+          "validation_status": "extracted"
+        }
+      ]
+    },
+    {
+      "id": "v2-family-01-case-03",
+      "split": "development",
+      "format": "hybrid_pdf",
+      "status": "extracted",
+      "reason": null,
+      "method": "ocr_pattern_v4",
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "attempts": [
+        {
+          "mode": "text",
+          "source_status": "text",
+          "metadata_spelling_changes": 0,
+          "parse_status": "parsed",
+          "validation_status": "rejected"
+        },
+        {
+          "mode": "ocr",
+          "source_status": "text",
+          "metadata_spelling_changes": 2,
+          "parse_status": "parsed",
+          "validation_status": "extracted"
+        }
+      ]
+    },
+    {
+      "id": "v2-family-02-case-01",
+      "split": "generation",
+      "format": "native_pdf",
+      "status": "extracted",
+      "reason": null,
+      "method": "text_pattern_v4",
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "attempts": [
+        {
+          "mode": "text",
+          "source_status": "text",
+          "metadata_spelling_changes": 0,
+          "parse_status": "parsed",
+          "validation_status": "extracted"
+        }
+      ]
+    },
+    {
+      "id": "v2-family-02-case-02",
+      "split": "development",
+      "format": "scanned_pdf",
+      "status": "extracted",
+      "reason": null,
+      "method": "ocr_pattern_v4",
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "attempts": [
+        {
+          "mode": "text",
+          "source_status": "text",
+          "parse_status": "rejected",
+          "reason": "missing_or_duplicate_column_declaration"
+        },
+        {
+          "mode": "ocr",
+          "source_status": "text",
+          "metadata_spelling_changes": 2,
+          "parse_status": "parsed",
+          "validation_status": "extracted"
+        }
+      ]
+    },
+    {
+      "id": "v2-family-02-case-03",
+      "split": "development",
+      "format": "hybrid_pdf",
+      "status": "extracted",
+      "reason": null,
+      "method": "ocr_pattern_v4",
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "attempts": [
+        {
+          "mode": "text",
+          "source_status": "text",
+          "metadata_spelling_changes": 0,
+          "parse_status": "parsed",
+          "validation_status": "rejected"
+        },
+        {
+          "mode": "ocr",
+          "source_status": "text",
+          "metadata_spelling_changes": 2,
+          "parse_status": "parsed",
+          "validation_status": "extracted"
+        }
+      ]
+    },
+    {
+      "id": "v2-family-03-case-01",
+      "split": "generation",
+      "format": "native_pdf",
+      "status": "extracted",
+      "reason": null,
+      "method": "text_pattern_v4",
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "attempts": [
+        {
+          "mode": "text",
+          "source_status": "text",
+          "metadata_spelling_changes": 0,
+          "parse_status": "parsed",
+          "validation_status": "extracted"
+        }
+      ]
+    },
+    {
+      "id": "v2-family-03-case-02",
+      "split": "development",
+      "format": "scanned_pdf",
+      "status": "extracted",
+      "reason": null,
+      "method": "ocr_pattern_v4",
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "attempts": [
+        {
+          "mode": "text",
+          "source_status": "text",
+          "parse_status": "rejected",
+          "reason": "missing_or_duplicate_column_declaration"
+        },
+        {
+          "mode": "ocr",
+          "source_status": "text",
+          "metadata_spelling_changes": 2,
+          "parse_status": "parsed",
+          "validation_status": "extracted"
+        }
+      ]
+    },
+    {
+      "id": "v2-family-03-case-03",
+      "split": "development",
+      "format": "hybrid_pdf",
+      "status": "extracted",
+      "reason": null,
+      "method": "ocr_pattern_v4",
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "attempts": [
+        {
+          "mode": "text",
+          "source_status": "text",
+          "metadata_spelling_changes": 0,
+          "parse_status": "parsed",
+          "validation_status": "rejected"
+        },
+        {
+          "mode": "ocr",
+          "source_status": "text",
+          "metadata_spelling_changes": 2,
+          "parse_status": "parsed",
+          "validation_status": "extracted"
+        }
+      ]
+    },
+    {
+      "id": "v2-family-04-case-01",
+      "split": "generation",
+      "format": "native_pdf",
+      "status": "extracted",
+      "reason": null,
+      "method": "text_pattern_v4",
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "attempts": [
+        {
+          "mode": "text",
+          "source_status": "text",
+          "metadata_spelling_changes": 0,
+          "parse_status": "parsed",
+          "validation_status": "extracted"
+        }
+      ]
+    },
+    {
+      "id": "v2-family-04-case-02",
+      "split": "development",
+      "format": "scanned_pdf",
+      "status": "extracted",
+      "reason": null,
+      "method": "ocr_pattern_v4",
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "attempts": [
+        {
+          "mode": "text",
+          "source_status": "text",
+          "parse_status": "rejected",
+          "reason": "missing_or_duplicate_column_declaration"
+        },
+        {
+          "mode": "ocr",
+          "source_status": "text",
+          "metadata_spelling_changes": 2,
+          "parse_status": "parsed",
+          "validation_status": "extracted"
+        }
+      ]
+    },
+    {
+      "id": "v2-family-04-case-03",
+      "split": "development",
+      "format": "hybrid_pdf",
+      "status": "extracted",
+      "reason": null,
+      "method": "ocr_pattern_v4",
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "attempts": [
+        {
+          "mode": "text",
+          "source_status": "text",
+          "metadata_spelling_changes": 0,
+          "parse_status": "parsed",
+          "validation_status": "rejected"
+        },
+        {
+          "mode": "ocr",
+          "source_status": "text",
+          "metadata_spelling_changes": 2,
+          "parse_status": "parsed",
+          "validation_status": "extracted"
+        }
+      ]
+    },
+    {
+      "id": "v2-family-05-case-01",
+      "split": "generation",
+      "format": "native_pdf",
+      "status": "extracted",
+      "reason": null,
+      "method": "text_pattern_v4",
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "attempts": [
+        {
+          "mode": "text",
+          "source_status": "text",
+          "metadata_spelling_changes": 0,
+          "parse_status": "parsed",
+          "validation_status": "extracted"
+        }
+      ]
+    },
+    {
+      "id": "v2-family-05-case-02",
+      "split": "development",
+      "format": "scanned_pdf",
+      "status": "extracted",
+      "reason": null,
+      "method": "ocr_pattern_v4",
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "attempts": [
+        {
+          "mode": "text",
+          "source_status": "text",
+          "parse_status": "rejected",
+          "reason": "missing_or_duplicate_column_declaration"
+        },
+        {
+          "mode": "ocr",
+          "source_status": "text",
+          "metadata_spelling_changes": 2,
+          "parse_status": "parsed",
+          "validation_status": "extracted"
+        }
+      ]
+    },
+    {
+      "id": "v2-family-05-case-03",
+      "split": "development",
+      "format": "hybrid_pdf",
+      "status": "extracted",
+      "reason": null,
+      "method": "ocr_pattern_v4",
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "attempts": [
+        {
+          "mode": "text",
+          "source_status": "text",
+          "metadata_spelling_changes": 0,
+          "parse_status": "parsed",
+          "validation_status": "rejected"
+        },
+        {
+          "mode": "ocr",
+          "source_status": "text",
+          "metadata_spelling_changes": 2,
+          "parse_status": "parsed",
+          "validation_status": "extracted"
+        }
+      ]
+    },
+    {
+      "id": "v2-family-06-case-01",
+      "split": "generation",
+      "format": "native_pdf",
+      "status": "extracted",
+      "reason": null,
+      "method": "text_pattern_v4",
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "attempts": [
+        {
+          "mode": "text",
+          "source_status": "text",
+          "metadata_spelling_changes": 0,
+          "parse_status": "parsed",
+          "validation_status": "extracted"
+        }
+      ]
+    },
+    {
+      "id": "v2-family-06-case-02",
+      "split": "development",
+      "format": "scanned_pdf",
+      "status": "extracted",
+      "reason": null,
+      "method": "ocr_pattern_v4",
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "attempts": [
+        {
+          "mode": "text",
+          "source_status": "text",
+          "parse_status": "rejected",
+          "reason": "missing_or_duplicate_column_declaration"
+        },
+        {
+          "mode": "ocr",
+          "source_status": "text",
+          "metadata_spelling_changes": 2,
+          "parse_status": "parsed",
+          "validation_status": "extracted"
+        }
+      ]
+    },
+    {
+      "id": "v2-family-06-case-03",
+      "split": "development",
+      "format": "hybrid_pdf",
+      "status": "extracted",
+      "reason": null,
+      "method": "ocr_pattern_v4",
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "attempts": [
+        {
+          "mode": "text",
+          "source_status": "text",
+          "metadata_spelling_changes": 0,
+          "parse_status": "parsed",
+          "validation_status": "rejected"
+        },
+        {
+          "mode": "ocr",
+          "source_status": "text",
+          "metadata_spelling_changes": 2,
+          "parse_status": "parsed",
+          "validation_status": "extracted"
+        }
+      ]
+    }
+  ],
+  "manual_exact": 18,
+  "manual_financial_equal": 18,
+  "measured_verde_pattern_source_unchanged": true,
+  "measured_verde_pattern_replay": [
+    {
+      "id": "v2-family-04-case-01",
+      "split": "generation",
+      "format": "native_pdf",
+      "status": "extracted",
+      "reason": null,
+      "method": "text_pattern_v4",
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "attempts": [
+        {
+          "mode": "text",
+          "source_status": "text",
+          "metadata_spelling_changes": 0,
+          "parse_status": "parsed",
+          "validation_status": "extracted"
+        }
+      ]
+    },
+    {
+      "id": "v2-family-04-case-02",
+      "split": "development",
+      "format": "scanned_pdf",
+      "status": "extracted",
+      "reason": null,
+      "method": "ocr_pattern_v4",
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "attempts": [
+        {
+          "mode": "text",
+          "source_status": "text",
+          "parse_status": "rejected",
+          "reason": "missing_or_duplicate_column_declaration"
+        },
+        {
+          "mode": "ocr",
+          "source_status": "text",
+          "metadata_spelling_changes": 2,
+          "parse_status": "parsed",
+          "validation_status": "extracted"
+        }
+      ]
+    },
+    {
+      "id": "v2-family-04-case-03",
+      "split": "development",
+      "format": "hybrid_pdf",
+      "status": "extracted",
+      "reason": null,
+      "method": "ocr_pattern_v4",
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "attempts": [
+        {
+          "mode": "text",
+          "source_status": "text",
+          "metadata_spelling_changes": 0,
+          "parse_status": "parsed",
+          "validation_status": "rejected"
+        },
+        {
+          "mode": "ocr",
+          "source_status": "text",
+          "metadata_spelling_changes": 2,
+          "parse_status": "parsed",
+          "validation_status": "extracted"
+        }
+      ]
+    }
+  ],
+  "measured_verde_development_exact": 2,
+  "historical_response_replay": [
+    {
+      "attempt_id": 391,
+      "status": "rejected",
+      "frozen_status": "rejected",
+      "unchanged": true
+    },
+    {
+      "attempt_id": 392,
+      "status": "extracted",
+      "frozen_status": "extracted",
+      "unchanged": true
+    },
+    {
+      "attempt_id": 393,
+      "status": "rejected",
+      "frozen_status": "rejected",
+      "unchanged": true
+    },
+    {
+      "attempt_id": 394,
+      "status": "extracted",
+      "frozen_status": "extracted",
+      "unchanged": true
+    },
+    {
+      "attempt_id": 395,
+      "status": "rejected",
+      "frozen_status": "rejected",
+      "unchanged": true
+    },
+    {
+      "attempt_id": 396,
+      "status": "rejected",
+      "frozen_status": "rejected",
+      "unchanged": true
+    },
+    {
+      "attempt_id": 397,
+      "status": "rejected",
+      "frozen_status": "rejected",
+      "unchanged": true
+    },
+    {
+      "attempt_id": 398,
+      "status": "rejected",
+      "frozen_status": "rejected",
+      "unchanged": true
+    }
+  ],
+  "historical_verdicts_unchanged": true,
+  "candidate_input_upper_bound_estimates_with_historical_560_tokens": {
+    "full": 8925,
+    "pattern": 11979
+  },
+  "limitations": [
+    "Manual Azul patterns are fixtures from generation, not admitted LLM outputs.",
+    "Verde replay is post-measurement development evidence for a new adapter, not a change to the frozen pilot.",
+    "Native and OCR text are cached within this run only; no latency or cost comparison is claimed.",
+    "Only metadata spelling is normalized; no numeric digit is guessed, filled or repaired.",
+    "No model inference with the v4 short-row instructions was performed.",
+    "No production reader, shared financial rules, global pattern library or external authorization changed."
+  ],
+  "measured_pilot_release_sha256": "ba1899f6d50f7640e4fa64dd20ca054571c6c38902a24308e36465c5fb633bab",
+  "verification": {
+    "local_tests_passed": 139,
+    "new_regression_tests": 6,
+    "historical_release_sources_preserved": true,
+    "ledger_unchanged_after_all_checks": true,
+    "production_sources_changed": false,
+    "strict_numeric_validation_relaxed": false,
+    "manual_native_source_exact": 6,
+    "manual_ocr_source_exact": 12,
+    "verde_original_pattern_development_exact": 2
+  }
+}
