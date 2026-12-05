@@ -1,0 +1,496 @@
+{
+  "status": "offline_development_only",
+  "contract_version": "13.2-contract-v2",
+  "external_calls": 0,
+  "ledger_attempts_before": 184,
+  "ledger_attempts_after": 184,
+  "ledger_unchanged": true,
+  "ledger_sha256": "ac4e3dfdd4ce22fd35507107fb4a2f75ee753a367d544a2d5645a8b0291ee8c0",
+  "generation_documents": 6,
+  "development_documents": 12,
+  "evaluation_documents_processed": 0,
+  "negative_evaluation_documents_processed": 0,
+  "manual_fixture_exact": 18,
+  "manual_fixture_financial_equal": 18,
+  "manual_generation_roundtrips": 6,
+  "manual_patterns_are_llm_output": false,
+  "architecture_approved": false,
+  "task_13_2_complete": false,
+  "prompt_schema_byte_bound_excluding_document_tokens": {
+    "full": 6955,
+    "generation": 10472
+  },
+  "cached_input_reservation_fits": true,
+  "cached_response_contract_valid": 0,
+  "cached_response_contract_rejected": 36,
+  "documents": [
+    {
+      "id": "family-01-case-01",
+      "split": "generation",
+      "family": "family-01",
+      "manual_text_fixture_exact": true,
+      "financial_equal": true,
+      "manual_roundtrip_admitted": true,
+      "cached_document_tokens": 560,
+      "database": "sqlite_memory",
+      "llm_generated": false,
+      "pdf_or_ocr_exercised": false
+    },
+    {
+      "id": "family-01-case-02",
+      "split": "development",
+      "family": "family-01",
+      "manual_text_fixture_exact": true,
+      "financial_equal": true,
+      "manual_roundtrip_admitted": false,
+      "cached_document_tokens": 560,
+      "database": "sqlite_memory",
+      "llm_generated": false,
+      "pdf_or_ocr_exercised": false
+    },
+    {
+      "id": "family-01-case-03",
+      "split": "development",
+      "family": "family-01",
+      "manual_text_fixture_exact": true,
+      "financial_equal": true,
+      "manual_roundtrip_admitted": false,
+      "cached_document_tokens": 560,
+      "database": "sqlite_memory",
+      "llm_generated": false,
+      "pdf_or_ocr_exercised": false
+    },
+    {
+      "id": "family-02-case-01",
+      "split": "generation",
+      "family": "family-02",
+      "manual_text_fixture_exact": true,
+      "financial_equal": true,
+      "manual_roundtrip_admitted": true,
+      "cached_document_tokens": 560,
+      "database": "sqlite_memory",
+      "llm_generated": false,
+      "pdf_or_ocr_exercised": false
+    },
+    {
+      "id": "family-02-case-02",
+      "split": "development",
+      "family": "family-02",
+      "manual_text_fixture_exact": true,
+      "financial_equal": true,
+      "manual_roundtrip_admitted": false,
+      "cached_document_tokens": 560,
+      "database": "sqlite_memory",
+      "llm_generated": false,
+      "pdf_or_ocr_exercised": false
+    },
+    {
+      "id": "family-02-case-03",
+      "split": "development",
+      "family": "family-02",
+      "manual_text_fixture_exact": true,
+      "financial_equal": true,
+      "manual_roundtrip_admitted": false,
+      "cached_document_tokens": 560,
+      "database": "sqlite_memory",
+      "llm_generated": false,
+      "pdf_or_ocr_exercised": false
+    },
+    {
+      "id": "family-03-case-01",
+      "split": "generation",
+      "family": "family-03",
+      "manual_text_fixture_exact": true,
+      "financial_equal": true,
+      "manual_roundtrip_admitted": true,
+      "cached_document_tokens": 560,
+      "database": "sqlite_memory",
+      "llm_generated": false,
+      "pdf_or_ocr_exercised": false
+    },
+    {
+      "id": "family-03-case-02",
+      "split": "development",
+      "family": "family-03",
+      "manual_text_fixture_exact": true,
+      "financial_equal": true,
+      "manual_roundtrip_admitted": false,
+      "cached_document_tokens": 560,
+      "database": "sqlite_memory",
+      "llm_generated": false,
+      "pdf_or_ocr_exercised": false
+    },
+    {
+      "id": "family-03-case-03",
+      "split": "development",
+      "family": "family-03",
+      "manual_text_fixture_exact": true,
+      "financial_equal": true,
+      "manual_roundtrip_admitted": false,
+      "cached_document_tokens": 560,
+      "database": "sqlite_memory",
+      "llm_generated": false,
+      "pdf_or_ocr_exercised": false
+    },
+    {
+      "id": "family-04-case-01",
+      "split": "generation",
+      "family": "family-04",
+      "manual_text_fixture_exact": true,
+      "financial_equal": true,
+      "manual_roundtrip_admitted": true,
+      "cached_document_tokens": 560,
+      "database": "sqlite_memory",
+      "llm_generated": false,
+      "pdf_or_ocr_exercised": false
+    },
+    {
+      "id": "family-04-case-02",
+      "split": "development",
+      "family": "family-04",
+      "manual_text_fixture_exact": true,
+      "financial_equal": true,
+      "manual_roundtrip_admitted": false,
+      "cached_document_tokens": 560,
+      "database": "sqlite_memory",
+      "llm_generated": false,
+      "pdf_or_ocr_exercised": false
+    },
+    {
+      "id": "family-04-case-03",
+      "split": "development",
+      "family": "family-04",
+      "manual_text_fixture_exact": true,
+      "financial_equal": true,
+      "manual_roundtrip_admitted": false,
+      "cached_document_tokens": 560,
+      "database": "sqlite_memory",
+      "llm_generated": false,
+      "pdf_or_ocr_exercised": false
+    },
+    {
+      "id": "family-05-case-01",
+      "split": "generation",
+      "family": "family-05",
+      "manual_text_fixture_exact": true,
+      "financial_equal": true,
+      "manual_roundtrip_admitted": true,
+      "cached_document_tokens": 560,
+      "database": "sqlite_memory",
+      "llm_generated": false,
+      "pdf_or_ocr_exercised": false
+    },
+    {
+      "id": "family-05-case-02",
+      "split": "development",
+      "family": "family-05",
+      "manual_text_fixture_exact": true,
+      "financial_equal": true,
+      "manual_roundtrip_admitted": false,
+      "cached_document_tokens": 560,
+      "database": "sqlite_memory",
+      "llm_generated": false,
+      "pdf_or_ocr_exercised": false
+    },
+    {
+      "id": "family-05-case-03",
+      "split": "development",
+      "family": "family-05",
+      "manual_text_fixture_exact": true,
+      "financial_equal": true,
+      "manual_roundtrip_admitted": false,
+      "cached_document_tokens": 560,
+      "database": "sqlite_memory",
+      "llm_generated": false,
+      "pdf_or_ocr_exercised": false
+    },
+    {
+      "id": "family-06-case-01",
+      "split": "generation",
+      "family": "family-06",
+      "manual_text_fixture_exact": true,
+      "financial_equal": true,
+      "manual_roundtrip_admitted": true,
+      "cached_document_tokens": 560,
+      "database": "sqlite_memory",
+      "llm_generated": false,
+      "pdf_or_ocr_exercised": false
+    },
+    {
+      "id": "family-06-case-02",
+      "split": "development",
+      "family": "family-06",
+      "manual_text_fixture_exact": true,
+      "financial_equal": true,
+      "manual_roundtrip_admitted": false,
+      "cached_document_tokens": 560,
+      "database": "sqlite_memory",
+      "llm_generated": false,
+      "pdf_or_ocr_exercised": false
+    },
+    {
+      "id": "family-06-case-03",
+      "split": "development",
+      "family": "family-06",
+      "manual_text_fixture_exact": true,
+      "financial_equal": true,
+      "manual_roundtrip_admitted": false,
+      "cached_document_tokens": 560,
+      "database": "sqlite_memory",
+      "llm_generated": false,
+      "pdf_or_ocr_exercised": false
+    }
+  ],
+  "cached_development_replay": [
+    {
+      "id": "family-01-case-01",
+      "split": "generation",
+      "arm": "full",
+      "status": "contract_rejected"
+    },
+    {
+      "id": "family-01-case-01",
+      "split": "generation",
+      "arm": "adaptive",
+      "status": "contract_rejected"
+    },
+    {
+      "id": "family-01-case-02",
+      "split": "development",
+      "arm": "full",
+      "status": "contract_rejected"
+    },
+    {
+      "id": "family-01-case-02",
+      "split": "development",
+      "arm": "adaptive",
+      "status": "contract_rejected"
+    },
+    {
+      "id": "family-01-case-03",
+      "split": "development",
+      "arm": "full",
+      "status": "contract_rejected"
+    },
+    {
+      "id": "family-01-case-03",
+      "split": "development",
+      "arm": "adaptive",
+      "status": "contract_rejected"
+    },
+    {
+      "id": "family-02-case-01",
+      "split": "generation",
+      "arm": "full",
+      "status": "contract_rejected"
+    },
+    {
+      "id": "family-02-case-01",
+      "split": "generation",
+      "arm": "adaptive",
+      "status": "contract_rejected"
+    },
+    {
+      "id": "family-02-case-02",
+      "split": "development",
+      "arm": "full",
+      "status": "contract_rejected"
+    },
+    {
+      "id": "family-02-case-02",
+      "split": "development",
+      "arm": "adaptive",
+      "status": "contract_rejected"
+    },
+    {
+      "id": "family-02-case-03",
+      "split": "development",
+      "arm": "full",
+      "status": "contract_rejected"
+    },
+    {
+      "id": "family-02-case-03",
+      "split": "development",
+      "arm": "adaptive",
+      "status": "contract_rejected"
+    },
+    {
+      "id": "family-03-case-01",
+      "split": "generation",
+      "arm": "full",
+      "status": "contract_rejected"
+    },
+    {
+      "id": "family-03-case-01",
+      "split": "generation",
+      "arm": "adaptive",
+      "status": "contract_rejected"
+    },
+    {
+      "id": "family-03-case-02",
+      "split": "development",
+      "arm": "full",
+      "status": "contract_rejected"
+    },
+    {
+      "id": "family-03-case-02",
+      "split": "development",
+      "arm": "adaptive",
+      "status": "contract_rejected"
+    },
+    {
+      "id": "family-03-case-03",
+      "split": "development",
+      "arm": "full",
+      "status": "contract_rejected"
+    },
+    {
+      "id": "family-03-case-03",
+      "split": "development",
+      "arm": "adaptive",
+      "status": "contract_rejected"
+    },
+    {
+      "id": "family-04-case-01",
+      "split": "generation",
+      "arm": "full",
+      "status": "contract_rejected"
+    },
+    {
+      "id": "family-04-case-01",
+      "split": "generation",
+      "arm": "adaptive",
+      "status": "contract_rejected"
+    },
+    {
+      "id": "family-04-case-02",
+      "split": "development",
+      "arm": "full",
+      "status": "contract_rejected"
+    },
+    {
+      "id": "family-04-case-02",
+      "split": "development",
+      "arm": "adaptive",
+      "status": "contract_rejected"
+    },
+    {
+      "id": "family-04-case-03",
+      "split": "development",
+      "arm": "full",
+      "status": "contract_rejected"
+    },
+    {
+      "id": "family-04-case-03",
+      "split": "development",
+      "arm": "adaptive",
+      "status": "contract_rejected"
+    },
+    {
+      "id": "family-05-case-01",
+      "split": "generation",
+      "arm": "full",
+      "status": "contract_rejected"
+    },
+    {
+      "id": "family-05-case-01",
+      "split": "generation",
+      "arm": "adaptive",
+      "status": "contract_rejected"
+    },
+    {
+      "id": "family-05-case-02",
+      "split": "development",
+      "arm": "full",
+      "status": "contract_rejected"
+    },
+    {
+      "id": "family-05-case-02",
+      "split": "development",
+      "arm": "adaptive",
+      "status": "contract_rejected"
+    },
+    {
+      "id": "family-05-case-03",
+      "split": "development",
+      "arm": "full",
+      "status": "contract_rejected"
+    },
+    {
+      "id": "family-05-case-03",
+      "split": "development",
+      "arm": "adaptive",
+      "status": "contract_rejected"
+    },
+    {
+      "id": "family-06-case-01",
+      "split": "generation",
+      "arm": "full",
+      "status": "contract_rejected"
+    },
+    {
+      "id": "family-06-case-01",
+      "split": "generation",
+      "arm": "adaptive",
+      "status": "contract_rejected"
+    },
+    {
+      "id": "family-06-case-02",
+      "split": "development",
+      "arm": "full",
+      "status": "contract_rejected"
+    },
+    {
+      "id": "family-06-case-02",
+      "split": "development",
+      "arm": "adaptive",
+      "status": "contract_rejected"
+    },
+    {
+      "id": "family-06-case-03",
+      "split": "development",
+      "arm": "full",
+      "status": "contract_rejected"
+    },
+    {
+      "id": "family-06-case-03",
+      "split": "development",
+      "arm": "adaptive",
+      "status": "contract_rejected"
+    }
+  ],
+  "previous_candidate_replay": [
+    {
+      "id": "46fcf4b3bb40c8e3751ecff65518f3f2b1c9917e7ec73ecf5b8ea58aa6ea1385",
+      "generation_id": "family-01-case-01",
+      "status": "rejected_semantics_or_anchor"
+    },
+    {
+      "id": "7995fa01e50a79fb252e07c6175b536c09a4c569342c8457853dea0ed8d1a183",
+      "generation_id": "family-02-case-01",
+      "status": "rejected_semantics_or_anchor"
+    },
+    {
+      "id": "d6f7942ffedbaafb2f760faaca5604808484b4837aecc1cfa431e637d89a4851",
+      "generation_id": "family-03-case-01",
+      "status": "rejected_semantics_or_anchor"
+    },
+    {
+      "id": "03622fe42bb0111b7b0e69c3094766363e39b89e02f2eb2fefb7fe9ff7f4745e",
+      "generation_id": "family-04-case-01",
+      "status": "rejected_semantics_or_anchor"
+    },
+    {
+      "id": "b76ba87b1d4d067d772618bb4607d0f3e7f78975b3b09f656b84cd242cf12d28",
+      "generation_id": "family-06-case-01",
+      "status": "rejected_semantics_or_anchor"
+    }
+  ],
+  "code_sha256": {
+    "extraction_poc_contract.py": "da0a957f0a4fffef8b9e6a7ca50291062c0fca631764a707adfc65dc3b1e1b40",
+    "extraction_poc_compare.py": "c85cc07ad3145c778b719f8e0581fa3ddaba135ef46027765a941307ec305513",
+    "extraction_poc_patterns.py": "d5727c0bb7a8129bdb8af857aeca7b32204d1e1df563752642e9bdfa6d1ad47a",
+    "extraction_poc_runtime.py": "a9a0084c5faaca90c18fd237eab0ee57b567eb62060b2d9c8a7325eeb3c13943",
+    "extraction_poc_development.py": "d02cebf88bc4b4c406ade317cdc45a2a33943732815944783b3c0c2c0fb17220"
+  }
+}

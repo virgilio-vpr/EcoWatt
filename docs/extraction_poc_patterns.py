@@ -6,6 +6,7 @@ import re
 import unicodedata
 
 import extraction_poc_corpus as corpus
+from extraction_poc_contract import validate_role
 
 REGULAR = ['quantity', 'unit_price_taxed', 'amount', 'pis_cofins_amount', 'icms_base', 'icms_rate', 'icms_amount', 'tariff_rate']
 SHORT = ['amount', 'pis_cofins_amount', 'icms_base', 'icms_rate', 'icms_amount']
@@ -48,6 +49,8 @@ def resolve_idle(invoice):
     for assignment in itertools.permutations(slots, len(idle)):
         discrepancy = Decimal(0)
         for row, slot in zip(idle, assignment):
+            if row['time_slot'] not in ['unresolved', slot]:
+                break
             if slot not in contracted or slot not in normal:
                 break
             norm = normal[slot]
@@ -83,7 +86,7 @@ def validate_pattern(pattern):
         seen = set()
         for row in rows:
             keys = {'anchor', 'slot'} if kind != 'rows' else {'anchor', 'slot', 'item_type', 'component', 'nature', 'unit', 'short'}
-            if set(row) != keys or row['slot'] not in SLOTS:
+            if not isinstance(row, dict) or set(row) != keys or row['slot'] not in SLOTS or not isinstance(row['anchor'], str):
                 raise ValueError('Invalid row metadata')
             anchor = normalized(row['anchor'])
             if anchor in seen:
@@ -93,6 +96,13 @@ def validate_pattern(pattern):
             if kind == 'rows' and (row['item_type'] not in KINDS or row['component'] not in ['demand', 'energy_te', 'energy_tusd', 'other']
                                    or row['nature'] not in ['inductive', 'capacitive', 'not_applicable'] or row['unit'] not in ['kW', 'kWh', None] or type(row['short']) is not bool):
                 raise ValueError('Untrusted row mapping')
+            if kind == 'rows':
+                validate_role(row['item_type'], row['component'], row['slot'], row['nature'], row['unit'], row['anchor'])
+            elif kind == 'contracted':
+                if not anchor.endswith('KW') or row['slot'] not in ['peak', 'off_peak', 'unique']:
+                    raise ValueError('Incomplete contracted anchor or post')
+            elif row['slot'] not in ['peak', 'off_peak']:
+                raise ValueError('Invalid metered post')
     for anchor in anchors:
         if not isinstance(anchor, str) or not 1 <= len(anchor) <= 160 or any(char in anchor for char in ['\\', '{', '}', '[', ']', '*', '+', '?', '<', '>', '`', '\n', '\r']):
             raise ValueError('Executable or invalid anchor')

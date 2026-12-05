@@ -2,6 +2,7 @@
 
 import collections
 from decimal import Decimal
+import hashlib
 import json
 import math
 from pathlib import Path
@@ -9,6 +10,11 @@ import sqlite3
 import sys
 
 root = Path(__file__).resolve().parent.parent
+frozen = json.loads((root / 'docs/phase-13.2-comparison-summary.json').read_text())
+measured_source = b''.join((root / 'docs' / name).read_bytes() for name in [
+    'extraction_poc_compare.py', 'extraction_poc_runtime.py', 'extraction_poc_patterns.py', 'extraction_poc_bridge.php'])
+if hashlib.sha256(measured_source).hexdigest() != frozen['identity']['code']:
+    raise SystemExit('Historical experiment requires measured commit 132b8a1; existing artifacts preserved.')
 sys.path.insert(0, str(root / 'docs'))
 from extraction_poc_compare import summarize, field_map
 from extraction_poc_patterns import resolve_idle, interpret

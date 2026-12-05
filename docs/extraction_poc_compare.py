@@ -13,8 +13,11 @@ import tempfile
 import time
 
 import extraction_poc_corpus as corpus
+from extraction_poc_contract import VERSION as CONTRACT_VERSION, validate_extraction, validate_invoice
 from extraction_poc_patterns import KINDS, REGULAR, SHORT, SLOTS, interpret, normalized, resolve_idle, validate_pattern
 from extraction_poc_runtime import Corpus, EXTRACTION_SCHEMA, INSTRUCTION, INVOICE_SCHEMA, Gemini, Ledger, StopRun, object_schema, strict_json
+
+OBSERVED_V1_CORPUS_SHA = '0efea7a7b9289e244f97bd2cff412ed5152e00a8e9222ac273a1652762c2a392'
 
 ROW_SCHEMA = object_schema({
     'anchor': {'type': 'string'}, 'slot': {'type': 'string', 'enum': SLOTS},
@@ -45,6 +48,10 @@ regular_columns reflete a ordem fisica das oito colunas declaradas, usando os no
 contracted: ancoras de demanda contratada completas ate KW, com slot. metered: rotulos DEMANDA PONTA e DEMANDA F PONTA INDU,
 sem o identificador numerico inicial. Posto de linha ociosa sem rotulo e unresolved. Nao invente linhas opcionais nao vistas.
 Regras e padrao sao candidatos restritos a este experimento; nao existe publicacao automatica.'''
+PATTERN_INSTRUCTION += '''
+DEMANDA LEI ESTADUAL 16.886/18 deve ter anchor completo, idle_demand/demand/kW/unresolved, short=true.
+contracted.anchor termina em KW e inclui separadores originais; Verde slot unique. Nunca use not_applicable para demanda.
+O candidato so sera admitido se reproduzir a extracao validada na propria amostra. Ao rejeitar, pattern null.'''
 
 
 class Bridge:
@@ -113,11 +120,13 @@ def score(case, result, reference):
             'critical_silent_error': accepted and not exact}
 
 
-def candidate(result, bridge):
+def candidate(result, bridge, with_pattern=False):
     try:
-        if not isinstance(result, dict) or result.get('status') != 'extracted' or not isinstance(result.get('invoice'), dict):
+        invoice = validate_extraction(result, with_pattern)
+        if invoice is None:
             return {'status': 'rejected', 'reason': 'model_rejected_or_incomplete'}
-        invoice = resolve_idle(result['invoice'])
+        invoice = resolve_idle(invoice)
+        validate_invoice(invoice, allow_unresolved=False)
         return bridge.call('validate', invoice=invoice)
     except (ValueError, TypeError, KeyError, ArithmeticError):
         return {'status': 'rejected', 'reason': 'deterministic_validation_failed'}
@@ -141,8 +150,10 @@ class Experiment:
         self.runtime = Path(runtime)
         self.runtime.mkdir(parents=True, exist_ok=True, mode=0o700)
         fingerprint = corpus.sha(b''.join((data.root / 'docs' / name).read_bytes() for name in [
-            'extraction_poc_compare.py', 'extraction_poc_runtime.py', 'extraction_poc_patterns.py', 'extraction_poc_bridge.php']))
+            'extraction_poc_compare.py', 'extraction_poc_runtime.py', 'extraction_poc_patterns.py',
+            'extraction_poc_contract.py', 'extraction_poc_bridge.php']))
         self.identity = {'corpus': data.manifest['corpus_sha256'], 'code': fingerprint,
+                         'contract_version': CONTRACT_VERSION,
                          'extraction_prompt': corpus.sha(INSTRUCTION.encode()), 'generation_prompt': corpus.sha(PATTERN_INSTRUCTION.encode()),
                          'extraction_schema': corpus.sha(corpus.canonical(EXTRACTION_SCHEMA)), 'pattern_schema': corpus.sha(corpus.canonical(GENERATION_SCHEMA))}
         identity_path = self.runtime / 'identity.json'
@@ -155,6 +166,39 @@ class Experiment:
             self.patterns = strict_json(self.pattern_path.read_text())
             for entry in self.patterns.values():
                 validate_pattern(entry['pattern'])
+                if entry.get('admission') != 'generation_roundtrip' or entry.get('experiment_code') != fingerprint:
+                    raise StopRun('pattern_library_missing_functional_admission')
+                source = data.documents.get(entry.get('generation_id'))
+                if source is None or source['split'] != 'generation' or source['asset_sha256'] != entry.get('asset_sha256'):
+                    raise StopRun('pattern_library_generation_source_changed')
+
+    def admit_pattern(self, case, proposal, extracted):
+        if case['split'] != 'generation' or extracted.get('status') != 'extracted':
+            raise ValueError('pattern_requires_validated_generation')
+        target = validate_invoice(extracted['invoice'], allow_unresolved=False, from_bridge=True)
+        proposal = json.loads(json.dumps(validate_pattern(proposal)))
+        path = str(self.data.path(case))
+        modes = ['ocr'] if case['format'] in ['png', 'jpeg'] else ['text', 'ocr']
+        for mode in modes:
+            source = self.bridge.call(mode, path=path)
+            if source.get('status') != 'text':
+                continue
+            try:
+                observed = interpret(source['text'], proposal, ocr=mode == 'ocr')
+                verified = candidate({'status': 'extracted', 'invoice': observed}, self.bridge)
+            except (ValueError, TypeError, KeyError, ArithmeticError):
+                continue
+            if verified.get('status') == 'extracted' and (normalized_data(verified['invoice']) != normalized_data(target)
+                    or sorted(verified['invoice'].get('warnings', [])) != sorted(target.get('warnings', []))):
+                raise ValueError('pattern_generation_source_conflict')
+            if verified.get('status') == 'extracted':
+                key = pattern_key(proposal)
+                self.patterns.setdefault(key, {'pattern': proposal, 'generation_id': case['id'], 'experimental_only': True,
+                                              'admission': 'generation_roundtrip', 'experiment_code': self.identity['code'],
+                                              'asset_sha256': case['asset_sha256'], 'verified_source': mode})
+                self.pattern_path.write_text(json.dumps(self.patterns, indent=2) + '\n')
+                return key
+        raise ValueError('pattern_generation_roundtrip_failed')
 
     def generate(self, case, arm, pattern=False):
         if self.client is None:
@@ -163,14 +207,11 @@ class Experiment:
                                         GENERATION_SCHEMA if pattern else EXTRACTION_SCHEMA, arm,
                                         self.identity['code'] + '/' + arm + '/' + case['id'])
         response_value = response.pop('value', {})
-        normalized_result = candidate(response_value, self.bridge) if response['status'] == 'generated' else {'status': 'rejected', 'reason': response['status']}
+        normalized_result = candidate(response_value, self.bridge, with_pattern=pattern) if response['status'] == 'generated' else {'status': 'rejected', 'reason': response['status']}
         if pattern and response['status'] == 'generated' and isinstance(response_value, dict) and isinstance(response_value.get('pattern'), dict):
             try:
-                proposal = validate_pattern(response_value['pattern'])
-                key = pattern_key(proposal)
-                self.patterns.setdefault(key, {'pattern': proposal, 'generation_id': case['id'], 'experimental_only': True})
-                self.pattern_path.write_text(json.dumps(self.patterns, indent=2) + '\n')
-                response['pattern_status'] = 'experimental_candidate'
+                self.admit_pattern(case, response_value['pattern'], normalized_result)
+                response['pattern_status'] = 'experimental_roundtrip_verified'
             except (ValueError, TypeError, KeyError):
                 response['pattern_status'] = 'rejected_untrusted_pattern'
         return {**normalized_result, 'generation': response, 'llm_used': True}
@@ -198,7 +239,7 @@ class Experiment:
                     invoice = interpret(text_result['text'], entry['pattern'], ocr)
                     if not ocr:
                         partial.append(invoice)
-                    checked = self.bridge.call('validate', invoice=invoice)
+                    checked = candidate({'status': 'extracted', 'invoice': invoice}, self.bridge)
                     if checked.get('status') == 'extracted':
                         successes.append((key, checked))
                 except (ValueError, TypeError, KeyError, ArithmeticError):
@@ -219,6 +260,8 @@ class Experiment:
         return {**generated, 'local_attempts': attempts, 'fallback_reason': 'unknown_ambiguous_or_insufficient_pattern'}
 
     def run(self, arms, limit=60):
+        if self.data.manifest['corpus_sha256'] == OBSERVED_V1_CORPUS_SHA:
+            raise StopRun('observed_v1_evaluation_requires_new_reviewed_corpus')
         order = {'generation': 0, 'development': 1, 'evaluation': 2, 'negative': 3}
         documents = sorted(self.data.documents.values(), key=lambda row: (order[row['split']], row['family'], row['id']))
         results_path = self.runtime / 'results.json'
@@ -240,6 +283,11 @@ class Experiment:
                     cpu = resource.getrusage(resource.RUSAGE_CHILDREN)
                     if arm == 'current':
                         result = self.bridge.call('current', path=str(self.data.path(case)))
+                        if result.get('status') == 'extracted':
+                            try:
+                                validate_invoice(result['invoice'], allow_unresolved=False, from_bridge=True)
+                            except (ValueError, TypeError, KeyError, ArithmeticError):
+                                result = {'status': 'rejected', 'reason': 'invalid_extraction_contract'}
                         result['llm_used'] = False
                     elif arm == 'full':
                         result = self.generate(case, 'full')
@@ -316,10 +364,18 @@ def main():
     args = parser.parse_args()
     root = Path(__file__).resolve().parent.parent
     try:
+        manifest = strict_json((root / 'docs/phase-13.2-synthetic-manifest.json').read_text())
+        if manifest['corpus_sha256'] == OBSERVED_V1_CORPUS_SHA:
+            print(json.dumps({'status': 'stopped' if args.execute else 'dry_run', 'documents': len(manifest['documents']),
+                              'external_calls': 0, 'contract_version': CONTRACT_VERSION, 'observed_evaluation_blocked': True,
+                              'reason': 'observed_v1_evaluation_requires_new_reviewed_corpus'}))
+            return 1 if args.execute else 0
         data = Corpus(root, args.corpus, root / 'docs/phase-13.2-reference-approval.json')
         if not args.execute:
             print(json.dumps({'status': 'dry_run', 'documents': len(data.documents), 'corpus_sha256': data.manifest['corpus_sha256'],
-                              'review_confirmed': True, 'external_calls': 0, 'arms': ['current', 'full', 'adaptive']}))
+                              'review_confirmed': True, 'external_calls': 0, 'arms': ['current', 'full', 'adaptive'],
+                              'contract_version': CONTRACT_VERSION,
+                              'observed_evaluation_blocked': data.manifest['corpus_sha256'] == OBSERVED_V1_CORPUS_SHA}))
             return 0
         arms = ['current', 'full', 'adaptive'] if args.arm == 'all' else [args.arm]
         if any(arm != 'current' for arm in arms) and not args.live:

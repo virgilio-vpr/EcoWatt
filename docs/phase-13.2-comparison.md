@@ -72,3 +72,7 @@ Código medido preservado no commit `132b8a18651057493425788a487d3d63b828eae4`, 
 5. Repetir os três braços com denominadores e recursos completos; considerar LLM integral como alternativa somente se também passar pelos critérios. Submeter a arquitetura ao usuário após evidência suficiente.
 
 Tarefa 13.2 **aberta**, Plano B ainda preferencial e não homologado; leitor existente operacional. Nenhum avanço a 13.3.
+
+## Retomada em 05/12/2026
+
+Os itens 1 e 2 do plano foram trabalhados offline: [contrato experimental v2, roundtrip e proposta de nova rodada](phase-13.2-offline-preparation-v2.md). Resultados desta primeira comparação permanecem preservados; a nova preparação não os substitui. O consolidador recusa regenerá-los com o intérprete alterado. Limites de chamadas não foram ampliados.
