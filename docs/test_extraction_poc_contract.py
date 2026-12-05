@@ -15,7 +15,7 @@ from extraction_poc_compare import Experiment, GENERATION_SCHEMA, PATTERN_INSTRU
 from extraction_poc_contract import EXTRACTION_SCHEMA, INVOICE_SCHEMA, provider_schema, validate_extraction, validate_invoice
 from extraction_poc_development import development_cases, manual_pattern
 from extraction_poc_patterns import interpret, validate_pattern
-from extraction_poc_runtime import Ledger, StopRun
+from extraction_poc_runtime import INSTRUCTION, Ledger, StopRun
 
 
 class FixtureBridge:
@@ -72,6 +72,16 @@ class ContractTest(unittest.TestCase):
         bound = len(PATTERN_INSTRUCTION.encode()) + len(corpus.canonical(provider_schema(GENERATION_SCHEMA))) + 2048
         self.assertLessEqual(bound + 560, 12000)
         self.assertFalse(EXTRACTION_SCHEMA['additionalProperties'])
+
+    def test_prompt_separates_billed_metered_dmcr_and_reactive_natures(self):
+        self.assertIn('Linhas DADOS DE MEDICAO/DMCR usam metered_demand', INSTRUCTION)
+        self.assertIn('reactive_nature not_applicable', INSTRUCTION)
+
+        invoice = copy.deepcopy(self.invoice)
+        technical = next(row for row in invoice['items'] if row['item_type'] == 'metered_demand')
+        technical['reactive_nature'] = 'inductive'
+        with self.assertRaises(ValueError):
+            validate_invoice(invoice)
 
     def test_month_modality_decimals_float_unknown_fields_and_precision_are_rejected_without_repairs(self):
         for field, value in [('reference_month', '01/2026'), ('reference_month', '2026-13'), ('tariff_modality', 'Horaria Azul'),

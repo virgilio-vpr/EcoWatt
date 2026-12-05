@@ -184,9 +184,13 @@ def interpret(text, pattern, ocr=False):
     for index, line in enumerate(lines):
         if index in consumed or any(line.startswith(normalized(anchor)) for anchor in pattern['header_labels'].values()):
             continue
-        if any(line.startswith(prefix) for prefix in ['FATURA SINTETICA', 'QUADRO DE FATURAMENTO', 'COLUNAS REGULARES:', 'LINHAS SEM QTD/PRECO:', 'MEMORIA DO MEDIDOR', 'DMCR:', 'SEM OCORRENCIA FATURADA', 'SEM COBRANCA DE DEMANDA OCIOSA', 'OCORRENCIAS UFER/UFDR', 'FIM DO QUADRO;']):
+        if any(line.startswith(prefix) for prefix in ['FATURA SINTETICA', 'QUADRO DE FATURAMENTO', 'DEMONSTRATIVO MENSAL V2',
+                                                     'COLUNAS REGULARES:', 'LINHAS SEM QTD/PRECO:',
+                                                     'MEMORIA DO MEDIDOR', 'REGISTROS TECNICOS V2',
+                                                     'DMCR:', 'SEM OCORRENCIA FATURADA', 'SEM COBRANCA DE DEMANDA OCIOSA',
+                                                     'OCORRENCIAS UFER/UFDR', 'FIM DO QUADRO;', 'TOTAL A PAGAR']):
             continue
         unknown.append(line)
     if unknown:
-        raise ValueError('Unknown structural content')
+        raise ValueError('Unknown structural content: ' + ' | '.join(unknown[:8]))
     return resolve_idle(invoice)

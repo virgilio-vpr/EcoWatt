@@ -244,6 +244,9 @@ Componente: demand/energy_te/energy_tusd/other. Postos: peak/off_peak/unique/lat
 Natureza: inductive/capacitive/not_applicable. Unidades kW/kWh; preserve todos os valores e tributos da linha e o rotulo.
 Cabecalho contratado e medicao tecnica viram itens de valor monetario zero, preco e tarifa nulos, componente demand.
 DMCR e tecnico e nunca faturavel. Nao omitir UFER/UFDR/DUR, ultrapassagem, COSIP ou creditos negativos.
+Nao confunda leitura tecnica DMCR ou DADOS DE MEDICAO com consumo ativo, demanda reativa ou outra cobranca.
+Linhas DADOS DE MEDICAO/DMCR usam metered_demand, demand, kW e reactive_nature not_applicable;
+essas leituras nao recebem quantidade de faturamento, preco/tarifa ou natureza indutiva/capacitiva.
 Demanda ociosa sem quantidade/preco deve manter esses campos nulos, nunca derivar. Se dois rotulos ociosos sao iguais e
 nao identificam posto, use unresolved, para matching deterministico posterior; nao efetue matching financeiro por LLM.
 Ausencia de cobranca depende de evidencia explicita; tabela incompleta nao comprova ausencia. Extraia todas as linhas.
