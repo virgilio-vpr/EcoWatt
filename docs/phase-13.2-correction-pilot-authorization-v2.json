@@ -1,0 +1,21 @@
+{
+  "version": "13.2-correction-pilot-authorization-v1",
+  "date": "2026-12-05",
+  "authorized_by": "user",
+  "user_message": "Está autorizado!",
+  "scope": "synthetic_generation_development_diagnostic_only",
+  "plan_sha256": "49525f4502ae9929e09ce9bb7bbac932cb47cf30cb9cb0c5e0d8b7a121a070ae",
+  "limits": {
+    "provider": 400,
+    "arm": 200,
+    "global_requests": 600,
+    "pilot_requests": 15
+  },
+  "free_tier_confirmed": true,
+  "paid_service_authorized": false,
+  "real_documents_authorized": false,
+  "architecture_approved": false,
+  "task_13_2_complete": false,
+  "initial_attempts": 368,
+  "initial_rows_sha256": "b2cca6d5eba5c8f9fe2428bf727acca602696328f861e3d1513adef8f31bbb21"
+}
