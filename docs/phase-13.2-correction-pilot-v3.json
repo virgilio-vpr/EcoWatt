@@ -1,0 +1,227 @@
+{
+  "version": "13.2-correction-development-pilot-v3",
+  "status": "awaiting_specific_v3_pilot_authorization",
+  "external_execution_enabled": false,
+  "external_calls": 0,
+  "credentials_loaded": false,
+  "scope": "synthetic_generation_development_diagnostic_only",
+  "reference_review": "existing_agent_technical_review_only_not_independent",
+  "blind_evaluation_claim_allowed": false,
+  "architecture_approved": false,
+  "task_13_2_complete": false,
+  "documents": [
+    {
+      "id": "v2-family-01-case-01",
+      "family": "v2-family-01",
+      "modality": "blue",
+      "subgroup": "A4",
+      "format": "native_pdf",
+      "split": "generation",
+      "condition": "known_layout",
+      "expected_status": "accept",
+      "asset": "assets/v2-family-01-case-01.pdf",
+      "asset_sha256": "55f4398762cb38f527cbdca610bc0ffb115443cf1f85188a345ffd685d9d20bb",
+      "text_sha256": "58eeef418edf05e0a1908dc93f5b94f860c0549ef8e24ca856f165fa61df42ff",
+      "reference_sha256": "f9abe0ad87571af71c830586e3cf6bacddaba8436e130f57d43953a507dd830f",
+      "pages": 1
+    },
+    {
+      "id": "v2-family-01-case-02",
+      "family": "v2-family-01",
+      "modality": "blue",
+      "subgroup": "A4",
+      "format": "scanned_pdf",
+      "split": "development",
+      "condition": "known_layout",
+      "expected_status": "accept",
+      "asset": "assets/v2-family-01-case-02.pdf",
+      "asset_sha256": "e22d48e1572b5e9a229c8b7a7e841e0a659bcf670ba28ac24445ecffb5750a30",
+      "text_sha256": "c45b078b17e5d0091fff752a735ed09fe33c7e327b9617845c22b6a45d5510e1",
+      "reference_sha256": "1ac363bec8d7cd4210a031a9eb88e61732ff8be54f724d238ced770620135d15",
+      "pages": 1
+    },
+    {
+      "id": "v2-family-01-case-03",
+      "family": "v2-family-01",
+      "modality": "blue",
+      "subgroup": "A4",
+      "format": "hybrid_pdf",
+      "split": "development",
+      "condition": "known_layout",
+      "expected_status": "accept",
+      "asset": "assets/v2-family-01-case-03.pdf",
+      "asset_sha256": "731b4c74e096a0a504dbf9462871ff9faef5b9a253adb5a543c5584d40857639",
+      "text_sha256": "c84dc29fc545b596fa1f4f0add01ed8c99f43f4464fe07ee5e3355707c2f85d1",
+      "reference_sha256": "f3b7b9695adc3cd48563067f647bdca1202f6834d8cf500cf6d65f67d450b57b",
+      "pages": 1
+    },
+    {
+      "id": "v2-family-04-case-01",
+      "family": "v2-family-04",
+      "modality": "green",
+      "subgroup": "A4",
+      "format": "native_pdf",
+      "split": "generation",
+      "condition": "known_layout",
+      "expected_status": "accept",
+      "asset": "assets/v2-family-04-case-01.pdf",
+      "asset_sha256": "439745e14ef042a773868b239c86e902e876afcd494bf7a2e0c68f9313dcb4c7",
+      "text_sha256": "fbfac50fcb1b520f08d43430915e0eeb808be2146902f64f9f6ff8faf7496396",
+      "reference_sha256": "d349c81609cab8d3f3b78ba4bd886feacef4af7586971af8dd928f391c8cdcee",
+      "pages": 1
+    },
+    {
+      "id": "v2-family-04-case-02",
+      "family": "v2-family-04",
+      "modality": "green",
+      "subgroup": "A4",
+      "format": "scanned_pdf",
+      "split": "development",
+      "condition": "known_layout",
+      "expected_status": "accept",
+      "asset": "assets/v2-family-04-case-02.pdf",
+      "asset_sha256": "cacc3b4970907e25be4e36e862ea4ba421d9926b472adc2230e9d9bc54f9f7ee",
+      "text_sha256": "50c19fac1fa3deb89dffacf2b941415a972a31fb23c9e1fb18a7644877d9f4ae",
+      "reference_sha256": "0711f80ff4893cf9a2fe184f609d8981db0cfe3a544f2016aa6066f0289039eb",
+      "pages": 1
+    },
+    {
+      "id": "v2-family-04-case-03",
+      "family": "v2-family-04",
+      "modality": "green",
+      "subgroup": "A4",
+      "format": "hybrid_pdf",
+      "split": "development",
+      "condition": "known_layout",
+      "expected_status": "accept",
+      "asset": "assets/v2-family-04-case-03.pdf",
+      "asset_sha256": "2cccd9db9fd9479670949ed2835bb8335b8cbe2888adf49dccfd1b5a2e10f69c",
+      "text_sha256": "ce166d43650f4d3639f639126a123b884b6d21a301851b906ea28429e8b9c528",
+      "reference_sha256": "dffb7bb1b188fe302818a73d9155e1bd9af9ea4f07b2200d0f6d020b967bea45",
+      "pages": 1
+    }
+  ],
+  "selection_policy": "first generation and two development cases of first Azul and first Verde family; no selection by model success",
+  "coverage_limits": [
+    "A4 only; two of six synthetic families",
+    "Observed development sample; no generalization or blind evaluation claim",
+    "No evaluation or negative extraction; no evidence of safe negative rejection"
+  ],
+  "corrected_candidate_sha256": "358f879437388e6721813466e5e13b7d4cd796c5dcf9811525f5c010ac1a1036",
+  "additional_code_sha256": {
+    "extraction_poc_pilot_v2.py": "fc0871245612f1bcf91f3a484d5438dd83e38ebdc7474c930117c0fa560f5a2b",
+    "extraction_poc_live_schema_v2.py": "d2c22aa99c0ce6ef2569994e792cf0282a32a6059094a7a0a60c903d08168cdc",
+    "extraction_poc_correction_v3.py": "aab7c671077bbbc690f92d4f6d2bcc2345639b816a085c2c3df8fdbd45945a43",
+    "extraction_poc_pilot_live_v3.py": "bf85c3fd2457a83d035e6161a20a4193c75aba5cab0a0f9b5466469b7d003570",
+    "phase-13.2-offline-correction-v3.json": "23a8565c16d699f34f6244d622abe6954fd8d93522f73f1109b2adc26a9e3554"
+  },
+  "ledger_before": {
+    "attempts": 383,
+    "by_arm": {
+      "adaptive": 126,
+      "full": 124,
+      "historical": 4,
+      "shared_context": 129
+    },
+    "sha256": "f9552cfdb470b4615758a6b2bb0ce26b133f5a72e8dc915b1f4eb5ce390f5ca8",
+    "reserved_cost_equivalent_usd": "3.4408",
+    "interrupted": 0,
+    "paused": false
+  },
+  "projected_worst_case": {
+    "provider": 398,
+    "attributed_by_arm": {
+      "full": 194,
+      "adaptive": 200
+    },
+    "shared_context": 136,
+    "reserved_cost_equivalent_usd": "3.5496"
+  },
+  "proposed_limits": {
+    "provider": 400,
+    "arm": 200,
+    "global_requests": 600,
+    "pilot_requests": 15
+  },
+  "new_authorization_recorded": false,
+  "request_schedule": [
+    {
+      "stage": "model_metadata_preflight",
+      "arm": "shared_context",
+      "max_requests": 1
+    },
+    {
+      "stage": "fresh_document_token_counts",
+      "arm": "shared_context",
+      "max_requests": 6
+    },
+    {
+      "stage": "full_extraction_on_two_generation_documents",
+      "arm": "full",
+      "max_requests": 2
+    },
+    {
+      "stage": "extraction_and_pattern_on_two_generation_documents",
+      "arm": "adaptive",
+      "max_requests": 2
+    },
+    {
+      "stage": "development_fallback_extraction_if_local_reuse_fails",
+      "arm": "adaptive",
+      "max_requests": 4
+    }
+  ],
+  "execution_order": [
+    "Fresh isolated runtime and empty pattern library; preserve the original ledger and frozen results.",
+    "Check authorization hashes and reserve the complete 15-request pilot against the current ledger before credentials.",
+    "One fresh metadata preflight, then six fresh document counts; use a pilot-specific operation namespace.",
+    "Two full extractions and two joint invoice/pattern generations with v3 corrected prompt and v3 annotated r3 wire schema.",
+    "Strict local validation and real PHP replay of each pattern on its own generation document before admission.",
+    "Try admitted patterns on the four development documents using native text then local OCR.",
+    "At most one extraction-only fallback per development document; no pattern generation from development.",
+    "Record exact fields, warnings, pattern admission, LLM use, financial outputs, resources, tokens and all failures."
+  ],
+  "success_criteria": {
+    "full_generation_exact": "2/2",
+    "adaptive_generation_exact": "2/2",
+    "generation_patterns_functionally_admitted": "2/2",
+    "development_exact_with_admitted_patterns_and_no_llm": "4/4",
+    "financial_values_factors_and_warnings_equal_by_item_identity": "all accepted documents",
+    "critical_silent_errors": 0,
+    "fallback_counts_as_successful_pattern_reuse": false
+  },
+  "decision_rules": [
+    "Any accepted wrong critical field: stop and diagnose.",
+    "Transport failure or quota interruption: inconclusive; do not retry automatically.",
+    "Valid extraction but rejected pattern or failed reuse: correction not established; diagnose using development only.",
+    "All criteria met: prepare a new independent evaluation; pilot alone never closes 13.2."
+  ],
+  "stop_conditions": [
+    "15 total new requests or any cumulative limit reached",
+    "HTTP 400/401/403/404/429, quota, input bound, interrupted or paused ledger",
+    "Unavailable model, unknown paid tier, changed code/input/authorization",
+    "No hidden retries, schema changes, paid fallback or automatic continuation into a full comparison"
+  ],
+  "input_token_limit": 12000,
+  "output_token_limit": 4000,
+  "wire_schema_policy": "existing_r3_array_bounds_advisory_on_wire_strict_locally",
+  "budget": {
+    "global_usd_unchanged": "20.00",
+    "api_reserve_usd_unchanged": "15.00",
+    "additional_protocol_equivalent_max_usd": "0.1088",
+    "protocol_reservation_is_not_current_price_or_observed_billing": true,
+    "tier": "Gemini Free Tier only, explicit confirmation required",
+    "paid_service_authorized": false,
+    "real_documents_authorized": false,
+    "projected_cumulative_protocol_equivalent_usd": "3.5496"
+  },
+  "blocking_requirements": [
+    "Specific user authorization for this v3 pilot, bound to this plan and initial ledger; Free Tier only.",
+    "Fresh metadata preflight and document counts within the 15-request cap before inference."
+  ],
+  "candidate_version": "13.2-offline-correction-v3",
+  "request_builder": "extraction_poc_correction_v3.request_payload",
+  "previous_pilot_authorization_reusable": false,
+  "previous_pilot_results": "phase-13.2-correction-pilot-summary-v2.json",
+  "historical_input_upper_bound_estimate": 11957
+}

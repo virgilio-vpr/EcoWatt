@@ -1,0 +1,55 @@
+{
+  "status": "v3_pilot_prepared_authorization_pending",
+  "external_calls": 0,
+  "credentials_loaded": false,
+  "external_execution_enabled": false,
+  "candidate_version": "13.2-offline-correction-v3",
+  "local_tests_passed": 133,
+  "new_tests": 5,
+  "ledger_unchanged": true,
+  "ledger": {
+    "attempts": 383,
+    "by_arm": {
+      "adaptive": 126,
+      "full": 124,
+      "historical": 4,
+      "shared_context": 129
+    },
+    "sha256": "f9552cfdb470b4615758a6b2bb0ce26b133f5a72e8dc915b1f4eb5ce390f5ca8",
+    "reserved_cost_equivalent_usd": "3.4408",
+    "interrupted": 0,
+    "paused": false
+  },
+  "projected_worst_case": {
+    "provider": 398,
+    "attributed_by_arm": {
+      "full": 194,
+      "adaptive": 200
+    },
+    "shared_context": 136,
+    "reserved_cost_equivalent_usd": "3.5496"
+  },
+  "limits": {
+    "provider": 400,
+    "arm": 200,
+    "global_requests": 600,
+    "pilot_requests": 15
+  },
+  "plan_sha256": "3a47777166106e1912544535dab27c5938bb13830891edded93e678a6b9bfabd",
+  "checks": {
+    "v3_request_builder_used_for_both_inference_modes": true,
+    "token_overflow_prevents_generation": true,
+    "old_authorization_rejected": true,
+    "missing_v3_authorization_refused_before_ledger_write_and_credentials": true,
+    "plan_reproduced": true
+  },
+  "authorization_v3_recorded": false,
+  "architecture_approved": false,
+  "task_13_2_complete": false,
+  "files_sha256": {
+    "phase-13.2-correction-pilot-v3.json": "b307f23c3f61c143b6aff9ed74afb6dfeb244e1f924a2ed0d29b7aa74c4a53c4",
+    "extraction_poc_pilot_live_v3.py": "bf85c3fd2457a83d035e6161a20a4193c75aba5cab0a0f9b5466469b7d003570",
+    "test_extraction_poc_pilot_live_v3.py": "f7bbe19e27e78b8c9706acfe08e8407d4fc8d3092711ad8de822a7a401d3a28d",
+    "extraction_poc_correction_v3.py": "aab7c671077bbbc690f92d4f6d2bcc2345639b816a085c2c3df8fdbd45945a43"
+  }
+}
