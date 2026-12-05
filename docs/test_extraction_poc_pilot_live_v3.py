@@ -16,7 +16,9 @@ class PilotV3Test(unittest.TestCase):
     assets = Path('/tmp/ecowatt-13.2-synthetic-corpus-v2')
 
     def test_current_plan_fits_provider_and_exact_adaptive_limit(self):
-        plan = live.prepare_pilot(self.root, self.assets)
+        archived_book = json.loads((self.root / 'docs' / live.PLAN).read_text())['ledger_before']
+        with patch('extraction_poc_pilot_v2.ledger_snapshot', return_value=archived_book):
+            plan = live.prepare_pilot(self.root, self.assets)
         self.assertEqual(plan['projected_worst_case']['provider'], 398)
         self.assertEqual(plan['projected_worst_case']['attributed_by_arm'], {'full': 194, 'adaptive': 200})
         self.assertEqual(plan['candidate_version'], VERSION)
@@ -60,9 +62,18 @@ class PilotV3Test(unittest.TestCase):
                 live.admission(root, root)
 
     def test_execute_is_refused_before_ledger_write_or_credentials(self):
-        with patch('sys.argv', ['pilot', '--execute']), patch.object(live, 'PilotLedger', side_effect=AssertionError('ledger write forbidden')), \
-                patch.object(live, 'PilotGemini', side_effect=AssertionError('credentials forbidden')), contextlib.redirect_stdout(io.StringIO()) as output:
-            self.assertEqual(live.main(), 1)
+        plan = {'scope': 'diagnostic', 'ledger_before': {'attempts': 383}}
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / 'docs').mkdir()
+            (root / 'docs' / live.PLAN).write_text(json.dumps(plan))
+            with patch.object(live, '__file__', str(root / 'docs/runner.py')), \
+                    patch.object(live, 'prepare_pilot', return_value=plan), \
+                    patch('sys.argv', ['pilot', '--execute']), \
+                    patch.object(live, 'PilotLedger', side_effect=AssertionError('ledger write forbidden')), \
+                    patch.object(live, 'PilotGemini', side_effect=AssertionError('credentials forbidden')), \
+                    contextlib.redirect_stdout(io.StringIO()) as output:
+                self.assertEqual(live.main(), 1)
         self.assertIn('specific_v3_pilot_authorization_required_before_credentials', output.getvalue())
 
 

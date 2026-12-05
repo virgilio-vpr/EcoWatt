@@ -73,7 +73,8 @@ class DevelopmentPilotTest(unittest.TestCase):
                 pilot.select_documents(manifest, references, folder)
 
     def test_real_preparation_never_reads_credentials_or_opens_network(self):
-        with patch('urllib.request.urlopen', side_effect=AssertionError('network forbidden')), \
+        archived_book = json.loads((self.root / 'docs/phase-13.2-correction-pilot-v2.json').read_text())['ledger_before']
+        with patch.object(pilot, 'ledger_snapshot', return_value=archived_book), patch('urllib.request.urlopen', side_effect=AssertionError('network forbidden')), \
                 patch('extraction_poc_runtime.Gemini.__init__', side_effect=AssertionError('credentials forbidden')):
             report = pilot.prepare(self.root, Path('/tmp/ecowatt-13.2-synthetic-corpus-v2'))
         self.assertFalse(report['external_execution_enabled'])

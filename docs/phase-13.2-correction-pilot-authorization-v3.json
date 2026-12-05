@@ -1,0 +1,26 @@
+{
+  "version": "13.2-correction-pilot-authorization-v3",
+  "date": "2026-12-05",
+  "authorized_by": "user",
+  "user_message": "Sim, está autorizado!",
+  "scope": "synthetic_generation_development_diagnostic_only",
+  "plan_sha256": "3a47777166106e1912544535dab27c5938bb13830891edded93e678a6b9bfabd",
+  "limits": {
+    "provider": 400,
+    "arm": 200,
+    "global_requests": 600,
+    "pilot_requests": 15
+  },
+  "free_tier_confirmed": true,
+  "paid_service_authorized": false,
+  "real_documents_authorized": false,
+  "architecture_approved": false,
+  "advance_to_13_3_authorized": false,
+  "initial_attempts": 383,
+  "initial_rows_sha256": "9380aaed9ba8325f841d32e2e902fcd6eeef03dbde5efb502ba7c4ff497e61ff",
+  "budget_usd": {
+    "global": "20.00",
+    "api_reserved": "15.00"
+  },
+  "candidate_version": "13.2-offline-correction-v3"
+}
