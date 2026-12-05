@@ -1,0 +1,64 @@
+{
+  "status": "v4_pilot_prepared_limit_revision_and_authorization_pending",
+  "external_calls": 0,
+  "credentials_loaded": false,
+  "external_execution_enabled": false,
+  "new_authorization_recorded": false,
+  "limit_revision_approved": false,
+  "candidate_version": "13.2-offline-local-v4",
+  "local_tests_passed": 145,
+  "new_tests": 6,
+  "specific_tests_repassed_after_fixture_isolation": 6,
+  "ledger_unchanged": true,
+  "ledger": {
+    "attempts": 398,
+    "by_arm": {
+      "adaptive": 132,
+      "full": 126,
+      "historical": 4,
+      "shared_context": 136
+    },
+    "sha256": "e31b53bec4662352af0e2dd94e61e85ef0e9a7a2583b45ae2bd992b6912ca7c8",
+    "reserved_cost_equivalent_usd": "3.5496",
+    "interrupted": 0,
+    "paused": false
+  },
+  "existing_authorized_limits": {
+    "provider": 400,
+    "arm": 200,
+    "global_requests": 600
+  },
+  "proposed_inactive_limits": {
+    "provider": 413,
+    "arm": 210,
+    "global_requests": 600,
+    "pilot_requests": 15
+  },
+  "projected_worst_case": {
+    "provider": 413,
+    "attributed_by_arm": {
+      "full": 200,
+      "adaptive": 210
+    },
+    "shared_context": 143,
+    "reserved_cost_equivalent_usd": "3.6584"
+  },
+  "plan_sha256": "a9c6775a59f72a42178c03c8ae4ae353185ad1640ba85b66273b1e4bcdf167ec",
+  "historical_release_sources_preserved": true,
+  "architecture_approved": false,
+  "task_13_2_complete": false,
+  "checks": {
+    "v4_payload_used_for_both_inference_modes": true,
+    "v4_local_reader_used_for_admission_and_reuse": true,
+    "native_ocr_conflict_prevents_fallback": true,
+    "limits_persistently_checked": true,
+    "old_limits_or_missing_explicit_revision_refused": true,
+    "missing_authorization_refused_before_credentials": true
+  },
+  "files_sha256": {
+    "phase-13.2-correction-pilot-v4.json": "dfc69744b4a664cb84d7263aa0dbbfbefcf007b4d69582ca2751084a43c6718f",
+    "extraction_poc_pilot_live_v4.py": "20c68139221a8dc21943329c45540a2093e323d20a1c666065052ecae0246ca4",
+    "test_extraction_poc_pilot_live_v4.py": "cb1955bd56f9ac5c33689e28171ff05ec276eb31e68707c1dcb9c5798e8bf4cb",
+    "extraction_poc_local_v4.py": "bbe51b41742fc13521e0b5adc469fade247c7b6eeef2bb1bac8f612c2f0eaa69"
+  }
+}
