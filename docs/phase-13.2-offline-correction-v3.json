@@ -1,0 +1,685 @@
+{
+  "version": "13.2-offline-correction-v3",
+  "status": "offline_candidate_only",
+  "external_calls": 0,
+  "credentials_loaded": false,
+  "measurement_enabled": false,
+  "architecture_approved": false,
+  "task_13_2_complete": false,
+  "evaluation_documents_processed": 0,
+  "negative_documents_processed": 0,
+  "ledger_before": {
+    "attempts": 383,
+    "by_arm": {
+      "adaptive": 126,
+      "full": 124,
+      "historical": 4,
+      "shared_context": 129
+    },
+    "sha256": "f9552cfdb470b4615758a6b2bb0ce26b133f5a72e8dc915b1f4eb5ce390f5ca8",
+    "reserved_cost_equivalent_usd": "3.4408",
+    "interrupted": 0,
+    "paused": false
+  },
+  "ledger_after": {
+    "attempts": 383,
+    "by_arm": {
+      "adaptive": 126,
+      "full": 124,
+      "historical": 4,
+      "shared_context": 129
+    },
+    "sha256": "f9552cfdb470b4615758a6b2bb0ce26b133f5a72e8dc915b1f4eb5ce390f5ca8",
+    "reserved_cost_equivalent_usd": "3.4408",
+    "interrupted": 0,
+    "paused": false
+  },
+  "ledger_unchanged": true,
+  "files_sha256": {
+    "extraction_poc_correction_v3.py": "aab7c671077bbbc690f92d4f6d2bcc2345639b816a085c2c3df8fdbd45945a43",
+    "extraction_poc_rehearse_v3.py": "64cfd839f4a8ee72f60f5ce4a004dbf71a81d4bc9760ef5dd7f33ac584255fee",
+    "extraction_poc_contract.py": "da0a957f0a4fffef8b9e6a7ca50291062c0fca631764a707adfc65dc3b1e1b40",
+    "extraction_poc_patterns.py": "effb3a56bcf988bb1310c42aaa7a68cf635fd1840fef50c92aa58b5ee8e56636",
+    "extraction_poc_runtime.py": "2db15ee79bada7313b45deb24ccd96a5703ef9ff098e72365877e360ceed82a0",
+    "extraction_poc_compare.py": "c85cc07ad3145c778b719f8e0581fa3ddaba135ef46027765a941307ec305513",
+    "phase-13.2-correction-pilot-summary-v2.json": "d4110bde60673cf17c9221cb49409e5b170ddc2760c97844f1191d2b7debf18a",
+    "phase-13.2-correction-pilot-results-v2.json.gz": "ecc67902ac77bd35306a02b90d4c141823b2726542f607cac3b8857af49d0e7d",
+    "extraction_poc_live_schema_v2.py": "d2c22aa99c0ce6ef2569994e792cf0282a32a6059094a7a0a60c903d08168cdc",
+    "extraction_poc_offline_v2.py": "9a24c89962f6eff819d2e4b695cf22c539918ea170d5baa68aadcbe8dc20aafe",
+    "extraction_poc_corpus_v2.py": "9c4d00b11bff953ff9baabc7e7c57c72fb0a37e387cf86eb789025513b7d3b7a",
+    "extraction_poc_corpus.py": "99527eba5db369aade892d4fdadeaa4711754a38b0259f444ba6b427f56a3aa8",
+    "extraction_poc_bridge.php": "1e92c5852af09938d7cc885bfde107c661d29ca53ba4601e35a35cbabaadf303"
+  },
+  "manual_roundtrips": [
+    {
+      "id": "v2-family-01-case-01",
+      "split": "generation",
+      "fixture_origin": "manual_generation_pattern_reused",
+      "exact": true,
+      "php_accepted": true,
+      "financial_equal": true
+    },
+    {
+      "id": "v2-family-01-case-02",
+      "split": "development",
+      "fixture_origin": "manual_generation_pattern_reused",
+      "exact": true,
+      "php_accepted": true,
+      "financial_equal": true
+    },
+    {
+      "id": "v2-family-01-case-03",
+      "split": "development",
+      "fixture_origin": "manual_generation_pattern_reused",
+      "exact": true,
+      "php_accepted": true,
+      "financial_equal": true
+    },
+    {
+      "id": "v2-family-02-case-01",
+      "split": "generation",
+      "fixture_origin": "manual_generation_pattern_reused",
+      "exact": true,
+      "php_accepted": true,
+      "financial_equal": true
+    },
+    {
+      "id": "v2-family-02-case-02",
+      "split": "development",
+      "fixture_origin": "manual_generation_pattern_reused",
+      "exact": true,
+      "php_accepted": true,
+      "financial_equal": true
+    },
+    {
+      "id": "v2-family-02-case-03",
+      "split": "development",
+      "fixture_origin": "manual_generation_pattern_reused",
+      "exact": true,
+      "php_accepted": true,
+      "financial_equal": true
+    },
+    {
+      "id": "v2-family-03-case-01",
+      "split": "generation",
+      "fixture_origin": "manual_generation_pattern_reused",
+      "exact": true,
+      "php_accepted": true,
+      "financial_equal": true
+    },
+    {
+      "id": "v2-family-03-case-02",
+      "split": "development",
+      "fixture_origin": "manual_generation_pattern_reused",
+      "exact": true,
+      "php_accepted": true,
+      "financial_equal": true
+    },
+    {
+      "id": "v2-family-03-case-03",
+      "split": "development",
+      "fixture_origin": "manual_generation_pattern_reused",
+      "exact": true,
+      "php_accepted": true,
+      "financial_equal": true
+    },
+    {
+      "id": "v2-family-04-case-01",
+      "split": "generation",
+      "fixture_origin": "manual_generation_pattern_reused",
+      "exact": true,
+      "php_accepted": true,
+      "financial_equal": true
+    },
+    {
+      "id": "v2-family-04-case-02",
+      "split": "development",
+      "fixture_origin": "manual_generation_pattern_reused",
+      "exact": true,
+      "php_accepted": true,
+      "financial_equal": true
+    },
+    {
+      "id": "v2-family-04-case-03",
+      "split": "development",
+      "fixture_origin": "manual_generation_pattern_reused",
+      "exact": true,
+      "php_accepted": true,
+      "financial_equal": true
+    },
+    {
+      "id": "v2-family-05-case-01",
+      "split": "generation",
+      "fixture_origin": "manual_generation_pattern_reused",
+      "exact": true,
+      "php_accepted": true,
+      "financial_equal": true
+    },
+    {
+      "id": "v2-family-05-case-02",
+      "split": "development",
+      "fixture_origin": "manual_generation_pattern_reused",
+      "exact": true,
+      "php_accepted": true,
+      "financial_equal": true
+    },
+    {
+      "id": "v2-family-05-case-03",
+      "split": "development",
+      "fixture_origin": "manual_generation_pattern_reused",
+      "exact": true,
+      "php_accepted": true,
+      "financial_equal": true
+    },
+    {
+      "id": "v2-family-06-case-01",
+      "split": "generation",
+      "fixture_origin": "manual_generation_pattern_reused",
+      "exact": true,
+      "php_accepted": true,
+      "financial_equal": true
+    },
+    {
+      "id": "v2-family-06-case-02",
+      "split": "development",
+      "fixture_origin": "manual_generation_pattern_reused",
+      "exact": true,
+      "php_accepted": true,
+      "financial_equal": true
+    },
+    {
+      "id": "v2-family-06-case-03",
+      "split": "development",
+      "fixture_origin": "manual_generation_pattern_reused",
+      "exact": true,
+      "php_accepted": true,
+      "financial_equal": true
+    }
+  ],
+  "manual_exact": 18,
+  "manual_php_accepted": 18,
+  "manual_financial_equal": 18,
+  "original_pilot_replay": [
+    {
+      "attempt_id": 376,
+      "document": "v2-family-01-case-01",
+      "split": "generation",
+      "status": "rejected",
+      "errors": [
+        {
+          "path": "$",
+          "code": "missing_quantity"
+        },
+        {
+          "path": "invoice.items[11].quantity",
+          "code": "missing_quantity"
+        },
+        {
+          "path": "invoice.items[12]",
+          "code": "label_post_conflict"
+        },
+        {
+          "path": "invoice.items[12].quantity",
+          "code": "missing_quantity"
+        },
+        {
+          "path": "invoice.items[13]",
+          "code": "post_semantics_conflict"
+        }
+      ],
+      "raw_sha256": "35f0f640116ba283800cfc6e1fc2fe0e339bc206bd188dde01cf8ef28d433c9e",
+      "response_unchanged": true
+    },
+    {
+      "attempt_id": 377,
+      "document": "v2-family-04-case-01",
+      "split": "generation",
+      "status": "rejected",
+      "errors": [
+        {
+          "path": "$",
+          "code": "missing_quantity"
+        },
+        {
+          "path": "invoice.items[8].quantity",
+          "code": "missing_quantity"
+        },
+        {
+          "path": "invoice.items[9]",
+          "code": "unexpected_reactive_nature"
+        },
+        {
+          "path": "invoice.items[9].quantity",
+          "code": "missing_quantity"
+        },
+        {
+          "path": "invoice.items[10]",
+          "code": "post_semantics_conflict"
+        },
+        {
+          "path": "invoice.items[10].quantity",
+          "code": "missing_quantity"
+        }
+      ],
+      "raw_sha256": "a438e33834f8a3026bc80c7f7ef72a2ad8d07e2a4dd12fdf67ecc671c96af414",
+      "response_unchanged": true
+    },
+    {
+      "attempt_id": 378,
+      "document": "v2-family-01-case-01",
+      "split": "generation",
+      "status": "rejected",
+      "errors": [
+        {
+          "path": "$",
+          "code": "missing_quantity"
+        },
+        {
+          "path": "invoice.items[11].quantity",
+          "code": "missing_quantity"
+        },
+        {
+          "path": "invoice.items[12]",
+          "code": "unexpected_reactive_nature"
+        },
+        {
+          "path": "invoice.items[12].quantity",
+          "code": "missing_quantity"
+        }
+      ],
+      "raw_sha256": "1973787e00e5235a783d09ba6c28e015117083c5bc2041d89fffdeeb60065165",
+      "response_unchanged": true
+    },
+    {
+      "attempt_id": 379,
+      "document": "v2-family-04-case-01",
+      "split": "generation",
+      "status": "rejected",
+      "errors": [
+        {
+          "path": "$",
+          "code": "missing_quantity"
+        },
+        {
+          "path": "invoice.items[0].quantity",
+          "code": "missing_quantity"
+        },
+        {
+          "path": "invoice.items[8].quantity",
+          "code": "missing_quantity"
+        },
+        {
+          "path": "invoice.items[9].quantity",
+          "code": "missing_quantity"
+        },
+        {
+          "path": "invoice.items[10]",
+          "code": "post_semantics_conflict"
+        },
+        {
+          "path": "invoice.items[10].quantity",
+          "code": "missing_quantity"
+        }
+      ],
+      "raw_sha256": "2fd1b17853f903feb3ac0f9e3cff267e1fec1f598a3d4793ee7320983aff7366",
+      "response_unchanged": true
+    },
+    {
+      "attempt_id": 380,
+      "document": "v2-family-01-case-02",
+      "split": "development",
+      "status": "rejected",
+      "errors": [
+        {
+          "path": "$",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[8].quantity",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[8].unit_price_taxed",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[8]",
+          "code": "post_semantics_conflict"
+        },
+        {
+          "path": "invoice.items[9].quantity",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[9].unit_price_taxed",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[9]",
+          "code": "post_semantics_conflict"
+        },
+        {
+          "path": "invoice.items[10].unit_price_taxed",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[11].amount",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[11].tariff_rate",
+          "code": "technical_price"
+        },
+        {
+          "path": "invoice.items[12].amount",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[12].tariff_rate",
+          "code": "technical_price"
+        },
+        {
+          "path": "invoice.items[13]",
+          "code": "post_semantics_conflict"
+        },
+        {
+          "path": "invoice.items[13].quantity",
+          "code": "missing_quantity"
+        }
+      ],
+      "raw_sha256": "5596b199cf467005376f66b373ec8eca7210a6399b487bef38f09b77afb8cd7f",
+      "response_unchanged": true
+    },
+    {
+      "attempt_id": 381,
+      "document": "v2-family-01-case-03",
+      "split": "development",
+      "status": "rejected",
+      "errors": [
+        {
+          "path": "$",
+          "code": "technical_price"
+        },
+        {
+          "path": "invoice.items[11].tariff_rate",
+          "code": "technical_price"
+        },
+        {
+          "path": "invoice.items[12].tariff_rate",
+          "code": "technical_price"
+        },
+        {
+          "path": "invoice.items[13]",
+          "code": "post_semantics_conflict"
+        }
+      ],
+      "raw_sha256": "98f4f30b32147f9484eff72961131680381f4e969872309faa4424f80843b5e3",
+      "response_unchanged": true
+    },
+    {
+      "attempt_id": 382,
+      "document": "v2-family-04-case-02",
+      "split": "development",
+      "status": "rejected",
+      "errors": [
+        {
+          "path": "$",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[0]",
+          "code": "demand_semantics_conflict"
+        },
+        {
+          "path": "invoice.items[0].quantity",
+          "code": "missing_quantity"
+        },
+        {
+          "path": "invoice.items[6].quantity",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[6].unit_price_taxed",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[8].quantity",
+          "code": "missing_quantity"
+        },
+        {
+          "path": "invoice.items[9].quantity",
+          "code": "missing_quantity"
+        },
+        {
+          "path": "invoice.items[10]",
+          "code": "post_semantics_conflict"
+        },
+        {
+          "path": "invoice.items[10].quantity",
+          "code": "missing_quantity"
+        }
+      ],
+      "raw_sha256": "92109838d039524f1246a95a4655437026a38cfb76d420cc8001fc7040e80559",
+      "response_unchanged": true
+    },
+    {
+      "attempt_id": 383,
+      "document": "v2-family-04-case-03",
+      "split": "development",
+      "status": "rejected",
+      "errors": [
+        {
+          "path": "$",
+          "code": "post_semantics_conflict"
+        },
+        {
+          "path": "invoice.items[8]",
+          "code": "post_semantics_conflict"
+        },
+        {
+          "path": "invoice.items[8].quantity",
+          "code": "missing_quantity"
+        },
+        {
+          "path": "invoice.items[9]",
+          "code": "post_semantics_conflict"
+        },
+        {
+          "path": "invoice.items[9].quantity",
+          "code": "missing_quantity"
+        },
+        {
+          "path": "invoice.items[10]",
+          "code": "post_semantics_conflict"
+        },
+        {
+          "path": "invoice.items[10].quantity",
+          "code": "missing_quantity"
+        }
+      ],
+      "raw_sha256": "5ab6aa9e7a6531306752a43011805580364483c76a4fdfe1a8a6aca79f09dc97",
+      "response_unchanged": true
+    }
+  ],
+  "original_pilot_still_rejected": 8,
+  "original_llm_patterns_isolated_replay": [
+    {
+      "attempt_id": 378,
+      "admitted": false,
+      "source_split": "generation",
+      "local_replay_accepted": true,
+      "local_fields_exact": true
+    },
+    {
+      "attempt_id": 379,
+      "admitted": false,
+      "source_split": "generation",
+      "local_replay_accepted": false,
+      "local_fields_exact": false,
+      "reason": "New charge or unrecognized row"
+    }
+  ],
+  "llm_patterns_admitted": 0,
+  "historical_token_bound_estimates": [
+    {
+      "id": "v2-family-01-case-01",
+      "with_pattern": false,
+      "historical_document_tokens": 560,
+      "estimated_upper_bound": 8860
+    },
+    {
+      "id": "v2-family-01-case-01",
+      "with_pattern": true,
+      "historical_document_tokens": 560,
+      "estimated_upper_bound": 11957
+    },
+    {
+      "id": "v2-family-01-case-02",
+      "with_pattern": false,
+      "historical_document_tokens": 560,
+      "estimated_upper_bound": 8860
+    },
+    {
+      "id": "v2-family-01-case-03",
+      "with_pattern": false,
+      "historical_document_tokens": 560,
+      "estimated_upper_bound": 8860
+    },
+    {
+      "id": "v2-family-02-case-01",
+      "with_pattern": false,
+      "historical_document_tokens": 560,
+      "estimated_upper_bound": 8860
+    },
+    {
+      "id": "v2-family-02-case-01",
+      "with_pattern": true,
+      "historical_document_tokens": 560,
+      "estimated_upper_bound": 11957
+    },
+    {
+      "id": "v2-family-02-case-02",
+      "with_pattern": false,
+      "historical_document_tokens": 560,
+      "estimated_upper_bound": 8860
+    },
+    {
+      "id": "v2-family-02-case-03",
+      "with_pattern": false,
+      "historical_document_tokens": 560,
+      "estimated_upper_bound": 8860
+    },
+    {
+      "id": "v2-family-03-case-01",
+      "with_pattern": false,
+      "historical_document_tokens": 560,
+      "estimated_upper_bound": 8860
+    },
+    {
+      "id": "v2-family-03-case-01",
+      "with_pattern": true,
+      "historical_document_tokens": 560,
+      "estimated_upper_bound": 11957
+    },
+    {
+      "id": "v2-family-03-case-02",
+      "with_pattern": false,
+      "historical_document_tokens": 560,
+      "estimated_upper_bound": 8860
+    },
+    {
+      "id": "v2-family-03-case-03",
+      "with_pattern": false,
+      "historical_document_tokens": 560,
+      "estimated_upper_bound": 8860
+    },
+    {
+      "id": "v2-family-04-case-01",
+      "with_pattern": false,
+      "historical_document_tokens": 560,
+      "estimated_upper_bound": 8860
+    },
+    {
+      "id": "v2-family-04-case-01",
+      "with_pattern": true,
+      "historical_document_tokens": 560,
+      "estimated_upper_bound": 11957
+    },
+    {
+      "id": "v2-family-04-case-02",
+      "with_pattern": false,
+      "historical_document_tokens": 560,
+      "estimated_upper_bound": 8860
+    },
+    {
+      "id": "v2-family-04-case-03",
+      "with_pattern": false,
+      "historical_document_tokens": 560,
+      "estimated_upper_bound": 8860
+    },
+    {
+      "id": "v2-family-05-case-01",
+      "with_pattern": false,
+      "historical_document_tokens": 560,
+      "estimated_upper_bound": 8860
+    },
+    {
+      "id": "v2-family-05-case-01",
+      "with_pattern": true,
+      "historical_document_tokens": 560,
+      "estimated_upper_bound": 11957
+    },
+    {
+      "id": "v2-family-05-case-02",
+      "with_pattern": false,
+      "historical_document_tokens": 560,
+      "estimated_upper_bound": 8860
+    },
+    {
+      "id": "v2-family-05-case-03",
+      "with_pattern": false,
+      "historical_document_tokens": 560,
+      "estimated_upper_bound": 8860
+    },
+    {
+      "id": "v2-family-06-case-01",
+      "with_pattern": false,
+      "historical_document_tokens": 560,
+      "estimated_upper_bound": 8860
+    },
+    {
+      "id": "v2-family-06-case-01",
+      "with_pattern": true,
+      "historical_document_tokens": 560,
+      "estimated_upper_bound": 11957
+    },
+    {
+      "id": "v2-family-06-case-02",
+      "with_pattern": false,
+      "historical_document_tokens": 560,
+      "estimated_upper_bound": 8860
+    },
+    {
+      "id": "v2-family-06-case-03",
+      "with_pattern": false,
+      "historical_document_tokens": 560,
+      "estimated_upper_bound": 8860
+    }
+  ],
+  "new_provider_accuracy_measured": false,
+  "limitations": [
+    "Manual fixtures are not new model responses; 18 roundtrips use generated text, not PDF/OCR accuracy measurements.",
+    "Historical document token counts are estimates for planning, not a new preflight.",
+    "An isolated pattern replay does not authorize admission from a rejected generation.",
+    "The original prompt, strict validators, schemas, corpus, pilot records and measured release are preserved.",
+    "Future live use must explicitly select this version and requires a new bounded authorization; old pilot cannot run again."
+  ],
+  "verification": {
+    "local_tests_passed": 128,
+    "historical_candidate_freeze_preserved": true,
+    "historical_pilot_release_files_preserved": true,
+    "ledger_unchanged_after_all_checks": true,
+    "production_sources_changed": false,
+    "strict_validation_relaxed": false
+  }
+}
