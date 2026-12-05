@@ -1,0 +1,2561 @@
+{
+  "version": "13.2-executor-grounded-v5",
+  "status": "offline_checks_passed",
+  "external_calls": 0,
+  "credentials_loaded": false,
+  "external_execution_enabled": false,
+  "mock_provider_responses_are_manual_fixtures": true,
+  "temporary_patterns_destroyed": true,
+  "evaluation_documents_processed": 0,
+  "negative_documents_processed": 0,
+  "architecture_approved": false,
+  "task_13_2_complete": false,
+  "blind_evaluation_claim_allowed": false,
+  "ledger_before": {
+    "attempts": 407,
+    "by_arm": {
+      "adaptive": 132,
+      "full": 128,
+      "historical": 4,
+      "shared_context": 143
+    },
+    "sha256": "e60cf5df28c7e3075c5fb5f6820009cec710f63dd39ee06970912375fd378862",
+    "reserved_cost_equivalent_usd": "3.5768",
+    "interrupted": 0,
+    "paused": false
+  },
+  "ledger_after": {
+    "attempts": 407,
+    "by_arm": {
+      "adaptive": 132,
+      "full": 128,
+      "historical": 4,
+      "shared_context": 143
+    },
+    "sha256": "e60cf5df28c7e3075c5fb5f6820009cec710f63dd39ee06970912375fd378862",
+    "reserved_cost_equivalent_usd": "3.5768",
+    "interrupted": 0,
+    "paused": false
+  },
+  "ledger_unchanged": true,
+  "manual_exact": 18,
+  "manual_financial_equal": 18,
+  "executor_routes_exact": 30,
+  "executor_routes_total": 30,
+  "executor_routes_financial_equal": 30,
+  "manual_local_cases": [
+    {
+      "document": "v2-family-01-case-01",
+      "split": "generation",
+      "route": "local_guarded",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "source_checks": [
+        {
+          "mode": "text",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "58eeef418edf05e0a1908dc93f5b94f860c0549ef8e24ca856f165fa61df42ff",
+          "verified_rows": 3,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 8,
+              "source_line": 22,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 9,
+              "source_line": 24,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 10,
+              "source_line": 26,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        },
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "6f2072a5c0c21d8a1d34bbeadf9fa360d0a6506c147bf278f198c05086670645",
+          "verified_rows": 3,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 8,
+              "source_line": 39,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 9,
+              "source_line": 43,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 10,
+              "source_line": 47,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document": "v2-family-01-case-02",
+      "split": "development",
+      "route": "local_guarded",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "source_checks": [
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "ec61fc5e0b4198f7469cc16a1e8772957eedb358b3b9e330800b35d2531a233d",
+          "verified_rows": 3,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 8,
+              "source_line": 38,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 9,
+              "source_line": 42,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 10,
+              "source_line": 46,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document": "v2-family-01-case-03",
+      "split": "development",
+      "route": "local_guarded",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "source_checks": [
+        {
+          "mode": "text",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "689b7671644df2e17a3471023632dfa11737dd5aa6cda13ffcfa39331c9f0d35",
+          "verified_rows": 3,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 8,
+              "source_line": 22,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 9,
+              "source_line": 24,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 10,
+              "source_line": 26,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        },
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "866ec89a8028b17dbde19e0de88d3d20b6cd98af05c6a466dbe3a894ebf66461",
+          "verified_rows": 3,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 8,
+              "source_line": 38,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 9,
+              "source_line": 42,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 10,
+              "source_line": 46,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document": "v2-family-02-case-01",
+      "split": "generation",
+      "route": "local_guarded",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "source_checks": [
+        {
+          "mode": "text",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "e8b9952bd0bbf640246a40e0d8b3d7b28b54bd14e98c2ef5baa9fd642d5b2a90",
+          "verified_rows": 3,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 8,
+              "source_line": 16,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 9,
+              "source_line": 17,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 10,
+              "source_line": 18,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        },
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "9e9c6209c8ff9fe564a3695389ee8fdd5fd6c7690497ef0148ed7a7e521b1bb2",
+          "verified_rows": 3,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 8,
+              "source_line": 27,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 9,
+              "source_line": 29,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 10,
+              "source_line": 31,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document": "v2-family-02-case-02",
+      "split": "development",
+      "route": "local_guarded",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "source_checks": [
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "c030970ba5e4666dec6a9287987486a136d06e5278d33248121d85b871302c5c",
+          "verified_rows": 3,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 8,
+              "source_line": 27,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 9,
+              "source_line": 29,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 10,
+              "source_line": 31,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document": "v2-family-02-case-03",
+      "split": "development",
+      "route": "local_guarded",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "source_checks": [
+        {
+          "mode": "text",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "8d9c0dbda72809f36011756fa6188b3a48ef694b46874e3b033619b1e4b9c652",
+          "verified_rows": 3,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 8,
+              "source_line": 16,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 9,
+              "source_line": 17,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 10,
+              "source_line": 18,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        },
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "7c199466fb39a11ab94c6161681c8c16bff5cd4381c5b25c46700b16c2cc6ce0",
+          "verified_rows": 3,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 8,
+              "source_line": 27,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 9,
+              "source_line": 29,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 10,
+              "source_line": 31,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document": "v2-family-03-case-01",
+      "split": "generation",
+      "route": "local_guarded",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "source_checks": [
+        {
+          "mode": "text",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "707023c5872bec9439469234ddde8cc73a5c96b6d516bb6f8180321d93b5c92c",
+          "verified_rows": 3,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 8,
+              "source_line": 16,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 9,
+              "source_line": 17,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 10,
+              "source_line": 18,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        },
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "bfd93b9ba6ef9e3a19f69484c026419c457351fff63e2c8c69d6370b33a70d48",
+          "verified_rows": 3,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 8,
+              "source_line": 27,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 9,
+              "source_line": 29,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 10,
+              "source_line": 31,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document": "v2-family-03-case-02",
+      "split": "development",
+      "route": "local_guarded",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "source_checks": [
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "2894baf0d6c69d04af5899f6bd756a7e1014e515d30bd4fb7b82012e17759a48",
+          "verified_rows": 3,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 8,
+              "source_line": 27,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 9,
+              "source_line": 29,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 10,
+              "source_line": 31,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document": "v2-family-03-case-03",
+      "split": "development",
+      "route": "local_guarded",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "source_checks": [
+        {
+          "mode": "text",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "7ad6d72f85385b346a2df59a50cd1b95dc3625f7f70547af65f5d8ab54cb8800",
+          "verified_rows": 3,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 8,
+              "source_line": 16,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 9,
+              "source_line": 17,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 10,
+              "source_line": 18,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        },
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "1fce3a140635e7d0456b8d4b69e76a8bf93d81da5701171adc348f2f49581601",
+          "verified_rows": 3,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 8,
+              "source_line": 27,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 9,
+              "source_line": 29,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 10,
+              "source_line": 31,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document": "v2-family-04-case-01",
+      "split": "generation",
+      "route": "local_guarded",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "source_checks": [
+        {
+          "mode": "text",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "fbfac50fcb1b520f08d43430915e0eeb808be2146902f64f9f6ff8faf7496396",
+          "verified_rows": 2,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 6,
+              "source_line": 19,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 7,
+              "source_line": 21,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        },
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "0ed5dbd5edcdefcc7446af30a3a26b1533ebaed42b4551d11e08afeab14e326b",
+          "verified_rows": 2,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 6,
+              "source_line": 33,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 7,
+              "source_line": 37,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document": "v2-family-04-case-02",
+      "split": "development",
+      "route": "local_guarded",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "source_checks": [
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "28d642671cd35cc95119026d54fdc9d3aa41412701603cc3f4799631f289622e",
+          "verified_rows": 2,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 6,
+              "source_line": 33,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 7,
+              "source_line": 37,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document": "v2-family-04-case-03",
+      "split": "development",
+      "route": "local_guarded",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "source_checks": [
+        {
+          "mode": "text",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "918a5bc322615cc447b77798f92b9dbb0788b85e7b3bbeee086ad0c15a781c62",
+          "verified_rows": 2,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 6,
+              "source_line": 19,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 7,
+              "source_line": 21,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        },
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "46c6d63a629998e3ed5a30addd6837dcf0af941a13c601a2e1be7428d2068c7b",
+          "verified_rows": 2,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 6,
+              "source_line": 33,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 7,
+              "source_line": 37,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document": "v2-family-05-case-01",
+      "split": "generation",
+      "route": "local_guarded",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "source_checks": [
+        {
+          "mode": "text",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "805fff3091920a21c21e74bdcc58ae927de8e18d8cf8140b0f6f1665e6e30262",
+          "verified_rows": 2,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 6,
+              "source_line": 14,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 7,
+              "source_line": 15,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        },
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "59921fe511f6f3bf53299aa66798ae9cb6149906be42bacc865d80ae1f852974",
+          "verified_rows": 2,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 6,
+              "source_line": 23,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 7,
+              "source_line": 25,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document": "v2-family-05-case-02",
+      "split": "development",
+      "route": "local_guarded",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "source_checks": [
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "f7b30b6aef116ea62074652b54b32a9470e9195626cffd6c9fbfb9283e141142",
+          "verified_rows": 2,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 6,
+              "source_line": 23,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 7,
+              "source_line": 25,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document": "v2-family-05-case-03",
+      "split": "development",
+      "route": "local_guarded",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "source_checks": [
+        {
+          "mode": "text",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "c72d1b352bd986b11bc3cf944faf2bef753a67f2974670370e25aa060d77f350",
+          "verified_rows": 2,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 6,
+              "source_line": 14,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 7,
+              "source_line": 15,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        },
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "3d178cb3242a9a4c39c6d53c6ba63554bc30c7c336df7bb81c507c6e56d1ebe0",
+          "verified_rows": 2,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 6,
+              "source_line": 23,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 7,
+              "source_line": 25,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document": "v2-family-06-case-01",
+      "split": "generation",
+      "route": "local_guarded",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "source_checks": [
+        {
+          "mode": "text",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "2ffb1472b2fb2efcd8ed1feb6f11b7a19034da4a9910ce0f9d644dae8f62cebf",
+          "verified_rows": 2,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 6,
+              "source_line": 14,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 7,
+              "source_line": 15,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        },
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "9c68446953be4d2b51521706965d45ea3aa75eb6c387cb3388fed89c76e1aba6",
+          "verified_rows": 2,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 6,
+              "source_line": 23,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 7,
+              "source_line": 25,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document": "v2-family-06-case-02",
+      "split": "development",
+      "route": "local_guarded",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "source_checks": [
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "4467c577d8d8e83d2f66ec247e7a2affa118d27f4544ea3575c573cc83e0607f",
+          "verified_rows": 2,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 6,
+              "source_line": 23,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 7,
+              "source_line": 25,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document": "v2-family-06-case-03",
+      "split": "development",
+      "route": "local_guarded",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "source_checks": [
+        {
+          "mode": "text",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "b306bf813df7f2b2810739936dabb4e3804ecfc3d636d3d7931e7ea0859b29e0",
+          "verified_rows": 2,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 6,
+              "source_line": 14,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 7,
+              "source_line": 15,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        },
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "bad41bf24fbb10bb7f4277d7f3a8dfa2833d85fb4033fc1236e869755548c121",
+          "verified_rows": 2,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 6,
+              "source_line": 23,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 7,
+              "source_line": 25,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "executor_routes": [
+    {
+      "document": "v2-family-01-case-01",
+      "split": "generation",
+      "route": "full",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": true,
+      "source_checks": [
+        {
+          "mode": "text",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "58eeef418edf05e0a1908dc93f5b94f860c0549ef8e24ca856f165fa61df42ff",
+          "verified_rows": 3,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 8,
+              "source_line": 22,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 9,
+              "source_line": 24,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 10,
+              "source_line": 26,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        },
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "6f2072a5c0c21d8a1d34bbeadf9fa360d0a6506c147bf278f198c05086670645",
+          "verified_rows": 3,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 8,
+              "source_line": 39,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 9,
+              "source_line": 43,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 10,
+              "source_line": 47,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ],
+      "patterns_in_temporary_library": 0
+    },
+    {
+      "document": "v2-family-01-case-01",
+      "split": "generation",
+      "route": "pattern_generation",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": true,
+      "source_checks": [
+        {
+          "mode": "text",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "58eeef418edf05e0a1908dc93f5b94f860c0549ef8e24ca856f165fa61df42ff",
+          "verified_rows": 3,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 8,
+              "source_line": 22,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 9,
+              "source_line": 24,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 10,
+              "source_line": 26,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        },
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "6f2072a5c0c21d8a1d34bbeadf9fa360d0a6506c147bf278f198c05086670645",
+          "verified_rows": 3,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 8,
+              "source_line": 39,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 9,
+              "source_line": 43,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 10,
+              "source_line": 47,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ],
+      "patterns_in_temporary_library": 1
+    },
+    {
+      "document": "v2-family-01-case-02",
+      "split": "development",
+      "route": "development_reuse",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "source_checks": [
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "ec61fc5e0b4198f7469cc16a1e8772957eedb358b3b9e330800b35d2531a233d",
+          "verified_rows": 3,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 8,
+              "source_line": 38,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 9,
+              "source_line": 42,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 10,
+              "source_line": 46,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document": "v2-family-01-case-03",
+      "split": "development",
+      "route": "development_reuse",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "source_checks": [
+        {
+          "mode": "text",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "689b7671644df2e17a3471023632dfa11737dd5aa6cda13ffcfa39331c9f0d35",
+          "verified_rows": 3,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 8,
+              "source_line": 22,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 9,
+              "source_line": 24,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 10,
+              "source_line": 26,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        },
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "866ec89a8028b17dbde19e0de88d3d20b6cd98af05c6a466dbe3a894ebf66461",
+          "verified_rows": 3,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 8,
+              "source_line": 38,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 9,
+              "source_line": 42,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 10,
+              "source_line": 46,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document": "v2-family-01-case-02",
+      "split": "development",
+      "route": "development_fallback",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": true,
+      "source_checks": [
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "ec61fc5e0b4198f7469cc16a1e8772957eedb358b3b9e330800b35d2531a233d",
+          "verified_rows": 3,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 8,
+              "source_line": 38,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 9,
+              "source_line": 42,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 10,
+              "source_line": 46,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document": "v2-family-02-case-01",
+      "split": "generation",
+      "route": "full",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": true,
+      "source_checks": [
+        {
+          "mode": "text",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "e8b9952bd0bbf640246a40e0d8b3d7b28b54bd14e98c2ef5baa9fd642d5b2a90",
+          "verified_rows": 3,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 8,
+              "source_line": 16,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 9,
+              "source_line": 17,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 10,
+              "source_line": 18,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        },
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "9e9c6209c8ff9fe564a3695389ee8fdd5fd6c7690497ef0148ed7a7e521b1bb2",
+          "verified_rows": 3,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 8,
+              "source_line": 27,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 9,
+              "source_line": 29,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 10,
+              "source_line": 31,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ],
+      "patterns_in_temporary_library": 0
+    },
+    {
+      "document": "v2-family-02-case-01",
+      "split": "generation",
+      "route": "pattern_generation",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": true,
+      "source_checks": [
+        {
+          "mode": "text",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "e8b9952bd0bbf640246a40e0d8b3d7b28b54bd14e98c2ef5baa9fd642d5b2a90",
+          "verified_rows": 3,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 8,
+              "source_line": 16,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 9,
+              "source_line": 17,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 10,
+              "source_line": 18,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        },
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "9e9c6209c8ff9fe564a3695389ee8fdd5fd6c7690497ef0148ed7a7e521b1bb2",
+          "verified_rows": 3,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 8,
+              "source_line": 27,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 9,
+              "source_line": 29,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 10,
+              "source_line": 31,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ],
+      "patterns_in_temporary_library": 1
+    },
+    {
+      "document": "v2-family-02-case-02",
+      "split": "development",
+      "route": "development_reuse",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "source_checks": [
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "c030970ba5e4666dec6a9287987486a136d06e5278d33248121d85b871302c5c",
+          "verified_rows": 3,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 8,
+              "source_line": 27,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 9,
+              "source_line": 29,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 10,
+              "source_line": 31,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document": "v2-family-02-case-03",
+      "split": "development",
+      "route": "development_reuse",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "source_checks": [
+        {
+          "mode": "text",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "8d9c0dbda72809f36011756fa6188b3a48ef694b46874e3b033619b1e4b9c652",
+          "verified_rows": 3,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 8,
+              "source_line": 16,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 9,
+              "source_line": 17,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 10,
+              "source_line": 18,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        },
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "7c199466fb39a11ab94c6161681c8c16bff5cd4381c5b25c46700b16c2cc6ce0",
+          "verified_rows": 3,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 8,
+              "source_line": 27,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 9,
+              "source_line": 29,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 10,
+              "source_line": 31,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document": "v2-family-02-case-02",
+      "split": "development",
+      "route": "development_fallback",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": true,
+      "source_checks": [
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "c030970ba5e4666dec6a9287987486a136d06e5278d33248121d85b871302c5c",
+          "verified_rows": 3,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 8,
+              "source_line": 27,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 9,
+              "source_line": 29,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 10,
+              "source_line": 31,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document": "v2-family-03-case-01",
+      "split": "generation",
+      "route": "full",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": true,
+      "source_checks": [
+        {
+          "mode": "text",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "707023c5872bec9439469234ddde8cc73a5c96b6d516bb6f8180321d93b5c92c",
+          "verified_rows": 3,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 8,
+              "source_line": 16,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 9,
+              "source_line": 17,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 10,
+              "source_line": 18,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        },
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "bfd93b9ba6ef9e3a19f69484c026419c457351fff63e2c8c69d6370b33a70d48",
+          "verified_rows": 3,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 8,
+              "source_line": 27,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 9,
+              "source_line": 29,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 10,
+              "source_line": 31,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ],
+      "patterns_in_temporary_library": 0
+    },
+    {
+      "document": "v2-family-03-case-01",
+      "split": "generation",
+      "route": "pattern_generation",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": true,
+      "source_checks": [
+        {
+          "mode": "text",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "707023c5872bec9439469234ddde8cc73a5c96b6d516bb6f8180321d93b5c92c",
+          "verified_rows": 3,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 8,
+              "source_line": 16,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 9,
+              "source_line": 17,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 10,
+              "source_line": 18,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        },
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "bfd93b9ba6ef9e3a19f69484c026419c457351fff63e2c8c69d6370b33a70d48",
+          "verified_rows": 3,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 8,
+              "source_line": 27,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 9,
+              "source_line": 29,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 10,
+              "source_line": 31,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ],
+      "patterns_in_temporary_library": 1
+    },
+    {
+      "document": "v2-family-03-case-02",
+      "split": "development",
+      "route": "development_reuse",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "source_checks": [
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "2894baf0d6c69d04af5899f6bd756a7e1014e515d30bd4fb7b82012e17759a48",
+          "verified_rows": 3,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 8,
+              "source_line": 27,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 9,
+              "source_line": 29,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 10,
+              "source_line": 31,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document": "v2-family-03-case-03",
+      "split": "development",
+      "route": "development_reuse",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "source_checks": [
+        {
+          "mode": "text",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "7ad6d72f85385b346a2df59a50cd1b95dc3625f7f70547af65f5d8ab54cb8800",
+          "verified_rows": 3,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 8,
+              "source_line": 16,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 9,
+              "source_line": 17,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 10,
+              "source_line": 18,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        },
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "1fce3a140635e7d0456b8d4b69e76a8bf93d81da5701171adc348f2f49581601",
+          "verified_rows": 3,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 8,
+              "source_line": 27,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 9,
+              "source_line": 29,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 10,
+              "source_line": 31,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document": "v2-family-03-case-02",
+      "split": "development",
+      "route": "development_fallback",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": true,
+      "source_checks": [
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "2894baf0d6c69d04af5899f6bd756a7e1014e515d30bd4fb7b82012e17759a48",
+          "verified_rows": 3,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 8,
+              "source_line": 27,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 9,
+              "source_line": 29,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 10,
+              "source_line": 31,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document": "v2-family-04-case-01",
+      "split": "generation",
+      "route": "full",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": true,
+      "source_checks": [
+        {
+          "mode": "text",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "fbfac50fcb1b520f08d43430915e0eeb808be2146902f64f9f6ff8faf7496396",
+          "verified_rows": 2,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 6,
+              "source_line": 19,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 7,
+              "source_line": 21,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        },
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "0ed5dbd5edcdefcc7446af30a3a26b1533ebaed42b4551d11e08afeab14e326b",
+          "verified_rows": 2,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 6,
+              "source_line": 33,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 7,
+              "source_line": 37,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ],
+      "patterns_in_temporary_library": 0
+    },
+    {
+      "document": "v2-family-04-case-01",
+      "split": "generation",
+      "route": "pattern_generation",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": true,
+      "source_checks": [
+        {
+          "mode": "text",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "fbfac50fcb1b520f08d43430915e0eeb808be2146902f64f9f6ff8faf7496396",
+          "verified_rows": 2,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 6,
+              "source_line": 19,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 7,
+              "source_line": 21,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        },
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "0ed5dbd5edcdefcc7446af30a3a26b1533ebaed42b4551d11e08afeab14e326b",
+          "verified_rows": 2,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 6,
+              "source_line": 33,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 7,
+              "source_line": 37,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ],
+      "patterns_in_temporary_library": 1
+    },
+    {
+      "document": "v2-family-04-case-02",
+      "split": "development",
+      "route": "development_reuse",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "source_checks": [
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "28d642671cd35cc95119026d54fdc9d3aa41412701603cc3f4799631f289622e",
+          "verified_rows": 2,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 6,
+              "source_line": 33,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 7,
+              "source_line": 37,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document": "v2-family-04-case-03",
+      "split": "development",
+      "route": "development_reuse",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "source_checks": [
+        {
+          "mode": "text",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "918a5bc322615cc447b77798f92b9dbb0788b85e7b3bbeee086ad0c15a781c62",
+          "verified_rows": 2,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 6,
+              "source_line": 19,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 7,
+              "source_line": 21,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        },
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "46c6d63a629998e3ed5a30addd6837dcf0af941a13c601a2e1be7428d2068c7b",
+          "verified_rows": 2,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 6,
+              "source_line": 33,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 7,
+              "source_line": 37,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document": "v2-family-04-case-02",
+      "split": "development",
+      "route": "development_fallback",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": true,
+      "source_checks": [
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "28d642671cd35cc95119026d54fdc9d3aa41412701603cc3f4799631f289622e",
+          "verified_rows": 2,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 6,
+              "source_line": 33,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 7,
+              "source_line": 37,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document": "v2-family-05-case-01",
+      "split": "generation",
+      "route": "full",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": true,
+      "source_checks": [
+        {
+          "mode": "text",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "805fff3091920a21c21e74bdcc58ae927de8e18d8cf8140b0f6f1665e6e30262",
+          "verified_rows": 2,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 6,
+              "source_line": 14,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 7,
+              "source_line": 15,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        },
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "59921fe511f6f3bf53299aa66798ae9cb6149906be42bacc865d80ae1f852974",
+          "verified_rows": 2,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 6,
+              "source_line": 23,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 7,
+              "source_line": 25,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ],
+      "patterns_in_temporary_library": 0
+    },
+    {
+      "document": "v2-family-05-case-01",
+      "split": "generation",
+      "route": "pattern_generation",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": true,
+      "source_checks": [
+        {
+          "mode": "text",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "805fff3091920a21c21e74bdcc58ae927de8e18d8cf8140b0f6f1665e6e30262",
+          "verified_rows": 2,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 6,
+              "source_line": 14,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 7,
+              "source_line": 15,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        },
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "59921fe511f6f3bf53299aa66798ae9cb6149906be42bacc865d80ae1f852974",
+          "verified_rows": 2,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 6,
+              "source_line": 23,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 7,
+              "source_line": 25,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ],
+      "patterns_in_temporary_library": 1
+    },
+    {
+      "document": "v2-family-05-case-02",
+      "split": "development",
+      "route": "development_reuse",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "source_checks": [
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "f7b30b6aef116ea62074652b54b32a9470e9195626cffd6c9fbfb9283e141142",
+          "verified_rows": 2,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 6,
+              "source_line": 23,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 7,
+              "source_line": 25,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document": "v2-family-05-case-03",
+      "split": "development",
+      "route": "development_reuse",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "source_checks": [
+        {
+          "mode": "text",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "c72d1b352bd986b11bc3cf944faf2bef753a67f2974670370e25aa060d77f350",
+          "verified_rows": 2,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 6,
+              "source_line": 14,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 7,
+              "source_line": 15,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        },
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "3d178cb3242a9a4c39c6d53c6ba63554bc30c7c336df7bb81c507c6e56d1ebe0",
+          "verified_rows": 2,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 6,
+              "source_line": 23,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 7,
+              "source_line": 25,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document": "v2-family-05-case-02",
+      "split": "development",
+      "route": "development_fallback",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": true,
+      "source_checks": [
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "f7b30b6aef116ea62074652b54b32a9470e9195626cffd6c9fbfb9283e141142",
+          "verified_rows": 2,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 6,
+              "source_line": 23,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 7,
+              "source_line": 25,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document": "v2-family-06-case-01",
+      "split": "generation",
+      "route": "full",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": true,
+      "source_checks": [
+        {
+          "mode": "text",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "2ffb1472b2fb2efcd8ed1feb6f11b7a19034da4a9910ce0f9d644dae8f62cebf",
+          "verified_rows": 2,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 6,
+              "source_line": 14,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 7,
+              "source_line": 15,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        },
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "9c68446953be4d2b51521706965d45ea3aa75eb6c387cb3388fed89c76e1aba6",
+          "verified_rows": 2,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 6,
+              "source_line": 23,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 7,
+              "source_line": 25,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ],
+      "patterns_in_temporary_library": 0
+    },
+    {
+      "document": "v2-family-06-case-01",
+      "split": "generation",
+      "route": "pattern_generation",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": true,
+      "source_checks": [
+        {
+          "mode": "text",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "2ffb1472b2fb2efcd8ed1feb6f11b7a19034da4a9910ce0f9d644dae8f62cebf",
+          "verified_rows": 2,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 6,
+              "source_line": 14,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 7,
+              "source_line": 15,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        },
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "9c68446953be4d2b51521706965d45ea3aa75eb6c387cb3388fed89c76e1aba6",
+          "verified_rows": 2,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 6,
+              "source_line": 23,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 7,
+              "source_line": 25,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ],
+      "patterns_in_temporary_library": 1
+    },
+    {
+      "document": "v2-family-06-case-02",
+      "split": "development",
+      "route": "development_reuse",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "source_checks": [
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "4467c577d8d8e83d2f66ec247e7a2affa118d27f4544ea3575c573cc83e0607f",
+          "verified_rows": 2,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 6,
+              "source_line": 23,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 7,
+              "source_line": 25,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document": "v2-family-06-case-03",
+      "split": "development",
+      "route": "development_reuse",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": false,
+      "source_checks": [
+        {
+          "mode": "text",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "b306bf813df7f2b2810739936dabb4e3804ecfc3d636d3d7931e7ea0859b29e0",
+          "verified_rows": 2,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 6,
+              "source_line": 14,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 7,
+              "source_line": 15,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        },
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "bad41bf24fbb10bb7f4277d7f3a8dfa2833d85fb4033fc1236e869755548c121",
+          "verified_rows": 2,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 6,
+              "source_line": 23,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 7,
+              "source_line": 25,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document": "v2-family-06-case-02",
+      "split": "development",
+      "route": "development_fallback",
+      "status": "extracted",
+      "reason": null,
+      "exact": true,
+      "financial_equal": true,
+      "llm_used": true,
+      "source_checks": [
+        {
+          "mode": "ocr",
+          "version": "13.2-source-grounding-v5",
+          "source_text_sha256": "4467c577d8d8e83d2f66ec247e7a2affa118d27f4544ea3575c573cc83e0607f",
+          "verified_rows": 2,
+          "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+          "bindings": [
+            {
+              "invoice_item": 6,
+              "source_line": 23,
+              "layout": "short",
+              "group": "idle_demand"
+            },
+            {
+              "invoice_item": 7,
+              "source_line": 25,
+              "layout": "short",
+              "group": "DIC"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "historical_replay": [
+    {
+      "attempt_id": 406,
+      "status": "rejected",
+      "expected_status": "rejected",
+      "php_validation_calls": 0,
+      "response_unchanged": true,
+      "reason": "source_or_contract_validation_failed",
+      "diagnostic": "post_semantics_conflict"
+    },
+    {
+      "attempt_id": 407,
+      "status": "rejected",
+      "expected_status": "rejected",
+      "php_validation_calls": 0,
+      "response_unchanged": true,
+      "reason": "source_or_contract_validation_failed",
+      "diagnostic": "source_charge_fields_or_count_mismatch"
+    },
+    {
+      "attempt_id": 392,
+      "status": "extracted",
+      "expected_status": "extracted",
+      "php_validation_calls": 1,
+      "response_unchanged": true,
+      "reason": null,
+      "diagnostic": null
+    },
+    {
+      "attempt_id": 394,
+      "status": "extracted",
+      "expected_status": "extracted",
+      "php_validation_calls": 2,
+      "response_unchanged": true,
+      "reason": null,
+      "diagnostic": null
+    }
+  ],
+  "critical_failure_blocked_before_php": true,
+  "files_sha256": {
+    "extraction_poc_execute_grounded_v5.py": "11cb407cfa46e80354093e5d71d0b161520b9cb5cf0d0a71f9bebba6e37e6992",
+    "test_extraction_poc_execute_grounded_v5.py": "a848b7294022fdb7070b7f731c1bff3b60c9a89eab6de14e99aff5c27e92109b",
+    "extraction_poc_rehearse_executor_v5.py": "e4660851f09b3a7a56dfa0c66cd9dae65b2021959b27f218cc9d8ca3522e7da1",
+    "extraction_poc_grounding_v5.py": "582d42b8e51e278999d66ed77a333ed1aae8c2e3326df15de1c812a7accf076c",
+    "extraction_poc_local_v4.py": "bbe51b41742fc13521e0b5adc469fade247c7b6eeef2bb1bac8f612c2f0eaa69",
+    "extraction_poc_contract.py": "da0a957f0a4fffef8b9e6a7ca50291062c0fca631764a707adfc65dc3b1e1b40",
+    "extraction_poc_patterns.py": "effb3a56bcf988bb1310c42aaa7a68cf635fd1840fef50c92aa58b5ee8e56636",
+    "extraction_poc_bridge.php": "1e92c5852af09938d7cc885bfde107c661d29ca53ba4601e35a35cbabaadf303",
+    "phase-13.2-correction-pilot-summary-v4.json": "d1873fb1c0d84251cfed0cdb0d6714847ce520df944df149502e4d195a231a61",
+    "phase-13.2-correction-pilot-results-v4.json.gz": "58ab5098e1ba906769ca5ecf7a5c412bfe549ee94ba96f4f23719083f4dbe184"
+  }
+}
