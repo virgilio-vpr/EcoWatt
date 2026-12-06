@@ -1,0 +1,15 @@
+{
+  "version": "13.2-final-cost-decision-v11",
+  "date": "2026-12-06",
+  "decided_by": "user",
+  "user_message": "Aprovo o custo equivalente para esse critério",
+  "criterion": "equivalent_v11",
+  "proposal_sha256": "6e099b6e80de6c94204ae9c537a000ee57a822e0814af27862f406ecfc052e41",
+  "inference_equivalent_usd": "0.0136",
+  "cpu_hour_usd": "0.10",
+  "rss_gib_hour_usd": "0.01",
+  "maximum_adaptive_to_full_ratio": "0.80",
+  "actual_spend_reported_separately": true,
+  "other_acceptance_criteria_unchanged": true,
+  "paid_service_authorized": false
+}

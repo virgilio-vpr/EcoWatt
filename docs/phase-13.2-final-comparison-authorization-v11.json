@@ -1,0 +1,42 @@
+{
+  "version": "13.2-final-comparison-authorization-v11",
+  "date": "2026-12-06",
+  "authorized_by": "user",
+  "user_message": "Estou te autorizando a seguir com as ações necessárias para reoslver os problemas e seguir com a implantação das estapas necessárias a fimde concluirmos o item 13.2.",
+  "interpretation": "Preparation and the previously presented synthetic comparison envelope; release conditional on reference review, unchanged acceptance criteria and verified prerequisites.",
+  "proposal_sha256": "4c4819f4abec2f50a587b80669aab15ad17e3fe7ed2bbce8c04fc55c63ac5df1",
+  "scope": "isolated_PoC_13.2_synthetic_Gemini_Free_Tier_only",
+  "limits": {
+    "new_requests": 181,
+    "provider": 588,
+    "arm": 294,
+    "global_requests": 600
+  },
+  "budgets_usd": {
+    "global": "20.00",
+    "api": "15.00"
+  },
+  "paid_service_authorized": false,
+  "real_documents_authorized": false,
+  "production_deployment_authorized": false,
+  "architecture_approved": false,
+  "task_13_3_authorized": false,
+  "acceptance_criteria_waived": false,
+  "independent_reference_review_waived": false,
+  "release_ready": false,
+  "credentials_loaded": false,
+  "external_calls": 0,
+  "ledger_initial": {
+    "attempts": 407,
+    "by_arm": {
+      "adaptive": 132,
+      "full": 128,
+      "historical": 4,
+      "shared_context": 143
+    },
+    "sha256": "e60cf5df28c7e3075c5fb5f6820009cec710f63dd39ee06970912375fd378862",
+    "reserved_cost_equivalent_usd": "3.5768",
+    "interrupted": 0,
+    "paused": false
+  }
+}

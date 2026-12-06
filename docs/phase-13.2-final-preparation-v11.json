@@ -1,0 +1,106 @@
+{
+  "version": "13.2-final-preparation-v11-r2",
+  "date": "2026-12-06",
+  "external_calls": 0,
+  "credentials_loaded": false,
+  "ledger": {
+    "attempts": 407,
+    "by_arm": {
+      "adaptive": 132,
+      "full": 128,
+      "historical": 4,
+      "shared_context": 143
+    },
+    "sha256": "e60cf5df28c7e3075c5fb5f6820009cec710f63dd39ee06970912375fd378862",
+    "reserved_cost_equivalent_usd": "3.5768",
+    "interrupted": 0,
+    "paused": false
+  },
+  "preexisting_untracked_preserved": 51,
+  "tests": {
+    "docs_passed": 298,
+    "v11_passed": 17,
+    "backend_passed": 384,
+    "backend_skipped_opt_in": 1,
+    "backend_assertions": 5035,
+    "frontend_passed": 140,
+    "frontend_lint": "passed",
+    "frontend_build": "passed",
+    "e2e_passed": 2,
+    "node": "24.22.1"
+  },
+  "log_sha256": {
+    "tests-all-r2-final.log": "bcf39cf8afdbf0cb9396830a7bfcdd500b3a57088af328b20c8da98150e259cf",
+    "backend-tests-write.log": "276b095ace3a2d0bc6cfaedb5cf508ec586840e17a4760808919e34d91efc7f7",
+    "frontend-tests.log": "23a03f5210b2d88a327badd2acdfb1b71462f239fb410c12f1c0ec9d115b8ae7",
+    "frontend-lint.log": "0d4695f4da2780a75fa8d28ae5fabe88093b7de3774417c514e2ecd90774e01f",
+    "e2e.log": "34f3bd5a86609b0c47abc8448dd9f9fcebe7fc0716cd4bd4199e44c822c1d61a",
+    "local-audit-r2.log": "8e26343346ad684b60dc5bac53f3d74c74a9ef19507e3b4535d4152e0750f0b3"
+  },
+  "local_audit_summaries": [
+    {
+      "version": "baseline_v10",
+      "group": "native",
+      "n": 6,
+      "p95_seconds": "6.024402195000221",
+      "target_seconds": "2",
+      "target_met": false,
+      "all_exact": true,
+      "estimated_local_equivalent_usd": "0.000892116200"
+    },
+    {
+      "version": "candidate_v11",
+      "group": "native",
+      "n": 6,
+      "p95_seconds": "0.4480339419997108",
+      "target_seconds": "2",
+      "target_met": true,
+      "all_exact": true,
+      "estimated_local_equivalent_usd": "0.000075544417"
+    },
+    {
+      "version": "candidate_v11",
+      "group": "ocr",
+      "n": 12,
+      "p95_seconds": "12.688476237000032",
+      "target_seconds": "45",
+      "target_met": true,
+      "all_exact": true,
+      "estimated_local_equivalent_usd": "0.002013843896"
+    }
+  ],
+  "fresh_corpus": {
+    "documents": 60,
+    "reference_dto_validated": 48,
+    "manual_text_roundtrips_preparation_only": 18,
+    "mock_source_admission_preparation_only": 18,
+    "idle_positive_invoices": 18,
+    "evaluation_or_negative_extraction_executed": false
+  },
+  "review_packet": {
+    "documents": 60,
+    "corpus_sha256": "f1afd43548b4205090bb562abc9776849b4084152e8cf88967dd680fb945920e",
+    "reference_file_sha256": "6528843b29597a4c86832c6fa9e713ff8ec12a00c6b6323f5f4d184e978cdf6d",
+    "archive_sha256": "c6cbcdad299e484b34e9f30d7c82d063eaccff01181dc3ca7a336b0d82c30839",
+    "archive_bytes": 5332993,
+    "human_reviewed": false,
+    "external_calls": 0
+  },
+  "packet_ui": {
+    "documents": 60,
+    "pdf_open": "passed",
+    "progress_checkbox": "passed",
+    "javascript_errors": 0,
+    "human_review": false
+  },
+  "execution_gate": {
+    "reason": "independent_user_reference_review_required_before_credentials",
+    "external_execution_started": false
+  },
+  "cost_criterion": "equivalent_v11_user_approved",
+  "human_reference_review": "pending",
+  "release_created": false,
+  "architecture_approved": false,
+  "task_13_2_complete": false,
+  "task_13_3_started": false
+}
