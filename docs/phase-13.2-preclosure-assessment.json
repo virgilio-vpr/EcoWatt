@@ -1,0 +1,140 @@
+{
+  "version": "13.2-preclosure-assessment-2026-12-06",
+  "status": "not_ready_for_closure",
+  "architecture_approved": false,
+  "task_13_2_complete": false,
+  "external_execution_enabled": false,
+  "new_authorization_issued": false,
+  "paid_service_authorized": false,
+  "real_documents_authorized": false,
+  "external_calls": 0,
+  "credentials_loaded": false,
+  "measured_commit": "b1f064820b1a0d68a320be6d8b673c8251968783",
+  "ledger_before": {
+    "attempts": 407,
+    "by_arm": {
+      "adaptive": 132,
+      "full": 128,
+      "historical": 4,
+      "shared_context": 143
+    },
+    "sha256": "e60cf5df28c7e3075c5fb5f6820009cec710f63dd39ee06970912375fd378862",
+    "reserved_cost_equivalent_usd": "3.5768",
+    "interrupted": 0,
+    "paused": false
+  },
+  "ledger_after": {
+    "attempts": 407,
+    "by_arm": {
+      "adaptive": 132,
+      "full": 128,
+      "historical": 4,
+      "shared_context": 143
+    },
+    "sha256": "e60cf5df28c7e3075c5fb5f6820009cec710f63dd39ee06970912375fd378862",
+    "reserved_cost_equivalent_usd": "3.5768",
+    "interrupted": 0,
+    "paused": false
+  },
+  "offline_v10_evidence": {
+    "file": "phase-13.2-ocr-structure-v10.json",
+    "sha256": "1053e977b285acf88ad201728b15303968aabb2092f83d7a6ad61c77c6258cc2",
+    "manual_exact": 18,
+    "mock_executor_routes_exact": 30,
+    "new_model_responses": 0,
+    "is_independent_model_evaluation": false
+  },
+  "closure_requirements": [
+    {
+      "id": "independent_reference_and_sample",
+      "status": "pending",
+      "details": "New untouched evaluation and responsible independent reference review; observed corpora remain development/history."
+    },
+    {
+      "id": "final_comparative_executor",
+      "status": "pending",
+      "details": "Frozen isolated three-arm executor; current v10 admits generation/development only."
+    },
+    {
+      "id": "local_latency_cost_audit",
+      "status": "pending",
+      "details": "Measure CPU/RSS/OCR/TSV and existing p95 criteria; mandatory OCR is a risk for native 2 s target."
+    },
+    {
+      "id": "specific_api_and_limit_authorization",
+      "status": "pending",
+      "details": "v4 authorization consumed. No new API calls or automatic increase."
+    },
+    {
+      "id": "measured_acceptance_criteria",
+      "status": "pending",
+      "details": "Measure fresh LLM outputs, 30 untouched evaluation and 12 rejection cases under approved protocol."
+    },
+    {
+      "id": "cost_ratio_zero_free_tier",
+      "status": "unresolved",
+      "details": "If integral API cost is zero or billing data missing, total-cost criterion cannot be declared satisfied without local accounting; changes require explicit prior agreement."
+    },
+    {
+      "id": "final_regression",
+      "status": "pending",
+      "details": "Run complete backend/frontend/E2E and applicable checks at closing candidate."
+    },
+    {
+      "id": "architecture_decision",
+      "status": "pending",
+      "details": "User decision after results; 13.3 stays blocked."
+    }
+  ],
+  "inactive_comparison_envelope": {
+    "status": "draft_not_authorized_or_release_ready",
+    "scope": "synthetic_only_Gemini_Free_Tier",
+    "corpus_shape": {
+      "generation": 6,
+      "development": 12,
+      "evaluation": 30,
+      "rejection_cases": 12
+    },
+    "arms": [
+      "current_local",
+      "full",
+      "adaptive"
+    ],
+    "maximum_new_requests": 181,
+    "request_breakdown": {
+      "metadata_preflight": 1,
+      "document_token_counts": 60,
+      "full_inferences": 60,
+      "adaptive_inferences_max": 60
+    },
+    "separate_additional_pilot_included": false,
+    "automatic_retries_allowed": false,
+    "existing_limits": {
+      "provider": 413,
+      "arm": 210,
+      "global_requests": 600
+    },
+    "proposed_limits": {
+      "provider": 588,
+      "arm": 294,
+      "global_requests": 600
+    },
+    "projected_attributed_by_arm": {
+      "full": 290,
+      "adaptive": 294
+    },
+    "global_budget_usd": "20.00",
+    "api_budget_usd": "15.00",
+    "historical_reservation_per_inference_usd": "0.0136",
+    "additional_historical_cost_equivalent_usd": "1.6320",
+    "cumulative_historical_cost_equivalent_usd": "5.2088",
+    "historical_equivalent_is_current_price_or_bill": false,
+    "model_free_tier_quota_and_token_fit_fresh_verification_required": true,
+    "stop_conditions": [
+      "Any accepted critical error stops the run and consumes that authorization.",
+      "Any provider/quota/transport/budget failure stops, without hidden retry or resumption.",
+      "No changes to prompts, source guards, schema, references or metrics during frozen measurement."
+    ],
+    "must_not_execute_before_all_release_prerequisites": true
+  }
+}
