@@ -1,0 +1,36 @@
+# Evidência estrutural OCR e inventário residual — 13.2, v10
+
+Em 06/12/2026, o candidato offline v10 acrescenta uma reconstrução delimitada da fonte OCR e a auditoria do quadro declarado, antes das guardas v9/v8/v7/v6/v5 e do PHP. O ensaio com as mesmas fixtures v9 alcança 18/18 documentos locais e 30/30 caminhos simulados exatos e financeiramente iguais. A recusa histórica da v9 permanece preservada. Isso não é nova inferência Gemini, avaliação cega ou homologação de arquitetura; a 13.2 continua aberta.
+
+## Prova usada no caso fragmentado
+
+No digitalizado `v9-optional-05-02`, o texto bruto contém `14,` e `14558` como dois tokens. O TSV do Tesseract posiciona o primeiro em x=1871, largura 54, e o segundo em x=1938, largura 105, na mesma linha. Sete controles de espaçamento dão passo monoespaçado de 179/8 pixels. A diferença de x=67 corresponde aos três caracteres do primeiro fragmento, sem um espaço adicional. O candidato reconstrói apenas o separador da fonte, resultando em `14,14558`; não altera, adiciona ou substitui caracteres reconhecidos, nem modifica a resposta do modelo.
+
+Os dois tokens têm confiança OCR **zero**. Essa informação é preservada no recibo e não é usada como prova de acurácia dos dígitos. A geometria sustenta a continuidade dos tokens no protocolo delimitado; não certifica que o OCR reconheceu cada glifo corretamente. Validações e conferências posteriores continuam obrigatórias. Não se extrapola esse resultado para imagens comerciais ou outros layouts.
+
+## Condições do candidato
+
+`extraction_poc_ocr_structure_v10.py` aceita somente uma fragmentação por linha regular com nove tokens para oito colunas declaradas. A linha precisa ter âncora conhecida de demanda/consumo/reativo/ultrapassagem e estar dentro do quadro. O fragmento esquerdo contém de um a três dígitos seguidos de vírgula, e o direito somente dígitos; não há suporte a sinais, agrupadores de milhar ou percentual fragmentado. Todos os oito campos resultantes precisam satisfazer seus formatos exatos. Mais de uma junção possível ou nenhuma prova suficiente resulta em recusa.
+
+A prova exige caixas não sobrepostas na mesma linha, pelo menos quatro controles, um passo monoespaçado consistente, larguras de glifos compatíveis e deslocamento sem espaço entre os fragmentos. A tolerância é de um quarto de caractere, em aritmética racional, distinguindo continuidade e separação. Testes adversariais cobrem espaço real entre colunas e preenchimento largo que poderia distorcer a estimativa do passo. Não é inferência de uma grade vertical universal: o papel do campo vem da ordem declarada, e a geometria é verificada dentro da linha.
+
+`extraction_poc_ocr_evidence_v10.py` preserva o OCR bruto no delegado e, apenas se encontra uma linha candidata, executa uma coleta local de texto e TSV na mesma chamada Tesseract, com a configuração já usada no protocolo (por+eng, PSM 6, preservação de espaços, renderização limitada a 4096). Compara todos os tokens/linhas desse texto com o OCR bruto; divergência entre as execuções impede reconstrução. O coletor é limitado a PDF de uma página ou PNG, com limites de tamanho, pixels, tempo/processo e arquivos temporários privados. Não há escolha da “melhor” entre várias respostas.
+
+O recibo liga hash do ativo, texto bruto, TSV e fonte reconstruída, além de caixas, controles e índices. A admissão recalcula a reconstrução com os dados privados da execução e verifica o recibo antes de qualquer PHP. Alteração do ativo invalida o cache. Dados brutos/TSV/imagens não entram na biblioteca; somente metadados e hashes. Sem geometria suficiente, a fonte bruta segue recusada pelas guardas existentes. Nenhum valor esperado, referência ou número da resposta do modelo entra na reconstrução.
+
+## Auditoria residual e integração
+
+`extraction_poc_source_inventory_v10.py` inventaria todas as linhas entre as colunas declaradas e `TOTAL A PAGAR`: demanda/consumo, opcionais e ociosa/DIC/COSIP conhecidos. Confere vínculos de rótulo e valores, recusa conteúdo do quadro que nenhum parser reconheceu e linhas conhecidas de cobrança fora desse quadro. Uma cobrança pequena desconhecida não é ignorada por poder caber em tolerância financeira. O inventário não cria novas categorias nem preenche campos desconhecidos.
+
+`extraction_poc_execute_grounded_v10.py` exige recibos novos na extração integral, geração/admissão temporária de padrões, reutilização e fallback. As guardas anteriores continuam comparando a resposta proposta com a fonte candidata, inclusive quantidades e tributos; reconstruir uma fonte não autoriza reparar o modelo. Conflitos nativo/OCR permanecem terminais na reutilização. O CLI externo continua bloqueado antes de credenciais ou escrita no ledger.
+
+## Verificação e limites
+
+- `python3 -m unittest discover -s docs -p 'test_*.py'`: **281 testes aprovados**, 25 novos. Incluem caixas/linhas/espaços ambíguos, alteração de caracteres, precisão, prova adulterada/ausente, cache com ativo alterado, valores inventados pelo modelo, preservação do bruto e recusa de linhas desconhecidas antes do PHP.
+- `python3 docs/extraction_poc_rehearse_executor_v10.py --output /tmp/resultado-v10-novo.json`: evidência em `phase-13.2-ocr-structure-v10.json`. **18/18 controles em texto**, **18/18 documentos PDF/OCR** e **30/30 caminhos simulados** exatos e financeiramente iguais; seis padrões apenas temporários e 12/12 reutilizações sem LLM. A comparação verifica que os hashes dos 18 ativos e referências v9 são os mesmos.
+- Uma fonte é reconstruída no ensaio: o digitalizado antes recusado. Os resultados v9 de 17/18 e 28/30 permanecem intactos e são vinculados por hash; sem a prova geométrica o caso continua rejeitado. O teste que reproduz a recusa v9 não foi alterado.
+- Replay preserva 392/394 aceitas, 406/407 recusadas, a crítica 407 antes do PHP. Todos os resultados aceitos no novo ensaio são exatos e financeiramente iguais, sem afirmar melhora cega ou nova precisão Gemini.
+- Os seis ativos históricos de geração/desenvolvimento necessários aos testes foram recriados em `/tmp`, pois o diretório temporário já não existia; todos coincidem byte a byte com os hashes congelados. Não foram materializados documentos de avaliação/negativos nem alteradas referências, geradores ou resultados antigos.
+- Zero API/credencial; ledger íntegro em **407** com snapshots/hash iguais. Tetos 413/provedor, 210/braço, 600 globais, orçamento US$ 20 e Free Tier/sintéticos preservados. Produção, RC/D1–D24 e os arquivos preexistentes não rastreados permanecem intactos. Imagens, fontes e TSV ficam em temporário privado e são descartados.
+
+A cobertura continua limitada a fontes e rótulos conhecidos, números pequenos com uma fragmentação e evidência monoespaçada. Não contempla reconstrução geral, múltiplas páginas, todo texto fora do quadro, campos não representados no DTO ou fidelidade literal universal de `source_label`. O custo/latência da passagem TSV adicional não foi homologado. Próximo passo recomendado: revisão offline consolidada da cobertura e do custo operacional local antes de formular outro piloto. Qualquer piloto exige proposta concreta de critérios/orçamento e autorização específica; o saldo e a autorização v4 consumida não habilitam execução. Não iniciar 13.3.
