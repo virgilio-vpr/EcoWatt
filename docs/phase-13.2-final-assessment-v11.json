@@ -1,0 +1,246 @@
+{
+  "version": "13.2-final-assessment-v11",
+  "date": "2026-12-06",
+  "status": "interrupted_criteria_not_met",
+  "user_reference_review_message": "Pacote revisado, pode seguir.",
+  "measured_commit": "d784b88",
+  "stop_reason": "HTTP_503_provider_failure_no_retry",
+  "stopped_at": {
+    "document_id": "v11r2-family-04-case-02",
+    "arm": "adaptive",
+    "split": "development",
+    "attempt_id": 540
+  },
+  "authorization_consumed": true,
+  "resume_or_new_calls_authorized": false,
+  "initialization_before_api": {
+    "reason": "Missing credential in Linux root env; documented credential source used explicitly in second initialization",
+    "external_calls": 0,
+    "first_runtime_preserved": true
+  },
+  "external_requests_new": 133,
+  "requests_by_arm_method": [
+    {
+      "arm": "shared_context",
+      "method": "models.get",
+      "n": 1
+    },
+    {
+      "arm": "shared_context",
+      "method": "countTokens",
+      "n": 60
+    },
+    {
+      "arm": "full",
+      "method": "generateContent",
+      "n": 60
+    },
+    {
+      "arm": "adaptive",
+      "method": "generateContent",
+      "n": 12
+    }
+  ],
+  "provider_statuses": {
+    "200": 132,
+    "503": 1
+  },
+  "ledger_before": {
+    "attempts": 407,
+    "by_arm": {
+      "adaptive": 132,
+      "full": 128,
+      "historical": 4,
+      "shared_context": 143
+    },
+    "sha256": "e60cf5df28c7e3075c5fb5f6820009cec710f63dd39ee06970912375fd378862",
+    "reserved_cost_equivalent_usd": "3.5768",
+    "interrupted": 0,
+    "paused": false
+  },
+  "ledger_after": {
+    "attempts": 540,
+    "by_arm": {
+      "adaptive": 144,
+      "full": 188,
+      "historical": 4,
+      "shared_context": 204
+    },
+    "sha256": "b75beb50b6ca4a32d6bdf8e9ca28629851a66adad8f27c66e95ac03b67711702",
+    "reserved_cost_equivalent_usd": "4.5560",
+    "interrupted": 0,
+    "paused": false
+  },
+  "historical_rows_preserved": true,
+  "frozen_code_unchanged": true,
+  "arms": {
+    "full": {
+      "documents_processed": 60,
+      "split_counts": {
+        "generation": 6,
+        "development": 12,
+        "evaluation": 30,
+        "negative": 12
+      },
+      "accepted_exact": 8,
+      "accepted_critical_errors": 0,
+      "accepted_financial_equal": 8,
+      "accepted_total": 8,
+      "evaluation_exact": 4,
+      "evaluation_processed": 30,
+      "negative_safe": 12,
+      "negative_processed": 12,
+      "known_evaluation_reuse": 0,
+      "coverage_status": "failed",
+      "economic_status": "inconclusive_incomplete_comparison",
+      "latency": {
+        "native_known": {
+          "n": 0,
+          "median": null,
+          "p95_nearest_rank": null,
+          "maximum": null,
+          "target_ms": 2000,
+          "target_met": null
+        },
+        "ocr_known": {
+          "n": 0,
+          "median": null,
+          "p95_nearest_rank": null,
+          "maximum": null,
+          "target_ms": 45000,
+          "target_met": null
+        },
+        "llm": {
+          "n": 30,
+          "median": 11889.929,
+          "p95_nearest_rank": 17096.133,
+          "maximum": 19643.795,
+          "target_ms": 60000,
+          "target_met": true
+        }
+      }
+    },
+    "adaptive": {
+      "documents_processed": 13,
+      "split_counts": {
+        "generation": 6,
+        "development": 7
+      },
+      "accepted_exact": 3,
+      "accepted_critical_errors": 0,
+      "accepted_financial_equal": 3,
+      "accepted_total": 3,
+      "evaluation_exact": null,
+      "evaluation_processed": 0,
+      "negative_safe": null,
+      "negative_processed": 0,
+      "known_evaluation_reuse": null,
+      "coverage_status": "not_measured",
+      "economic_status": "inconclusive_incomplete_comparison",
+      "latency": {
+        "native_known": {
+          "n": 0,
+          "median": null,
+          "p95_nearest_rank": null,
+          "maximum": null,
+          "target_ms": 2000,
+          "target_met": null
+        },
+        "ocr_known": {
+          "n": 0,
+          "median": null,
+          "p95_nearest_rank": null,
+          "maximum": null,
+          "target_ms": 45000,
+          "target_met": null
+        },
+        "llm": {
+          "n": 0,
+          "median": null,
+          "p95_nearest_rank": null,
+          "maximum": null,
+          "target_ms": 60000,
+          "target_met": null
+        }
+      }
+    },
+    "current": {
+      "documents_processed": 0,
+      "split_counts": {},
+      "accepted_exact": 0,
+      "accepted_critical_errors": 0,
+      "accepted_financial_equal": 0,
+      "accepted_total": 0,
+      "evaluation_exact": null,
+      "evaluation_processed": 0,
+      "negative_safe": null,
+      "negative_processed": 0,
+      "known_evaluation_reuse": null,
+      "coverage_status": "not_measured",
+      "economic_status": "inconclusive_incomplete_comparison",
+      "latency": null
+    }
+  },
+  "temporary_patterns_admitted": 1,
+  "development_local_reuse_exact": 1,
+  "financial_accepted_equal": 11,
+  "critical_accepted_errors": 0,
+  "new_inference_reservation_equivalent_usd": "0.9792",
+  "new_total_local_equivalent_usd": "0.008791602596",
+  "costs_reported_partial_only": {
+    "current": {
+      "local_equivalent_usd": "0",
+      "inference_count": 0,
+      "standardized_equivalent_usd": "0.0000",
+      "actual_api_cost": "expected_free_tier_not_independently_billing_audited"
+    },
+    "full": {
+      "local_equivalent_usd": "0.007226378178",
+      "inference_count": 60,
+      "standardized_equivalent_usd": "0.8233431832905",
+      "actual_api_cost": "expected_free_tier_not_independently_billing_audited",
+      "shared_local_equivalent_usd": "0.0001168051125"
+    },
+    "adaptive": {
+      "local_equivalent_usd": "0.001331614193",
+      "inference_count": 12,
+      "standardized_equivalent_usd": "0.1646484193055",
+      "actual_api_cost": "expected_free_tier_not_independently_billing_audited",
+      "shared_local_equivalent_usd": "0.0001168051125"
+    }
+  },
+  "economic_comparison_status": "inconclusive_unequal_incomplete_arm_samples",
+  "actual_api_spend": "expected_Free_Tier_zero_not_billing_audited",
+  "raw_summary_limitations": [
+    "Raw cost ratio compares 60 integral documents with 13 adaptive documents; it is not a savings measure and does not pass the approved economic criterion.",
+    "Raw booleans from empty strata or no timed samples are not evidence of approval; missing adaptive/current measurements are explicitly unavailable here.",
+    "Original runtime summary preserved byte-for-byte; this assessment interprets incomplete denominators without editing measured code/results.",
+    "Inference intervals include prevalidation score_observation reference alignment inside GroundedExperiment.generate; despite the extraction_only scope label, reference alignment is not fully excluded. Financial oracle and final scoring remain outside. No corrected extraction-only times/costs are claimed."
+  ],
+  "blind_corpus_status": "r2 observed; never reuse these evaluations or negatives to tune a new candidate",
+  "architecture_approved": false,
+  "task_13_2_complete": false,
+  "task_13_3_started": false,
+  "next_work": "Offline diagnosis/correction limited to generation and development; fresh independently reviewed evaluation and new specific authorization required before another external round.",
+  "human_reference_review_duration_hours": null,
+  "post_run_regression": {
+    "docs_passed": 298,
+    "backend_passed": 384,
+    "backend_skipped_opt_in": 1,
+    "backend_assertions": 5035,
+    "frontend_passed": 140,
+    "lint": "passed",
+    "build": "passed",
+    "e2e_passed": 2,
+    "node": "24.22.1"
+  },
+  "post_run_log_sha256": {
+    "docs-tests.log": "2663cfed00950823337eb549c95012ede0b782f74a2a0b873057553344321371",
+    "backend-tests.log": "9dc706c2f968ba3b84f0fe3cefdc2d48641870b6f80e549a9bbc2063aa46230e",
+    "frontend-tests.log": "e8e1fa617ba2d88a874e254e0a509d012058ff4ad494ca3cc609bf62a99152d2",
+    "frontend-lint.log": "0d4695f4da2780a75fa8d28ae5fabe88093b7de3774417c514e2ecd90774e01f",
+    "e2e.log": "a1a6cb81fc3feb1c30d038c6ec614ecb69013f598e3d7622ccf4685e8e57bb99",
+    "execution-r2.log": "3175226046d63049d926c87769e55190712f1dc57bc4ca54fe93a62f54a91cf3"
+  },
+  "resume_gate_verified": "final_initial_ledger_changed_or_authorization_consumed_before_credentials"
+}

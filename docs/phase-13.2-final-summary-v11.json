@@ -1,0 +1,2362 @@
+{
+  "status": "incomplete",
+  "stop_reason": "pilot_provider_failure_no_retry",
+  "architecture_approved": false,
+  "task_13_2_complete": false,
+  "metrics": {
+    "adaptive": {
+      "all": {
+        "documents": 0,
+        "accepted_exact": 0,
+        "prevalidation_expected_fields": 0,
+        "prevalidation_exact_fields": 0,
+        "prevalidation_by_field": {},
+        "latency_ms": {
+          "n": 0,
+          "median": null,
+          "p95_nearest_rank": null,
+          "maximum": null
+        }
+      }
+    },
+    "full": {
+      "all": {
+        "documents": 30,
+        "accepted_exact": 4,
+        "prevalidation_expected_fields": 5841,
+        "prevalidation_exact_fields": 5623,
+        "prevalidation_by_field": {
+          "reference_month": {
+            "expected": 30,
+            "exact": 30
+          },
+          "consumer_unit": {
+            "expected": 30,
+            "exact": 30
+          },
+          "subgroup": {
+            "expected": 30,
+            "exact": 30
+          },
+          "tariff_modality": {
+            "expected": 30,
+            "exact": 30
+          },
+          "total_paid": {
+            "expected": 30,
+            "exact": 29
+          },
+          "item_type": {
+            "expected": 435,
+            "exact": 429
+          },
+          "tariff_component": {
+            "expected": 435,
+            "exact": 432
+          },
+          "time_slot": {
+            "expected": 435,
+            "exact": 407
+          },
+          "reactive_nature": {
+            "expected": 435,
+            "exact": 433
+          },
+          "quantity": {
+            "expected": 435,
+            "exact": 370
+          },
+          "unit": {
+            "expected": 435,
+            "exact": 433
+          },
+          "unit_price_taxed": {
+            "expected": 435,
+            "exact": 414
+          },
+          "tariff_rate": {
+            "expected": 435,
+            "exact": 426
+          },
+          "amount": {
+            "expected": 435,
+            "exact": 402
+          },
+          "pis_cofins_amount": {
+            "expected": 435,
+            "exact": 417
+          },
+          "icms_base": {
+            "expected": 435,
+            "exact": 420
+          },
+          "icms_rate": {
+            "expected": 435,
+            "exact": 434
+          },
+          "icms_amount": {
+            "expected": 435,
+            "exact": 422
+          },
+          "other_label": {
+            "expected": 36,
+            "exact": 35
+          }
+        },
+        "latency_ms": {
+          "n": 30,
+          "median": 11889.929,
+          "p95_nearest_rank": 17096.133,
+          "maximum": 19643.795
+        }
+      },
+      "format/hybrid_pdf": {
+        "documents": 6,
+        "accepted_exact": 0,
+        "prevalidation_expected_fields": 1245,
+        "prevalidation_exact_fields": 1231,
+        "prevalidation_by_field": {
+          "reference_month": {
+            "expected": 6,
+            "exact": 6
+          },
+          "consumer_unit": {
+            "expected": 6,
+            "exact": 6
+          },
+          "subgroup": {
+            "expected": 6,
+            "exact": 6
+          },
+          "tariff_modality": {
+            "expected": 6,
+            "exact": 6
+          },
+          "total_paid": {
+            "expected": 6,
+            "exact": 6
+          },
+          "item_type": {
+            "expected": 93,
+            "exact": 93
+          },
+          "tariff_component": {
+            "expected": 93,
+            "exact": 93
+          },
+          "time_slot": {
+            "expected": 93,
+            "exact": 90
+          },
+          "reactive_nature": {
+            "expected": 93,
+            "exact": 93
+          },
+          "quantity": {
+            "expected": 93,
+            "exact": 83
+          },
+          "unit": {
+            "expected": 93,
+            "exact": 93
+          },
+          "unit_price_taxed": {
+            "expected": 93,
+            "exact": 93
+          },
+          "tariff_rate": {
+            "expected": 93,
+            "exact": 93
+          },
+          "amount": {
+            "expected": 93,
+            "exact": 93
+          },
+          "pis_cofins_amount": {
+            "expected": 93,
+            "exact": 93
+          },
+          "icms_base": {
+            "expected": 93,
+            "exact": 92
+          },
+          "icms_rate": {
+            "expected": 93,
+            "exact": 93
+          },
+          "icms_amount": {
+            "expected": 93,
+            "exact": 93
+          },
+          "other_label": {
+            "expected": 6,
+            "exact": 6
+          }
+        },
+        "latency_ms": {
+          "n": 6,
+          "median": 13624.614000000001,
+          "p95_nearest_rank": 19643.795,
+          "maximum": 19643.795
+        }
+      },
+      "format/jpeg": {
+        "documents": 6,
+        "accepted_exact": 0,
+        "prevalidation_expected_fields": 1329,
+        "prevalidation_exact_fields": 1298,
+        "prevalidation_by_field": {
+          "reference_month": {
+            "expected": 6,
+            "exact": 6
+          },
+          "consumer_unit": {
+            "expected": 6,
+            "exact": 6
+          },
+          "subgroup": {
+            "expected": 6,
+            "exact": 6
+          },
+          "tariff_modality": {
+            "expected": 6,
+            "exact": 6
+          },
+          "total_paid": {
+            "expected": 6,
+            "exact": 6
+          },
+          "item_type": {
+            "expected": 99,
+            "exact": 96
+          },
+          "tariff_component": {
+            "expected": 99,
+            "exact": 97
+          },
+          "time_slot": {
+            "expected": 99,
+            "exact": 95
+          },
+          "reactive_nature": {
+            "expected": 99,
+            "exact": 99
+          },
+          "quantity": {
+            "expected": 99,
+            "exact": 86
+          },
+          "unit": {
+            "expected": 99,
+            "exact": 99
+          },
+          "unit_price_taxed": {
+            "expected": 99,
+            "exact": 99
+          },
+          "tariff_rate": {
+            "expected": 99,
+            "exact": 97
+          },
+          "amount": {
+            "expected": 99,
+            "exact": 93
+          },
+          "pis_cofins_amount": {
+            "expected": 99,
+            "exact": 99
+          },
+          "icms_base": {
+            "expected": 99,
+            "exact": 99
+          },
+          "icms_rate": {
+            "expected": 99,
+            "exact": 99
+          },
+          "icms_amount": {
+            "expected": 99,
+            "exact": 99
+          },
+          "other_label": {
+            "expected": 12,
+            "exact": 11
+          }
+        },
+        "latency_ms": {
+          "n": 6,
+          "median": 11574.657,
+          "p95_nearest_rank": 12929.844,
+          "maximum": 12929.844
+        }
+      },
+      "format/native_pdf": {
+        "documents": 6,
+        "accepted_exact": 3,
+        "prevalidation_expected_fields": 1089,
+        "prevalidation_exact_fields": 1083,
+        "prevalidation_by_field": {
+          "reference_month": {
+            "expected": 6,
+            "exact": 6
+          },
+          "consumer_unit": {
+            "expected": 6,
+            "exact": 6
+          },
+          "subgroup": {
+            "expected": 6,
+            "exact": 6
+          },
+          "tariff_modality": {
+            "expected": 6,
+            "exact": 6
+          },
+          "total_paid": {
+            "expected": 6,
+            "exact": 6
+          },
+          "item_type": {
+            "expected": 81,
+            "exact": 81
+          },
+          "tariff_component": {
+            "expected": 81,
+            "exact": 81
+          },
+          "time_slot": {
+            "expected": 81,
+            "exact": 75
+          },
+          "reactive_nature": {
+            "expected": 81,
+            "exact": 81
+          },
+          "quantity": {
+            "expected": 81,
+            "exact": 81
+          },
+          "unit": {
+            "expected": 81,
+            "exact": 81
+          },
+          "unit_price_taxed": {
+            "expected": 81,
+            "exact": 81
+          },
+          "tariff_rate": {
+            "expected": 81,
+            "exact": 81
+          },
+          "amount": {
+            "expected": 81,
+            "exact": 81
+          },
+          "pis_cofins_amount": {
+            "expected": 81,
+            "exact": 81
+          },
+          "icms_base": {
+            "expected": 81,
+            "exact": 81
+          },
+          "icms_rate": {
+            "expected": 81,
+            "exact": 81
+          },
+          "icms_amount": {
+            "expected": 81,
+            "exact": 81
+          },
+          "other_label": {
+            "expected": 6,
+            "exact": 6
+          }
+        },
+        "latency_ms": {
+          "n": 6,
+          "median": 7127.9255,
+          "p95_nearest_rank": 9074.307,
+          "maximum": 9074.307
+        }
+      },
+      "format/png": {
+        "documents": 6,
+        "accepted_exact": 1,
+        "prevalidation_expected_fields": 1089,
+        "prevalidation_exact_fields": 1019,
+        "prevalidation_by_field": {
+          "reference_month": {
+            "expected": 6,
+            "exact": 6
+          },
+          "consumer_unit": {
+            "expected": 6,
+            "exact": 6
+          },
+          "subgroup": {
+            "expected": 6,
+            "exact": 6
+          },
+          "tariff_modality": {
+            "expected": 6,
+            "exact": 6
+          },
+          "total_paid": {
+            "expected": 6,
+            "exact": 6
+          },
+          "item_type": {
+            "expected": 81,
+            "exact": 81
+          },
+          "tariff_component": {
+            "expected": 81,
+            "exact": 81
+          },
+          "time_slot": {
+            "expected": 81,
+            "exact": 75
+          },
+          "reactive_nature": {
+            "expected": 81,
+            "exact": 80
+          },
+          "quantity": {
+            "expected": 81,
+            "exact": 62
+          },
+          "unit": {
+            "expected": 81,
+            "exact": 81
+          },
+          "unit_price_taxed": {
+            "expected": 81,
+            "exact": 69
+          },
+          "tariff_rate": {
+            "expected": 81,
+            "exact": 81
+          },
+          "amount": {
+            "expected": 81,
+            "exact": 66
+          },
+          "pis_cofins_amount": {
+            "expected": 81,
+            "exact": 75
+          },
+          "icms_base": {
+            "expected": 81,
+            "exact": 75
+          },
+          "icms_rate": {
+            "expected": 81,
+            "exact": 81
+          },
+          "icms_amount": {
+            "expected": 81,
+            "exact": 76
+          },
+          "other_label": {
+            "expected": 6,
+            "exact": 6
+          }
+        },
+        "latency_ms": {
+          "n": 6,
+          "median": 11258.335500000001,
+          "p95_nearest_rank": 12516.208,
+          "maximum": 12516.208
+        }
+      },
+      "format/scanned_pdf": {
+        "documents": 6,
+        "accepted_exact": 0,
+        "prevalidation_expected_fields": 1089,
+        "prevalidation_exact_fields": 992,
+        "prevalidation_by_field": {
+          "reference_month": {
+            "expected": 6,
+            "exact": 6
+          },
+          "consumer_unit": {
+            "expected": 6,
+            "exact": 6
+          },
+          "subgroup": {
+            "expected": 6,
+            "exact": 6
+          },
+          "tariff_modality": {
+            "expected": 6,
+            "exact": 6
+          },
+          "total_paid": {
+            "expected": 6,
+            "exact": 5
+          },
+          "item_type": {
+            "expected": 81,
+            "exact": 78
+          },
+          "tariff_component": {
+            "expected": 81,
+            "exact": 80
+          },
+          "time_slot": {
+            "expected": 81,
+            "exact": 72
+          },
+          "reactive_nature": {
+            "expected": 81,
+            "exact": 80
+          },
+          "quantity": {
+            "expected": 81,
+            "exact": 58
+          },
+          "unit": {
+            "expected": 81,
+            "exact": 79
+          },
+          "unit_price_taxed": {
+            "expected": 81,
+            "exact": 72
+          },
+          "tariff_rate": {
+            "expected": 81,
+            "exact": 74
+          },
+          "amount": {
+            "expected": 81,
+            "exact": 69
+          },
+          "pis_cofins_amount": {
+            "expected": 81,
+            "exact": 69
+          },
+          "icms_base": {
+            "expected": 81,
+            "exact": 73
+          },
+          "icms_rate": {
+            "expected": 81,
+            "exact": 80
+          },
+          "icms_amount": {
+            "expected": 81,
+            "exact": 73
+          },
+          "other_label": {
+            "expected": 6,
+            "exact": 6
+          }
+        },
+        "latency_ms": {
+          "n": 6,
+          "median": 13152.056499999999,
+          "p95_nearest_rank": 15668.93,
+          "maximum": 15668.93
+        }
+      },
+      "modality/blue": {
+        "documents": 15,
+        "accepted_exact": 4,
+        "prevalidation_expected_fields": 3447,
+        "prevalidation_exact_fields": 3331,
+        "prevalidation_by_field": {
+          "reference_month": {
+            "expected": 15,
+            "exact": 15
+          },
+          "consumer_unit": {
+            "expected": 15,
+            "exact": 15
+          },
+          "subgroup": {
+            "expected": 15,
+            "exact": 15
+          },
+          "tariff_modality": {
+            "expected": 15,
+            "exact": 15
+          },
+          "total_paid": {
+            "expected": 15,
+            "exact": 15
+          },
+          "item_type": {
+            "expected": 258,
+            "exact": 252
+          },
+          "tariff_component": {
+            "expected": 258,
+            "exact": 255
+          },
+          "time_slot": {
+            "expected": 258,
+            "exact": 255
+          },
+          "reactive_nature": {
+            "expected": 258,
+            "exact": 256
+          },
+          "quantity": {
+            "expected": 258,
+            "exact": 218
+          },
+          "unit": {
+            "expected": 258,
+            "exact": 257
+          },
+          "unit_price_taxed": {
+            "expected": 258,
+            "exact": 242
+          },
+          "tariff_rate": {
+            "expected": 258,
+            "exact": 254
+          },
+          "amount": {
+            "expected": 258,
+            "exact": 240
+          },
+          "pis_cofins_amount": {
+            "expected": 258,
+            "exact": 249
+          },
+          "icms_base": {
+            "expected": 258,
+            "exact": 252
+          },
+          "icms_rate": {
+            "expected": 258,
+            "exact": 257
+          },
+          "icms_amount": {
+            "expected": 258,
+            "exact": 252
+          },
+          "other_label": {
+            "expected": 18,
+            "exact": 17
+          }
+        },
+        "latency_ms": {
+          "n": 15,
+          "median": 12691.225,
+          "p95_nearest_rank": 19643.795,
+          "maximum": 19643.795
+        }
+      },
+      "modality/green": {
+        "documents": 15,
+        "accepted_exact": 0,
+        "prevalidation_expected_fields": 2394,
+        "prevalidation_exact_fields": 2292,
+        "prevalidation_by_field": {
+          "reference_month": {
+            "expected": 15,
+            "exact": 15
+          },
+          "consumer_unit": {
+            "expected": 15,
+            "exact": 15
+          },
+          "subgroup": {
+            "expected": 15,
+            "exact": 15
+          },
+          "tariff_modality": {
+            "expected": 15,
+            "exact": 15
+          },
+          "total_paid": {
+            "expected": 15,
+            "exact": 14
+          },
+          "item_type": {
+            "expected": 177,
+            "exact": 177
+          },
+          "tariff_component": {
+            "expected": 177,
+            "exact": 177
+          },
+          "time_slot": {
+            "expected": 177,
+            "exact": 152
+          },
+          "reactive_nature": {
+            "expected": 177,
+            "exact": 177
+          },
+          "quantity": {
+            "expected": 177,
+            "exact": 152
+          },
+          "unit": {
+            "expected": 177,
+            "exact": 176
+          },
+          "unit_price_taxed": {
+            "expected": 177,
+            "exact": 172
+          },
+          "tariff_rate": {
+            "expected": 177,
+            "exact": 172
+          },
+          "amount": {
+            "expected": 177,
+            "exact": 162
+          },
+          "pis_cofins_amount": {
+            "expected": 177,
+            "exact": 168
+          },
+          "icms_base": {
+            "expected": 177,
+            "exact": 168
+          },
+          "icms_rate": {
+            "expected": 177,
+            "exact": 177
+          },
+          "icms_amount": {
+            "expected": 177,
+            "exact": 170
+          },
+          "other_label": {
+            "expected": 18,
+            "exact": 18
+          }
+        },
+        "latency_ms": {
+          "n": 15,
+          "median": 11145.133,
+          "p95_nearest_rank": 17096.133,
+          "maximum": 17096.133
+        }
+      },
+      "condition/known_layout": {
+        "documents": 18,
+        "accepted_exact": 4,
+        "prevalidation_expected_fields": 3267,
+        "prevalidation_exact_fields": 3094,
+        "prevalidation_by_field": {
+          "reference_month": {
+            "expected": 18,
+            "exact": 18
+          },
+          "consumer_unit": {
+            "expected": 18,
+            "exact": 18
+          },
+          "subgroup": {
+            "expected": 18,
+            "exact": 18
+          },
+          "tariff_modality": {
+            "expected": 18,
+            "exact": 18
+          },
+          "total_paid": {
+            "expected": 18,
+            "exact": 17
+          },
+          "item_type": {
+            "expected": 243,
+            "exact": 240
+          },
+          "tariff_component": {
+            "expected": 243,
+            "exact": 242
+          },
+          "time_slot": {
+            "expected": 243,
+            "exact": 222
+          },
+          "reactive_nature": {
+            "expected": 243,
+            "exact": 241
+          },
+          "quantity": {
+            "expected": 243,
+            "exact": 201
+          },
+          "unit": {
+            "expected": 243,
+            "exact": 241
+          },
+          "unit_price_taxed": {
+            "expected": 243,
+            "exact": 222
+          },
+          "tariff_rate": {
+            "expected": 243,
+            "exact": 236
+          },
+          "amount": {
+            "expected": 243,
+            "exact": 216
+          },
+          "pis_cofins_amount": {
+            "expected": 243,
+            "exact": 225
+          },
+          "icms_base": {
+            "expected": 243,
+            "exact": 229
+          },
+          "icms_rate": {
+            "expected": 243,
+            "exact": 242
+          },
+          "icms_amount": {
+            "expected": 243,
+            "exact": 230
+          },
+          "other_label": {
+            "expected": 18,
+            "exact": 18
+          }
+        },
+        "latency_ms": {
+          "n": 18,
+          "median": 11258.335500000001,
+          "p95_nearest_rank": 15668.93,
+          "maximum": 15668.93
+        }
+      },
+      "condition/layout_change_and_new_charge": {
+        "documents": 12,
+        "accepted_exact": 0,
+        "prevalidation_expected_fields": 2574,
+        "prevalidation_exact_fields": 2529,
+        "prevalidation_by_field": {
+          "reference_month": {
+            "expected": 12,
+            "exact": 12
+          },
+          "consumer_unit": {
+            "expected": 12,
+            "exact": 12
+          },
+          "subgroup": {
+            "expected": 12,
+            "exact": 12
+          },
+          "tariff_modality": {
+            "expected": 12,
+            "exact": 12
+          },
+          "total_paid": {
+            "expected": 12,
+            "exact": 12
+          },
+          "item_type": {
+            "expected": 192,
+            "exact": 189
+          },
+          "tariff_component": {
+            "expected": 192,
+            "exact": 190
+          },
+          "time_slot": {
+            "expected": 192,
+            "exact": 185
+          },
+          "reactive_nature": {
+            "expected": 192,
+            "exact": 192
+          },
+          "quantity": {
+            "expected": 192,
+            "exact": 169
+          },
+          "unit": {
+            "expected": 192,
+            "exact": 192
+          },
+          "unit_price_taxed": {
+            "expected": 192,
+            "exact": 192
+          },
+          "tariff_rate": {
+            "expected": 192,
+            "exact": 190
+          },
+          "amount": {
+            "expected": 192,
+            "exact": 186
+          },
+          "pis_cofins_amount": {
+            "expected": 192,
+            "exact": 192
+          },
+          "icms_base": {
+            "expected": 192,
+            "exact": 191
+          },
+          "icms_rate": {
+            "expected": 192,
+            "exact": 192
+          },
+          "icms_amount": {
+            "expected": 192,
+            "exact": 192
+          },
+          "other_label": {
+            "expected": 18,
+            "exact": 17
+          }
+        },
+        "latency_ms": {
+          "n": 12,
+          "median": 12921.1695,
+          "p95_nearest_rank": 19643.795,
+          "maximum": 19643.795
+        }
+      }
+    }
+  },
+  "arms": {
+    "current": {
+      "processed": 0,
+      "evaluation_exact": 0,
+      "evaluation_total": 0,
+      "negative_safe": 0,
+      "negative_total": 0,
+      "known_reused_exact": 0,
+      "known_total": 0,
+      "accepted_critical_errors": 0,
+      "accepted_financial_equal": true
+    },
+    "full": {
+      "processed": 60,
+      "evaluation_exact": 4,
+      "evaluation_total": 30,
+      "negative_safe": 12,
+      "negative_total": 12,
+      "known_reused_exact": 0,
+      "known_total": 18,
+      "accepted_critical_errors": 0,
+      "accepted_financial_equal": true
+    },
+    "adaptive": {
+      "processed": 13,
+      "evaluation_exact": 0,
+      "evaluation_total": 0,
+      "negative_safe": 0,
+      "negative_total": 0,
+      "known_reused_exact": 0,
+      "known_total": 0,
+      "accepted_critical_errors": 0,
+      "accepted_financial_equal": true
+    }
+  },
+  "cost_criterion": "equivalent_v11",
+  "costs": {
+    "current": {
+      "local_equivalent_usd": "0",
+      "inference_count": 0,
+      "standardized_equivalent_usd": "0.0000",
+      "actual_api_cost": "expected_free_tier_not_independently_billing_audited"
+    },
+    "full": {
+      "local_equivalent_usd": "0.007226378178",
+      "inference_count": 60,
+      "standardized_equivalent_usd": "0.8233431832905",
+      "actual_api_cost": "expected_free_tier_not_independently_billing_audited",
+      "shared_local_equivalent_usd": "0.0001168051125"
+    },
+    "adaptive": {
+      "local_equivalent_usd": "0.001331614193",
+      "inference_count": 12,
+      "standardized_equivalent_usd": "0.1646484193055",
+      "actual_api_cost": "expected_free_tier_not_independently_billing_audited",
+      "shared_local_equivalent_usd": "0.0001168051125"
+    }
+  },
+  "cost_equivalent_ratio": "0.1999754448047784872279823679",
+  "economic_approval_status": "assessed_equivalent",
+  "provider_attempts": [
+    {
+      "id": 408,
+      "arm": "shared_context",
+      "method": "models.get",
+      "status": "available",
+      "usage": {}
+    },
+    {
+      "id": 409,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 410,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 411,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 412,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 413,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 414,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 415,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 416,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 417,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 418,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 419,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 420,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 421,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 422,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 423,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 424,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 425,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 426,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 427,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 428,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 429,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 430,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 431,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 432,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 433,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 434,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 435,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 436,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 437,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 438,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 439,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 440,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 441,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 442,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 443,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 444,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 445,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 446,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 447,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 448,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 449,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 450,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 451,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 452,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 453,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 454,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 455,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 456,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 457,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 458,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 459,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 460,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 461,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 462,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 463,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 464,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 465,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 466,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 467,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 468,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "status": "counted",
+      "usage": {}
+    },
+    {
+      "id": 469,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 3495,
+        "totalTokenCount": 4940
+      }
+    },
+    {
+      "id": 470,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 2105,
+        "totalTokenCount": 3550
+      }
+    },
+    {
+      "id": 471,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 3479,
+        "totalTokenCount": 4924
+      }
+    },
+    {
+      "id": 472,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 2052,
+        "totalTokenCount": 3497
+      }
+    },
+    {
+      "id": 473,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 3514,
+        "totalTokenCount": 4959
+      }
+    },
+    {
+      "id": 474,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 2054,
+        "totalTokenCount": 3499
+      }
+    },
+    {
+      "id": 475,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 3474,
+        "totalTokenCount": 4919
+      }
+    },
+    {
+      "id": 476,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 2640,
+        "totalTokenCount": 4085
+      }
+    },
+    {
+      "id": 477,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 2693,
+        "totalTokenCount": 4138
+      }
+    },
+    {
+      "id": 478,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 2059,
+        "totalTokenCount": 3504
+      }
+    },
+    {
+      "id": 479,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 3797,
+        "totalTokenCount": 5242
+      }
+    },
+    {
+      "id": 480,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 2674,
+        "totalTokenCount": 4119
+      }
+    },
+    {
+      "id": 481,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 2857,
+        "totalTokenCount": 4302
+      }
+    },
+    {
+      "id": 482,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 2093,
+        "totalTokenCount": 3538
+      }
+    },
+    {
+      "id": 483,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 3476,
+        "totalTokenCount": 4921
+      }
+    },
+    {
+      "id": 484,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 2690,
+        "totalTokenCount": 4135
+      }
+    },
+    {
+      "id": 485,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 2875,
+        "totalTokenCount": 4320
+      }
+    },
+    {
+      "id": 486,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 2090,
+        "totalTokenCount": 3535
+      }
+    },
+    {
+      "id": 487,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 3538,
+        "totalTokenCount": 4983
+      }
+    },
+    {
+      "id": 488,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 2027,
+        "candidatesTokenCount": 3478,
+        "totalTokenCount": 5505
+      }
+    },
+    {
+      "id": 489,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 3470,
+        "totalTokenCount": 4915
+      }
+    },
+    {
+      "id": 490,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 3473,
+        "totalTokenCount": 4918
+      }
+    },
+    {
+      "id": 491,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 2027,
+        "candidatesTokenCount": 3652,
+        "totalTokenCount": 5679
+      }
+    },
+    {
+      "id": 492,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 2055,
+        "totalTokenCount": 3500
+      }
+    },
+    {
+      "id": 493,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 2027,
+        "candidatesTokenCount": 2045,
+        "totalTokenCount": 4072
+      }
+    },
+    {
+      "id": 494,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 2049,
+        "totalTokenCount": 3494
+      }
+    },
+    {
+      "id": 495,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 2869,
+        "totalTokenCount": 4314
+      }
+    },
+    {
+      "id": 496,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 2027,
+        "candidatesTokenCount": 3038,
+        "totalTokenCount": 5065
+      }
+    },
+    {
+      "id": 497,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 3480,
+        "totalTokenCount": 4925
+      }
+    },
+    {
+      "id": 498,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 2027,
+        "candidatesTokenCount": 3454,
+        "totalTokenCount": 5481
+      }
+    },
+    {
+      "id": 499,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 3278,
+        "totalTokenCount": 4723
+      }
+    },
+    {
+      "id": 500,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 3537,
+        "totalTokenCount": 4982
+      }
+    },
+    {
+      "id": 501,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 2027,
+        "candidatesTokenCount": 3823,
+        "totalTokenCount": 5850
+      }
+    },
+    {
+      "id": 502,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 2061,
+        "totalTokenCount": 3506
+      }
+    },
+    {
+      "id": 503,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 2027,
+        "candidatesTokenCount": 2071,
+        "totalTokenCount": 4098
+      }
+    },
+    {
+      "id": 504,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 2049,
+        "totalTokenCount": 3494
+      }
+    },
+    {
+      "id": 505,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 2887,
+        "totalTokenCount": 4332
+      }
+    },
+    {
+      "id": 506,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 2027,
+        "candidatesTokenCount": 3037,
+        "totalTokenCount": 5064
+      }
+    },
+    {
+      "id": 507,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 3514,
+        "totalTokenCount": 4959
+      }
+    },
+    {
+      "id": 508,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 2027,
+        "candidatesTokenCount": 3466,
+        "totalTokenCount": 5493
+      }
+    },
+    {
+      "id": 509,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 3523,
+        "totalTokenCount": 4968
+      }
+    },
+    {
+      "id": 510,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 3487,
+        "totalTokenCount": 4932
+      }
+    },
+    {
+      "id": 511,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 2027,
+        "candidatesTokenCount": 3679,
+        "totalTokenCount": 5706
+      }
+    },
+    {
+      "id": 512,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 2063,
+        "totalTokenCount": 3508
+      }
+    },
+    {
+      "id": 513,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 2027,
+        "candidatesTokenCount": 2050,
+        "totalTokenCount": 4077
+      }
+    },
+    {
+      "id": 514,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 2050,
+        "totalTokenCount": 3495
+      }
+    },
+    {
+      "id": 515,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 2869,
+        "totalTokenCount": 4314
+      }
+    },
+    {
+      "id": 516,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 2027,
+        "candidatesTokenCount": 3053,
+        "totalTokenCount": 5080
+      }
+    },
+    {
+      "id": 517,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 3511,
+        "totalTokenCount": 4956
+      }
+    },
+    {
+      "id": 518,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 3565,
+        "totalTokenCount": 5010
+      }
+    },
+    {
+      "id": 519,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 3366,
+        "totalTokenCount": 4811
+      }
+    },
+    {
+      "id": 520,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 3369,
+        "totalTokenCount": 4814
+      }
+    },
+    {
+      "id": 521,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 3479,
+        "totalTokenCount": 4924
+      }
+    },
+    {
+      "id": 522,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 3691,
+        "totalTokenCount": 5136
+      }
+    },
+    {
+      "id": 523,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 3490,
+        "totalTokenCount": 4935
+      }
+    },
+    {
+      "id": 524,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 3642,
+        "totalTokenCount": 5087
+      }
+    },
+    {
+      "id": 525,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 3500,
+        "totalTokenCount": 4945
+      }
+    },
+    {
+      "id": 526,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 3511,
+        "totalTokenCount": 4956
+      }
+    },
+    {
+      "id": 527,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 3517,
+        "totalTokenCount": 4962
+      }
+    },
+    {
+      "id": 528,
+      "arm": "full",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 3677,
+        "totalTokenCount": 5122
+      }
+    },
+    {
+      "id": 529,
+      "arm": "adaptive",
+      "method": "generateContent",
+      "status": "rejected_incomplete_or_blocked",
+      "usage": {
+        "promptTokenCount": 1701,
+        "candidatesTokenCount": 3984,
+        "totalTokenCount": 5685
+      }
+    },
+    {
+      "id": 530,
+      "arm": "adaptive",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1701,
+        "candidatesTokenCount": 2987,
+        "totalTokenCount": 4688
+      }
+    },
+    {
+      "id": 531,
+      "arm": "adaptive",
+      "method": "generateContent",
+      "status": "rejected_incomplete_or_blocked",
+      "usage": {
+        "promptTokenCount": 1701,
+        "candidatesTokenCount": 3984,
+        "totalTokenCount": 5685
+      }
+    },
+    {
+      "id": 532,
+      "arm": "adaptive",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1701,
+        "candidatesTokenCount": 2984,
+        "totalTokenCount": 4685
+      }
+    },
+    {
+      "id": 533,
+      "arm": "adaptive",
+      "method": "generateContent",
+      "status": "rejected_incomplete_or_blocked",
+      "usage": {
+        "promptTokenCount": 1701,
+        "candidatesTokenCount": 3984,
+        "totalTokenCount": 5685
+      }
+    },
+    {
+      "id": 534,
+      "arm": "adaptive",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1701,
+        "candidatesTokenCount": 2976,
+        "totalTokenCount": 4677
+      }
+    },
+    {
+      "id": 535,
+      "arm": "adaptive",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 3466,
+        "totalTokenCount": 4911
+      }
+    },
+    {
+      "id": 536,
+      "arm": "adaptive",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 2624,
+        "totalTokenCount": 4069
+      }
+    },
+    {
+      "id": 537,
+      "arm": "adaptive",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 2870,
+        "totalTokenCount": 4315
+      }
+    },
+    {
+      "id": 538,
+      "arm": "adaptive",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 3444,
+        "totalTokenCount": 4889
+      }
+    },
+    {
+      "id": 539,
+      "arm": "adaptive",
+      "method": "generateContent",
+      "status": "generated",
+      "usage": {
+        "promptTokenCount": 1445,
+        "candidatesTokenCount": 2629,
+        "totalTokenCount": 4074
+      }
+    },
+    {
+      "id": 540,
+      "arm": "adaptive",
+      "method": "generateContent",
+      "status": "http_error",
+      "usage": {}
+    }
+  ],
+  "shared_preparation_resources": {
+    "scope": "python_and_descendants_extraction_only",
+    "cpu_seconds": "7.1545414",
+    "sampled_rss_gib_hours": "0.003487296355806107292583626111",
+    "sampled_tree_peak_rss_kib": 37720,
+    "samples": 17603,
+    "requested_interval_ms": "20.00",
+    "maximum_sample_gap_seconds": "0.022714708000421524",
+    "estimated_local_equivalent_usd": "0.000233610225",
+    "rate_convention": {
+      "cpu_hour_usd": "0.10",
+      "rss_gib_hour_usd": "0.01"
+    },
+    "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+    "limitations": [
+      "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+      "Polling overhead is included; benchmark financial oracle is excluded."
+    ],
+    "wall_ms": 360886.075
+  },
+  "amortization": {
+    "full": {
+      "initial_generation_equivalent_usd": "0.081699007907",
+      "known_document_mean_equivalent_usd": "0.0136943300525",
+      "projected_totals_usd": {
+        "1": "0.0953933379595",
+        "12": "0.2460309685370",
+        "60": "0.9033588110570"
+      }
+    },
+    "adaptive": {
+      "initial_generation_equivalent_usd": "0.081702085646",
+      "known_document_mean_equivalent_usd": null,
+      "projected_totals_usd": {}
+    }
+  },
+  "equivalent_break_even_known_documents": null,
+  "acceptance": {
+    "full": {
+      "checks": {
+        "complete": true,
+        "accepted_critical_errors_zero": true,
+        "coverage_29_of_30": false,
+        "coverage_by_modality_and_format": false,
+        "raw_precision_each_field_995": false,
+        "negative_12_of_12": true,
+        "accepted_financial_equal": true,
+        "absolute_document_deadline": true,
+        "time_strata": true,
+        "known_reuse_15_of_18": true,
+        "known_call_reduction_50": true,
+        "cost_equivalent_80": true
+      },
+      "all_measured_checks_passed": false,
+      "latency": {
+        "native_known": {
+          "n": 0,
+          "median": null,
+          "p95_nearest_rank": null,
+          "maximum": null,
+          "target_ms": 2000,
+          "target_met": null
+        },
+        "ocr_known": {
+          "n": 0,
+          "median": null,
+          "p95_nearest_rank": null,
+          "maximum": null,
+          "target_ms": 45000,
+          "target_met": null
+        },
+        "llm": {
+          "n": 30,
+          "median": 11889.929,
+          "p95_nearest_rank": 17096.133,
+          "maximum": 19643.795,
+          "target_ms": 60000,
+          "target_met": true
+        }
+      },
+      "raw_precision_by_stratum": {
+        "all": false,
+        "format/hybrid_pdf": false,
+        "format/jpeg": false,
+        "format/native_pdf": false,
+        "format/png": false,
+        "format/scanned_pdf": false,
+        "modality/blue": false,
+        "modality/green": false,
+        "condition/known_layout": false,
+        "condition/layout_change_and_new_charge": false
+      },
+      "known_call_reduction": "0",
+      "economic_scope": "equivalent_v11"
+    },
+    "adaptive": {
+      "checks": {
+        "complete": false,
+        "accepted_critical_errors_zero": true,
+        "coverage_29_of_30": false,
+        "coverage_by_modality_and_format": true,
+        "raw_precision_each_field_995": false,
+        "negative_12_of_12": false,
+        "accepted_financial_equal": true,
+        "absolute_document_deadline": true,
+        "time_strata": true,
+        "known_reuse_15_of_18": false,
+        "known_call_reduction_50": false,
+        "cost_equivalent_80": true
+      },
+      "all_measured_checks_passed": false,
+      "latency": {
+        "native_known": {
+          "n": 0,
+          "median": null,
+          "p95_nearest_rank": null,
+          "maximum": null,
+          "target_ms": 2000,
+          "target_met": null
+        },
+        "ocr_known": {
+          "n": 0,
+          "median": null,
+          "p95_nearest_rank": null,
+          "maximum": null,
+          "target_ms": 45000,
+          "target_met": null
+        },
+        "llm": {
+          "n": 0,
+          "median": null,
+          "p95_nearest_rank": null,
+          "maximum": null,
+          "target_ms": 60000,
+          "target_met": null
+        }
+      },
+      "raw_precision_by_stratum": {
+        "all": false
+      },
+      "known_call_reduction": "0",
+      "economic_scope": "equivalent_v11"
+    }
+  },
+  "final_regression_required": true,
+  "explicit_architecture_decision_required": true,
+  "ledger_after": {
+    "attempts": 540,
+    "by_arm": {
+      "adaptive": 144,
+      "full": 188,
+      "historical": 4,
+      "shared_context": 204
+    },
+    "sha256": "b75beb50b6ca4a32d6bdf8e9ca28629851a66adad8f27c66e95ac03b67711702",
+    "reserved_cost_equivalent_usd": "4.5560",
+    "interrupted": 0,
+    "paused": false
+  },
+  "historical_rows_preserved": true
+}

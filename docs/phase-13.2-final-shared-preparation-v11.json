@@ -1,0 +1,20 @@
+{
+  "scope": "python_and_descendants_extraction_only",
+  "cpu_seconds": "7.1545414",
+  "sampled_rss_gib_hours": "0.003487296355806107292583626111",
+  "sampled_tree_peak_rss_kib": 37720,
+  "samples": 17603,
+  "requested_interval_ms": "20.00",
+  "maximum_sample_gap_seconds": "0.022714708000421524",
+  "estimated_local_equivalent_usd": "0.000233610225",
+  "rate_convention": {
+    "cpu_hour_usd": "0.10",
+    "rss_gib_hour_usd": "0.01"
+  },
+  "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+  "limitations": [
+    "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+    "Polling overhead is included; benchmark financial oracle is excluded."
+  ],
+  "wall_ms": 360886.075
+}

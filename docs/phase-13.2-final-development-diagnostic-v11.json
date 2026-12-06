@@ -1,0 +1,798 @@
+{
+  "version": "13.2-final-development-diagnostic-v11",
+  "scope": "generation_and_development_only",
+  "external_calls": 0,
+  "responses_modified": false,
+  "solution_modified": false,
+  "rows": [
+    {
+      "attempt_id": 469,
+      "document_id": "v11r2-family-01-case-01",
+      "split": "generation",
+      "arm": "full",
+      "errors": []
+    },
+    {
+      "attempt_id": 470,
+      "document_id": "v11r2-family-02-case-01",
+      "split": "generation",
+      "arm": "full",
+      "errors": [
+        {
+          "path": "$",
+          "code": "post_semantics_conflict"
+        },
+        {
+          "path": "invoice.items[0]",
+          "code": "post_semantics_conflict"
+        },
+        {
+          "path": "invoice.items[2]",
+          "code": "post_semantics_conflict"
+        }
+      ]
+    },
+    {
+      "attempt_id": 471,
+      "document_id": "v11r2-family-03-case-01",
+      "split": "generation",
+      "arm": "full",
+      "errors": []
+    },
+    {
+      "attempt_id": 472,
+      "document_id": "v11r2-family-04-case-01",
+      "split": "generation",
+      "arm": "full",
+      "errors": [
+        {
+          "path": "$",
+          "code": "post_semantics_conflict"
+        },
+        {
+          "path": "invoice.items[0]",
+          "code": "post_semantics_conflict"
+        }
+      ]
+    },
+    {
+      "attempt_id": 473,
+      "document_id": "v11r2-family-05-case-01",
+      "split": "generation",
+      "arm": "full",
+      "errors": []
+    },
+    {
+      "attempt_id": 474,
+      "document_id": "v11r2-family-06-case-01",
+      "split": "generation",
+      "arm": "full",
+      "errors": [
+        {
+          "path": "$",
+          "code": "post_semantics_conflict"
+        },
+        {
+          "path": "invoice.items[0]",
+          "code": "post_semantics_conflict"
+        },
+        {
+          "path": "invoice.items[2]",
+          "code": "post_semantics_conflict"
+        }
+      ]
+    },
+    {
+      "attempt_id": 475,
+      "document_id": "v11r2-family-01-case-02",
+      "split": "development",
+      "arm": "full",
+      "errors": [
+        {
+          "path": "$",
+          "code": "label_post_conflict"
+        },
+        {
+          "path": "invoice.items[13]",
+          "code": "label_post_conflict"
+        }
+      ]
+    },
+    {
+      "attempt_id": 476,
+      "document_id": "v11r2-family-01-case-03",
+      "split": "development",
+      "arm": "full",
+      "errors": [
+        {
+          "path": "$",
+          "code": "post_semantics_conflict"
+        },
+        {
+          "path": "invoice.items[3]",
+          "code": "post_semantics_conflict"
+        },
+        {
+          "path": "invoice.items[5]",
+          "code": "post_semantics_conflict"
+        }
+      ]
+    },
+    {
+      "attempt_id": 477,
+      "document_id": "v11r2-family-02-case-02",
+      "split": "development",
+      "arm": "full",
+      "errors": [
+        {
+          "path": "$",
+          "code": "post_semantics_conflict"
+        },
+        {
+          "path": "invoice.items[0]",
+          "code": "post_semantics_conflict"
+        }
+      ]
+    },
+    {
+      "attempt_id": 478,
+      "document_id": "v11r2-family-02-case-03",
+      "split": "development",
+      "arm": "full",
+      "errors": [
+        {
+          "path": "$",
+          "code": "post_semantics_conflict"
+        },
+        {
+          "path": "invoice.items[0]",
+          "code": "post_semantics_conflict"
+        },
+        {
+          "path": "invoice.items[2]",
+          "code": "post_semantics_conflict"
+        }
+      ]
+    },
+    {
+      "attempt_id": 479,
+      "document_id": "v11r2-family-03-case-02",
+      "split": "development",
+      "arm": "full",
+      "errors": [
+        {
+          "path": "$",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[3].quantity",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[6].quantity",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[7].quantity",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[7].amount",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[8].amount",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[8].icms_base",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[9].quantity",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[9].amount",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[10].quantity",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[10].amount",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[11].quantity",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[12].quantity",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[12].amount",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[13].quantity",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[13].amount",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[17]",
+          "code": "demand_semantics_conflict"
+        }
+      ]
+    },
+    {
+      "attempt_id": 480,
+      "document_id": "v11r2-family-03-case-03",
+      "split": "development",
+      "arm": "full",
+      "errors": [
+        {
+          "path": "$",
+          "code": "post_semantics_conflict"
+        },
+        {
+          "path": "invoice.items[3]",
+          "code": "post_semantics_conflict"
+        },
+        {
+          "path": "invoice.items[5]",
+          "code": "post_semantics_conflict"
+        }
+      ]
+    },
+    {
+      "attempt_id": 481,
+      "document_id": "v11r2-family-04-case-02",
+      "split": "development",
+      "arm": "full",
+      "errors": [
+        {
+          "path": "$",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[0]",
+          "code": "post_semantics_conflict"
+        },
+        {
+          "path": "invoice.items[3].quantity",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[4].quantity",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[5].quantity",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[6].quantity",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[6].unit_price_taxed",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[7].quantity",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[8].quantity",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[8].amount",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[9].quantity",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[9].amount",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[10].quantity",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[10].amount",
+          "code": "invalid_string_format"
+        }
+      ]
+    },
+    {
+      "attempt_id": 482,
+      "document_id": "v11r2-family-04-case-03",
+      "split": "development",
+      "arm": "full",
+      "errors": [
+        {
+          "path": "$",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[2].quantity",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[9].quantity",
+          "code": "invalid_union"
+        }
+      ]
+    },
+    {
+      "attempt_id": 483,
+      "document_id": "v11r2-family-05-case-02",
+      "split": "development",
+      "arm": "full",
+      "errors": []
+    },
+    {
+      "attempt_id": 484,
+      "document_id": "v11r2-family-05-case-03",
+      "split": "development",
+      "arm": "full",
+      "errors": []
+    },
+    {
+      "attempt_id": 485,
+      "document_id": "v11r2-family-06-case-02",
+      "split": "development",
+      "arm": "full",
+      "errors": [
+        {
+          "path": "$",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[0]",
+          "code": "post_semantics_conflict"
+        },
+        {
+          "path": "invoice.items[1].amount",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[1].icms_base",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[1].icms_amount",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[2].amount",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[2].icms_base",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[5].quantity",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[5].amount",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[5].icms_base",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[6].quantity",
+          "code": "invalid_union"
+        }
+      ]
+    },
+    {
+      "attempt_id": 486,
+      "document_id": "v11r2-family-06-case-03",
+      "split": "development",
+      "arm": "full",
+      "errors": [
+        {
+          "path": "$",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[0]",
+          "code": "post_semantics_conflict"
+        },
+        {
+          "path": "invoice.items[2].quantity",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[2]",
+          "code": "post_semantics_conflict"
+        }
+      ]
+    },
+    {
+      "attempt_id": 530,
+      "document_id": "v11r2-family-02-case-01",
+      "split": "generation",
+      "arm": "adaptive",
+      "errors": [
+        {
+          "path": "$",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[0].quantity",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[1].quantity",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[2].quantity",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[3].quantity",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[3].unit_price_taxed",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[3].tariff_rate",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[3].amount",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[3].pis_cofins_amount",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[3].icms_base",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[3].icms_amount",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[4].amount",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[4].pis_cofins_amount",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[4].icms_base",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[4].icms_amount",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[5].quantity",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[5].unit_price_taxed",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[5].tariff_rate",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[5].amount",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[5].pis_cofins_amount",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[5].icms_base",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[5].icms_amount",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[6].quantity",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[6].unit_price_taxed",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[6].tariff_rate",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[6].amount",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[6].pis_cofins_amount",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[6].icms_base",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[6].icms_amount",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[7].quantity",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[7].unit_price_taxed",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[7].tariff_rate",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[7].amount",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[7].pis_cofins_amount",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[7].icms_base",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[7].icms_amount",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[8].quantity",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[8].unit_price_taxed",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[8].tariff_rate",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[8].amount",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[8].pis_cofins_amount",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[8].icms_base",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[8].icms_amount",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[9].amount",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[9].pis_cofins_amount",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[9].icms_base",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[9].icms_amount",
+          "code": "invalid_string_format"
+        }
+      ]
+    },
+    {
+      "attempt_id": 532,
+      "document_id": "v11r2-family-04-case-01",
+      "split": "generation",
+      "arm": "adaptive",
+      "errors": [
+        {
+          "path": "$",
+          "code": "technical_price"
+        },
+        {
+          "path": "invoice.items[0].unit_price_taxed",
+          "code": "technical_price"
+        },
+        {
+          "path": "invoice.items[0].tariff_rate",
+          "code": "technical_price"
+        },
+        {
+          "path": "invoice.items[1].unit_price_taxed",
+          "code": "technical_price"
+        },
+        {
+          "path": "invoice.items[1].tariff_rate",
+          "code": "technical_price"
+        },
+        {
+          "path": "invoice.items[2].unit_price_taxed",
+          "code": "technical_price"
+        },
+        {
+          "path": "invoice.items[2].tariff_rate",
+          "code": "technical_price"
+        }
+      ]
+    },
+    {
+      "attempt_id": 534,
+      "document_id": "v11r2-family-06-case-01",
+      "split": "generation",
+      "arm": "adaptive",
+      "errors": []
+    },
+    {
+      "attempt_id": 535,
+      "document_id": "v11r2-family-01-case-02",
+      "split": "development",
+      "arm": "adaptive",
+      "errors": [
+        {
+          "path": "$",
+          "code": "label_post_conflict"
+        },
+        {
+          "path": "invoice.items[13]",
+          "code": "label_post_conflict"
+        }
+      ]
+    },
+    {
+      "attempt_id": 536,
+      "document_id": "v11r2-family-01-case-03",
+      "split": "development",
+      "arm": "adaptive",
+      "errors": []
+    },
+    {
+      "attempt_id": 537,
+      "document_id": "v11r2-family-02-case-02",
+      "split": "development",
+      "arm": "adaptive",
+      "errors": [
+        {
+          "path": "$",
+          "code": "post_semantics_conflict"
+        },
+        {
+          "path": "invoice.items[0]",
+          "code": "post_semantics_conflict"
+        }
+      ]
+    },
+    {
+      "attempt_id": 538,
+      "document_id": "v11r2-family-03-case-02",
+      "split": "development",
+      "arm": "adaptive",
+      "errors": [
+        {
+          "path": "$",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[3].quantity",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[6].quantity",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[7].quantity",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[8].amount",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[8].icms_base",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[9].quantity",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[9].amount",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[10].quantity",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[11].quantity",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[12].quantity",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[12].amount",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[13].quantity",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[13].amount",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[13].icms_amount",
+          "code": "invalid_string_format"
+        },
+        {
+          "path": "invoice.items[16].quantity",
+          "code": "invalid_union"
+        }
+      ]
+    },
+    {
+      "attempt_id": 539,
+      "document_id": "v11r2-family-03-case-03",
+      "split": "development",
+      "arm": "adaptive",
+      "errors": [
+        {
+          "path": "$",
+          "code": "post_semantics_conflict"
+        },
+        {
+          "path": "invoice.items[3]",
+          "code": "post_semantics_conflict"
+        },
+        {
+          "path": "invoice.items[5]",
+          "code": "post_semantics_conflict"
+        }
+      ]
+    }
+  ]
+}

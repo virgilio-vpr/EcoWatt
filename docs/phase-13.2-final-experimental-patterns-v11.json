@@ -1,0 +1,395 @@
+{
+  "e976e6545ab671a96a9a2a0172e28d9d6fee101834fa9fe412acf0f1771cb97a": {
+    "pattern": {
+      "header_labels": {
+        "reference_month": "Mes/Ano:",
+        "consumer_unit": "Unidade Consumidora:",
+        "subgroup": "Subgrupo:",
+        "tariff_modality": "Modalidade tarifaria:",
+        "total_paid": "TOTAL A PAGAR"
+      },
+      "regular_columns": [
+        "quantity",
+        "unit_price_taxed",
+        "amount",
+        "pis_cofins_amount",
+        "icms_base",
+        "icms_rate",
+        "icms_amount",
+        "tariff_rate"
+      ],
+      "short_columns": [
+        "amount",
+        "pis_cofins_amount",
+        "icms_base",
+        "icms_rate",
+        "icms_amount"
+      ],
+      "rows": [
+        {
+          "anchor": "DEMANDA KW",
+          "slot": "unique",
+          "item_type": "measured_demand",
+          "component": "demand",
+          "nature": "not_applicable",
+          "unit": "kW",
+          "short": false
+        },
+        {
+          "anchor": "DEMANDA LEI ESTADUAL 16.886/18",
+          "slot": "unresolved",
+          "item_type": "idle_demand",
+          "component": "demand",
+          "nature": "not_applicable",
+          "unit": "kW",
+          "short": true
+        },
+        {
+          "anchor": "CONSUMO ATIVO PONTA TE",
+          "slot": "peak",
+          "item_type": "active_consumption",
+          "component": "energy_te",
+          "nature": "not_applicable",
+          "unit": "kWh",
+          "short": false
+        },
+        {
+          "anchor": "CONSUMO ATIVO PONTA TUSD",
+          "slot": "peak",
+          "item_type": "active_consumption",
+          "component": "energy_tusd",
+          "nature": "not_applicable",
+          "unit": "kWh",
+          "short": false
+        },
+        {
+          "anchor": "CONSUMO ATIVO FORA DE PONTA TE",
+          "slot": "off_peak",
+          "item_type": "active_consumption",
+          "component": "energy_te",
+          "nature": "not_applicable",
+          "unit": "kWh",
+          "short": false
+        },
+        {
+          "anchor": "CONSUMO ATIVO FORA DE PONTA TUSD",
+          "slot": "off_peak",
+          "item_type": "active_consumption",
+          "component": "energy_tusd",
+          "nature": "not_applicable",
+          "unit": "kWh",
+          "short": false
+        },
+        {
+          "anchor": "DIC",
+          "slot": "not_applicable",
+          "item_type": "other_charge",
+          "component": "other",
+          "nature": "not_applicable",
+          "unit": null,
+          "short": true
+        }
+      ],
+      "contracted": [
+        {
+          "anchor": "Demanda - KW",
+          "slot": "unique"
+        }
+      ],
+      "metered": [
+        {
+          "anchor": "DEMANDA PONTA",
+          "slot": "peak"
+        },
+        {
+          "anchor": "DEMANDA F PONTA INDU",
+          "slot": "off_peak"
+        }
+      ],
+      "signature": "COLUNAS REGULARES: QTD PRECO VALOR PIS/COFINS BASE_ICMS ALIQ_ICMS ICMS TARIFA"
+    },
+    "generation_id": "v11r2-family-06-case-01",
+    "experimental_only": true,
+    "admission": "grounded_generation_roundtrip",
+    "experiment_code": "595f0a66b76be6987716f0e76de7b0ae9e1a071d8ae799ef4b0263b115d8e8e2",
+    "asset_sha256": "e0605bfd4e789069f4211ee06dd359031517008ea668ee85a646a3b639be352f",
+    "local_adapter": "13.2-executor-grounded-v11",
+    "source_checks": [
+      {
+        "mode": "text",
+        "version": "13.2-source-grounding-v5",
+        "source_text_sha256": "6ca4ceb10d4e5bff2c5a2e064739f21e37b0b4f523bfa29f5ebfb78e1ad38e1e",
+        "verified_rows": 2,
+        "coverage": "idle_demand_and_known_DIC_COSIP_rows_only",
+        "bindings": [
+          {
+            "invoice_item": 2,
+            "source_line": 10,
+            "layout": "short",
+            "group": "idle_demand"
+          },
+          {
+            "invoice_item": 7,
+            "source_line": 15,
+            "layout": "short",
+            "group": "DIC"
+          }
+        ]
+      }
+    ],
+    "technical_source_checks": [
+      {
+        "version": "13.2-technical-source-grounding-v6",
+        "mode": "text",
+        "source_text_sha256": "6ca4ceb10d4e5bff2c5a2e064739f21e37b0b4f523bfa29f5ebfb78e1ad38e1e",
+        "section_present": true,
+        "complete": true,
+        "coverage": "synthetic_meter_memory_peak_off_peak_only",
+        "excluded_dmcr_lines": [
+          20
+        ],
+        "bindings": [
+          {
+            "invoice_item": 8,
+            "source_line": 18,
+            "slot": "peak",
+            "quantity": "163.987",
+            "reading_token": 4,
+            "anchor": "DEMANDA PONTA"
+          },
+          {
+            "invoice_item": 9,
+            "source_line": 19,
+            "slot": "off_peak",
+            "quantity": "224.640",
+            "reading_token": 4,
+            "anchor": "DEMANDA F PONTA INDU"
+          }
+        ]
+      }
+    ],
+    "identity_source_checks": [
+      {
+        "version": "13.2-identity-source-grounding-v7",
+        "mode": "text",
+        "source_text_sha256": "6ca4ceb10d4e5bff2c5a2e064739f21e37b0b4f523bfa29f5ebfb78e1ad38e1e",
+        "complete": true,
+        "coverage": "synthetic_headers_and_contracted_demand_only",
+        "header_bindings": [
+          {
+            "field": "reference_month",
+            "source_line": 1
+          },
+          {
+            "field": "consumer_unit",
+            "source_line": 2
+          },
+          {
+            "field": "subgroup",
+            "source_line": 3
+          },
+          {
+            "field": "tariff_modality",
+            "source_line": 4
+          },
+          {
+            "field": "total_paid",
+            "source_line": 16
+          }
+        ],
+        "contract_bindings": [
+          {
+            "invoice_item": 0,
+            "source_line": 5,
+            "slot": "unique"
+          }
+        ]
+      }
+    ],
+    "billing_source_checks": [
+      {
+        "version": "13.2-billing-source-grounding-v8",
+        "mode": "text",
+        "source_text_sha256": "6ca4ceb10d4e5bff2c5a2e064739f21e37b0b4f523bfa29f5ebfb78e1ad38e1e",
+        "complete": true,
+        "coverage": "synthetic_billed_demand_and_active_TE_TUSD_only",
+        "columns": [
+          "quantity",
+          "unit_price_taxed",
+          "amount",
+          "pis_cofins_amount",
+          "icms_base",
+          "icms_rate",
+          "icms_amount",
+          "tariff_rate"
+        ],
+        "bindings": [
+          {
+            "invoice_item": 1,
+            "source_line": 9,
+            "value_line": 9,
+            "identity": [
+              "measured_demand",
+              "demand",
+              "unique",
+              "not_applicable",
+              "kW"
+            ]
+          },
+          {
+            "invoice_item": 3,
+            "source_line": 11,
+            "value_line": 11,
+            "identity": [
+              "active_consumption",
+              "energy_te",
+              "peak",
+              "not_applicable",
+              "kWh"
+            ]
+          },
+          {
+            "invoice_item": 4,
+            "source_line": 12,
+            "value_line": 12,
+            "identity": [
+              "active_consumption",
+              "energy_tusd",
+              "peak",
+              "not_applicable",
+              "kWh"
+            ]
+          },
+          {
+            "invoice_item": 5,
+            "source_line": 13,
+            "value_line": 13,
+            "identity": [
+              "active_consumption",
+              "energy_te",
+              "off_peak",
+              "not_applicable",
+              "kWh"
+            ]
+          },
+          {
+            "invoice_item": 6,
+            "source_line": 14,
+            "value_line": 14,
+            "identity": [
+              "active_consumption",
+              "energy_tusd",
+              "off_peak",
+              "not_applicable",
+              "kWh"
+            ]
+          }
+        ]
+      }
+    ],
+    "optional_source_checks": [
+      {
+        "version": "13.2-optional-source-grounding-v9",
+        "mode": "text",
+        "complete": true,
+        "source_text_sha256": "6ca4ceb10d4e5bff2c5a2e064739f21e37b0b4f523bfa29f5ebfb78e1ad38e1e",
+        "coverage": "synthetic_optional_overrun_UFER_UFDR_and_known_absence_notices_only",
+        "absence_bindings": [
+          {
+            "source_line": 21,
+            "groups": [
+              "reactive_energy_excess"
+            ]
+          },
+          {
+            "source_line": 22,
+            "groups": [
+              "reactive_demand_excess"
+            ]
+          },
+          {
+            "source_line": 23,
+            "groups": [
+              "demand_overrun"
+            ]
+          },
+          {
+            "source_line": 24,
+            "groups": [
+              "cosip"
+            ]
+          }
+        ],
+        "absent_groups": [
+          "cosip",
+          "demand_overrun",
+          "reactive_demand_excess",
+          "reactive_energy_excess"
+        ],
+        "bindings": []
+      }
+    ],
+    "ocr_structure_checks": [
+      {
+        "mode": "text",
+        "status": "unchanged",
+        "text_sha256": "6ca4ceb10d4e5bff2c5a2e064739f21e37b0b4f523bfa29f5ebfb78e1ad38e1e",
+        "body_inventory": {
+          "version": "13.2-known-table-inventory-v10",
+          "status": "known_table_only",
+          "source_text_sha256": "6ca4ceb10d4e5bff2c5a2e064739f21e37b0b4f523bfa29f5ebfb78e1ad38e1e",
+          "bindings": [
+            {
+              "group": "primary",
+              "source_line": 9,
+              "value_line": 9
+            },
+            {
+              "group": "primary",
+              "source_line": 11,
+              "value_line": 11
+            },
+            {
+              "group": "primary",
+              "source_line": 12,
+              "value_line": 12
+            },
+            {
+              "group": "primary",
+              "source_line": 13,
+              "value_line": 13
+            },
+            {
+              "group": "primary",
+              "source_line": 14,
+              "value_line": 14
+            },
+            {
+              "group": "idle_demand",
+              "source_line": 10,
+              "value_line": 10
+            },
+            {
+              "group": "DIC",
+              "source_line": 15,
+              "value_line": 15
+            }
+          ],
+          "unknown_body_lines": [],
+          "known_rows_outside_table": [],
+          "coverage": "declared_synthetic_billing_table_only"
+        }
+      }
+    ],
+    "page_source_checks": [
+      {
+        "mode": "text",
+        "version": "13.2-known-page-inventory-v11",
+        "status": "known_source_only",
+        "source_text_sha256": "6ca4ceb10d4e5bff2c5a2e064739f21e37b0b4f523bfa29f5ebfb78e1ad38e1e",
+        "recognized_nonempty_lines": 26,
+        "coverage": "synthetic_protocol_known_fields_sections_and_footer_only"
+      }
+    ]
+  }
+}
