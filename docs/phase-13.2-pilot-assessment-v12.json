@@ -1,0 +1,91 @@
+{
+  "version": "13.2-pilot-assessment-v12",
+  "date": "2026-12-07",
+  "measured_commit": "c79e8d0",
+  "status": "interrupted_before_extraction_response",
+  "stop_reason": "HTTP_503_first_full_generation_no_retry",
+  "authorization_consumed": true,
+  "resume_or_new_calls_authorized": false,
+  "new_requests": 6,
+  "stages": {
+    "models.get": 1,
+    "countTokens": 4,
+    "full.generateContent": 1,
+    "adaptive.generateContent": 0
+  },
+  "received_extractions": 0,
+  "accepted_extractions": 0,
+  "financial_calculations": 0,
+  "patterns_admitted": 0,
+  "candidate_precision_status": "not_measured",
+  "candidate_reuse_status": "not_measured",
+  "economic_comparison_status": "inconclusive_no_adaptive_measurement",
+  "provider_specific_cause": "unknown_error_body_not_preserved_in_measured_v12",
+  "ledger_after": {
+    "attempts": 546,
+    "by_arm": {
+      "adaptive": 144,
+      "full": 189,
+      "historical": 4,
+      "shared_context": 209
+    },
+    "sha256": "a22703e17de8f3bbd33c8d10630921e5f88a50ec2f99f0ce02f0662592dc7ed9",
+    "reserved_cost_equivalent_usd": "4.5696",
+    "interrupted": 0,
+    "paused": false
+  },
+  "historical_rows_preserved": true,
+  "cumulative_attributed": {
+    "full": 294,
+    "adaptive": 249
+  },
+  "new_inference_reservation_equivalent_usd": "0.0136",
+  "new_local_equivalent_usd": "0.000020601379",
+  "actual_api_spend": "expected_Free_Tier_zero_not_billing_audited",
+  "restoration": {
+    "documents": [
+      "v11r2-family-01-case-01",
+      "v11r2-family-01-case-02",
+      "v11r2-family-02-case-01",
+      "v11r2-family-02-case-03"
+    ],
+    "all_approved_hashes_exact": true,
+    "evaluation_or_negative_rendered": false,
+    "external_calls": 0
+  },
+  "regression": {
+    "docs_tests_passed": 328,
+    "provider_diagnostic_tests_new": 5,
+    "initial_suite_errors_missing_old_temp_assets": 3,
+    "old_gen_dev_test_assets_restored_hash_exact": 6,
+    "api_frontend_sources_modified": false
+  },
+  "offline_error_evidence_candidate": {
+    "module": "extraction_poc_provider_evidence_v13.py",
+    "external_calls": 0,
+    "real_credentials_loaded": false,
+    "network_in_tests": "simulated_opener_only",
+    "measured_v12_modified": false,
+    "retry_enabled": false,
+    "retroactive_provider_message_reconstructed": false
+  },
+  "log_sha256": {
+    "execution.log": "2e1109b0e226e1a1626947785f9c1bec4adc9dc56b15f43bd864b7f1b9da6a30",
+    "docs-tests-final.log": "912738fa59e4bf200f179f89818e8d852c1b5cbed3f32805bcfa0396a69032e5",
+    "diagnostic-tests.log": "a29d3d6ad27d9bc81ea84a03934439d3e9b7ce9166b27f8b7839967d92a042e4"
+  },
+  "diagnostic_files_sha256": {
+    "extraction_poc_provider_evidence_v13.py": "766bdde28012f27ee29ec760f9db91663f03734c077f93030c4ba20c9ee465ae",
+    "test_extraction_poc_provider_evidence_v13.py": "13d9ca0d0a0347176654fb8a968c36c127e261c15a180c67b5b46b8872b57e3f"
+  },
+  "sources_consulted": [
+    {
+      "url": "https://aistudio.google.com/docs/troubleshooting#retry-strategy",
+      "consulted_date": "2026-12-07",
+      "scope": "Public guidance only; not an account-specific diagnosis or permission to retry."
+    }
+  ],
+  "architecture_approved": false,
+  "task_13_2_complete": false,
+  "task_13_3_started": false
+}

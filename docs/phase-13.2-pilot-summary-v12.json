@@ -1,0 +1,4222 @@
+{
+  "status": "interrupted",
+  "stop_reason": "pilot_provider_failure_no_retry",
+  "pilot_success": false,
+  "architecture_approved": false,
+  "task_13_2_complete": false,
+  "authorization_consumed": true,
+  "historical_rows_preserved": true,
+  "shared_resources": {
+    "scope": "python_and_descendants_extraction_only",
+    "cpu_seconds": "0.5186336",
+    "sampled_rss_gib_hours": "0.0002350494010915020410323694017",
+    "sampled_tree_peak_rss_kib": 35060,
+    "samples": 1260,
+    "requested_interval_ms": "20.00",
+    "maximum_sample_gap_seconds": "0.021032452000326884",
+    "estimated_local_equivalent_usd": "0.000016756983",
+    "rate_convention": {
+      "cpu_hour_usd": "0.10",
+      "rss_gib_hour_usd": "0.01"
+    },
+    "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+    "limitations": [
+      "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+      "Polling overhead is included; benchmark financial oracle is excluded."
+    ]
+  },
+  "attempts": [
+    {
+      "id": 541,
+      "arm": "shared_context",
+      "method": "models.get",
+      "result": {
+        "status": "available",
+        "method": "models.get",
+        "free_tier_source": "explicit_user_confirmation",
+        "billing_independently_verified": false,
+        "account_quota_independently_verified": false,
+        "http_status": 200,
+        "model_requested": "gemini-3.5-flash-lite",
+        "input_token_limit": 1048576,
+        "output_token_limit": 65536,
+        "model_version": "3.5-flash-lite-07-2026",
+        "duration_ms": 325.138
+      }
+    },
+    {
+      "id": 542,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "result": {
+        "status": "counted",
+        "method": "countTokens",
+        "wait_ms": 5990.509,
+        "http_status": 200,
+        "document_tokens": 560,
+        "duration_ms": 996.505
+      }
+    },
+    {
+      "id": 543,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "result": {
+        "status": "counted",
+        "method": "countTokens",
+        "wait_ms": 4994.523,
+        "http_status": 200,
+        "document_tokens": 560,
+        "duration_ms": 380.961
+      }
+    },
+    {
+      "id": 544,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "result": {
+        "status": "counted",
+        "method": "countTokens",
+        "wait_ms": 5608.049,
+        "http_status": 200,
+        "document_tokens": 560,
+        "duration_ms": 1045.792
+      }
+    },
+    {
+      "id": 545,
+      "arm": "shared_context",
+      "method": "countTokens",
+      "result": {
+        "status": "counted",
+        "method": "countTokens",
+        "wait_ms": 4945.091,
+        "http_status": 200,
+        "document_tokens": 560,
+        "duration_ms": 1472.432
+      }
+    },
+    {
+      "id": 546,
+      "arm": "full",
+      "method": "generateContent",
+      "result": {
+        "status": "http_error",
+        "method": "generateContent",
+        "wait_ms": 4510.308,
+        "http_status": 503,
+        "duration_ms": 1593.545
+      }
+    }
+  ],
+  "rows": [
+    {
+      "document_id": "v11r2-family-01-case-01",
+      "arm": "full",
+      "split": "generation",
+      "format": "native_pdf",
+      "modality": "blue",
+      "condition": "known_layout",
+      "result": {
+        "status": "rejected",
+        "reason": "pilot_provider_failure_no_retry",
+        "llm_used": true
+      },
+      "fatal_stop": "pilot_provider_failure_no_retry",
+      "scoring": {
+        "expected_status": "accept",
+        "accepted": false,
+        "exact_match": false,
+        "field_checks": {
+          "reference_month": false,
+          "consumer_unit": false,
+          "subgroup": false,
+          "tariff_modality": false,
+          "total_paid": false,
+          "items/other_charge/other/not_applicable/not_applicable/DIC/1/item_type": false,
+          "items/other_charge/other/not_applicable/not_applicable/DIC/1/tariff_component": false,
+          "items/other_charge/other/not_applicable/not_applicable/DIC/1/time_slot": false,
+          "items/other_charge/other/not_applicable/not_applicable/DIC/1/reactive_nature": false,
+          "items/other_charge/other/not_applicable/not_applicable/DIC/1/quantity": false,
+          "items/other_charge/other/not_applicable/not_applicable/DIC/1/unit": false,
+          "items/other_charge/other/not_applicable/not_applicable/DIC/1/unit_price_taxed": false,
+          "items/other_charge/other/not_applicable/not_applicable/DIC/1/tariff_rate": false,
+          "items/other_charge/other/not_applicable/not_applicable/DIC/1/amount": false,
+          "items/other_charge/other/not_applicable/not_applicable/DIC/1/pis_cofins_amount": false,
+          "items/other_charge/other/not_applicable/not_applicable/DIC/1/icms_base": false,
+          "items/other_charge/other/not_applicable/not_applicable/DIC/1/icms_rate": false,
+          "items/other_charge/other/not_applicable/not_applicable/DIC/1/icms_amount": false,
+          "items/other_charge/other/not_applicable/not_applicable/DIC/1/other_label": false,
+          "items/contracted_demand/demand/peak/not_applicable//1/item_type": false,
+          "items/contracted_demand/demand/peak/not_applicable//1/tariff_component": false,
+          "items/contracted_demand/demand/peak/not_applicable//1/time_slot": false,
+          "items/contracted_demand/demand/peak/not_applicable//1/reactive_nature": false,
+          "items/contracted_demand/demand/peak/not_applicable//1/quantity": false,
+          "items/contracted_demand/demand/peak/not_applicable//1/unit": false,
+          "items/contracted_demand/demand/peak/not_applicable//1/unit_price_taxed": false,
+          "items/contracted_demand/demand/peak/not_applicable//1/tariff_rate": false,
+          "items/contracted_demand/demand/peak/not_applicable//1/amount": false,
+          "items/contracted_demand/demand/peak/not_applicable//1/pis_cofins_amount": false,
+          "items/contracted_demand/demand/peak/not_applicable//1/icms_base": false,
+          "items/contracted_demand/demand/peak/not_applicable//1/icms_rate": false,
+          "items/contracted_demand/demand/peak/not_applicable//1/icms_amount": false,
+          "items/contracted_demand/demand/off_peak/not_applicable//1/item_type": false,
+          "items/contracted_demand/demand/off_peak/not_applicable//1/tariff_component": false,
+          "items/contracted_demand/demand/off_peak/not_applicable//1/time_slot": false,
+          "items/contracted_demand/demand/off_peak/not_applicable//1/reactive_nature": false,
+          "items/contracted_demand/demand/off_peak/not_applicable//1/quantity": false,
+          "items/contracted_demand/demand/off_peak/not_applicable//1/unit": false,
+          "items/contracted_demand/demand/off_peak/not_applicable//1/unit_price_taxed": false,
+          "items/contracted_demand/demand/off_peak/not_applicable//1/tariff_rate": false,
+          "items/contracted_demand/demand/off_peak/not_applicable//1/amount": false,
+          "items/contracted_demand/demand/off_peak/not_applicable//1/pis_cofins_amount": false,
+          "items/contracted_demand/demand/off_peak/not_applicable//1/icms_base": false,
+          "items/contracted_demand/demand/off_peak/not_applicable//1/icms_rate": false,
+          "items/contracted_demand/demand/off_peak/not_applicable//1/icms_amount": false,
+          "items/metered_demand/demand/peak/not_applicable//1/item_type": false,
+          "items/metered_demand/demand/peak/not_applicable//1/tariff_component": false,
+          "items/metered_demand/demand/peak/not_applicable//1/time_slot": false,
+          "items/metered_demand/demand/peak/not_applicable//1/reactive_nature": false,
+          "items/metered_demand/demand/peak/not_applicable//1/quantity": false,
+          "items/metered_demand/demand/peak/not_applicable//1/unit": false,
+          "items/metered_demand/demand/peak/not_applicable//1/unit_price_taxed": false,
+          "items/metered_demand/demand/peak/not_applicable//1/tariff_rate": false,
+          "items/metered_demand/demand/peak/not_applicable//1/amount": false,
+          "items/metered_demand/demand/peak/not_applicable//1/pis_cofins_amount": false,
+          "items/metered_demand/demand/peak/not_applicable//1/icms_base": false,
+          "items/metered_demand/demand/peak/not_applicable//1/icms_rate": false,
+          "items/metered_demand/demand/peak/not_applicable//1/icms_amount": false,
+          "items/metered_demand/demand/off_peak/not_applicable//1/item_type": false,
+          "items/metered_demand/demand/off_peak/not_applicable//1/tariff_component": false,
+          "items/metered_demand/demand/off_peak/not_applicable//1/time_slot": false,
+          "items/metered_demand/demand/off_peak/not_applicable//1/reactive_nature": false,
+          "items/metered_demand/demand/off_peak/not_applicable//1/quantity": false,
+          "items/metered_demand/demand/off_peak/not_applicable//1/unit": false,
+          "items/metered_demand/demand/off_peak/not_applicable//1/unit_price_taxed": false,
+          "items/metered_demand/demand/off_peak/not_applicable//1/tariff_rate": false,
+          "items/metered_demand/demand/off_peak/not_applicable//1/amount": false,
+          "items/metered_demand/demand/off_peak/not_applicable//1/pis_cofins_amount": false,
+          "items/metered_demand/demand/off_peak/not_applicable//1/icms_base": false,
+          "items/metered_demand/demand/off_peak/not_applicable//1/icms_rate": false,
+          "items/metered_demand/demand/off_peak/not_applicable//1/icms_amount": false,
+          "items/reactive_energy_excess/energy_te/off_peak/inductive//1/item_type": false,
+          "items/reactive_energy_excess/energy_te/off_peak/inductive//1/tariff_component": false,
+          "items/reactive_energy_excess/energy_te/off_peak/inductive//1/time_slot": false,
+          "items/reactive_energy_excess/energy_te/off_peak/inductive//1/reactive_nature": false,
+          "items/reactive_energy_excess/energy_te/off_peak/inductive//1/quantity": false,
+          "items/reactive_energy_excess/energy_te/off_peak/inductive//1/unit": false,
+          "items/reactive_energy_excess/energy_te/off_peak/inductive//1/unit_price_taxed": false,
+          "items/reactive_energy_excess/energy_te/off_peak/inductive//1/tariff_rate": false,
+          "items/reactive_energy_excess/energy_te/off_peak/inductive//1/amount": false,
+          "items/reactive_energy_excess/energy_te/off_peak/inductive//1/pis_cofins_amount": false,
+          "items/reactive_energy_excess/energy_te/off_peak/inductive//1/icms_base": false,
+          "items/reactive_energy_excess/energy_te/off_peak/inductive//1/icms_rate": false,
+          "items/reactive_energy_excess/energy_te/off_peak/inductive//1/icms_amount": false,
+          "items/active_consumption/energy_te/off_peak/not_applicable//1/item_type": false,
+          "items/active_consumption/energy_te/off_peak/not_applicable//1/tariff_component": false,
+          "items/active_consumption/energy_te/off_peak/not_applicable//1/time_slot": false,
+          "items/active_consumption/energy_te/off_peak/not_applicable//1/reactive_nature": false,
+          "items/active_consumption/energy_te/off_peak/not_applicable//1/quantity": false,
+          "items/active_consumption/energy_te/off_peak/not_applicable//1/unit": false,
+          "items/active_consumption/energy_te/off_peak/not_applicable//1/unit_price_taxed": false,
+          "items/active_consumption/energy_te/off_peak/not_applicable//1/tariff_rate": false,
+          "items/active_consumption/energy_te/off_peak/not_applicable//1/amount": false,
+          "items/active_consumption/energy_te/off_peak/not_applicable//1/pis_cofins_amount": false,
+          "items/active_consumption/energy_te/off_peak/not_applicable//1/icms_base": false,
+          "items/active_consumption/energy_te/off_peak/not_applicable//1/icms_rate": false,
+          "items/active_consumption/energy_te/off_peak/not_applicable//1/icms_amount": false,
+          "items/reactive_energy_excess/energy_te/late_night_weekend/capacitive//1/item_type": false,
+          "items/reactive_energy_excess/energy_te/late_night_weekend/capacitive//1/tariff_component": false,
+          "items/reactive_energy_excess/energy_te/late_night_weekend/capacitive//1/time_slot": false,
+          "items/reactive_energy_excess/energy_te/late_night_weekend/capacitive//1/reactive_nature": false,
+          "items/reactive_energy_excess/energy_te/late_night_weekend/capacitive//1/quantity": false,
+          "items/reactive_energy_excess/energy_te/late_night_weekend/capacitive//1/unit": false,
+          "items/reactive_energy_excess/energy_te/late_night_weekend/capacitive//1/unit_price_taxed": false,
+          "items/reactive_energy_excess/energy_te/late_night_weekend/capacitive//1/tariff_rate": false,
+          "items/reactive_energy_excess/energy_te/late_night_weekend/capacitive//1/amount": false,
+          "items/reactive_energy_excess/energy_te/late_night_weekend/capacitive//1/pis_cofins_amount": false,
+          "items/reactive_energy_excess/energy_te/late_night_weekend/capacitive//1/icms_base": false,
+          "items/reactive_energy_excess/energy_te/late_night_weekend/capacitive//1/icms_rate": false,
+          "items/reactive_energy_excess/energy_te/late_night_weekend/capacitive//1/icms_amount": false,
+          "items/reactive_demand_excess/demand/off_peak/not_applicable//1/item_type": false,
+          "items/reactive_demand_excess/demand/off_peak/not_applicable//1/tariff_component": false,
+          "items/reactive_demand_excess/demand/off_peak/not_applicable//1/time_slot": false,
+          "items/reactive_demand_excess/demand/off_peak/not_applicable//1/reactive_nature": false,
+          "items/reactive_demand_excess/demand/off_peak/not_applicable//1/quantity": false,
+          "items/reactive_demand_excess/demand/off_peak/not_applicable//1/unit": false,
+          "items/reactive_demand_excess/demand/off_peak/not_applicable//1/unit_price_taxed": false,
+          "items/reactive_demand_excess/demand/off_peak/not_applicable//1/tariff_rate": false,
+          "items/reactive_demand_excess/demand/off_peak/not_applicable//1/amount": false,
+          "items/reactive_demand_excess/demand/off_peak/not_applicable//1/pis_cofins_amount": false,
+          "items/reactive_demand_excess/demand/off_peak/not_applicable//1/icms_base": false,
+          "items/reactive_demand_excess/demand/off_peak/not_applicable//1/icms_rate": false,
+          "items/reactive_demand_excess/demand/off_peak/not_applicable//1/icms_amount": false,
+          "items/active_consumption/energy_te/peak/not_applicable//1/item_type": false,
+          "items/active_consumption/energy_te/peak/not_applicable//1/tariff_component": false,
+          "items/active_consumption/energy_te/peak/not_applicable//1/time_slot": false,
+          "items/active_consumption/energy_te/peak/not_applicable//1/reactive_nature": false,
+          "items/active_consumption/energy_te/peak/not_applicable//1/quantity": false,
+          "items/active_consumption/energy_te/peak/not_applicable//1/unit": false,
+          "items/active_consumption/energy_te/peak/not_applicable//1/unit_price_taxed": false,
+          "items/active_consumption/energy_te/peak/not_applicable//1/tariff_rate": false,
+          "items/active_consumption/energy_te/peak/not_applicable//1/amount": false,
+          "items/active_consumption/energy_te/peak/not_applicable//1/pis_cofins_amount": false,
+          "items/active_consumption/energy_te/peak/not_applicable//1/icms_base": false,
+          "items/active_consumption/energy_te/peak/not_applicable//1/icms_rate": false,
+          "items/active_consumption/energy_te/peak/not_applicable//1/icms_amount": false,
+          "items/measured_demand/demand/peak/not_applicable//1/item_type": false,
+          "items/measured_demand/demand/peak/not_applicable//1/tariff_component": false,
+          "items/measured_demand/demand/peak/not_applicable//1/time_slot": false,
+          "items/measured_demand/demand/peak/not_applicable//1/reactive_nature": false,
+          "items/measured_demand/demand/peak/not_applicable//1/quantity": false,
+          "items/measured_demand/demand/peak/not_applicable//1/unit": false,
+          "items/measured_demand/demand/peak/not_applicable//1/unit_price_taxed": false,
+          "items/measured_demand/demand/peak/not_applicable//1/tariff_rate": false,
+          "items/measured_demand/demand/peak/not_applicable//1/amount": false,
+          "items/measured_demand/demand/peak/not_applicable//1/pis_cofins_amount": false,
+          "items/measured_demand/demand/peak/not_applicable//1/icms_base": false,
+          "items/measured_demand/demand/peak/not_applicable//1/icms_rate": false,
+          "items/measured_demand/demand/peak/not_applicable//1/icms_amount": false,
+          "items/measured_demand/demand/off_peak/not_applicable//1/item_type": false,
+          "items/measured_demand/demand/off_peak/not_applicable//1/tariff_component": false,
+          "items/measured_demand/demand/off_peak/not_applicable//1/time_slot": false,
+          "items/measured_demand/demand/off_peak/not_applicable//1/reactive_nature": false,
+          "items/measured_demand/demand/off_peak/not_applicable//1/quantity": false,
+          "items/measured_demand/demand/off_peak/not_applicable//1/unit": false,
+          "items/measured_demand/demand/off_peak/not_applicable//1/unit_price_taxed": false,
+          "items/measured_demand/demand/off_peak/not_applicable//1/tariff_rate": false,
+          "items/measured_demand/demand/off_peak/not_applicable//1/amount": false,
+          "items/measured_demand/demand/off_peak/not_applicable//1/pis_cofins_amount": false,
+          "items/measured_demand/demand/off_peak/not_applicable//1/icms_base": false,
+          "items/measured_demand/demand/off_peak/not_applicable//1/icms_rate": false,
+          "items/measured_demand/demand/off_peak/not_applicable//1/icms_amount": false,
+          "items/reactive_energy_excess/energy_te/peak/inductive//1/item_type": false,
+          "items/reactive_energy_excess/energy_te/peak/inductive//1/tariff_component": false,
+          "items/reactive_energy_excess/energy_te/peak/inductive//1/time_slot": false,
+          "items/reactive_energy_excess/energy_te/peak/inductive//1/reactive_nature": false,
+          "items/reactive_energy_excess/energy_te/peak/inductive//1/quantity": false,
+          "items/reactive_energy_excess/energy_te/peak/inductive//1/unit": false,
+          "items/reactive_energy_excess/energy_te/peak/inductive//1/unit_price_taxed": false,
+          "items/reactive_energy_excess/energy_te/peak/inductive//1/tariff_rate": false,
+          "items/reactive_energy_excess/energy_te/peak/inductive//1/amount": false,
+          "items/reactive_energy_excess/energy_te/peak/inductive//1/pis_cofins_amount": false,
+          "items/reactive_energy_excess/energy_te/peak/inductive//1/icms_base": false,
+          "items/reactive_energy_excess/energy_te/peak/inductive//1/icms_rate": false,
+          "items/reactive_energy_excess/energy_te/peak/inductive//1/icms_amount": false,
+          "items/active_consumption/energy_tusd/peak/not_applicable//1/item_type": false,
+          "items/active_consumption/energy_tusd/peak/not_applicable//1/tariff_component": false,
+          "items/active_consumption/energy_tusd/peak/not_applicable//1/time_slot": false,
+          "items/active_consumption/energy_tusd/peak/not_applicable//1/reactive_nature": false,
+          "items/active_consumption/energy_tusd/peak/not_applicable//1/quantity": false,
+          "items/active_consumption/energy_tusd/peak/not_applicable//1/unit": false,
+          "items/active_consumption/energy_tusd/peak/not_applicable//1/unit_price_taxed": false,
+          "items/active_consumption/energy_tusd/peak/not_applicable//1/tariff_rate": false,
+          "items/active_consumption/energy_tusd/peak/not_applicable//1/amount": false,
+          "items/active_consumption/energy_tusd/peak/not_applicable//1/pis_cofins_amount": false,
+          "items/active_consumption/energy_tusd/peak/not_applicable//1/icms_base": false,
+          "items/active_consumption/energy_tusd/peak/not_applicable//1/icms_rate": false,
+          "items/active_consumption/energy_tusd/peak/not_applicable//1/icms_amount": false,
+          "items/active_consumption/energy_tusd/off_peak/not_applicable//1/item_type": false,
+          "items/active_consumption/energy_tusd/off_peak/not_applicable//1/tariff_component": false,
+          "items/active_consumption/energy_tusd/off_peak/not_applicable//1/time_slot": false,
+          "items/active_consumption/energy_tusd/off_peak/not_applicable//1/reactive_nature": false,
+          "items/active_consumption/energy_tusd/off_peak/not_applicable//1/quantity": false,
+          "items/active_consumption/energy_tusd/off_peak/not_applicable//1/unit": false,
+          "items/active_consumption/energy_tusd/off_peak/not_applicable//1/unit_price_taxed": false,
+          "items/active_consumption/energy_tusd/off_peak/not_applicable//1/tariff_rate": false,
+          "items/active_consumption/energy_tusd/off_peak/not_applicable//1/amount": false,
+          "items/active_consumption/energy_tusd/off_peak/not_applicable//1/pis_cofins_amount": false,
+          "items/active_consumption/energy_tusd/off_peak/not_applicable//1/icms_base": false,
+          "items/active_consumption/energy_tusd/off_peak/not_applicable//1/icms_rate": false,
+          "items/active_consumption/energy_tusd/off_peak/not_applicable//1/icms_amount": false,
+          "items/demand_overrun/demand/peak/not_applicable//1/item_type": false,
+          "items/demand_overrun/demand/peak/not_applicable//1/tariff_component": false,
+          "items/demand_overrun/demand/peak/not_applicable//1/time_slot": false,
+          "items/demand_overrun/demand/peak/not_applicable//1/reactive_nature": false,
+          "items/demand_overrun/demand/peak/not_applicable//1/quantity": false,
+          "items/demand_overrun/demand/peak/not_applicable//1/unit": false,
+          "items/demand_overrun/demand/peak/not_applicable//1/unit_price_taxed": false,
+          "items/demand_overrun/demand/peak/not_applicable//1/tariff_rate": false,
+          "items/demand_overrun/demand/peak/not_applicable//1/amount": false,
+          "items/demand_overrun/demand/peak/not_applicable//1/pis_cofins_amount": false,
+          "items/demand_overrun/demand/peak/not_applicable//1/icms_base": false,
+          "items/demand_overrun/demand/peak/not_applicable//1/icms_rate": false,
+          "items/demand_overrun/demand/peak/not_applicable//1/icms_amount": false,
+          "items/demand_overrun/demand/off_peak/not_applicable//1/item_type": false,
+          "items/demand_overrun/demand/off_peak/not_applicable//1/tariff_component": false,
+          "items/demand_overrun/demand/off_peak/not_applicable//1/time_slot": false,
+          "items/demand_overrun/demand/off_peak/not_applicable//1/reactive_nature": false,
+          "items/demand_overrun/demand/off_peak/not_applicable//1/quantity": false,
+          "items/demand_overrun/demand/off_peak/not_applicable//1/unit": false,
+          "items/demand_overrun/demand/off_peak/not_applicable//1/unit_price_taxed": false,
+          "items/demand_overrun/demand/off_peak/not_applicable//1/tariff_rate": false,
+          "items/demand_overrun/demand/off_peak/not_applicable//1/amount": false,
+          "items/demand_overrun/demand/off_peak/not_applicable//1/pis_cofins_amount": false,
+          "items/demand_overrun/demand/off_peak/not_applicable//1/icms_base": false,
+          "items/demand_overrun/demand/off_peak/not_applicable//1/icms_rate": false,
+          "items/demand_overrun/demand/off_peak/not_applicable//1/icms_amount": false
+        },
+        "extra_fields": [],
+        "critical_silent_error": false
+      },
+      "accepted": false,
+      "prevalidation": {
+        "expected_fields": 227,
+        "exact_fields": 0,
+        "by_field": {
+          "reference_month": {
+            "expected": 1,
+            "exact": 0
+          },
+          "consumer_unit": {
+            "expected": 1,
+            "exact": 0
+          },
+          "subgroup": {
+            "expected": 1,
+            "exact": 0
+          },
+          "tariff_modality": {
+            "expected": 1,
+            "exact": 0
+          },
+          "total_paid": {
+            "expected": 1,
+            "exact": 0
+          },
+          "item_type": {
+            "expected": 17,
+            "exact": 0
+          },
+          "tariff_component": {
+            "expected": 17,
+            "exact": 0
+          },
+          "time_slot": {
+            "expected": 17,
+            "exact": 0
+          },
+          "reactive_nature": {
+            "expected": 17,
+            "exact": 0
+          },
+          "quantity": {
+            "expected": 17,
+            "exact": 0
+          },
+          "unit": {
+            "expected": 17,
+            "exact": 0
+          },
+          "unit_price_taxed": {
+            "expected": 17,
+            "exact": 0
+          },
+          "tariff_rate": {
+            "expected": 17,
+            "exact": 0
+          },
+          "amount": {
+            "expected": 17,
+            "exact": 0
+          },
+          "pis_cofins_amount": {
+            "expected": 17,
+            "exact": 0
+          },
+          "icms_base": {
+            "expected": 17,
+            "exact": 0
+          },
+          "icms_rate": {
+            "expected": 17,
+            "exact": 0
+          },
+          "icms_amount": {
+            "expected": 17,
+            "exact": 0
+          },
+          "other_label": {
+            "expected": 1,
+            "exact": 0
+          }
+        },
+        "checks": [
+          {
+            "path": "reference_month",
+            "field": "reference_month",
+            "expected": "2026-01",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "consumer_unit",
+            "field": "consumer_unit",
+            "expected": "0096000001",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "subgroup",
+            "field": "subgroup",
+            "expected": "A4",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "tariff_modality",
+            "field": "tariff_modality",
+            "expected": "blue",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "total_paid",
+            "field": "total_paid",
+            "expected": "11431.32",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/0/item_type",
+            "field": "item_type",
+            "expected": "contracted_demand",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/0/tariff_component",
+            "field": "tariff_component",
+            "expected": "demand",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/0/time_slot",
+            "field": "time_slot",
+            "expected": "peak",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/0/reactive_nature",
+            "field": "reactive_nature",
+            "expected": "not_applicable",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/0/quantity",
+            "field": "quantity",
+            "expected": "101.000",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/0/unit",
+            "field": "unit",
+            "expected": "kW",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/0/unit_price_taxed",
+            "field": "unit_price_taxed",
+            "expected": null,
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/0/tariff_rate",
+            "field": "tariff_rate",
+            "expected": null,
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/0/amount",
+            "field": "amount",
+            "expected": "0.00",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/0/pis_cofins_amount",
+            "field": "pis_cofins_amount",
+            "expected": "0.00",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/0/icms_base",
+            "field": "icms_base",
+            "expected": "0.00",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/0/icms_rate",
+            "field": "icms_rate",
+            "expected": "0.0000",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/0/icms_amount",
+            "field": "icms_amount",
+            "expected": "0.00",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/1/item_type",
+            "field": "item_type",
+            "expected": "measured_demand",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/1/tariff_component",
+            "field": "tariff_component",
+            "expected": "demand",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/1/time_slot",
+            "field": "time_slot",
+            "expected": "peak",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/1/reactive_nature",
+            "field": "reactive_nature",
+            "expected": "not_applicable",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/1/quantity",
+            "field": "quantity",
+            "expected": "115.140",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/1/unit",
+            "field": "unit",
+            "expected": "kW",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/1/unit_price_taxed",
+            "field": "unit_price_taxed",
+            "expected": "26.91375",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/1/tariff_rate",
+            "field": "tariff_rate",
+            "expected": "20.86085",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/1/amount",
+            "field": "amount",
+            "expected": "3098.85",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/1/pis_cofins_amount",
+            "field": "pis_cofins_amount",
+            "expected": "139.14",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/1/icms_base",
+            "field": "icms_base",
+            "expected": "3098.85",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/1/icms_rate",
+            "field": "icms_rate",
+            "expected": "0.1800",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/1/icms_amount",
+            "field": "icms_amount",
+            "expected": "557.79",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/2/item_type",
+            "field": "item_type",
+            "expected": "demand_overrun",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/2/tariff_component",
+            "field": "tariff_component",
+            "expected": "demand",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/2/time_slot",
+            "field": "time_slot",
+            "expected": "peak",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/2/reactive_nature",
+            "field": "reactive_nature",
+            "expected": "not_applicable",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/2/quantity",
+            "field": "quantity",
+            "expected": "14.140",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/2/unit",
+            "field": "unit",
+            "expected": "kW",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/2/unit_price_taxed",
+            "field": "unit_price_taxed",
+            "expected": "53.82750",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/2/tariff_rate",
+            "field": "tariff_rate",
+            "expected": "41.72170",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/2/amount",
+            "field": "amount",
+            "expected": "761.12",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/2/pis_cofins_amount",
+            "field": "pis_cofins_amount",
+            "expected": "34.17",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/2/icms_base",
+            "field": "icms_base",
+            "expected": "761.12",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/2/icms_rate",
+            "field": "icms_rate",
+            "expected": "0.1800",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/2/icms_amount",
+            "field": "icms_amount",
+            "expected": "137.00",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/3/item_type",
+            "field": "item_type",
+            "expected": "contracted_demand",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/3/tariff_component",
+            "field": "tariff_component",
+            "expected": "demand",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/3/time_slot",
+            "field": "time_slot",
+            "expected": "off_peak",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/3/reactive_nature",
+            "field": "reactive_nature",
+            "expected": "not_applicable",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/3/quantity",
+            "field": "quantity",
+            "expected": "174.000",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/3/unit",
+            "field": "unit",
+            "expected": "kW",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/3/unit_price_taxed",
+            "field": "unit_price_taxed",
+            "expected": null,
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/3/tariff_rate",
+            "field": "tariff_rate",
+            "expected": null,
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/3/amount",
+            "field": "amount",
+            "expected": "0.00",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/3/pis_cofins_amount",
+            "field": "pis_cofins_amount",
+            "expected": "0.00",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/3/icms_base",
+            "field": "icms_base",
+            "expected": "0.00",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/3/icms_rate",
+            "field": "icms_rate",
+            "expected": "0.0000",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/3/icms_amount",
+            "field": "icms_amount",
+            "expected": "0.00",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/4/item_type",
+            "field": "item_type",
+            "expected": "measured_demand",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/4/tariff_component",
+            "field": "tariff_component",
+            "expected": "demand",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/4/time_slot",
+            "field": "time_slot",
+            "expected": "off_peak",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/4/reactive_nature",
+            "field": "reactive_nature",
+            "expected": "not_applicable",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/4/quantity",
+            "field": "quantity",
+            "expected": "198.360",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/4/unit",
+            "field": "unit",
+            "expected": "kW",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/4/unit_price_taxed",
+            "field": "unit_price_taxed",
+            "expected": "17.82549",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/4/tariff_rate",
+            "field": "tariff_rate",
+            "expected": "13.81654",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/4/amount",
+            "field": "amount",
+            "expected": "3535.86",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/4/pis_cofins_amount",
+            "field": "pis_cofins_amount",
+            "expected": "158.76",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/4/icms_base",
+            "field": "icms_base",
+            "expected": "3535.86",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/4/icms_rate",
+            "field": "icms_rate",
+            "expected": "0.1800",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/4/icms_amount",
+            "field": "icms_amount",
+            "expected": "636.45",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/5/item_type",
+            "field": "item_type",
+            "expected": "demand_overrun",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/5/tariff_component",
+            "field": "tariff_component",
+            "expected": "demand",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/5/time_slot",
+            "field": "time_slot",
+            "expected": "off_peak",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/5/reactive_nature",
+            "field": "reactive_nature",
+            "expected": "not_applicable",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/5/quantity",
+            "field": "quantity",
+            "expected": "24.360",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/5/unit",
+            "field": "unit",
+            "expected": "kW",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/5/unit_price_taxed",
+            "field": "unit_price_taxed",
+            "expected": "35.65098",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/5/tariff_rate",
+            "field": "tariff_rate",
+            "expected": "27.63307",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/5/amount",
+            "field": "amount",
+            "expected": "868.46",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/5/pis_cofins_amount",
+            "field": "pis_cofins_amount",
+            "expected": "38.99",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/5/icms_base",
+            "field": "icms_base",
+            "expected": "868.46",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/5/icms_rate",
+            "field": "icms_rate",
+            "expected": "0.1800",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/5/icms_amount",
+            "field": "icms_amount",
+            "expected": "156.32",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/6/item_type",
+            "field": "item_type",
+            "expected": "active_consumption",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/6/tariff_component",
+            "field": "tariff_component",
+            "expected": "energy_te",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/6/time_slot",
+            "field": "time_slot",
+            "expected": "peak",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/6/reactive_nature",
+            "field": "reactive_nature",
+            "expected": "not_applicable",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/6/quantity",
+            "field": "quantity",
+            "expected": "719.413",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/6/unit",
+            "field": "unit",
+            "expected": "kWh",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/6/unit_price_taxed",
+            "field": "unit_price_taxed",
+            "expected": "0.37123",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/6/tariff_rate",
+            "field": "tariff_rate",
+            "expected": "0.28774",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/6/amount",
+            "field": "amount",
+            "expected": "267.07",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/6/pis_cofins_amount",
+            "field": "pis_cofins_amount",
+            "expected": "11.99",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/6/icms_base",
+            "field": "icms_base",
+            "expected": "267.07",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/6/icms_rate",
+            "field": "icms_rate",
+            "expected": "0.1800",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/6/icms_amount",
+            "field": "icms_amount",
+            "expected": "48.07",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/7/item_type",
+            "field": "item_type",
+            "expected": "active_consumption",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/7/tariff_component",
+            "field": "tariff_component",
+            "expected": "energy_tusd",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/7/time_slot",
+            "field": "time_slot",
+            "expected": "peak",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/7/reactive_nature",
+            "field": "reactive_nature",
+            "expected": "not_applicable",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/7/quantity",
+            "field": "quantity",
+            "expected": "719.413",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/7/unit",
+            "field": "unit",
+            "expected": "kWh",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/7/unit_price_taxed",
+            "field": "unit_price_taxed",
+            "expected": "0.84531",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/7/tariff_rate",
+            "field": "tariff_rate",
+            "expected": "0.65520",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/7/amount",
+            "field": "amount",
+            "expected": "608.13",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/7/pis_cofins_amount",
+            "field": "pis_cofins_amount",
+            "expected": "27.31",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/7/icms_base",
+            "field": "icms_base",
+            "expected": "608.13",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/7/icms_rate",
+            "field": "icms_rate",
+            "expected": "0.1800",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/7/icms_amount",
+            "field": "icms_amount",
+            "expected": "109.46",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/8/item_type",
+            "field": "item_type",
+            "expected": "active_consumption",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/8/tariff_component",
+            "field": "tariff_component",
+            "expected": "energy_te",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/8/time_slot",
+            "field": "time_slot",
+            "expected": "off_peak",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/8/reactive_nature",
+            "field": "reactive_nature",
+            "expected": "not_applicable",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/8/quantity",
+            "field": "quantity",
+            "expected": "3811.729",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/8/unit",
+            "field": "unit",
+            "expected": "kWh",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/8/unit_price_taxed",
+            "field": "unit_price_taxed",
+            "expected": "0.37123",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/8/tariff_rate",
+            "field": "tariff_rate",
+            "expected": "0.28774",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/8/amount",
+            "field": "amount",
+            "expected": "1415.03",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/8/pis_cofins_amount",
+            "field": "pis_cofins_amount",
+            "expected": "63.53",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/8/icms_base",
+            "field": "icms_base",
+            "expected": "1415.03",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/8/icms_rate",
+            "field": "icms_rate",
+            "expected": "0.1800",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/8/icms_amount",
+            "field": "icms_amount",
+            "expected": "254.71",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/9/item_type",
+            "field": "item_type",
+            "expected": "active_consumption",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/9/tariff_component",
+            "field": "tariff_component",
+            "expected": "energy_tusd",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/9/time_slot",
+            "field": "time_slot",
+            "expected": "off_peak",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/9/reactive_nature",
+            "field": "reactive_nature",
+            "expected": "not_applicable",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/9/quantity",
+            "field": "quantity",
+            "expected": "3811.729",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/9/unit",
+            "field": "unit",
+            "expected": "kWh",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/9/unit_price_taxed",
+            "field": "unit_price_taxed",
+            "expected": "0.17957",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/9/tariff_rate",
+            "field": "tariff_rate",
+            "expected": "0.13918",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/9/amount",
+            "field": "amount",
+            "expected": "684.47",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/9/pis_cofins_amount",
+            "field": "pis_cofins_amount",
+            "expected": "30.73",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/9/icms_base",
+            "field": "icms_base",
+            "expected": "684.47",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/9/icms_rate",
+            "field": "icms_rate",
+            "expected": "0.1800",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/9/icms_amount",
+            "field": "icms_amount",
+            "expected": "123.20",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/10/item_type",
+            "field": "item_type",
+            "expected": "reactive_energy_excess",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/10/tariff_component",
+            "field": "tariff_component",
+            "expected": "energy_te",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/10/time_slot",
+            "field": "time_slot",
+            "expected": "peak",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/10/reactive_nature",
+            "field": "reactive_nature",
+            "expected": "inductive",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/10/quantity",
+            "field": "quantity",
+            "expected": "16.437",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/10/unit",
+            "field": "unit",
+            "expected": "kWh",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/10/unit_price_taxed",
+            "field": "unit_price_taxed",
+            "expected": "0.37123",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/10/tariff_rate",
+            "field": "tariff_rate",
+            "expected": "0.28774",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/10/amount",
+            "field": "amount",
+            "expected": "6.10",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/10/pis_cofins_amount",
+            "field": "pis_cofins_amount",
+            "expected": "0.27",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/10/icms_base",
+            "field": "icms_base",
+            "expected": "6.10",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/10/icms_rate",
+            "field": "icms_rate",
+            "expected": "0.1800",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/10/icms_amount",
+            "field": "icms_amount",
+            "expected": "1.10",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/11/item_type",
+            "field": "item_type",
+            "expected": "reactive_energy_excess",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/11/tariff_component",
+            "field": "tariff_component",
+            "expected": "energy_te",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/11/time_slot",
+            "field": "time_slot",
+            "expected": "off_peak",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/11/reactive_nature",
+            "field": "reactive_nature",
+            "expected": "inductive",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/11/quantity",
+            "field": "quantity",
+            "expected": "27.619",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/11/unit",
+            "field": "unit",
+            "expected": "kWh",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/11/unit_price_taxed",
+            "field": "unit_price_taxed",
+            "expected": "0.37123",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/11/tariff_rate",
+            "field": "tariff_rate",
+            "expected": "0.28774",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/11/amount",
+            "field": "amount",
+            "expected": "10.25",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/11/pis_cofins_amount",
+            "field": "pis_cofins_amount",
+            "expected": "0.46",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/11/icms_base",
+            "field": "icms_base",
+            "expected": "10.25",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/11/icms_rate",
+            "field": "icms_rate",
+            "expected": "0.1800",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/11/icms_amount",
+            "field": "icms_amount",
+            "expected": "1.85",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/12/item_type",
+            "field": "item_type",
+            "expected": "reactive_energy_excess",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/12/tariff_component",
+            "field": "tariff_component",
+            "expected": "energy_te",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/12/time_slot",
+            "field": "time_slot",
+            "expected": "late_night_weekend",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/12/reactive_nature",
+            "field": "reactive_nature",
+            "expected": "capacitive",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/12/quantity",
+            "field": "quantity",
+            "expected": "7.283",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/12/unit",
+            "field": "unit",
+            "expected": "kWh",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/12/unit_price_taxed",
+            "field": "unit_price_taxed",
+            "expected": "0.37123",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/12/tariff_rate",
+            "field": "tariff_rate",
+            "expected": "0.28774",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/12/amount",
+            "field": "amount",
+            "expected": "2.70",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/12/pis_cofins_amount",
+            "field": "pis_cofins_amount",
+            "expected": "0.12",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/12/icms_base",
+            "field": "icms_base",
+            "expected": "2.70",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/12/icms_rate",
+            "field": "icms_rate",
+            "expected": "0.1800",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/12/icms_amount",
+            "field": "icms_amount",
+            "expected": "0.49",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/13/item_type",
+            "field": "item_type",
+            "expected": "reactive_demand_excess",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/13/tariff_component",
+            "field": "tariff_component",
+            "expected": "demand",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/13/time_slot",
+            "field": "time_slot",
+            "expected": "off_peak",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/13/reactive_nature",
+            "field": "reactive_nature",
+            "expected": "not_applicable",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/13/quantity",
+            "field": "quantity",
+            "expected": "11.483",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/13/unit",
+            "field": "unit",
+            "expected": "kW",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/13/unit_price_taxed",
+            "field": "unit_price_taxed",
+            "expected": "17.82549",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/13/tariff_rate",
+            "field": "tariff_rate",
+            "expected": "13.81654",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/13/amount",
+            "field": "amount",
+            "expected": "204.69",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/13/pis_cofins_amount",
+            "field": "pis_cofins_amount",
+            "expected": "9.19",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/13/icms_base",
+            "field": "icms_base",
+            "expected": "204.69",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/13/icms_rate",
+            "field": "icms_rate",
+            "expected": "0.1800",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/13/icms_amount",
+            "field": "icms_amount",
+            "expected": "36.84",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/14/item_type",
+            "field": "item_type",
+            "expected": "other_charge",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/14/tariff_component",
+            "field": "tariff_component",
+            "expected": "other",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/14/time_slot",
+            "field": "time_slot",
+            "expected": "not_applicable",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/14/reactive_nature",
+            "field": "reactive_nature",
+            "expected": "not_applicable",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/14/quantity",
+            "field": "quantity",
+            "expected": null,
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/14/unit",
+            "field": "unit",
+            "expected": null,
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/14/unit_price_taxed",
+            "field": "unit_price_taxed",
+            "expected": null,
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/14/tariff_rate",
+            "field": "tariff_rate",
+            "expected": null,
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/14/amount",
+            "field": "amount",
+            "expected": "-31.41",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/14/pis_cofins_amount",
+            "field": "pis_cofins_amount",
+            "expected": "0.00",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/14/icms_base",
+            "field": "icms_base",
+            "expected": "0.00",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/14/icms_rate",
+            "field": "icms_rate",
+            "expected": "0.0000",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/14/icms_amount",
+            "field": "icms_amount",
+            "expected": "0.00",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/14/other_label",
+            "field": "other_label",
+            "expected": "DIC",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/15/item_type",
+            "field": "item_type",
+            "expected": "metered_demand",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/15/tariff_component",
+            "field": "tariff_component",
+            "expected": "demand",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/15/time_slot",
+            "field": "time_slot",
+            "expected": "peak",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/15/reactive_nature",
+            "field": "reactive_nature",
+            "expected": "not_applicable",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/15/quantity",
+            "field": "quantity",
+            "expected": "115.140",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/15/unit",
+            "field": "unit",
+            "expected": "kW",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/15/unit_price_taxed",
+            "field": "unit_price_taxed",
+            "expected": null,
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/15/tariff_rate",
+            "field": "tariff_rate",
+            "expected": null,
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/15/amount",
+            "field": "amount",
+            "expected": "0.00",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/15/pis_cofins_amount",
+            "field": "pis_cofins_amount",
+            "expected": "0.00",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/15/icms_base",
+            "field": "icms_base",
+            "expected": "0.00",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/15/icms_rate",
+            "field": "icms_rate",
+            "expected": "0.0000",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/15/icms_amount",
+            "field": "icms_amount",
+            "expected": "0.00",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/16/item_type",
+            "field": "item_type",
+            "expected": "metered_demand",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/16/tariff_component",
+            "field": "tariff_component",
+            "expected": "demand",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/16/time_slot",
+            "field": "time_slot",
+            "expected": "off_peak",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/16/reactive_nature",
+            "field": "reactive_nature",
+            "expected": "not_applicable",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/16/quantity",
+            "field": "quantity",
+            "expected": "198.360",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/16/unit",
+            "field": "unit",
+            "expected": "kW",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/16/unit_price_taxed",
+            "field": "unit_price_taxed",
+            "expected": null,
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/16/tariff_rate",
+            "field": "tariff_rate",
+            "expected": null,
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/16/amount",
+            "field": "amount",
+            "expected": "0.00",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/16/pis_cofins_amount",
+            "field": "pis_cofins_amount",
+            "expected": "0.00",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/16/icms_base",
+            "field": "icms_base",
+            "expected": "0.00",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/16/icms_rate",
+            "field": "icms_rate",
+            "expected": "0.0000",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/16/icms_amount",
+            "field": "icms_amount",
+            "expected": "0.00",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          }
+        ],
+        "extra_fields_or_items": [],
+        "expected_items": 17,
+        "observed_items": 0,
+        "exact_items": 0,
+        "unmatched_observed_items": 0,
+        "item_recall": "0.000000",
+        "item_precision": null,
+        "exact_match": false,
+        "alignment": "maximum_field_agreement_one_to_one_v2",
+        "observation_truncated_items": 0
+      },
+      "postvalidation": {
+        "expected_fields": 227,
+        "exact_fields": 0,
+        "by_field": {
+          "reference_month": {
+            "expected": 1,
+            "exact": 0
+          },
+          "consumer_unit": {
+            "expected": 1,
+            "exact": 0
+          },
+          "subgroup": {
+            "expected": 1,
+            "exact": 0
+          },
+          "tariff_modality": {
+            "expected": 1,
+            "exact": 0
+          },
+          "total_paid": {
+            "expected": 1,
+            "exact": 0
+          },
+          "item_type": {
+            "expected": 17,
+            "exact": 0
+          },
+          "tariff_component": {
+            "expected": 17,
+            "exact": 0
+          },
+          "time_slot": {
+            "expected": 17,
+            "exact": 0
+          },
+          "reactive_nature": {
+            "expected": 17,
+            "exact": 0
+          },
+          "quantity": {
+            "expected": 17,
+            "exact": 0
+          },
+          "unit": {
+            "expected": 17,
+            "exact": 0
+          },
+          "unit_price_taxed": {
+            "expected": 17,
+            "exact": 0
+          },
+          "tariff_rate": {
+            "expected": 17,
+            "exact": 0
+          },
+          "amount": {
+            "expected": 17,
+            "exact": 0
+          },
+          "pis_cofins_amount": {
+            "expected": 17,
+            "exact": 0
+          },
+          "icms_base": {
+            "expected": 17,
+            "exact": 0
+          },
+          "icms_rate": {
+            "expected": 17,
+            "exact": 0
+          },
+          "icms_amount": {
+            "expected": 17,
+            "exact": 0
+          },
+          "other_label": {
+            "expected": 1,
+            "exact": 0
+          }
+        },
+        "checks": [
+          {
+            "path": "reference_month",
+            "field": "reference_month",
+            "expected": "2026-01",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "consumer_unit",
+            "field": "consumer_unit",
+            "expected": "0096000001",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "subgroup",
+            "field": "subgroup",
+            "expected": "A4",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "tariff_modality",
+            "field": "tariff_modality",
+            "expected": "blue",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "total_paid",
+            "field": "total_paid",
+            "expected": "11431.32",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/0/item_type",
+            "field": "item_type",
+            "expected": "contracted_demand",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/0/tariff_component",
+            "field": "tariff_component",
+            "expected": "demand",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/0/time_slot",
+            "field": "time_slot",
+            "expected": "peak",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/0/reactive_nature",
+            "field": "reactive_nature",
+            "expected": "not_applicable",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/0/quantity",
+            "field": "quantity",
+            "expected": "101.000",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/0/unit",
+            "field": "unit",
+            "expected": "kW",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/0/unit_price_taxed",
+            "field": "unit_price_taxed",
+            "expected": null,
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/0/tariff_rate",
+            "field": "tariff_rate",
+            "expected": null,
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/0/amount",
+            "field": "amount",
+            "expected": "0.00",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/0/pis_cofins_amount",
+            "field": "pis_cofins_amount",
+            "expected": "0.00",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/0/icms_base",
+            "field": "icms_base",
+            "expected": "0.00",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/0/icms_rate",
+            "field": "icms_rate",
+            "expected": "0.0000",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/0/icms_amount",
+            "field": "icms_amount",
+            "expected": "0.00",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/1/item_type",
+            "field": "item_type",
+            "expected": "measured_demand",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/1/tariff_component",
+            "field": "tariff_component",
+            "expected": "demand",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/1/time_slot",
+            "field": "time_slot",
+            "expected": "peak",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/1/reactive_nature",
+            "field": "reactive_nature",
+            "expected": "not_applicable",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/1/quantity",
+            "field": "quantity",
+            "expected": "115.140",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/1/unit",
+            "field": "unit",
+            "expected": "kW",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/1/unit_price_taxed",
+            "field": "unit_price_taxed",
+            "expected": "26.91375",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/1/tariff_rate",
+            "field": "tariff_rate",
+            "expected": "20.86085",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/1/amount",
+            "field": "amount",
+            "expected": "3098.85",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/1/pis_cofins_amount",
+            "field": "pis_cofins_amount",
+            "expected": "139.14",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/1/icms_base",
+            "field": "icms_base",
+            "expected": "3098.85",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/1/icms_rate",
+            "field": "icms_rate",
+            "expected": "0.1800",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/1/icms_amount",
+            "field": "icms_amount",
+            "expected": "557.79",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/2/item_type",
+            "field": "item_type",
+            "expected": "demand_overrun",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/2/tariff_component",
+            "field": "tariff_component",
+            "expected": "demand",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/2/time_slot",
+            "field": "time_slot",
+            "expected": "peak",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/2/reactive_nature",
+            "field": "reactive_nature",
+            "expected": "not_applicable",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/2/quantity",
+            "field": "quantity",
+            "expected": "14.140",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/2/unit",
+            "field": "unit",
+            "expected": "kW",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/2/unit_price_taxed",
+            "field": "unit_price_taxed",
+            "expected": "53.82750",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/2/tariff_rate",
+            "field": "tariff_rate",
+            "expected": "41.72170",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/2/amount",
+            "field": "amount",
+            "expected": "761.12",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/2/pis_cofins_amount",
+            "field": "pis_cofins_amount",
+            "expected": "34.17",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/2/icms_base",
+            "field": "icms_base",
+            "expected": "761.12",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/2/icms_rate",
+            "field": "icms_rate",
+            "expected": "0.1800",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/2/icms_amount",
+            "field": "icms_amount",
+            "expected": "137.00",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/3/item_type",
+            "field": "item_type",
+            "expected": "contracted_demand",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/3/tariff_component",
+            "field": "tariff_component",
+            "expected": "demand",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/3/time_slot",
+            "field": "time_slot",
+            "expected": "off_peak",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/3/reactive_nature",
+            "field": "reactive_nature",
+            "expected": "not_applicable",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/3/quantity",
+            "field": "quantity",
+            "expected": "174.000",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/3/unit",
+            "field": "unit",
+            "expected": "kW",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/3/unit_price_taxed",
+            "field": "unit_price_taxed",
+            "expected": null,
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/3/tariff_rate",
+            "field": "tariff_rate",
+            "expected": null,
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/3/amount",
+            "field": "amount",
+            "expected": "0.00",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/3/pis_cofins_amount",
+            "field": "pis_cofins_amount",
+            "expected": "0.00",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/3/icms_base",
+            "field": "icms_base",
+            "expected": "0.00",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/3/icms_rate",
+            "field": "icms_rate",
+            "expected": "0.0000",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/3/icms_amount",
+            "field": "icms_amount",
+            "expected": "0.00",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/4/item_type",
+            "field": "item_type",
+            "expected": "measured_demand",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/4/tariff_component",
+            "field": "tariff_component",
+            "expected": "demand",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/4/time_slot",
+            "field": "time_slot",
+            "expected": "off_peak",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/4/reactive_nature",
+            "field": "reactive_nature",
+            "expected": "not_applicable",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/4/quantity",
+            "field": "quantity",
+            "expected": "198.360",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/4/unit",
+            "field": "unit",
+            "expected": "kW",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/4/unit_price_taxed",
+            "field": "unit_price_taxed",
+            "expected": "17.82549",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/4/tariff_rate",
+            "field": "tariff_rate",
+            "expected": "13.81654",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/4/amount",
+            "field": "amount",
+            "expected": "3535.86",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/4/pis_cofins_amount",
+            "field": "pis_cofins_amount",
+            "expected": "158.76",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/4/icms_base",
+            "field": "icms_base",
+            "expected": "3535.86",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/4/icms_rate",
+            "field": "icms_rate",
+            "expected": "0.1800",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/4/icms_amount",
+            "field": "icms_amount",
+            "expected": "636.45",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/5/item_type",
+            "field": "item_type",
+            "expected": "demand_overrun",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/5/tariff_component",
+            "field": "tariff_component",
+            "expected": "demand",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/5/time_slot",
+            "field": "time_slot",
+            "expected": "off_peak",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/5/reactive_nature",
+            "field": "reactive_nature",
+            "expected": "not_applicable",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/5/quantity",
+            "field": "quantity",
+            "expected": "24.360",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/5/unit",
+            "field": "unit",
+            "expected": "kW",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/5/unit_price_taxed",
+            "field": "unit_price_taxed",
+            "expected": "35.65098",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/5/tariff_rate",
+            "field": "tariff_rate",
+            "expected": "27.63307",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/5/amount",
+            "field": "amount",
+            "expected": "868.46",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/5/pis_cofins_amount",
+            "field": "pis_cofins_amount",
+            "expected": "38.99",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/5/icms_base",
+            "field": "icms_base",
+            "expected": "868.46",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/5/icms_rate",
+            "field": "icms_rate",
+            "expected": "0.1800",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/5/icms_amount",
+            "field": "icms_amount",
+            "expected": "156.32",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/6/item_type",
+            "field": "item_type",
+            "expected": "active_consumption",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/6/tariff_component",
+            "field": "tariff_component",
+            "expected": "energy_te",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/6/time_slot",
+            "field": "time_slot",
+            "expected": "peak",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/6/reactive_nature",
+            "field": "reactive_nature",
+            "expected": "not_applicable",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/6/quantity",
+            "field": "quantity",
+            "expected": "719.413",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/6/unit",
+            "field": "unit",
+            "expected": "kWh",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/6/unit_price_taxed",
+            "field": "unit_price_taxed",
+            "expected": "0.37123",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/6/tariff_rate",
+            "field": "tariff_rate",
+            "expected": "0.28774",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/6/amount",
+            "field": "amount",
+            "expected": "267.07",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/6/pis_cofins_amount",
+            "field": "pis_cofins_amount",
+            "expected": "11.99",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/6/icms_base",
+            "field": "icms_base",
+            "expected": "267.07",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/6/icms_rate",
+            "field": "icms_rate",
+            "expected": "0.1800",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/6/icms_amount",
+            "field": "icms_amount",
+            "expected": "48.07",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/7/item_type",
+            "field": "item_type",
+            "expected": "active_consumption",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/7/tariff_component",
+            "field": "tariff_component",
+            "expected": "energy_tusd",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/7/time_slot",
+            "field": "time_slot",
+            "expected": "peak",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/7/reactive_nature",
+            "field": "reactive_nature",
+            "expected": "not_applicable",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/7/quantity",
+            "field": "quantity",
+            "expected": "719.413",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/7/unit",
+            "field": "unit",
+            "expected": "kWh",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/7/unit_price_taxed",
+            "field": "unit_price_taxed",
+            "expected": "0.84531",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/7/tariff_rate",
+            "field": "tariff_rate",
+            "expected": "0.65520",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/7/amount",
+            "field": "amount",
+            "expected": "608.13",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/7/pis_cofins_amount",
+            "field": "pis_cofins_amount",
+            "expected": "27.31",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/7/icms_base",
+            "field": "icms_base",
+            "expected": "608.13",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/7/icms_rate",
+            "field": "icms_rate",
+            "expected": "0.1800",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/7/icms_amount",
+            "field": "icms_amount",
+            "expected": "109.46",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/8/item_type",
+            "field": "item_type",
+            "expected": "active_consumption",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/8/tariff_component",
+            "field": "tariff_component",
+            "expected": "energy_te",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/8/time_slot",
+            "field": "time_slot",
+            "expected": "off_peak",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/8/reactive_nature",
+            "field": "reactive_nature",
+            "expected": "not_applicable",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/8/quantity",
+            "field": "quantity",
+            "expected": "3811.729",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/8/unit",
+            "field": "unit",
+            "expected": "kWh",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/8/unit_price_taxed",
+            "field": "unit_price_taxed",
+            "expected": "0.37123",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/8/tariff_rate",
+            "field": "tariff_rate",
+            "expected": "0.28774",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/8/amount",
+            "field": "amount",
+            "expected": "1415.03",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/8/pis_cofins_amount",
+            "field": "pis_cofins_amount",
+            "expected": "63.53",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/8/icms_base",
+            "field": "icms_base",
+            "expected": "1415.03",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/8/icms_rate",
+            "field": "icms_rate",
+            "expected": "0.1800",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/8/icms_amount",
+            "field": "icms_amount",
+            "expected": "254.71",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/9/item_type",
+            "field": "item_type",
+            "expected": "active_consumption",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/9/tariff_component",
+            "field": "tariff_component",
+            "expected": "energy_tusd",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/9/time_slot",
+            "field": "time_slot",
+            "expected": "off_peak",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/9/reactive_nature",
+            "field": "reactive_nature",
+            "expected": "not_applicable",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/9/quantity",
+            "field": "quantity",
+            "expected": "3811.729",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/9/unit",
+            "field": "unit",
+            "expected": "kWh",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/9/unit_price_taxed",
+            "field": "unit_price_taxed",
+            "expected": "0.17957",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/9/tariff_rate",
+            "field": "tariff_rate",
+            "expected": "0.13918",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/9/amount",
+            "field": "amount",
+            "expected": "684.47",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/9/pis_cofins_amount",
+            "field": "pis_cofins_amount",
+            "expected": "30.73",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/9/icms_base",
+            "field": "icms_base",
+            "expected": "684.47",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/9/icms_rate",
+            "field": "icms_rate",
+            "expected": "0.1800",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/9/icms_amount",
+            "field": "icms_amount",
+            "expected": "123.20",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/10/item_type",
+            "field": "item_type",
+            "expected": "reactive_energy_excess",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/10/tariff_component",
+            "field": "tariff_component",
+            "expected": "energy_te",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/10/time_slot",
+            "field": "time_slot",
+            "expected": "peak",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/10/reactive_nature",
+            "field": "reactive_nature",
+            "expected": "inductive",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/10/quantity",
+            "field": "quantity",
+            "expected": "16.437",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/10/unit",
+            "field": "unit",
+            "expected": "kWh",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/10/unit_price_taxed",
+            "field": "unit_price_taxed",
+            "expected": "0.37123",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/10/tariff_rate",
+            "field": "tariff_rate",
+            "expected": "0.28774",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/10/amount",
+            "field": "amount",
+            "expected": "6.10",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/10/pis_cofins_amount",
+            "field": "pis_cofins_amount",
+            "expected": "0.27",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/10/icms_base",
+            "field": "icms_base",
+            "expected": "6.10",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/10/icms_rate",
+            "field": "icms_rate",
+            "expected": "0.1800",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/10/icms_amount",
+            "field": "icms_amount",
+            "expected": "1.10",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/11/item_type",
+            "field": "item_type",
+            "expected": "reactive_energy_excess",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/11/tariff_component",
+            "field": "tariff_component",
+            "expected": "energy_te",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/11/time_slot",
+            "field": "time_slot",
+            "expected": "off_peak",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/11/reactive_nature",
+            "field": "reactive_nature",
+            "expected": "inductive",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/11/quantity",
+            "field": "quantity",
+            "expected": "27.619",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/11/unit",
+            "field": "unit",
+            "expected": "kWh",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/11/unit_price_taxed",
+            "field": "unit_price_taxed",
+            "expected": "0.37123",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/11/tariff_rate",
+            "field": "tariff_rate",
+            "expected": "0.28774",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/11/amount",
+            "field": "amount",
+            "expected": "10.25",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/11/pis_cofins_amount",
+            "field": "pis_cofins_amount",
+            "expected": "0.46",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/11/icms_base",
+            "field": "icms_base",
+            "expected": "10.25",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/11/icms_rate",
+            "field": "icms_rate",
+            "expected": "0.1800",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/11/icms_amount",
+            "field": "icms_amount",
+            "expected": "1.85",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/12/item_type",
+            "field": "item_type",
+            "expected": "reactive_energy_excess",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/12/tariff_component",
+            "field": "tariff_component",
+            "expected": "energy_te",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/12/time_slot",
+            "field": "time_slot",
+            "expected": "late_night_weekend",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/12/reactive_nature",
+            "field": "reactive_nature",
+            "expected": "capacitive",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/12/quantity",
+            "field": "quantity",
+            "expected": "7.283",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/12/unit",
+            "field": "unit",
+            "expected": "kWh",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/12/unit_price_taxed",
+            "field": "unit_price_taxed",
+            "expected": "0.37123",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/12/tariff_rate",
+            "field": "tariff_rate",
+            "expected": "0.28774",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/12/amount",
+            "field": "amount",
+            "expected": "2.70",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/12/pis_cofins_amount",
+            "field": "pis_cofins_amount",
+            "expected": "0.12",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/12/icms_base",
+            "field": "icms_base",
+            "expected": "2.70",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/12/icms_rate",
+            "field": "icms_rate",
+            "expected": "0.1800",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/12/icms_amount",
+            "field": "icms_amount",
+            "expected": "0.49",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/13/item_type",
+            "field": "item_type",
+            "expected": "reactive_demand_excess",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/13/tariff_component",
+            "field": "tariff_component",
+            "expected": "demand",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/13/time_slot",
+            "field": "time_slot",
+            "expected": "off_peak",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/13/reactive_nature",
+            "field": "reactive_nature",
+            "expected": "not_applicable",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/13/quantity",
+            "field": "quantity",
+            "expected": "11.483",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/13/unit",
+            "field": "unit",
+            "expected": "kW",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/13/unit_price_taxed",
+            "field": "unit_price_taxed",
+            "expected": "17.82549",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/13/tariff_rate",
+            "field": "tariff_rate",
+            "expected": "13.81654",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/13/amount",
+            "field": "amount",
+            "expected": "204.69",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/13/pis_cofins_amount",
+            "field": "pis_cofins_amount",
+            "expected": "9.19",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/13/icms_base",
+            "field": "icms_base",
+            "expected": "204.69",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/13/icms_rate",
+            "field": "icms_rate",
+            "expected": "0.1800",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/13/icms_amount",
+            "field": "icms_amount",
+            "expected": "36.84",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/14/item_type",
+            "field": "item_type",
+            "expected": "other_charge",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/14/tariff_component",
+            "field": "tariff_component",
+            "expected": "other",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/14/time_slot",
+            "field": "time_slot",
+            "expected": "not_applicable",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/14/reactive_nature",
+            "field": "reactive_nature",
+            "expected": "not_applicable",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/14/quantity",
+            "field": "quantity",
+            "expected": null,
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/14/unit",
+            "field": "unit",
+            "expected": null,
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/14/unit_price_taxed",
+            "field": "unit_price_taxed",
+            "expected": null,
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/14/tariff_rate",
+            "field": "tariff_rate",
+            "expected": null,
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/14/amount",
+            "field": "amount",
+            "expected": "-31.41",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/14/pis_cofins_amount",
+            "field": "pis_cofins_amount",
+            "expected": "0.00",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/14/icms_base",
+            "field": "icms_base",
+            "expected": "0.00",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/14/icms_rate",
+            "field": "icms_rate",
+            "expected": "0.0000",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/14/icms_amount",
+            "field": "icms_amount",
+            "expected": "0.00",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/14/other_label",
+            "field": "other_label",
+            "expected": "DIC",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/15/item_type",
+            "field": "item_type",
+            "expected": "metered_demand",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/15/tariff_component",
+            "field": "tariff_component",
+            "expected": "demand",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/15/time_slot",
+            "field": "time_slot",
+            "expected": "peak",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/15/reactive_nature",
+            "field": "reactive_nature",
+            "expected": "not_applicable",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/15/quantity",
+            "field": "quantity",
+            "expected": "115.140",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/15/unit",
+            "field": "unit",
+            "expected": "kW",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/15/unit_price_taxed",
+            "field": "unit_price_taxed",
+            "expected": null,
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/15/tariff_rate",
+            "field": "tariff_rate",
+            "expected": null,
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/15/amount",
+            "field": "amount",
+            "expected": "0.00",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/15/pis_cofins_amount",
+            "field": "pis_cofins_amount",
+            "expected": "0.00",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/15/icms_base",
+            "field": "icms_base",
+            "expected": "0.00",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/15/icms_rate",
+            "field": "icms_rate",
+            "expected": "0.0000",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/15/icms_amount",
+            "field": "icms_amount",
+            "expected": "0.00",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/16/item_type",
+            "field": "item_type",
+            "expected": "metered_demand",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/16/tariff_component",
+            "field": "tariff_component",
+            "expected": "demand",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/16/time_slot",
+            "field": "time_slot",
+            "expected": "off_peak",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/16/reactive_nature",
+            "field": "reactive_nature",
+            "expected": "not_applicable",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/16/quantity",
+            "field": "quantity",
+            "expected": "198.360",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/16/unit",
+            "field": "unit",
+            "expected": "kW",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/16/unit_price_taxed",
+            "field": "unit_price_taxed",
+            "expected": null,
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/16/tariff_rate",
+            "field": "tariff_rate",
+            "expected": null,
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/16/amount",
+            "field": "amount",
+            "expected": "0.00",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/16/pis_cofins_amount",
+            "field": "pis_cofins_amount",
+            "expected": "0.00",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/16/icms_base",
+            "field": "icms_base",
+            "expected": "0.00",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/16/icms_rate",
+            "field": "icms_rate",
+            "expected": "0.0000",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          },
+          {
+            "path": "items/16/icms_amount",
+            "field": "icms_amount",
+            "expected": "0.00",
+            "observed": null,
+            "observed_present": false,
+            "exact": false
+          }
+        ],
+        "extra_fields_or_items": [],
+        "expected_items": 17,
+        "observed_items": 0,
+        "exact_items": 0,
+        "unmatched_observed_items": 0,
+        "item_recall": "0.000000",
+        "item_precision": null,
+        "exact_match": false,
+        "alignment": "maximum_field_agreement_one_to_one_v2",
+        "observation_truncated_items": 0
+      },
+      "normalization": "raw_partial_response",
+      "financial": null,
+      "wall_ms": 6114.47,
+      "resources": {
+        "scope": "python_and_descendants_extraction_only",
+        "cpu_seconds": "0.11793189999999987",
+        "sampled_rss_gib_hours": "0.00005685099455761200592265023125",
+        "sampled_tree_peak_rss_kib": 35104,
+        "samples": 299,
+        "requested_interval_ms": "20.00",
+        "maximum_sample_gap_seconds": "0.021207445999607444",
+        "estimated_local_equivalent_usd": "0.000003844396",
+        "rate_convention": {
+          "cpu_hour_usd": "0.10",
+          "rss_gib_hour_usd": "0.01"
+        },
+        "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+        "limitations": [
+          "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+          "Polling overhead is included; benchmark financial oracle is excluded."
+        ],
+        "reference_alignment_excluded": true,
+        "financial_oracle_excluded": true
+      }
+    }
+  ],
+  "ledger_after": {
+    "attempts": 546,
+    "by_arm": {
+      "adaptive": 144,
+      "full": 189,
+      "historical": 4,
+      "shared_context": 209
+    },
+    "sha256": "a22703e17de8f3bbd33c8d10630921e5f88a50ec2f99f0ce02f0662592dc7ed9",
+    "reserved_cost_equivalent_usd": "4.5696",
+    "interrupted": 0,
+    "paused": false
+  }
+}

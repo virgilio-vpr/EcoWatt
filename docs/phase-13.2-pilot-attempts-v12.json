@@ -1,0 +1,102 @@
+[
+  {
+    "id": 541,
+    "operation": "pilot-v12:3b9abaacd34714adb3dbde8ce10f2ca8d4f4cd1c2c12530ea581c68f524d9b00:live-v2:models.get:gemini-3.5-flash-lite:3b9abaacd34714adb3dbde8ce10f2ca8d4f4cd1c2c12530ea581c68f524d9b00",
+    "arm": "shared_context",
+    "method": "models.get",
+    "created": 1796694981.996835,
+    "reserved_cost": "0",
+    "result": {
+      "status": "available",
+      "method": "models.get",
+      "free_tier_source": "explicit_user_confirmation",
+      "billing_independently_verified": false,
+      "account_quota_independently_verified": false,
+      "http_status": 200,
+      "model_requested": "gemini-3.5-flash-lite",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "model_version": "3.5-flash-lite-07-2026",
+      "duration_ms": 325.138
+    }
+  },
+  {
+    "id": 542,
+    "operation": "pilot-v12:3b9abaacd34714adb3dbde8ce10f2ca8d4f4cd1c2c12530ea581c68f524d9b00:context:7af540aa57a4d25c3053507caec3ad93bf484c8d947d75251673da0d8fac0aca",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "created": 1796694982.3331988,
+    "reserved_cost": "0",
+    "result": {
+      "status": "counted",
+      "method": "countTokens",
+      "wait_ms": 5990.509,
+      "http_status": 200,
+      "document_tokens": 560,
+      "duration_ms": 996.505
+    }
+  },
+  {
+    "id": 543,
+    "operation": "pilot-v12:3b9abaacd34714adb3dbde8ce10f2ca8d4f4cd1c2c12530ea581c68f524d9b00:context:772cfac17bfd278634b36037264001ad9be7c83697d344087bbf841006ca74d7",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "created": 1796694989.2426562,
+    "reserved_cost": "0",
+    "result": {
+      "status": "counted",
+      "method": "countTokens",
+      "wait_ms": 4994.523,
+      "http_status": 200,
+      "document_tokens": 560,
+      "duration_ms": 380.961
+    }
+  },
+  {
+    "id": 544,
+    "operation": "pilot-v12:3b9abaacd34714adb3dbde8ce10f2ca8d4f4cd1c2c12530ea581c68f524d9b00:context:7a6b24f528b58e64524e41debb46f88a7cab4f5a8d97b7e0dab1a141fdef1023",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "created": 1796694994.629035,
+    "reserved_cost": "0",
+    "result": {
+      "status": "counted",
+      "method": "countTokens",
+      "wait_ms": 5608.049,
+      "http_status": 200,
+      "document_tokens": 560,
+      "duration_ms": 1045.792
+    }
+  },
+  {
+    "id": 545,
+    "operation": "pilot-v12:3b9abaacd34714adb3dbde8ce10f2ca8d4f4cd1c2c12530ea581c68f524d9b00:context:dd005a55b8d832c2200af2c7c955b3099ef973821fff0615b7d526246908e75f",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "created": 1796695001.2932746,
+    "reserved_cost": "0",
+    "result": {
+      "status": "counted",
+      "method": "countTokens",
+      "wait_ms": 4945.091,
+      "http_status": 200,
+      "document_tokens": 560,
+      "duration_ms": 1472.432
+    }
+  },
+  {
+    "id": 546,
+    "operation": "pilot-v12:3b9abaacd34714adb3dbde8ce10f2ca8d4f4cd1c2c12530ea581c68f524d9b00:3b9abaacd34714adb3dbde8ce10f2ca8d4f4cd1c2c12530ea581c68f524d9b00/full/v11r2-family-01-case-01:8dd8d5d6b3bb13be8f0a8633023af3fa91de70ad17959708dcb29cfb7c54b78c",
+    "arm": "full",
+    "method": "generateContent",
+    "created": 1796695007.727449,
+    "reserved_cost": "0.0136",
+    "result": {
+      "status": "http_error",
+      "method": "generateContent",
+      "wait_ms": 4510.308,
+      "http_status": 503,
+      "duration_ms": 1593.545
+    }
+  }
+]
