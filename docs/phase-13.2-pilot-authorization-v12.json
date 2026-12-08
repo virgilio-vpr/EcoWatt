@@ -1,0 +1,15 @@
+{
+  "version": "13.2-pilot-authorization-v12",
+  "date": "2026-12-07",
+  "authorized_by": "user",
+  "user_message": "Autorizado pode seguir com o que for necessário.",
+  "plan_sha256": "9dd5ba9d7ee231257dc1eca8c15f56b04e2e8fc88041bae1be6d024953e6ac7d",
+  "scope": "Only the presented one-use v12 synthetic gen/dev pilot, up to 10 new requests; other necessary offline work preserves original limits.",
+  "free_tier_confirmed": true,
+  "paid_service_authorized": false,
+  "real_documents_authorized": false,
+  "production_deployment_authorized": false,
+  "architecture_approved": false,
+  "limits_expanded": false,
+  "retry_or_resumption_authorized": false
+}
