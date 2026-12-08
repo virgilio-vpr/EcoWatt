@@ -1,0 +1,73 @@
+{
+  "version": "13.2-pilot-readiness-v14",
+  "date": "2026-12-08",
+  "external_calls": 0,
+  "real_credentials_loaded": false,
+  "ledger_before": {
+    "attempts": 546,
+    "by_arm": {
+      "adaptive": 144,
+      "full": 189,
+      "historical": 4,
+      "shared_context": 209
+    },
+    "sha256": "a22703e17de8f3bbd33c8d10630921e5f88a50ec2f99f0ce02f0662592dc7ed9",
+    "reserved_cost_equivalent_usd": "4.5696",
+    "interrupted": 0,
+    "paused": false
+  },
+  "ledger_after": {
+    "attempts": 546,
+    "by_arm": {
+      "adaptive": 144,
+      "full": 189,
+      "historical": 4,
+      "shared_context": 209
+    },
+    "sha256": "a22703e17de8f3bbd33c8d10630921e5f88a50ec2f99f0ce02f0662592dc7ed9",
+    "reserved_cost_equivalent_usd": "4.5696",
+    "interrupted": 0,
+    "paused": false
+  },
+  "docs_tests_passed": 339,
+  "new_v14_tests_passed": 11,
+  "network_test_scope": "injected_fake_opener_only",
+  "history_snapshot_in_tests": 546,
+  "maximum_projected_requests": 556,
+  "maximum_projected_attribution": {
+    "full": 296,
+    "adaptive": 256
+  },
+  "current_arm_cap": 294,
+  "proposed_arm_cap": 296,
+  "proposed_extra_503_attempts": 1,
+  "authorization_present": false,
+  "release_present": false,
+  "live_cli_gate": "specific_pilot_authorization_required_before_credentials",
+  "proposed_plan_sha256": "769ad55bf3dcfd9e95ebc70141d8c0f24b03bbf1470c744e9b445a7a5e5e358b",
+  "files_sha256": {
+    "extraction_poc_pilot_v14.py": "2260f316cefb38821328b00bddcc855132cfbff19a9fe855b31534fb04317326",
+    "test_extraction_poc_pilot_v14.py": "a571b09682384335087ef5a46c969adb56085f933096e07d5d0f87c2b569a98c"
+  },
+  "test_log_sha256": "39a57ae386c6459249d1bdfb9f4f7724432bb3817dcc6b17f36987404241b4ea",
+  "restoration": {
+    "restored": [
+      "v2-family-01-case-01",
+      "v2-family-01-case-02",
+      "v2-family-01-case-03",
+      "v2-family-04-case-01",
+      "v2-family-04-case-02",
+      "v2-family-04-case-03",
+      "v11r2-family-01-case-01",
+      "v11r2-family-01-case-02",
+      "v11r2-family-02-case-01",
+      "v11r2-family-02-case-03"
+    ],
+    "only_gen_dev": true,
+    "all_approved_hashes_exact": true
+  },
+  "preexisting_untracked_preserved": 51,
+  "production_modified": false,
+  "architecture_approved": false,
+  "task_13_2_complete": false
+}
