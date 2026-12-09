@@ -1,0 +1,19 @@
+{
+  "version": "13.2-pilot-authorization-v14",
+  "date": "2026-12-08",
+  "authorized_by": "user",
+  "user_message": "Aprovado.",
+  "plan_sha256": "268427534e368137277f27be0630b4622d1a8710ede1b72c26f39457ccd0acb1",
+  "scope": "Presented one-use adaptive-only synthetic pilot; up to10 requests, attributed arm cap296, at most one extra generation attempt after503 and15second wait within90second document deadline.",
+  "free_tier_confirmed": true,
+  "paid_service_authorized": false,
+  "real_documents_authorized": false,
+  "arm_cap_296_authorized": true,
+  "single_503_retry_authorized": true,
+  "resume_authorized": false,
+  "provider_cap": 588,
+  "global_cap": 600,
+  "global_budget_usd": "20.00",
+  "architecture_approved": false,
+  "task_13_3_authorized": false
+}
