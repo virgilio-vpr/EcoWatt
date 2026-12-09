@@ -1,0 +1,231 @@
+{
+  "scope": "four_approved_gen_dev_only",
+  "responses_repaired": false,
+  "rows": [
+    {
+      "attempt_id": 552,
+      "document_id": "v11r2-family-01-case-01",
+      "split": "generation",
+      "finish_reason": "STOP",
+      "usage": {
+        "promptTokenCount": 1558,
+        "candidatesTokenCount": 3195,
+        "totalTokenCount": 4753
+      },
+      "expected_item_counts": {
+        "contracted_demand": 2,
+        "measured_demand": 2,
+        "demand_overrun": 2,
+        "active_consumption": 4,
+        "reactive_energy_excess": 3,
+        "reactive_demand_excess": 1,
+        "other_charge": 1,
+        "metered_demand": 2
+      },
+      "actual_item_counts": {
+        "measured_demand": 2,
+        "demand_overrun": 2,
+        "active_consumption": 4,
+        "reactive_energy_excess": 3,
+        "reactive_demand_excess": 1,
+        "other_charge": 1
+      },
+      "contract_result": "other_charge_semantics_conflict",
+      "errors": [
+        {
+          "path": "$",
+          "code": "other_charge_semantics_conflict"
+        },
+        {
+          "path": "invoice.items[12]",
+          "code": "other_charge_semantics_conflict"
+        }
+      ],
+      "unchanged_under_candidate_decoder": true
+    },
+    {
+      "attempt_id": 553,
+      "document_id": "v11r2-family-02-case-01",
+      "split": "generation",
+      "finish_reason": "STOP",
+      "usage": {
+        "promptTokenCount": 1558,
+        "candidatesTokenCount": 1909,
+        "totalTokenCount": 3467
+      },
+      "expected_item_counts": {
+        "contracted_demand": 1,
+        "measured_demand": 1,
+        "idle_demand": 1,
+        "active_consumption": 4,
+        "other_charge": 1,
+        "metered_demand": 2
+      },
+      "actual_item_counts": {
+        "measured_demand": 1,
+        "idle_demand": 1,
+        "active_consumption": 4,
+        "other_charge": 1
+      },
+      "contract_result": "missing_or_duplicate_critical_item",
+      "errors": [
+        {
+          "path": "$",
+          "code": "missing_or_duplicate_critical_item"
+        }
+      ],
+      "unchanged_under_candidate_decoder": true
+    },
+    {
+      "attempt_id": 554,
+      "document_id": "v11r2-family-01-case-02",
+      "split": "development",
+      "finish_reason": "STOP",
+      "usage": {
+        "promptTokenCount": 1351,
+        "candidatesTokenCount": 2270,
+        "totalTokenCount": 3621
+      },
+      "expected_item_counts": {
+        "contracted_demand": 2,
+        "measured_demand": 2,
+        "demand_overrun": 2,
+        "active_consumption": 4,
+        "reactive_energy_excess": 3,
+        "reactive_demand_excess": 1,
+        "other_charge": 1,
+        "metered_demand": 2
+      },
+      "actual_item_counts": {
+        "contracted_demand": 2,
+        "measured_demand": 2,
+        "demand_overrun": 2,
+        "active_consumption": 4,
+        "reactive_energy_excess": 3,
+        "reactive_demand_excess": 1,
+        "other_charge": 1,
+        "metered_demand": 2
+      },
+      "contract_result": "invalid_union",
+      "errors": [
+        {
+          "path": "$",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[2].tariff_rate",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[3].tariff_rate",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[4].tariff_rate",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[5].tariff_rate",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[6].tariff_rate",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[7].tariff_rate",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[8].tariff_rate",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[9].tariff_rate",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[10].tariff_rate",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[11].tariff_rate",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[12].tariff_rate",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[13].tariff_rate",
+          "code": "invalid_union"
+        }
+      ],
+      "unchanged_under_candidate_decoder": true
+    },
+    {
+      "attempt_id": 556,
+      "document_id": "v11r2-family-02-case-03",
+      "split": "development",
+      "finish_reason": "STOP",
+      "usage": {
+        "promptTokenCount": 1351,
+        "candidatesTokenCount": 1372,
+        "totalTokenCount": 2723
+      },
+      "expected_item_counts": {
+        "contracted_demand": 1,
+        "measured_demand": 1,
+        "idle_demand": 1,
+        "active_consumption": 4,
+        "other_charge": 1,
+        "metered_demand": 2
+      },
+      "actual_item_counts": {
+        "contracted_demand": 1,
+        "measured_demand": 1,
+        "idle_demand": 1,
+        "active_consumption": 4,
+        "other_charge": 1,
+        "metered_demand": 2
+      },
+      "contract_result": "invalid_union",
+      "errors": [
+        {
+          "path": "$",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[0]",
+          "code": "post_semantics_conflict"
+        },
+        {
+          "path": "invoice.items[2].unit",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[2]",
+          "code": "demand_semantics_conflict"
+        },
+        {
+          "path": "invoice.items[8].tariff_rate",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[8].tariff_rate",
+          "code": "technical_price"
+        },
+        {
+          "path": "invoice.items[9].tariff_rate",
+          "code": "invalid_union"
+        },
+        {
+          "path": "invoice.items[9].tariff_rate",
+          "code": "technical_price"
+        }
+      ],
+      "unchanged_under_candidate_decoder": true
+    }
+  ],
+  "v15_decoder_does_not_change_saved_values": true
+}

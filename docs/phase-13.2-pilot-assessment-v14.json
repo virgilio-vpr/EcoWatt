@@ -1,0 +1,87 @@
+{
+  "version": "13.2-pilot-assessment-v14",
+  "date": "2026-12-08",
+  "measured_commit": "ae2a8a7",
+  "status": "completed_criteria_not_met",
+  "pilot_success": false,
+  "authorization_consumed": true,
+  "resume_or_new_calls_authorized": false,
+  "new_requests": 10,
+  "provider_http_statuses": {
+    "200": 9,
+    "503": 1
+  },
+  "generated_final_responses": 4,
+  "stop_finish_reason_responses": 4,
+  "accepted_extractions": 0,
+  "financial_calculations": 0,
+  "patterns_admitted": 0,
+  "local_reuse": 0,
+  "critical_accepted_errors": 0,
+  "retry": {
+    "used": true,
+    "failed_id": 555,
+    "successful_id": 556,
+    "failed_http": 503,
+    "recovered_http": 200,
+    "provider_error_status": "UNAVAILABLE",
+    "provider_error_message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "configured_wait_seconds": 15,
+    "reservation_interval_seconds": "18.0416160",
+    "operation_links_exactly": true
+  },
+  "ledger_after": {
+    "attempts": 556,
+    "by_arm": {
+      "adaptive": 149,
+      "full": 189,
+      "historical": 4,
+      "shared_context": 214
+    },
+    "sha256": "d757f4ce7ebeaebcc067d38d43a0893207ceb74c076c74c0ed4d3d89cc751bb2",
+    "reserved_cost_equivalent_usd": "4.6376",
+    "interrupted": 0,
+    "paused": false
+  },
+  "historical_rows_preserved": true,
+  "cumulative_attributed": {
+    "full": 296,
+    "adaptive": 256
+  },
+  "new_inference_reservation_equivalent_usd": "0.0680",
+  "new_local_equivalent_usd": "0.000440192600",
+  "economic_comparison_status": "inconclusive_no_full_arm_or_independent_evaluation",
+  "actual_api_spend": "expected_Free_Tier_zero_not_billing_audited",
+  "offline_v15": {
+    "external_calls": 0,
+    "real_credentials_loaded": false,
+    "request_guidance_only": true,
+    "schema_decoder_limits_unchanged": true,
+    "saved_responses_repaired": false,
+    "generated_response_values_preserved_in_replay": true,
+    "model_improvement_measured": false,
+    "live_executor_integrated": false,
+    "input_upper_with560": {
+      "full": 7494,
+      "joint": 10554
+    }
+  },
+  "regression": {
+    "docs_tests_passed": 342,
+    "new_request_guidance_tests": 3,
+    "api_frontend_sources_modified": false,
+    "preexisting_untracked_preserved": 51
+  },
+  "log_sha256": {
+    "execution.log": "40cd2ac7dceac62833de2752cbe3c0b52dbbdc3dc615e8a14b07334643471dd3",
+    "docs-tests.log": "26ac28877dc6a68c587998d098e3068d0ddbe0dc6c4e1c795b9c9b2d6fa0b6e1",
+    "guidance-tests.log": "2c37d50a88147ca2ebd5197d74ee37d462dab650d793512e849814c28d5a38f0"
+  },
+  "offline_files_sha256": {
+    "extraction_poc_request_v15.py": "6f3a0cfd4fe4e7240f5e4f836e4548494290aea79ee56734593fd81565671199",
+    "test_extraction_poc_request_v15.py": "39544803b0779b5920f8d5644e40d8857591403fef635209f80b382d1295d24c"
+  },
+  "architecture_approved": false,
+  "task_13_2_complete": false,
+  "task_13_3_started": false
+}
