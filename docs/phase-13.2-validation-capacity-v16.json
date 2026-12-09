@@ -1,0 +1,65 @@
+{
+  "version": "13.2-validation-capacity-v16",
+  "date": "2026-12-08",
+  "status": "offline_capacity_estimate_not_authorization",
+  "external_execution_enabled": false,
+  "external_calls": 0,
+  "current": {
+    "requests": 556,
+    "provider_cap": 588,
+    "global_cap": 600,
+    "attributed_arm_cap": 296,
+    "full_attributed": 296,
+    "adaptive_attributed": 256,
+    "provider_remaining": 32,
+    "global_remaining": 44
+  },
+  "assumptions": [
+    "Mesmo tamanho de lote: 60 documentos, seis geracoes de padrao; nao seleciona nem abre avaliacao/negativos.",
+    "Inferencias adaptativas incluem seis faturas de geracao; seis propostas de padrao passam a chamadas separadas condicionadas ao aceite.",
+    "Estimativa conservadora de ate 60 inferencias adaptativas, sem pressupor reutilizacao local.",
+    "Preparacao compartilhada de cada rodada novamente contabilizada; nenhuma reclassificacao do historico.",
+    "Uma vaga503 no diagnostico e apenas hipotese de capacidade, nao politica/retry ativo."
+  ],
+  "conditional_diagnostic": {
+    "metadata": 1,
+    "counts": 4,
+    "invoice_generation": 2,
+    "pattern_proposals_after_admission": 2,
+    "development_fallback": 2,
+    "reserved_extra503": 1,
+    "max_requests": 12,
+    "stop_before_pattern_on_invalid_invoice": true
+  },
+  "full_comparison_sizing_only": {
+    "metadata": 1,
+    "counts": 60,
+    "full_inferences": 60,
+    "adaptive_invoice_or_fallback_inferences": 60,
+    "separate_generation_patterns": 6,
+    "max_requests": 187,
+    "cumulative_without_diagnostic": 743
+  },
+  "combined_capacity_sizing_only": {
+    "max_new_requests": 199,
+    "cumulative_requests": 755,
+    "shared_new": 66,
+    "full_inferences_new": 60,
+    "adaptive_inferences_new": 73,
+    "full_attributed_worst_case": 389,
+    "adaptive_attributed_worst_case": 362,
+    "inference_reservation_increment_usd": "1.8088",
+    "inference_reservation_cumulative_usd": "6.4464",
+    "unit_equivalent_usd": "0.0136",
+    "real_free_tier_charge_verified": false
+  },
+  "execution_prerequisites": [
+    "Protocolo unico revisado com escopo, tetos acumulados e custos CPU/RSS/encargos, seguido de autorizacao explicita; nenhum teto alterado aqui.",
+    "Diagnostico deve provar faturas completas antes de propostas de padrao; schema/API e saida de4000 ainda nao medidos.",
+    "Antes da avaliacao final, candidato congelado e pacote independente novo/revisado, sem reutilizar r2 observado como evidência cega.",
+    "Preservar criterios originais, inclusive custo equivalente Plano B<=80% integral, sem trocar metrico para obter aceite.",
+    "Integracao externa, contabilidade de dois estagios, liberacao vinculada a hashes e testes de gates ainda necessarios."
+  ],
+  "architecture_approved": false,
+  "task_13_2_complete": false
+}

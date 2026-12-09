@@ -1,0 +1,255 @@
+{
+  "version": "13.2-offline-v16",
+  "external_calls": 0,
+  "credentials_loaded": false,
+  "ledger_before": {
+    "attempts": 556,
+    "by_arm": {
+      "adaptive": 149,
+      "full": 189,
+      "historical": 4,
+      "shared_context": 214
+    },
+    "sha256": "d757f4ce7ebeaebcc067d38d43a0893207ceb74c076c74c0ed4d3d89cc751bb2",
+    "reserved_cost_equivalent_usd": "4.6376",
+    "interrupted": 0,
+    "paused": false
+  },
+  "ledger_after": {
+    "attempts": 556,
+    "by_arm": {
+      "adaptive": 149,
+      "full": 189,
+      "historical": 4,
+      "shared_context": 214
+    },
+    "sha256": "d757f4ce7ebeaebcc067d38d43a0893207ceb74c076c74c0ed4d3d89cc751bb2",
+    "reserved_cost_equivalent_usd": "4.6376",
+    "interrupted": 0,
+    "paused": false
+  },
+  "fixture_source": "v9_gen_dev_only",
+  "fixture_routes": 36,
+  "fixture_exact": 36,
+  "fixture_financial_equal": 36,
+  "patterns_admitted_fixture_only": 6,
+  "fixture_local_reuse": 12,
+  "mock_generation_calls": 30,
+  "response_serialization_bytes": [
+    {
+      "document": "v9-optional-01-01",
+      "stage": "invoice",
+      "verbose_json_bytes": 5812,
+      "grouped_json_bytes": 3581
+    },
+    {
+      "document": "v9-optional-01-02",
+      "stage": "invoice",
+      "verbose_json_bytes": 5815,
+      "grouped_json_bytes": 3584
+    },
+    {
+      "document": "v9-optional-01-03",
+      "stage": "invoice",
+      "verbose_json_bytes": 3673,
+      "grouped_json_bytes": 2270
+    },
+    {
+      "document": "v9-optional-02-01",
+      "stage": "invoice",
+      "verbose_json_bytes": 4747,
+      "grouped_json_bytes": 2958
+    },
+    {
+      "document": "v9-optional-02-02",
+      "stage": "invoice",
+      "verbose_json_bytes": 4748,
+      "grouped_json_bytes": 2959
+    },
+    {
+      "document": "v9-optional-02-03",
+      "stage": "invoice",
+      "verbose_json_bytes": 2982,
+      "grouped_json_bytes": 1883
+    },
+    {
+      "document": "v9-optional-03-01",
+      "stage": "invoice",
+      "verbose_json_bytes": 5816,
+      "grouped_json_bytes": 3585
+    },
+    {
+      "document": "v9-optional-03-02",
+      "stage": "invoice",
+      "verbose_json_bytes": 5818,
+      "grouped_json_bytes": 3587
+    },
+    {
+      "document": "v9-optional-03-03",
+      "stage": "invoice",
+      "verbose_json_bytes": 3673,
+      "grouped_json_bytes": 2270
+    },
+    {
+      "document": "v9-optional-04-01",
+      "stage": "invoice",
+      "verbose_json_bytes": 4749,
+      "grouped_json_bytes": 2960
+    },
+    {
+      "document": "v9-optional-04-02",
+      "stage": "invoice",
+      "verbose_json_bytes": 4749,
+      "grouped_json_bytes": 2960
+    },
+    {
+      "document": "v9-optional-04-03",
+      "stage": "invoice",
+      "verbose_json_bytes": 2982,
+      "grouped_json_bytes": 1883
+    },
+    {
+      "document": "v9-optional-05-01",
+      "stage": "invoice",
+      "verbose_json_bytes": 5846,
+      "grouped_json_bytes": 3615
+    },
+    {
+      "document": "v9-optional-05-02",
+      "stage": "invoice",
+      "verbose_json_bytes": 5847,
+      "grouped_json_bytes": 3616
+    },
+    {
+      "document": "v9-optional-05-03",
+      "stage": "invoice",
+      "verbose_json_bytes": 3675,
+      "grouped_json_bytes": 2272
+    },
+    {
+      "document": "v9-optional-06-01",
+      "stage": "invoice",
+      "verbose_json_bytes": 4772,
+      "grouped_json_bytes": 2983
+    },
+    {
+      "document": "v9-optional-06-02",
+      "stage": "invoice",
+      "verbose_json_bytes": 4772,
+      "grouped_json_bytes": 2983
+    },
+    {
+      "document": "v9-optional-06-03",
+      "stage": "invoice",
+      "verbose_json_bytes": 2982,
+      "grouped_json_bytes": 1883
+    },
+    {
+      "document": "v9-optional-01-01",
+      "stage": "invoice",
+      "verbose_json_bytes": 5812,
+      "grouped_json_bytes": 3581
+    },
+    {
+      "document": "v9-optional-02-01",
+      "stage": "invoice",
+      "verbose_json_bytes": 4747,
+      "grouped_json_bytes": 2958
+    },
+    {
+      "document": "v9-optional-03-01",
+      "stage": "invoice",
+      "verbose_json_bytes": 5816,
+      "grouped_json_bytes": 3585
+    },
+    {
+      "document": "v9-optional-04-01",
+      "stage": "invoice",
+      "verbose_json_bytes": 4749,
+      "grouped_json_bytes": 2960
+    },
+    {
+      "document": "v9-optional-05-01",
+      "stage": "invoice",
+      "verbose_json_bytes": 5846,
+      "grouped_json_bytes": 3615
+    },
+    {
+      "document": "v9-optional-06-01",
+      "stage": "invoice",
+      "verbose_json_bytes": 4772,
+      "grouped_json_bytes": 2983
+    }
+  ],
+  "input_reservation_with_560_document_tokens": {
+    "invoice": 10013,
+    "pattern": 5881,
+    "joint": "blocked_above_12000"
+  },
+  "historical_gen_dev_replay": [
+    {
+      "attempt_id": 552,
+      "strict_encoding": "rejected",
+      "reason": "other_charge_semantics_conflict"
+    },
+    {
+      "attempt_id": 553,
+      "strict_encoding": "rejected",
+      "reason": "missing_or_duplicate_critical_item"
+    },
+    {
+      "attempt_id": 554,
+      "strict_encoding": "rejected",
+      "reason": "invalid_union"
+    },
+    {
+      "attempt_id": 556,
+      "strict_encoding": "rejected",
+      "reason": "invalid_union"
+    }
+  ],
+  "mock_invoice_calls": 24,
+  "mock_pattern_calls": 6,
+  "architecture_approved": false,
+  "task_13_2_complete": false,
+  "limitations": [
+    "Respostas manuais verificam encadeamento e guardas, sem medir Gemini ou melhora cega.",
+    "Bytes serializados nao sao tokens nem prova de resposta completa em 4000 tokens.",
+    "Schema e gramaticas do provedor nao exercitados; nenhum cliente externo habilitado.",
+    "Dois estagios exigem protocolo e orcamento futuros; chamada conjunta bloqueada por entrada.",
+    "Nenhum dado de avaliacao/negativos lido para ajuste ou nova extracao."
+  ],
+  "files_sha256": {
+    "extraction_poc_structured_v16.py": "de48eceae9285db4bf83398656725dfa7043564e80f511b0b080dd9429184b70",
+    "extraction_poc_execute_offline_v16.py": "5961f2d846de811cf71dc963aa70716186f6660ae1c06e9133ca4f6453b6f4c7",
+    "extraction_poc_measure_v16.py": "09a099a36e23f3006594396b555e22048d5b99b6d2b4da988f28f01ca97569fb",
+    "extraction_poc_rehearse_v16.py": "a5b3a8d57f5be527e4003401f7caf68e37aeb3c44fa08f2f7caaf608507bb5c9"
+  },
+  "full_evidence": {
+    "file": "phase-13.2-structured-offline-v16.json.gz",
+    "sha256": "d44d0525a6821a5bac05a2aa8a2166f52aee18ced735ea44aedd3deeda7ea404",
+    "decompressed_sha256": "64d1e50baa68a8b0e66efeaeb1670fec3c21ec3bdd8d1ba45cefbc6b83f3598b",
+    "rows": 36
+  },
+  "verification": {
+    "docs_tests_passed": 358,
+    "new_tests": 16,
+    "tests_log_sha256": "05254efdb39e3c73fce138e35b7e2a2b3b3b04aaf94355f33e5a2b3d57e07b28",
+    "rehearsal_log_sha256": "a2f14bd70d39498d66e01c26941c8d43805201c64cd44304e03f4128b60d1354",
+    "cli_execute": {
+      "status": "blocked",
+      "reason": "separate_stage_protocol_and_budget_not_authorized",
+      "external_calls": 0,
+      "credentials_loaded": false,
+      "external_execution_enabled": false
+    },
+    "preexisting_untracked_unchanged": 51,
+    "historical_tracked_files_unchanged_before_journal_update": 650,
+    "test_source_sha256": "3935d32b7be12e721abe8ff0f7dc49aefe6b39fa143af9c7b1ff9ca1d32a3468",
+    "capacity_file": "phase-13.2-validation-capacity-v16.json",
+    "capacity_sha256": "dac069e42fe14fe3eb70ec36c31ebd698d43b36f11b7ac8398f58fe46d5348e5",
+    "api_frontend_modified": false,
+    "production_rc_d1_d24_modified": false,
+    "new_api_frontend_full_suite_claimed": false
+  }
+}
