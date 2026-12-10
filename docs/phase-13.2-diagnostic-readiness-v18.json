@@ -1,0 +1,69 @@
+{
+  "version": "13.2-diagnostic-readiness-v18",
+  "date": "2026-12-10",
+  "status": "authorized_frozen_before_external_diagnostic",
+  "user_message": "Vamos seguir.",
+  "external_calls": 0,
+  "real_ledger_before": {
+    "attempts": 556,
+    "by_arm": {
+      "adaptive": 149,
+      "full": 189,
+      "historical": 4,
+      "shared_context": 214
+    },
+    "sha256": "d757f4ce7ebeaebcc067d38d43a0893207ceb74c076c74c0ed4d3d89cc751bb2",
+    "reserved_cost_equivalent_usd": "4.6376",
+    "interrupted": 0,
+    "paused": false
+  },
+  "real_ledger_after": {
+    "attempts": 556,
+    "by_arm": {
+      "adaptive": 149,
+      "full": 189,
+      "historical": 4,
+      "shared_context": 214
+    },
+    "sha256": "d757f4ce7ebeaebcc067d38d43a0893207ceb74c076c74c0ed4d3d89cc751bb2",
+    "reserved_cost_equivalent_usd": "4.6376",
+    "interrupted": 0,
+    "paused": false
+  },
+  "tests": {
+    "docs_passed": 393,
+    "new_tests": 15,
+    "log_sha256": "042d7fe98185f564573a5891cee23bb25f41d4fe567422efe537123fa454e03e"
+  },
+  "offline_control": {
+    "exact_financial": 4,
+    "local_development": 2,
+    "temporary_patterns": 2,
+    "mock_http_requests": 9,
+    "actual_http_requests": 0,
+    "archive": "phase-13.2-transaction-rehearsal-v18.json.gz",
+    "archive_sha256": "be0245e2bce6cb07ab0254e6e90207833de6ee29c812db29b5274b4b424cf5fe",
+    "uncompressed_sha256": "7ef273d23c480f366ce9c3a76b22913e314e66fe9c8e3a2cc645d823b16ccdd2"
+  },
+  "control_correction": "First offline run showed inherited adaptive generation requested pattern early; ledger blocked it. Diagnostic-only scheduler now extracts both invoices before separate pattern phase, with regression test. Frozen v17 candidate unchanged.",
+  "before_authorization_cli": {
+    "status": "blocked_or_stopped",
+    "reason": "specific_v17_authorization_required_before_credentials",
+    "phase_claimed": false
+  },
+  "comparison_cli": {
+    "status": "blocked_or_stopped",
+    "reason": "fresh_comparison_packet_human_review_and_cumulative_local_audit_required",
+    "phase_claimed": false
+  },
+  "authorization_file": "phase-13.2-protocol-authorization-v17.json",
+  "authorization_file_sha256": "4cb93d5fd409bd6709439c7726e1bab0acced3d59d22dfad2166b9f75a73b2cc",
+  "release_file": "phase-13.2-diagnostic-release-v18.json",
+  "release_file_sha256": "9bfde29e1c6143991c18118ad35851a27e6d8a15e1289c597f00f63581b290f8",
+  "run_sha256": "66e5b08f83f4c1e74d29fbaacbb43795093ea7672c29f9d60b168d84f2f0eae0",
+  "preexisting_untracked_preserved": 51,
+  "secrets_exposed_or_versioned": false,
+  "architecture_approved": false,
+  "task_13_2_complete": false,
+  "comparison_started": false
+}

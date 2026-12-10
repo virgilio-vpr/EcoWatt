@@ -1,0 +1,49 @@
+{
+  "version": "13.2-protocol-authorization-v17",
+  "date": "2026-12-10",
+  "authorized_by": "user",
+  "user_message": "Vamos seguir.",
+  "approval_context": "Resposta afirmativa ao pedido explicito de tetos755 globais/provedor e389 por braco, uma unica repeticaoHTTP503 no diagnostico, US$20 e demais condicoes do protocolo consolidado.",
+  "plan_sha256": "19d0b936dd0f10904029c66325aae1bb02c0198c1f318ea0921f4d124a352377",
+  "approved_caps": {
+    "provider": 755,
+    "global": 755,
+    "arm": 389
+  },
+  "max_new_requests": 199,
+  "budget_usd": {
+    "global": "20.00",
+    "api": "15.00",
+    "local": "3.00",
+    "fees": "2.00"
+  },
+  "free_tier_confirmed": true,
+  "free_tier_confirmation_source": "prior_explicit_user_confirmation_preserved_same_synthetic_only_scope",
+  "paid_service_authorized": false,
+  "real_documents_authorized": false,
+  "separate_pattern_calls_authorized": true,
+  "single_diagnostic_503_retry_authorized": true,
+  "conditional_comparison_authorized": true,
+  "resume_authorized": false,
+  "fresh_final_reference_review_waived": false,
+  "cumulative_local_audit_waived": false,
+  "acceptance_criteria_waived": false,
+  "production_deployment_authorized": false,
+  "architecture_approved": false,
+  "task_13_3_authorized": false,
+  "ledger_initial": {
+    "attempts": 556,
+    "by_arm": {
+      "adaptive": 149,
+      "full": 189,
+      "historical": 4,
+      "shared_context": 214
+    },
+    "sha256": "d757f4ce7ebeaebcc067d38d43a0893207ceb74c076c74c0ed4d3d89cc751bb2",
+    "reserved_cost_equivalent_usd": "4.6376",
+    "interrupted": 0,
+    "paused": false
+  },
+  "initial_rows_sha256": "f0484bcf644eb4102ee0131723317870e206649a8e28c86b8db20767c2b662e4",
+  "implementation_binding": "Frozen v17 baseline preserved; additive v18 runtime and tests bound by separate release before credentials/API."
+}
