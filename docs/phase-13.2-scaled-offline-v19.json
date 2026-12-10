@@ -1,0 +1,277 @@
+{
+  "version": "13.2-offline-v19",
+  "external_calls": 0,
+  "credentials_loaded": false,
+  "ledger_before": {
+    "attempts": 562,
+    "by_arm": {
+      "adaptive": 150,
+      "full": 189,
+      "historical": 4,
+      "shared_context": 219
+    },
+    "sha256": "d534d5dbb2b08d2113ba603d5dd2ec565bdc6e9f95eb7726fc4af374221a508f",
+    "reserved_cost_equivalent_usd": "4.6512",
+    "interrupted": 0,
+    "paused": false
+  },
+  "ledger_after": {
+    "attempts": 562,
+    "by_arm": {
+      "adaptive": 150,
+      "full": 189,
+      "historical": 4,
+      "shared_context": 219
+    },
+    "sha256": "d534d5dbb2b08d2113ba603d5dd2ec565bdc6e9f95eb7726fc4af374221a508f",
+    "reserved_cost_equivalent_usd": "4.6512",
+    "interrupted": 0,
+    "paused": false
+  },
+  "fixture_source": "18_v9_plus_four_observed_r2_gen_dev_only",
+  "fixture_routes": 44,
+  "fixture_exact": 44,
+  "fixture_financial_equal": 44,
+  "patterns_admitted_fixture_only": 8,
+  "fixture_local_reuse": 14,
+  "mock_generation_calls": 38,
+  "response_serialization_bytes": [
+    {
+      "document": "v9-optional-01-01",
+      "stage": "invoice",
+      "verbose_json_bytes": 5812,
+      "scaled_integer_json_bytes": 3308
+    },
+    {
+      "document": "v9-optional-01-02",
+      "stage": "invoice",
+      "verbose_json_bytes": 5815,
+      "scaled_integer_json_bytes": 3312
+    },
+    {
+      "document": "v9-optional-01-03",
+      "stage": "invoice",
+      "verbose_json_bytes": 3673,
+      "scaled_integer_json_bytes": 2110
+    },
+    {
+      "document": "v9-optional-02-01",
+      "stage": "invoice",
+      "verbose_json_bytes": 4747,
+      "scaled_integer_json_bytes": 2742
+    },
+    {
+      "document": "v9-optional-02-02",
+      "stage": "invoice",
+      "verbose_json_bytes": 4748,
+      "scaled_integer_json_bytes": 2743
+    },
+    {
+      "document": "v9-optional-02-03",
+      "stage": "invoice",
+      "verbose_json_bytes": 2982,
+      "scaled_integer_json_bytes": 1762
+    },
+    {
+      "document": "v9-optional-03-01",
+      "stage": "invoice",
+      "verbose_json_bytes": 5816,
+      "scaled_integer_json_bytes": 3313
+    },
+    {
+      "document": "v9-optional-03-02",
+      "stage": "invoice",
+      "verbose_json_bytes": 5818,
+      "scaled_integer_json_bytes": 3315
+    },
+    {
+      "document": "v9-optional-03-03",
+      "stage": "invoice",
+      "verbose_json_bytes": 3673,
+      "scaled_integer_json_bytes": 2110
+    },
+    {
+      "document": "v9-optional-04-01",
+      "stage": "invoice",
+      "verbose_json_bytes": 4749,
+      "scaled_integer_json_bytes": 2744
+    },
+    {
+      "document": "v9-optional-04-02",
+      "stage": "invoice",
+      "verbose_json_bytes": 4749,
+      "scaled_integer_json_bytes": 2744
+    },
+    {
+      "document": "v9-optional-04-03",
+      "stage": "invoice",
+      "verbose_json_bytes": 2982,
+      "scaled_integer_json_bytes": 1762
+    },
+    {
+      "document": "v9-optional-05-01",
+      "stage": "invoice",
+      "verbose_json_bytes": 5846,
+      "scaled_integer_json_bytes": 3343
+    },
+    {
+      "document": "v9-optional-05-02",
+      "stage": "invoice",
+      "verbose_json_bytes": 5847,
+      "scaled_integer_json_bytes": 3344
+    },
+    {
+      "document": "v9-optional-05-03",
+      "stage": "invoice",
+      "verbose_json_bytes": 3675,
+      "scaled_integer_json_bytes": 2112
+    },
+    {
+      "document": "v9-optional-06-01",
+      "stage": "invoice",
+      "verbose_json_bytes": 4772,
+      "scaled_integer_json_bytes": 2767
+    },
+    {
+      "document": "v9-optional-06-02",
+      "stage": "invoice",
+      "verbose_json_bytes": 4772,
+      "scaled_integer_json_bytes": 2767
+    },
+    {
+      "document": "v9-optional-06-03",
+      "stage": "invoice",
+      "verbose_json_bytes": 2982,
+      "scaled_integer_json_bytes": 1762
+    },
+    {
+      "document": "v11r2-family-01-case-01",
+      "stage": "invoice",
+      "verbose_json_bytes": 6151,
+      "scaled_integer_json_bytes": 3492
+    },
+    {
+      "document": "v11r2-family-01-case-02",
+      "stage": "invoice",
+      "verbose_json_bytes": 6151,
+      "scaled_integer_json_bytes": 3492
+    },
+    {
+      "document": "v11r2-family-02-case-01",
+      "stage": "invoice",
+      "verbose_json_bytes": 3650,
+      "scaled_integer_json_bytes": 2123
+    },
+    {
+      "document": "v11r2-family-02-case-03",
+      "stage": "invoice",
+      "verbose_json_bytes": 3650,
+      "scaled_integer_json_bytes": 2123
+    },
+    {
+      "document": "v9-optional-01-01",
+      "stage": "invoice",
+      "verbose_json_bytes": 5812,
+      "scaled_integer_json_bytes": 3308
+    },
+    {
+      "document": "v9-optional-02-01",
+      "stage": "invoice",
+      "verbose_json_bytes": 4747,
+      "scaled_integer_json_bytes": 2742
+    },
+    {
+      "document": "v9-optional-03-01",
+      "stage": "invoice",
+      "verbose_json_bytes": 5816,
+      "scaled_integer_json_bytes": 3313
+    },
+    {
+      "document": "v9-optional-04-01",
+      "stage": "invoice",
+      "verbose_json_bytes": 4749,
+      "scaled_integer_json_bytes": 2744
+    },
+    {
+      "document": "v9-optional-05-01",
+      "stage": "invoice",
+      "verbose_json_bytes": 5846,
+      "scaled_integer_json_bytes": 3343
+    },
+    {
+      "document": "v9-optional-06-01",
+      "stage": "invoice",
+      "verbose_json_bytes": 4772,
+      "scaled_integer_json_bytes": 2767
+    },
+    {
+      "document": "v11r2-family-01-case-01",
+      "stage": "invoice",
+      "verbose_json_bytes": 6151,
+      "scaled_integer_json_bytes": 3492
+    },
+    {
+      "document": "v11r2-family-02-case-01",
+      "stage": "invoice",
+      "verbose_json_bytes": 3650,
+      "scaled_integer_json_bytes": 2123
+    }
+  ],
+  "input_reservation_with_560_document_tokens": {
+    "invoice": 11830,
+    "pattern": 5881,
+    "joint": "separate_stages_required"
+  },
+  "historical_gen_dev_replay": {
+    "attempt_id": 562,
+    "status": "rejected",
+    "reason": "invalid_scaled_fields",
+    "old_file_sha256": "90faaf12d30f03eaf3309baca71b085adfa01d2136db6331dc3fef4bc7671ffa",
+    "response_value_sha256": "be3235efb4db926b8f292aa4a695ece24808bffd194446fa7db9e62a66cd648c",
+    "response_repaired": false
+  },
+  "mock_invoice_calls": 30,
+  "mock_pattern_calls": 8,
+  "architecture_approved": false,
+  "task_13_2_complete": false,
+  "limitations": [
+    "Respostas manuais verificam encadeamento e guardas, sem medir Gemini ou melhora cega.",
+    "Bytes serializados nao sao tokens nem prova de resposta completa em 4000 tokens.",
+    "Schema e gramaticas do provedor nao exercitados; nenhum cliente externo habilitado.",
+    "Novo contrato numerico nao tem autorizacao/liberacao externa; chamada conjunta e recusada.",
+    "Nenhum dado de avaliacao/negativos lido para ajuste ou nova extracao."
+  ],
+  "files_sha256": {
+    "extraction_poc_scaled_v19.py": "cbf8d8738a1b4c71f0df9b72fbca17c1f086504d2aef74028b0b821d2dffee97",
+    "extraction_poc_execute_offline_v19.py": "4b296416baff31a6afe0bdf47d21e0badb759ee69c7246c8a5dd91e79d040a27",
+    "extraction_poc_measure_v16.py": "09a099a36e23f3006594396b555e22048d5b99b6d2b4da988f28f01ca97569fb",
+    "extraction_poc_rehearse_v19.py": "815148afa89936ccd1490c3a83ad91c90e9a47dcb95499521eb5d9c9c07ea2df"
+  },
+  "full_evidence": {
+    "file": "phase-13.2-scaled-offline-v19.json.gz",
+    "sha256": "f95d228d2c170cbf0c6262b740d320816c44241b7615868c89a770a30889b48e",
+    "decompressed_sha256": "0446721db2f5efe8ec2eaf4bea07c5be604d88209601872e0ec061380d7d0134",
+    "rows": 44
+  },
+  "verification": {
+    "docs_tests_passed": 409,
+    "new_tests": 16,
+    "test_source_sha256": "8e85746f87766e52c9bd95ba8b27d901fdaddee504ff3043c018c27e07efa432",
+    "docs_test_log_sha256": "6b90a04025082a5f6a0979bb8db6d7a1618c38c05f80cb61ed70be004f1f20bd",
+    "rehearsal_log_sha256": "298254b35f4a8b919777b62b0d2cb9ef29d72f3392bc99c31dc899d365cf7965",
+    "cli_execute": {
+      "status": "blocked",
+      "reason": "new_numeric_contract_requires_specific_release_and_authorization",
+      "external_calls": 0,
+      "credentials_loaded": false,
+      "external_execution_enabled": false
+    },
+    "preexisting_untracked_preserved": 51,
+    "historical_tracked_files_unchanged_before_journal_update": 681,
+    "max_candidate_document_token_reservation": 730,
+    "fixed_integer_maximum": 99999999999999,
+    "negative_zero_supported": false,
+    "api_frontend_changed": false,
+    "new_authorization_or_release_emitted": false
+  }
+}
