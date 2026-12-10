@@ -1,0 +1,114 @@
+{
+  "version": "13.2-diagnostic-summary-v18",
+  "date": "2026-12-10",
+  "measured_commit": "9776f3b",
+  "run_sha256": "66e5b08f83f4c1e74d29fbaacbb43795093ea7672c29f9d60b168d84f2f0eae0",
+  "status": "stopped_on_first_invoice_contract_rejection",
+  "diagnostic_passed": false,
+  "authorization_consumed": true,
+  "resume_authorized": false,
+  "stop_reason": "diagnostic_invoice_not_exact_or_financially_equal",
+  "schema_rejection": "invalid_union",
+  "external_calls": 6,
+  "calls_by_method": {
+    "models.get": 1,
+    "countTokens": 4,
+    "generateContent": 1
+  },
+  "http200": 6,
+  "http503": 0,
+  "retry_used": false,
+  "document_attempted": "v11r2-family-01-case-01",
+  "model_response_status": "generated",
+  "finish_reason": "STOP",
+  "reported_usage": {
+    "promptTokenCount": 1138,
+    "candidatesTokenCount": 1897,
+    "totalTokenCount": 3035
+  },
+  "canonical_extractions_accepted": 0,
+  "accepted_critical_errors": 0,
+  "patterns_requested": 0,
+  "patterns_admitted": 0,
+  "development_extractions": 0,
+  "local_reuse": 0,
+  "financial_calculations": 0,
+  "wire_shape": {
+    "contracts": 2,
+    "metered": 2,
+    "regular": 12,
+    "adjustments": 1
+  },
+  "wire_items": 17,
+  "schema_format_violations": 105,
+  "canonical_prevalidation_note": "Wire decoding rejected before a canonical observation existed. observed_items=0 in the preserved measured row is not evidence of zero raw items; the received wire has17. No reparsing into an accepted observation or financial calculation.",
+  "ledger_before": {
+    "attempts": 556,
+    "by_arm": {
+      "adaptive": 149,
+      "full": 189,
+      "historical": 4,
+      "shared_context": 214
+    },
+    "sha256": "d757f4ce7ebeaebcc067d38d43a0893207ceb74c076c74c0ed4d3d89cc751bb2",
+    "reserved_cost_equivalent_usd": "4.6376",
+    "interrupted": 0,
+    "paused": false
+  },
+  "ledger_after": {
+    "attempts": 562,
+    "by_arm": {
+      "adaptive": 150,
+      "full": 189,
+      "historical": 4,
+      "shared_context": 219
+    },
+    "sha256": "d534d5dbb2b08d2113ba603d5dd2ec565bdc6e9f95eb7726fc4af374221a508f",
+    "reserved_cost_equivalent_usd": "4.6512",
+    "interrupted": 0,
+    "paused": false
+  },
+  "historical_first556_rows_preserved": true,
+  "attributed_arm_after": {
+    "full": 299,
+    "adaptive": 260
+  },
+  "approved_caps": {
+    "provider": 755,
+    "global": 755,
+    "arm": 389
+  },
+  "technical_global_provider_headroom": 193,
+  "headroom_is_authorization": false,
+  "additional_inference_equivalent_reservation_usd": "0.0136",
+  "cumulative_inference_equivalent_reservation_usd": "4.6512",
+  "new_local_equivalent_usd": "0.000023534024",
+  "actual_free_tier_charge_verified": false,
+  "economic_comparison_status": "not_measured",
+  "repeated_execution_gate": {
+    "status": "blocked_or_stopped",
+    "reason": "initial_ledger_changed_or_authorization_consumed",
+    "phase_claimed": false
+  },
+  "comparison_gate": {
+    "status": "blocked_or_stopped",
+    "reason": "fresh_comparison_packet_human_review_and_cumulative_local_audit_required",
+    "phase_claimed": false
+  },
+  "full_result_archive": "phase-13.2-diagnostic-results-v18.json.gz",
+  "archive_sha256": "27f6cf9d8c5cd74949936b57b7ab2dbd0a4ea3157781e1634ed49464ceb0ed52",
+  "uncompressed_sha256": "bec8854e7bb261f31dee7c6817158b48353d9473727d3b0a4767c1bc5267b803",
+  "attempts_file": "phase-13.2-diagnostic-attempts-v18.json",
+  "attempts_file_sha256": "90faaf12d30f03eaf3309baca71b085adfa01d2136db6331dc3fef4bc7671ffa",
+  "schema_audit_file": "phase-13.2-diagnostic-shape-audit-v18.json",
+  "schema_audit_file_sha256": "79f65f74220011c3b8037e392b4f2ade568741b7a0baab11d566cfb44bbe32d2",
+  "docs_tests_before_live": 393,
+  "measured_baseline_and_runtime_sources_unchanged": true,
+  "preexisting_untracked_preserved": 51,
+  "production_rc_d1_d24_changed": false,
+  "new_api_frontend_full_suite_claimed": false,
+  "comparison_started": false,
+  "architecture_approved": false,
+  "task_13_2_complete": false,
+  "task_13_3_started": false
+}
