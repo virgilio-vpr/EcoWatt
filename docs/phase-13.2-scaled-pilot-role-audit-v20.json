@@ -1,0 +1,48 @@
+{
+  "version": "13.2-scaled-pilot-role-audit-v20",
+  "attempt_id": 568,
+  "scope": "single_observed_generation_reply",
+  "wire_schema_valid": true,
+  "numeric_values": {
+    "integers": 126,
+    "nulls": 11
+  },
+  "primary_rejection": "unexpected_reactive_nature",
+  "role_violations": [
+    {
+      "path": "/invoice/billing/regular/8",
+      "reason": "unexpected_reactive_nature",
+      "item_type": "active_consumption",
+      "reactive_nature": "inductive",
+      "source_label": "UFER PONTA INDU KWH"
+    },
+    {
+      "path": "/invoice/billing/regular/9",
+      "reason": "unexpected_reactive_nature",
+      "item_type": "active_consumption",
+      "reactive_nature": "inductive",
+      "source_label": "UFER FORA DE PONTA INDU KWH"
+    },
+    {
+      "path": "/invoice/billing/regular/10",
+      "reason": "unexpected_reactive_nature",
+      "item_type": "active_consumption",
+      "reactive_nature": "capacitive",
+      "source_label": "UFER MADRUGADA CAP KWH"
+    },
+    {
+      "path": "/invoice/billing/regular/11",
+      "reason": "label_kind_conflict",
+      "item_type": "measured_demand",
+      "reactive_nature": "not_applicable",
+      "source_label": "UFDR FORA DE PONTA KW"
+    }
+  ],
+  "role_violation_count": 4,
+  "response_value_sha256": "48acbb84be0a15b177896c765d4a9957c00c31c686af893c9b3a65da43d28dff",
+  "raw_response_repaired": false,
+  "source_or_expected_reference_used": false,
+  "accepted": false,
+  "financial_comparison_performed": false,
+  "architecture_approved": false
+}

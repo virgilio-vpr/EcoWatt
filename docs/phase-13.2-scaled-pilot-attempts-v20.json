@@ -1,0 +1,396 @@
+[
+  {
+    "id": 563,
+    "operation": "protocol-v17:1abb41bc0379ec7bef59fedea892586280e4b3e6ce836bd4246d44547a35a142:diagnostic:shared_context:model:metadata:1abb41bc0379ec7bef59fedea892586280e4b3e6ce836bd4246d44547a35a142",
+    "arm": "shared_context",
+    "method": "models.get",
+    "created": 1796948267.9951487,
+    "reserved_cost": "0",
+    "result": {
+      "status": "available",
+      "method": "models.get",
+      "free_tier_source": "explicit_user_confirmation",
+      "billing_independently_verified": false,
+      "account_quota_independently_verified": false,
+      "http_status": 200,
+      "model_requested": "gemini-3.5-flash-lite",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "model_version": "3.5-flash-lite-07-2026",
+      "duration_ms": 1096.097
+    }
+  },
+  {
+    "id": 564,
+    "operation": "protocol-v17:1abb41bc0379ec7bef59fedea892586280e4b3e6ce836bd4246d44547a35a142:diagnostic:shared_context:v11r2-family-01-case-01:count:54b2fe23a278f4cfa2b7a7e24e389b220fea1e4d576e78a3b9478a9d2a704567",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "created": 1796948269.0990257,
+    "reserved_cost": "0",
+    "result": {
+      "status": "counted",
+      "method": "countTokens",
+      "wait_ms": 5993.627,
+      "http_status": 200,
+      "document_tokens": 560,
+      "duration_ms": 318.661
+    }
+  },
+  {
+    "id": 565,
+    "operation": "protocol-v17:1abb41bc0379ec7bef59fedea892586280e4b3e6ce836bd4246d44547a35a142:diagnostic:shared_context:v11r2-family-02-case-01:count:df7355fb880be63a389232f525401d4b4755206f387112e6f214811e71a5a110",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "created": 1796948275.4231517,
+    "reserved_cost": "0",
+    "result": {
+      "status": "counted",
+      "method": "countTokens",
+      "wait_ms": 5668.793,
+      "http_status": 200,
+      "document_tokens": 560,
+      "duration_ms": 358.53
+    }
+  },
+  {
+    "id": 566,
+    "operation": "protocol-v17:1abb41bc0379ec7bef59fedea892586280e4b3e6ce836bd4246d44547a35a142:diagnostic:shared_context:v11r2-family-01-case-02:count:274edeb801f1c138e858ddc56e9ac706029b26c147e0e701d590b20ec0b5e3d8",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "created": 1796948281.4656322,
+    "reserved_cost": "0",
+    "result": {
+      "status": "counted",
+      "method": "countTokens",
+      "wait_ms": 5626.616,
+      "http_status": 200,
+      "document_tokens": 560,
+      "duration_ms": 927.136
+    }
+  },
+  {
+    "id": 567,
+    "operation": "protocol-v17:1abb41bc0379ec7bef59fedea892586280e4b3e6ce836bd4246d44547a35a142:diagnostic:shared_context:v11r2-family-02-case-03:count:d771c8e5f8e06b5f6266812be847a6a34e51b9c802e36ca17fec196e691cac55",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "created": 1796948288.0357966,
+    "reserved_cost": "0",
+    "result": {
+      "status": "counted",
+      "method": "countTokens",
+      "wait_ms": 5059.272,
+      "http_status": 200,
+      "document_tokens": 560,
+      "duration_ms": 684.954
+    }
+  },
+  {
+    "id": 568,
+    "operation": "protocol-v17:1abb41bc0379ec7bef59fedea892586280e4b3e6ce836bd4246d44547a35a142:diagnostic:adaptive:v11r2-family-01-case-01:invoice:aeaf06f893d407fad4c74a941421fd3880c8de72beefe0ef2f8bc625ddfdcd6f",
+    "arm": "adaptive",
+    "method": "generateContent",
+    "created": 1796948293.7982066,
+    "reserved_cost": "0.0136",
+    "result": {
+      "status": "generated",
+      "method": "generateContent",
+      "wait_ms": 5292.909,
+      "http_status": 200,
+      "value": {
+        "encoding": "ecowatt.scaled-integer.v19",
+        "status": "extracted",
+        "invoice": {
+          "header": {
+            "reference_month": "2026-01",
+            "consumer_unit": "0096000001",
+            "subgroup": "A4",
+            "tariff_modality": "blue",
+            "total_paid2": 1143132
+          },
+          "contracted_demand": {
+            "peak": {
+              "c": "demand",
+              "n": "not_applicable",
+              "q3": 101000,
+              "u": "kW",
+              "p5": null,
+              "t5": null,
+              "a2": 0,
+              "f2": 0,
+              "b2": 0,
+              "r4": 0,
+              "x2": 0,
+              "l": "Demanda ponta - KW 101,000"
+            },
+            "off_peak": {
+              "c": "demand",
+              "n": "not_applicable",
+              "q3": 174000,
+              "u": "kW",
+              "p5": null,
+              "t5": null,
+              "a2": 0,
+              "f2": 0,
+              "b2": 0,
+              "r4": 0,
+              "x2": 0,
+              "l": "Demanda fora de ponta - KW 174,000"
+            }
+          },
+          "metered_demand": {
+            "peak": {
+              "c": "demand",
+              "n": "not_applicable",
+              "q3": 115140,
+              "u": "kW",
+              "p5": null,
+              "t5": null,
+              "a2": 0,
+              "f2": 0,
+              "b2": 0,
+              "r4": 0,
+              "x2": 0,
+              "l": "0000000 DEMANDA PONTA 100 200 0,10000 115,140"
+            },
+            "off_peak": {
+              "c": "demand",
+              "n": "not_applicable",
+              "q3": 198360,
+              "u": "kW",
+              "p5": null,
+              "t5": null,
+              "a2": 0,
+              "f2": 0,
+              "b2": 0,
+              "r4": 0,
+              "x2": 0,
+              "l": "0000000 DEMANDA F PONTA INDU 100 200 0,10000 198,360"
+            }
+          },
+          "billing": {
+            "regular": [
+              {
+                "k": "measured_demand",
+                "c": "demand",
+                "s": "peak",
+                "n": "not_applicable",
+                "q3": 115140,
+                "u": "kW",
+                "p5": 2691375,
+                "t5": 2086085,
+                "a2": 309885,
+                "f2": 13914,
+                "b2": 309885,
+                "r4": 1800,
+                "x2": 55779,
+                "l": "DEMANDA PONTA KW"
+              },
+              {
+                "k": "demand_overrun",
+                "c": "demand",
+                "s": "peak",
+                "n": "not_applicable",
+                "q3": 14140,
+                "u": "kW",
+                "p5": 5382750,
+                "t5": 4172170,
+                "a2": 76112,
+                "f2": 3417,
+                "b2": 76112,
+                "r4": 1800,
+                "x2": 13700,
+                "l": "DEMANDA DE ULTRAPASSAGEM PONTA KW"
+              },
+              {
+                "k": "measured_demand",
+                "c": "demand",
+                "s": "off_peak",
+                "n": "not_applicable",
+                "q3": 198360,
+                "u": "kW",
+                "p5": 1782549,
+                "t5": 1381654,
+                "a2": 353586,
+                "f2": 15876,
+                "b2": 353586,
+                "r4": 1800,
+                "x2": 63645,
+                "l": "DEMANDA FORA DE PONTA KW"
+              },
+              {
+                "k": "demand_overrun",
+                "c": "demand",
+                "s": "off_peak",
+                "n": "not_applicable",
+                "q3": 24360,
+                "u": "kW",
+                "p5": 3565098,
+                "t5": 2763307,
+                "a2": 86846,
+                "f2": 3899,
+                "b2": 86846,
+                "r4": 1800,
+                "x2": 15632,
+                "l": "DEMANDA DE ULTRAPASSAGEM FORA DE PONTA KW"
+              },
+              {
+                "k": "active_consumption",
+                "c": "energy_te",
+                "s": "peak",
+                "n": "not_applicable",
+                "q3": 719413,
+                "u": "kWh",
+                "p5": 37123,
+                "t5": 28774,
+                "a2": 26707,
+                "f2": 1199,
+                "b2": 26707,
+                "r4": 1800,
+                "x2": 4807,
+                "l": "CONSUMO ATIVO PONTA TE KWH"
+              },
+              {
+                "k": "active_consumption",
+                "c": "energy_tusd",
+                "s": "peak",
+                "n": "not_applicable",
+                "q3": 719413,
+                "u": "kWh",
+                "p5": 84531,
+                "t5": 65520,
+                "a2": 60813,
+                "f2": 2731,
+                "b2": 60813,
+                "r4": 1800,
+                "x2": 10946,
+                "l": "CONSUMO ATIVO PONTA TUSD KWH"
+              },
+              {
+                "k": "active_consumption",
+                "c": "energy_te",
+                "s": "off_peak",
+                "n": "not_applicable",
+                "q3": 3811729,
+                "u": "kWh",
+                "p5": 37123,
+                "t5": 28774,
+                "a2": 141503,
+                "f2": 6353,
+                "b2": 141503,
+                "r4": 1800,
+                "x2": 25471,
+                "l": "CONSUMO ATIVO FORA DE PONTA TE KWH"
+              },
+              {
+                "k": "active_consumption",
+                "c": "energy_tusd",
+                "s": "off_peak",
+                "n": "not_applicable",
+                "q3": 3811729,
+                "u": "kWh",
+                "p5": 17957,
+                "t5": 13918,
+                "a2": 68447,
+                "f2": 3073,
+                "b2": 68447,
+                "r4": 1800,
+                "x2": 12320,
+                "l": "CONSUMO ATIVO FORA DE PONTA TUSD KWH"
+              },
+              {
+                "k": "active_consumption",
+                "c": "energy_te",
+                "s": "peak",
+                "n": "inductive",
+                "q3": 16437,
+                "u": "kWh",
+                "p5": 37123,
+                "t5": 28774,
+                "a2": 610,
+                "f2": 27,
+                "b2": 610,
+                "r4": 1800,
+                "x2": 110,
+                "l": "UFER PONTA INDU KWH"
+              },
+              {
+                "k": "active_consumption",
+                "c": "energy_te",
+                "s": "off_peak",
+                "n": "inductive",
+                "q3": 27619,
+                "u": "kWh",
+                "p5": 37123,
+                "t5": 28774,
+                "a2": 1025,
+                "f2": 46,
+                "b2": 1025,
+                "r4": 1800,
+                "x2": 185,
+                "l": "UFER FORA DE PONTA INDU KWH"
+              },
+              {
+                "k": "active_consumption",
+                "c": "energy_te",
+                "s": "late_night_weekend",
+                "n": "capacitive",
+                "q3": 7283,
+                "u": "kWh",
+                "p5": 37123,
+                "t5": 28774,
+                "a2": 270,
+                "f2": 12,
+                "b2": 270,
+                "r4": 1800,
+                "x2": 49,
+                "l": "UFER MADRUGADA CAP KWH"
+              },
+              {
+                "k": "measured_demand",
+                "c": "demand",
+                "s": "off_peak",
+                "n": "not_applicable",
+                "q3": 11483,
+                "u": "kW",
+                "p5": 1782549,
+                "t5": 1381654,
+                "a2": 20469,
+                "f2": 919,
+                "b2": 20469,
+                "r4": 1800,
+                "x2": 3684,
+                "l": "UFDR FORA DE PONTA KW"
+              }
+            ],
+            "adjustments": [
+              {
+                "k": "other_charge",
+                "c": "other",
+                "s": "not_applicable",
+                "n": "not_applicable",
+                "q3": null,
+                "u": null,
+                "p5": null,
+                "t5": null,
+                "a2": -3141,
+                "f2": 0,
+                "b2": 0,
+                "r4": 0,
+                "x2": 0,
+                "l": "DIC 01/2026"
+              }
+            ]
+          }
+        }
+      },
+      "usage": {
+        "promptTokenCount": 1447,
+        "candidatesTokenCount": 1870,
+        "totalTokenCount": 3317
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "duration_ms": 4810.908,
+      "finish_reason": "STOP"
+    }
+  }
+]

@@ -1,0 +1,115 @@
+{
+  "version": "13.2-scaled-pilot-summary-v20",
+  "date": "2026-12-10",
+  "measured_commit": "f0629ce",
+  "run_sha256": "1abb41bc0379ec7bef59fedea892586280e4b3e6ce836bd4246d44547a35a142",
+  "status": "stopped_on_first_invoice_semantic_role_rejection",
+  "pilot_success": false,
+  "authorization_consumed": true,
+  "resume_authorized": false,
+  "stop_reason": "diagnostic_invoice_not_exact_or_financially_equal",
+  "primary_rejection": "unexpected_reactive_nature",
+  "external_calls": 6,
+  "calls_by_method": {
+    "models.get": 1,
+    "countTokens": 4,
+    "generateContent": 1
+  },
+  "http200": 6,
+  "http503": 0,
+  "retry_used": false,
+  "attempted_document": "v11r2-family-01-case-01",
+  "finish_reason": "STOP",
+  "reported_usage": {
+    "promptTokenCount": 1447,
+    "candidatesTokenCount": 1870,
+    "totalTokenCount": 3317
+  },
+  "accepted_invoices": 0,
+  "accepted_critical_errors": 0,
+  "patterns_requested": 0,
+  "patterns_admitted": 0,
+  "development_extractions": 0,
+  "local_reuse": 0,
+  "financial_calculations": 0,
+  "wire_schema_valid_this_reply": true,
+  "numeric_values": {
+    "integers": 126,
+    "nulls": 11
+  },
+  "semantic_role_failures": 4,
+  "numeric_source_accuracy_verified": false,
+  "canonical_prevalidation_note": "No valid canonical observation because full semantic validation failed; zero observed canonical items is not zero items in received wire.",
+  "ledger_before": {
+    "attempts": 562,
+    "by_arm": {
+      "adaptive": 150,
+      "full": 189,
+      "historical": 4,
+      "shared_context": 219
+    },
+    "sha256": "d534d5dbb2b08d2113ba603d5dd2ec565bdc6e9f95eb7726fc4af374221a508f",
+    "reserved_cost_equivalent_usd": "4.6512",
+    "interrupted": 0,
+    "paused": false
+  },
+  "ledger_after": {
+    "attempts": 568,
+    "by_arm": {
+      "adaptive": 151,
+      "full": 189,
+      "historical": 4,
+      "shared_context": 224
+    },
+    "sha256": "ab786579a132e7c2b959959e5cc91a5ae41289ae3e6df59f093a4e08cfab1b58",
+    "reserved_cost_equivalent_usd": "4.6648",
+    "interrupted": 0,
+    "paused": false
+  },
+  "historical_first562_rows_preserved": true,
+  "attributed_arm_after": {
+    "full": 301,
+    "adaptive": 263
+  },
+  "approved_caps": {
+    "provider": 755,
+    "global": 755,
+    "arm": 389
+  },
+  "technical_global_provider_headroom": 187,
+  "headroom_is_authorization": false,
+  "future_comparison_global_max_if187": 755,
+  "future_comparison_full_attributed_max": 392,
+  "future_comparison_fits_arm_cap": false,
+  "new_inference_equivalent_reservation_usd": "0.0136",
+  "cumulative_inference_equivalent_reservation_usd": "4.6648",
+  "new_local_equivalent_usd": "0.000023489808",
+  "actual_free_tier_charge_verified": false,
+  "cost_comparison": "not_measured",
+  "repeat_gate": {
+    "status": "blocked_or_stopped",
+    "reason": "scaled_trial_initial_ledger_changed_or_authorization_consumed",
+    "phase_claimed": false
+  },
+  "comparison_gate": {
+    "status": "blocked_or_stopped",
+    "reason": "fresh_comparison_packet_human_review_and_cumulative_local_audit_required",
+    "phase_claimed": false
+  },
+  "full_archive": "phase-13.2-scaled-pilot-results-v20.json.gz",
+  "archive_sha256": "79fdf2f1ca1c66656d03f742038c0a93ea8071ca665907fb5507a3163c1ea431",
+  "decompressed_sha256": "5900aa546ccd8518b2f23394596c0fbb3ea647619a334db07c9397777e87c313",
+  "attempts_file": "phase-13.2-scaled-pilot-attempts-v20.json",
+  "attempts_sha256": "24368207d031780484a5df4eeebca2498c5c074cb51108f93ae9960a405c74a7",
+  "role_audit_file": "phase-13.2-scaled-pilot-role-audit-v20.json",
+  "role_audit_sha256": "5a3850bde0590635078a10f91fbebfbd336ae77c132cf677e3d658317251ea3a",
+  "docs_tests_before_execution": 425,
+  "measured_sources_unchanged": 316,
+  "preexisting_untracked_preserved": 51,
+  "production_rc_d1_d24_changed": false,
+  "new_api_frontend_full_suite_claimed": false,
+  "comparison_started": false,
+  "architecture_approved": false,
+  "task_13_2_complete": false,
+  "task_13_3_started": false
+}
