@@ -1,0 +1,23 @@
+{
+  "version": "13.2-scaled-pilot-authorization-v20",
+  "date": "2026-12-10",
+  "authorized_by": "user",
+  "user_message": "Autorizado",
+  "interpretation": "Fresh authorization for one pilot of the v19 correction after the preceding final response. Conservatively bounded11/no retries inside already approved755/389 caps; does not revive v17 or authorize final comparison/cap increases.",
+  "plan_sha256": "000866d4a7c32a9515d7b42eb37cf85163e04d2a6f2ce6ff7255821637b1dc85",
+  "approved_caps": {
+    "provider": 755,
+    "arm": 389,
+    "global": 755
+  },
+  "free_tier_confirmed": true,
+  "free_tier_source": "prior_explicit_confirmation_preserved_same_account_and_synthetic_only_scope",
+  "paid_service_authorized": false,
+  "real_documents_authorized": false,
+  "retry_authorized": false,
+  "comparison_authorized": false,
+  "resume_authorized": false,
+  "production_deployment_authorized": false,
+  "architecture_approved": false,
+  "task_13_3_authorized": false
+}

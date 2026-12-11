@@ -1,0 +1,60 @@
+{
+  "version": "13.2-scaled-pilot-readiness-v20",
+  "date": "2026-12-10",
+  "state": "authorized_frozen_before_external_trial",
+  "external_calls": 0,
+  "docs_tests_passed": 425,
+  "new_tests": 16,
+  "tests_log_sha256": "7b6ddc828445b3ffd547ae161f1e87cd19655bc4663d4fb5383deb555a64f3e4",
+  "control": {
+    "mock_requests": 9,
+    "exact_financial": 4,
+    "patterns": 2,
+    "local_development": 2,
+    "actual_requests": 0,
+    "archive": "phase-13.2-scaled-pilot-rehearsal-v20.json.gz",
+    "archive_sha256": "471b07bcea917dc025323c1217c0dbb696ef41e518063d8710c1ece866c462a1",
+    "decompressed_sha256": "14cf0bc3f2328df927e72ed92d6dba5f453a2217337044d3f4ad9e95a3aef078"
+  },
+  "ledger_before": {
+    "attempts": 562,
+    "by_arm": {
+      "adaptive": 150,
+      "full": 189,
+      "historical": 4,
+      "shared_context": 219
+    },
+    "sha256": "d534d5dbb2b08d2113ba603d5dd2ec565bdc6e9f95eb7726fc4af374221a508f",
+    "reserved_cost_equivalent_usd": "4.6512",
+    "interrupted": 0,
+    "paused": false
+  },
+  "ledger_after": {
+    "attempts": 562,
+    "by_arm": {
+      "adaptive": 150,
+      "full": 189,
+      "historical": 4,
+      "shared_context": 219
+    },
+    "sha256": "d534d5dbb2b08d2113ba603d5dd2ec565bdc6e9f95eb7726fc4af374221a508f",
+    "reserved_cost_equivalent_usd": "4.6512",
+    "interrupted": 0,
+    "paused": false
+  },
+  "run_sha256": "1abb41bc0379ec7bef59fedea892586280e4b3e6ce836bd4246d44547a35a142",
+  "plan_file_sha256": "ede1ea008e571047686cbce2e75f8ea9abddbbd9b812e058ba413e72e7624360",
+  "auth_file_sha256": "e2c7e9d6f11519b010a3d9aa9b2e4522c9abcaf64e682805ade9dbb2d5a0f656",
+  "release_file_sha256": "e804f5a3bec2b20af43cdf2dcde60a2f06d69ccf7d701dc002449ea9da2411bf",
+  "prior_frozen_files": 310,
+  "preexisting_untracked_preserved": 51,
+  "private_key_validated_in_memory": true,
+  "secret_exposed_or_versioned": false,
+  "no_cap_increase": true,
+  "retry_enabled": false,
+  "comparison_authorized": false,
+  "future_comparison_fits_current_caps": false,
+  "architecture_approved": false,
+  "task_13_2_complete": false,
+  "task_13_3_started": false
+}
