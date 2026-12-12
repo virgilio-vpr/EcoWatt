@@ -1,0 +1,32 @@
+{
+  "version": "13.2-component-freeze-candidate-v25",
+  "ready": false,
+  "external_calls": 0,
+  "tests_passed": 516,
+  "ledger_attempts": 568,
+  "ledger_sha256": "ab786579a132e7c2b959959e5cc91a5ae41289ae3e6df59f093a4e08cfab1b58",
+  "files_sha256": {
+    "docs/extraction_poc_component_contract_v25.py": "33e838b6d40dfa22aff8922f41bee3c2d218747c8d76965930ddf08f67f37f85",
+    "docs/test_extraction_poc_component_contract_v25.py": "4dfd48b83c75bd5d832cbbd01ff7117fceae2373b45cf52196c1ec950738a2ba",
+    "docs/phase-13.2-component-contracts-v25.json": "8208f06d173ee63efadbc9110046fec2eb7c366b38eba4257a249c7a50a5fd4d",
+    "docs/phase-13.2-component-reference-candidate-v25.json": "97c6fbc5bdf2bb6bdcc970cdd0810792d6eb96fafba5fd2dc504cf1ca86eb4dc",
+    "docs/phase-13.2-component-offline-v25.json": "b20e23781c3eb4ed9de64e54e34350894266f5973124157a4216ce23a37373cd",
+    "docs/phase-13.2-component-worksheet-v25.md": "b6140db7e03e0de8cb5e2b1f25634089d92b69da7332a6db860e6df01c67fa8d",
+    "docs/phase-13.2-component-offline-v25.md": "52dfa1e4250a94c156c80888eaa7fd62e3acc3cbc83568e127ef4ae3550ed449"
+  },
+  "historical_inputs_sha256": {
+    "docs/phase-13.2-comparative-reference-candidate-v23.json": "9a9150e618d09d6cdade64baf79f5ef40e4a39ead8095831baf17b003a619b00",
+    "docs/phase-13.2-comparative-review-v24.json": "9804fdf260ffadc92613528dc1645ac1c84b795b574a1c0f86faab3ee24fa8c9"
+  },
+  "source_observation_targets": 44,
+  "domain_components_resolved": 38,
+  "domain_components_unresolved": 6,
+  "human_reviewed": false,
+  "architecture_approved": false,
+  "blockers": [
+    "six_ufer_domain_components_unresolved_for_composition",
+    "independent_reference_and_criteria_review",
+    "complete_cell_reading_matrix_executor_with_faults_and_telemetry",
+    "budget_tier_capacity_audit_and_finite_external_authorization"
+  ]
+}

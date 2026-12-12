@@ -1,0 +1,727 @@
+{
+  "version": "13.2-component-offline-v25",
+  "external_calls": 0,
+  "credentials_loaded": false,
+  "manual_oracle_fixture": true,
+  "documents": [
+    {
+      "document": "v11r2-family-01-case-01",
+      "observation_score": {
+        "expected_targets": 14,
+        "observed_targets": 14,
+        "correct_joint_observation": 14,
+        "missing_or_invalid": 0,
+        "extra_targets": 0,
+        "duplicates": 0,
+        "all_observations_exact": true
+      },
+      "resolved_domain_components": 11,
+      "unresolved_domain_components": 3,
+      "source_component_resolution_complete": false,
+      "composition_ready": false,
+      "invoice_admitted": false
+    },
+    {
+      "document": "v11r2-family-02-case-01",
+      "observation_score": {
+        "expected_targets": 8,
+        "observed_targets": 8,
+        "correct_joint_observation": 8,
+        "missing_or_invalid": 0,
+        "extra_targets": 0,
+        "duplicates": 0,
+        "all_observations_exact": true
+      },
+      "resolved_domain_components": 8,
+      "unresolved_domain_components": 0,
+      "source_component_resolution_complete": true,
+      "composition_ready": false,
+      "invoice_admitted": false
+    },
+    {
+      "document": "v11r2-family-01-case-02",
+      "observation_score": {
+        "expected_targets": 14,
+        "observed_targets": 14,
+        "correct_joint_observation": 14,
+        "missing_or_invalid": 0,
+        "extra_targets": 0,
+        "duplicates": 0,
+        "all_observations_exact": true
+      },
+      "resolved_domain_components": 11,
+      "unresolved_domain_components": 3,
+      "source_component_resolution_complete": false,
+      "composition_ready": false,
+      "invoice_admitted": false
+    },
+    {
+      "document": "v11r2-family-02-case-03",
+      "observation_score": {
+        "expected_targets": 8,
+        "observed_targets": 8,
+        "correct_joint_observation": 8,
+        "missing_or_invalid": 0,
+        "extra_targets": 0,
+        "duplicates": 0,
+        "all_observations_exact": true
+      },
+      "resolved_domain_components": 8,
+      "unresolved_domain_components": 0,
+      "source_component_resolution_complete": true,
+      "composition_ready": false,
+      "invoice_admitted": false
+    }
+  ],
+  "changes": [
+    {
+      "document": "v11r2-family-01-case-01",
+      "evidence_id": "reference:p1:l10",
+      "legacy_component": "demand",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "demand",
+        "rule_id": "v25.demand_label",
+        "basis": "RN-5: categoria de demanda comprovada no quadro, com posto explícito ou contexto Verde.",
+        "evidence_ids": [
+          "reference:p1:l10"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-01",
+      "evidence_id": "reference:p1:l12",
+      "legacy_component": "demand",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "demand",
+        "rule_id": "v25.demand_label",
+        "basis": "RN-5: categoria de demanda comprovada no quadro, com posto explícito ou contexto Verde.",
+        "evidence_ids": [
+          "reference:p1:l12"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-01",
+      "evidence_id": "reference:p1:l14",
+      "legacy_component": "demand",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "demand",
+        "rule_id": "v25.demand_label",
+        "basis": "RN-5: categoria de demanda comprovada no quadro, com posto explícito ou contexto Verde.",
+        "evidence_ids": [
+          "reference:p1:l14"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-01",
+      "evidence_id": "reference:p1:l16",
+      "legacy_component": "demand",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "demand",
+        "rule_id": "v25.demand_label",
+        "basis": "RN-5: categoria de demanda comprovada no quadro, com posto explícito ou contexto Verde.",
+        "evidence_ids": [
+          "reference:p1:l16"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-01",
+      "evidence_id": "reference:p1:l18",
+      "legacy_component": "energy_te",
+      "observed_component": "TE",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "energy_te",
+        "rule_id": "v25.active_label",
+        "basis": "RN-5: TE/TUSD explícitos no rótulo de consumo ativo.",
+        "evidence_ids": [
+          "reference:p1:l18"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-01",
+      "evidence_id": "reference:p1:l20",
+      "legacy_component": "energy_tusd",
+      "observed_component": "TUSD",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "energy_tusd",
+        "rule_id": "v25.active_label",
+        "basis": "RN-5: TE/TUSD explícitos no rótulo de consumo ativo.",
+        "evidence_ids": [
+          "reference:p1:l20"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-01",
+      "evidence_id": "reference:p1:l22",
+      "legacy_component": "energy_te",
+      "observed_component": "TE",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "energy_te",
+        "rule_id": "v25.active_label",
+        "basis": "RN-5: TE/TUSD explícitos no rótulo de consumo ativo.",
+        "evidence_ids": [
+          "reference:p1:l22"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-01",
+      "evidence_id": "reference:p1:l24",
+      "legacy_component": "energy_tusd",
+      "observed_component": "TUSD",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "energy_tusd",
+        "rule_id": "v25.active_label",
+        "basis": "RN-5: TE/TUSD explícitos no rótulo de consumo ativo.",
+        "evidence_ids": [
+          "reference:p1:l24"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-01",
+      "evidence_id": "reference:p1:l26",
+      "legacy_component": "energy_te",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "unresolved",
+        "component": null,
+        "rule_id": null,
+        "reason": "no_proven_domain_rule_for_ufer_component"
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-01",
+      "evidence_id": "reference:p1:l28",
+      "legacy_component": "energy_te",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "unresolved",
+        "component": null,
+        "rule_id": null,
+        "reason": "no_proven_domain_rule_for_ufer_component"
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-01",
+      "evidence_id": "reference:p1:l30",
+      "legacy_component": "energy_te",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "unresolved",
+        "component": null,
+        "rule_id": null,
+        "reason": "no_proven_domain_rule_for_ufer_component"
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-01",
+      "evidence_id": "reference:p1:l32",
+      "legacy_component": "demand",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "demand",
+        "rule_id": "v25.demand_label",
+        "basis": "RN-5: categoria de demanda comprovada no quadro, com posto explícito ou contexto Verde.",
+        "evidence_ids": [
+          "reference:p1:l32"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-01",
+      "evidence_id": "reference:p1:l34",
+      "legacy_component": "other",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "other",
+        "rule_id": "v25.dic_label",
+        "basis": "Rótulo DIC comprovado no quadro sintético; componente de encargo/crédito, sem cálculo.",
+        "evidence_ids": [
+          "reference:p1:l34"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-01",
+      "evidence_id": "reference:p1:l40",
+      "legacy_component": "not_applicable",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "not_applicable",
+        "rule_id": "v25.dmcr_memory",
+        "basis": "RN-5/D18: DMCR comprovado na memória técnica, não faturável.",
+        "evidence_ids": [
+          "reference:p1:l40"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-02-case-01",
+      "evidence_id": "reference:p1:l9",
+      "legacy_component": "demand",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "demand",
+        "rule_id": "v25.demand_label",
+        "basis": "RN-5: categoria de demanda comprovada no quadro, com posto explícito ou contexto Verde.",
+        "evidence_ids": [
+          "reference:p1:l9",
+          "reference:p1:l4"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-02-case-01",
+      "evidence_id": "reference:p1:l11",
+      "legacy_component": "demand",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "demand",
+        "rule_id": "v25.demand_label",
+        "basis": "RN-5: categoria de demanda comprovada no quadro, com posto explícito ou contexto Verde.",
+        "evidence_ids": [
+          "reference:p1:l11",
+          "reference:p1:l4"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-02-case-01",
+      "evidence_id": "reference:p1:l13",
+      "legacy_component": "energy_te",
+      "observed_component": "TE",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "energy_te",
+        "rule_id": "v25.active_label",
+        "basis": "RN-5: TE/TUSD explícitos no rótulo de consumo ativo.",
+        "evidence_ids": [
+          "reference:p1:l13"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-02-case-01",
+      "evidence_id": "reference:p1:l15",
+      "legacy_component": "energy_tusd",
+      "observed_component": "TUSD",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "energy_tusd",
+        "rule_id": "v25.active_label",
+        "basis": "RN-5: TE/TUSD explícitos no rótulo de consumo ativo.",
+        "evidence_ids": [
+          "reference:p1:l15"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-02-case-01",
+      "evidence_id": "reference:p1:l17",
+      "legacy_component": "energy_te",
+      "observed_component": "TE",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "energy_te",
+        "rule_id": "v25.active_label",
+        "basis": "RN-5: TE/TUSD explícitos no rótulo de consumo ativo.",
+        "evidence_ids": [
+          "reference:p1:l17"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-02-case-01",
+      "evidence_id": "reference:p1:l19",
+      "legacy_component": "energy_tusd",
+      "observed_component": "TUSD",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "energy_tusd",
+        "rule_id": "v25.active_label",
+        "basis": "RN-5: TE/TUSD explícitos no rótulo de consumo ativo.",
+        "evidence_ids": [
+          "reference:p1:l19"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-02-case-01",
+      "evidence_id": "reference:p1:l21",
+      "legacy_component": "other",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "other",
+        "rule_id": "v25.dic_label",
+        "basis": "Rótulo DIC comprovado no quadro sintético; componente de encargo/crédito, sem cálculo.",
+        "evidence_ids": [
+          "reference:p1:l21"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-02-case-01",
+      "evidence_id": "reference:p1:l27",
+      "legacy_component": "not_applicable",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "not_applicable",
+        "rule_id": "v25.dmcr_memory",
+        "basis": "RN-5/D18: DMCR comprovado na memória técnica, não faturável.",
+        "evidence_ids": [
+          "reference:p1:l27"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-02",
+      "evidence_id": "reference:p1:l10",
+      "legacy_component": "demand",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "demand",
+        "rule_id": "v25.demand_label",
+        "basis": "RN-5: categoria de demanda comprovada no quadro, com posto explícito ou contexto Verde.",
+        "evidence_ids": [
+          "reference:p1:l10"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-02",
+      "evidence_id": "reference:p1:l12",
+      "legacy_component": "demand",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "demand",
+        "rule_id": "v25.demand_label",
+        "basis": "RN-5: categoria de demanda comprovada no quadro, com posto explícito ou contexto Verde.",
+        "evidence_ids": [
+          "reference:p1:l12"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-02",
+      "evidence_id": "reference:p1:l14",
+      "legacy_component": "demand",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "demand",
+        "rule_id": "v25.demand_label",
+        "basis": "RN-5: categoria de demanda comprovada no quadro, com posto explícito ou contexto Verde.",
+        "evidence_ids": [
+          "reference:p1:l14"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-02",
+      "evidence_id": "reference:p1:l16",
+      "legacy_component": "demand",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "demand",
+        "rule_id": "v25.demand_label",
+        "basis": "RN-5: categoria de demanda comprovada no quadro, com posto explícito ou contexto Verde.",
+        "evidence_ids": [
+          "reference:p1:l16"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-02",
+      "evidence_id": "reference:p1:l18",
+      "legacy_component": "energy_te",
+      "observed_component": "TE",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "energy_te",
+        "rule_id": "v25.active_label",
+        "basis": "RN-5: TE/TUSD explícitos no rótulo de consumo ativo.",
+        "evidence_ids": [
+          "reference:p1:l18"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-02",
+      "evidence_id": "reference:p1:l20",
+      "legacy_component": "energy_tusd",
+      "observed_component": "TUSD",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "energy_tusd",
+        "rule_id": "v25.active_label",
+        "basis": "RN-5: TE/TUSD explícitos no rótulo de consumo ativo.",
+        "evidence_ids": [
+          "reference:p1:l20"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-02",
+      "evidence_id": "reference:p1:l22",
+      "legacy_component": "energy_te",
+      "observed_component": "TE",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "energy_te",
+        "rule_id": "v25.active_label",
+        "basis": "RN-5: TE/TUSD explícitos no rótulo de consumo ativo.",
+        "evidence_ids": [
+          "reference:p1:l22"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-02",
+      "evidence_id": "reference:p1:l24",
+      "legacy_component": "energy_tusd",
+      "observed_component": "TUSD",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "energy_tusd",
+        "rule_id": "v25.active_label",
+        "basis": "RN-5: TE/TUSD explícitos no rótulo de consumo ativo.",
+        "evidence_ids": [
+          "reference:p1:l24"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-02",
+      "evidence_id": "reference:p1:l26",
+      "legacy_component": "energy_te",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "unresolved",
+        "component": null,
+        "rule_id": null,
+        "reason": "no_proven_domain_rule_for_ufer_component"
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-02",
+      "evidence_id": "reference:p1:l28",
+      "legacy_component": "energy_te",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "unresolved",
+        "component": null,
+        "rule_id": null,
+        "reason": "no_proven_domain_rule_for_ufer_component"
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-02",
+      "evidence_id": "reference:p1:l30",
+      "legacy_component": "energy_te",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "unresolved",
+        "component": null,
+        "rule_id": null,
+        "reason": "no_proven_domain_rule_for_ufer_component"
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-02",
+      "evidence_id": "reference:p1:l32",
+      "legacy_component": "demand",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "demand",
+        "rule_id": "v25.demand_label",
+        "basis": "RN-5: categoria de demanda comprovada no quadro, com posto explícito ou contexto Verde.",
+        "evidence_ids": [
+          "reference:p1:l32"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-02",
+      "evidence_id": "reference:p1:l34",
+      "legacy_component": "other",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "other",
+        "rule_id": "v25.dic_label",
+        "basis": "Rótulo DIC comprovado no quadro sintético; componente de encargo/crédito, sem cálculo.",
+        "evidence_ids": [
+          "reference:p1:l34"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-02",
+      "evidence_id": "reference:p1:l40",
+      "legacy_component": "not_applicable",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "not_applicable",
+        "rule_id": "v25.dmcr_memory",
+        "basis": "RN-5/D18: DMCR comprovado na memória técnica, não faturável.",
+        "evidence_ids": [
+          "reference:p1:l40"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-02-case-03",
+      "evidence_id": "reference:p1:l9",
+      "legacy_component": "demand",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "demand",
+        "rule_id": "v25.demand_label",
+        "basis": "RN-5: categoria de demanda comprovada no quadro, com posto explícito ou contexto Verde.",
+        "evidence_ids": [
+          "reference:p1:l9",
+          "reference:p1:l4"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-02-case-03",
+      "evidence_id": "reference:p1:l11",
+      "legacy_component": "demand",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "demand",
+        "rule_id": "v25.demand_label",
+        "basis": "RN-5: categoria de demanda comprovada no quadro, com posto explícito ou contexto Verde.",
+        "evidence_ids": [
+          "reference:p1:l11",
+          "reference:p1:l4"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-02-case-03",
+      "evidence_id": "reference:p1:l13",
+      "legacy_component": "energy_te",
+      "observed_component": "TE",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "energy_te",
+        "rule_id": "v25.active_label",
+        "basis": "RN-5: TE/TUSD explícitos no rótulo de consumo ativo.",
+        "evidence_ids": [
+          "reference:p1:l13"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-02-case-03",
+      "evidence_id": "reference:p1:l15",
+      "legacy_component": "energy_tusd",
+      "observed_component": "TUSD",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "energy_tusd",
+        "rule_id": "v25.active_label",
+        "basis": "RN-5: TE/TUSD explícitos no rótulo de consumo ativo.",
+        "evidence_ids": [
+          "reference:p1:l15"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-02-case-03",
+      "evidence_id": "reference:p1:l17",
+      "legacy_component": "energy_te",
+      "observed_component": "TE",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "energy_te",
+        "rule_id": "v25.active_label",
+        "basis": "RN-5: TE/TUSD explícitos no rótulo de consumo ativo.",
+        "evidence_ids": [
+          "reference:p1:l17"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-02-case-03",
+      "evidence_id": "reference:p1:l19",
+      "legacy_component": "energy_tusd",
+      "observed_component": "TUSD",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "energy_tusd",
+        "rule_id": "v25.active_label",
+        "basis": "RN-5: TE/TUSD explícitos no rótulo de consumo ativo.",
+        "evidence_ids": [
+          "reference:p1:l19"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-02-case-03",
+      "evidence_id": "reference:p1:l21",
+      "legacy_component": "other",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "other",
+        "rule_id": "v25.dic_label",
+        "basis": "Rótulo DIC comprovado no quadro sintético; componente de encargo/crédito, sem cálculo.",
+        "evidence_ids": [
+          "reference:p1:l21"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-02-case-03",
+      "evidence_id": "reference:p1:l27",
+      "legacy_component": "not_applicable",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "not_applicable",
+        "rule_id": "v25.dmcr_memory",
+        "basis": "RN-5/D18: DMCR comprovado na memória técnica, não faturável.",
+        "evidence_ids": [
+          "reference:p1:l27"
+        ]
+      }
+    }
+  ],
+  "ready": false,
+  "architecture_approved": false,
+  "limitation": "Oracle reference checks offline guards only; it does not measure Gemini or approve the reference."
+}
