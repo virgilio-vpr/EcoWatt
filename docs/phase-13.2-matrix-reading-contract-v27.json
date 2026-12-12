@@ -1,0 +1,76 @@
+{
+  "instruction": "Transcreva somente o quadro de faturamento em rows, com rótulos portugueses e valores literais, coluna por coluna na ordem declarada. Preserve sinais, percentuais, zeros e casas. Não classifique nem calcule, não preencha quantidade/preço/tarifa nas linhas curtas. Informe total_paid_literal e dmcr_literal da memória separadamente. Declare página e localização observável sem inventar coordenadas. Se não puder ler, use abstained, rows vazia e os dois literais vazios.",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "status": {
+        "type": "string",
+        "enum": [
+          "read",
+          "abstained"
+        ]
+      },
+      "rows": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "label": {
+              "type": "string"
+            },
+            "page": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "source_location": {
+              "type": "string"
+            },
+            "columns": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "QTD",
+                  "PRECO",
+                  "VALOR",
+                  "PIS/COFINS",
+                  "BASE_ICMS",
+                  "ALIQ_ICMS",
+                  "ICMS",
+                  "TARIFA"
+                ]
+              }
+            },
+            "values": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "label",
+            "page",
+            "source_location",
+            "columns",
+            "values"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "total_paid_literal": {
+        "type": "string"
+      },
+      "dmcr_literal": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "status",
+      "rows",
+      "total_paid_literal",
+      "dmcr_literal"
+    ],
+    "additionalProperties": false
+  }
+}

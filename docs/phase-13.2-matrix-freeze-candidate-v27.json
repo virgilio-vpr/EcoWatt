@@ -1,0 +1,31 @@
+{
+  "version": "13.2-matrix-freeze-candidate-v27",
+  "ready": false,
+  "external_calls": 0,
+  "tests_passed": 551,
+  "mock_requests": 33,
+  "matrix_cells": 16,
+  "files_sha256": {
+    "docs/extraction_poc_matrix_v27.py": "b8d3339ee1ba6f18135f8c16a3751f443feeaddfc4710f92349b09223e132417",
+    "docs/test_extraction_poc_matrix_v27.py": "9ad478d33c24efc4c322d50002eb4be5feef96f59660f025384fc6b4a9cb9d8c",
+    "docs/phase-13.2-matrix-reading-contract-v27.json": "ba21d7841d9d079ce5dc40c9f176bef1461a8ab3751a9a11f523e806fbcb9a12",
+    "docs/phase-13.2-matrix-rehearsal-v27.json": "542c8de8b79e8303f9d36892325a49cb8cf8a1439df89be3ab596c73f66444de",
+    "docs/phase-13.2-matrix-preparation-v27.md": "e31802819e6d578f77c7c9373dac1720c18fe07c7aaf66851f40c28d384ca660"
+  },
+  "historical_inputs_sha256": {
+    "docs/phase-13.2-comparative-sources-v21.json": "ed6d71c3e7ca85dab250ecc7f6158bee4f7ea851434bffc1400a5c192b77cc1e",
+    "docs/phase-13.2-comparative-visual-transcription-v24.json": "b1d95f676b0326b9991445b541d45d835b3651d80708ce41d9ffbfe11b34f721",
+    "docs/extraction_poc_internal_component_v26.py": "415d4df46b9810749289e8bdc550a548a5119a62a4719b1616fb049c3355a5f7",
+    "docs/phase-13.2-internal-component-reference-candidate-v26.json": "b018ebbe78a09bb4f1e0ff845f64199121e8bf572e6f093633179cb83fc138c9"
+  },
+  "ledger_sha256": "ab786579a132e7c2b959959e5cc91a5ae41289ae3e6df59f093a4e08cfab1b58",
+  "ledger_attempts": 568,
+  "blockers": [
+    "review_diagnostic_reading_scope_and_reference_criteria",
+    "location_provenance_and_resource_cost_telemetry",
+    "transactional_real_ledger_adapter_and_finite_external_release",
+    "complete_budget_tier_capacity_audit_and_specific_authorization"
+  ],
+  "architecture_approved": false,
+  "production_promoted": false
+}
