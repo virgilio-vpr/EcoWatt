@@ -1,0 +1,121 @@
+{
+  "version": "13.2-closure-assessment-v28",
+  "ledger": {
+    "attempts": 568,
+    "by_arm": {
+      "adaptive": 151,
+      "full": 189,
+      "historical": 4,
+      "shared_context": 224
+    },
+    "sha256": "ab786579a132e7c2b959959e5cc91a5ae41289ae3e6df59f093a4e08cfab1b58",
+    "reserved_cost_equivalent_usd": "4.6648",
+    "interrupted": 0,
+    "paused": false
+  },
+  "route_budget": {
+    "version": "13.2-completion-route-v28",
+    "baseline": {
+      "global_provider": 568,
+      "integral": 301,
+      "adaptive": 263
+    },
+    "diagnostic": {
+      "metadata": 1,
+      "counts": 16,
+      "generations": 16
+    },
+    "diagnostic_requests": 33,
+    "comparison": {
+      "metadata": 1,
+      "full_generations": 120,
+      "adaptive_generations": 126,
+      "fresh_full_counts": 120,
+      "fresh_adaptive_counts": 126
+    },
+    "comparison_requests": 493,
+    "new_requests": 526,
+    "after": {
+      "global_provider": 1094,
+      "integral": 575,
+      "adaptive": 516
+    },
+    "active_caps": {
+      "global_provider": 1100,
+      "arm": 600
+    },
+    "fits_active_caps": true,
+    "fits_proposed_caps": true,
+    "equivalent_generation_reservation_new_usd": "3.5632",
+    "equivalent_generation_reservation_cumulative_usd": "8.2280",
+    "paid_service_authorized": false,
+    "retry_authorized": false,
+    "external_calls": 0,
+    "ready": false,
+    "caveats": [
+      "This is a conservative route budget, not a frozen final execution packet.",
+      "Final comparison assumes up to 2 generation calls per document per arm and six extra pattern generations.",
+      "Local reuse/early negative rejection may reduce requests; savings cannot fund unplanned calls.",
+      "Counts and metadata are requests even though no generation-price estimate is attributed to them.",
+      "Historical reservations are not repriced; local/fees/account tier require separate audit.",
+      "If the pipeline needs more than this route, stop and repropose; no sample reduction or implicit cap increase.",
+      "No guarantee of criterion satisfaction or architecture approval."
+    ],
+    "caps_at_draft": {
+      "global_provider": 755,
+      "arm": 389
+    },
+    "original_proposed_caps": {
+      "global_provider": 1100,
+      "arm": 600
+    },
+    "cap_authorization_file": "phase-13.2-completion-cap-authorization-v28.json"
+  },
+  "status": "not_complete",
+  "mark_13_2_done": false,
+  "advance_13_3": false,
+  "criteria": [
+    {
+      "criterion": "551 offline tool tests",
+      "status": "passed_offline_not_architecture_evidence",
+      "evidence": "phase-13.2-matrix-freeze-candidate-v27.json"
+    },
+    {
+      "criterion": ">=99.5% precision, >=29/30 correct accepted, >=80% per stratum",
+      "status": "not_measured_for_current_candidate",
+      "historical": "Earlier complete comparisons failed; v20 rejected the first Azul invoice."
+    },
+    {
+      "criterion": "12/12 negatives and zero critical error accepted",
+      "status": "not_measured_for_current_candidate"
+    },
+    {
+      "criterion": "15/18 known cases reused without external call",
+      "status": "not_measured_for_current_candidate",
+      "historical": "Exploratory v2 had 0/18."
+    },
+    {
+      "criterion": "Financial equality on accepted cases",
+      "status": "not_measured_for_current_candidate"
+    },
+    {
+      "criterion": ">=50% fewer known calls; total adaptive cost <=80% integral; latency targets",
+      "status": "not_measured_or_cost_inconclusive"
+    },
+    {
+      "criterion": "Independent reviewed frozen reference and new evaluation",
+      "status": "pending"
+    },
+    {
+      "criterion": "Protected live adapter and finite release",
+      "status": "pending"
+    },
+    {
+      "criterion": "Final API/frontend/E2E regression and explicit architecture decision",
+      "status": "pending"
+    }
+  ],
+  "external_calls": 0,
+  "credentials_loaded": false,
+  "architecture_approved": false
+}

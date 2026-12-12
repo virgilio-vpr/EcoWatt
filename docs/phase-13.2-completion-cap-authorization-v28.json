@@ -1,0 +1,27 @@
+{
+  "version": "13.2-completion-cap-authorization-v28",
+  "authorized_by": "user",
+  "date": "2026-12-12",
+  "user_message": "Autorizar tetos 1.100/600",
+  "question_scope": "Até526novas solicitações no roteiro diagnóstico+comparação, sem retries, mantendoUS$20,GeminiFreeTier e sintéticos.",
+  "approved_caps": {
+    "global_provider": 1100,
+    "arm": 600
+  },
+  "budget_usd": {
+    "global": "20.00",
+    "api": "15.00",
+    "local": "3.00",
+    "fees": "2.00"
+  },
+  "route_sha256": "63b7deed3ee1816c383b3a8da6f6381cf3f1d8511260ec2afae7d5e9068631cd",
+  "free_tier_only": true,
+  "synthetic_only": true,
+  "paid_service_authorized": false,
+  "retry_authorized": false,
+  "architecture_approved": false,
+  "final_execution_packet_authorized": false,
+  "previous_pilot_authorizations_reopened": false,
+  "initial_ledger_attempts": 568,
+  "initial_ledger_sha256": "ab786579a132e7c2b959959e5cc91a5ae41289ae3e6df59f093a4e08cfab1b58"
+}

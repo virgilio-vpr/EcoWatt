@@ -1,0 +1,27 @@
+{
+  "version": "13.2-diagnostic-readiness-v29",
+  "ready_for_specific_execution_authorization": true,
+  "execution_authorized": false,
+  "external_calls": 0,
+  "credentials_loaded": false,
+  "tests_passed": 599,
+  "plan_sha256": "ab9280cde71d79f2e913a888ac113935ec4bbc7db53e3ebbf4c84ee4e62bbb3f",
+  "approved_caps": {
+    "global_provider": 1100,
+    "arm": 600
+  },
+  "max_new_requests": 33,
+  "max_api_equivalent_generation_usd": "0.2176",
+  "max_local_equivalent_usd": "0.10",
+  "ledger_initial_attempts": 568,
+  "ledger_initial_sha256": "ab786579a132e7c2b959959e5cc91a5ae41289ae3e6df59f093a4e08cfab1b58",
+  "independent_reference": false,
+  "final_comparison_authorized": false,
+  "architecture_approved": false,
+  "conditions": [
+    "Only the four reviewed synthetic gen/dev assets; no real invoices.",
+    "Only Gemini Free Tier confirmed by user, no paid fallback or automatic tier migration.",
+    "One-use phase, no retry/resume; HTTP/schema/usage failures stop; semantic rejection is recorded without admission.",
+    "Exploratory diagnostic only; final evaluation and phase13.3 require their own evidence and decision."
+  ]
+}
