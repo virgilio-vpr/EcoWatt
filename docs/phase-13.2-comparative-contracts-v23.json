@@ -1,0 +1,141 @@
+{
+  "version": "13.2-comparative-task-contracts-v23",
+  "provider_ready": false,
+  "reading": {
+    "instruction": "Transcreva todas as linhas na ordem observada, sem corrigir valores, classificar cobranças ou calcular. Preserve sinais, zeros, percentuais e lacunas. Identifique página e localização observável; não invente coordenadas. Se não conseguir ler, abstenha. Não crie categoria de negócio.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "read",
+            "abstained"
+          ]
+        },
+        "lines": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "page": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "literal": {
+                "type": "string"
+              },
+              "source_location": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "page",
+              "literal",
+              "source_location"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "status",
+        "lines"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "classification": {
+    "instruction": "Classifique somente as linhas fornecidas. Cite o ID literal de evidência da entrada. Não transcreva nem altere números, não calcule e não complete evidência ausente. Use unknown e abstenção em ambiguidade. UFER e UFDR são diferentes de consumo ativo e demanda medida; DMCR na memória é técnico, não faturável. Classifique somente target_ids; demais linhas são contexto. Inclua o sentinela DMCR da memória como técnico. Não retorne o gabarito nem números. A categoria other de componente cobre encargos/créditos conhecidos, sem inferir natureza/posto ausentes.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "classified",
+            "abstained"
+          ]
+        },
+        "rows": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "evidence_id": {
+                "type": "string"
+              },
+              "item_type": {
+                "type": "string",
+                "enum": [
+                  "active_consumption",
+                  "measured_demand",
+                  "reactive_energy_excess",
+                  "reactive_demand_excess",
+                  "demand_overrun",
+                  "idle_demand",
+                  "other_charge",
+                  "technical_not_billable",
+                  "unknown"
+                ]
+              },
+              "nature": {
+                "type": "string",
+                "enum": [
+                  "inductive",
+                  "capacitive",
+                  "not_applicable",
+                  "unknown"
+                ]
+              },
+              "slot": {
+                "type": "string",
+                "enum": [
+                  "peak",
+                  "off_peak",
+                  "unique",
+                  "late_night_weekend",
+                  "not_applicable",
+                  "unknown"
+                ]
+              },
+              "component": {
+                "type": "string",
+                "enum": [
+                  "energy_te",
+                  "energy_tusd",
+                  "demand",
+                  "not_applicable",
+                  "unknown",
+                  "other"
+                ]
+              }
+            },
+            "required": [
+              "evidence_id",
+              "item_type",
+              "nature",
+              "slot",
+              "component"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "status",
+        "rows"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "limitations": [
+    "Draft schemas: no provider invocation or capacity validation.",
+    "Classification IDs require local existence/uniqueness validation before measurement.",
+    "No reviewed independent reading transcription is bundled."
+  ]
+}

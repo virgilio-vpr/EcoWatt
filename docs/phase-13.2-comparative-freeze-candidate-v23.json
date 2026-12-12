@@ -1,0 +1,24 @@
+{
+  "version": "13.2-comparative-freeze-candidate-v23",
+  "ready": false,
+  "external_calls": 0,
+  "human_reviewed": false,
+  "independent": false,
+  "files_sha256": {
+    "docs/extraction_poc_comparative_packet_v23.py": "9e8a8cba10896b78c063cc84d642a8f5842b0b11be83aa680f4791ea2910588b",
+    "docs/test_extraction_poc_comparative_packet_v23.py": "989fc9fc490cb08d6bfd2af46735f14cde60490cb4ad4850b2ad2ebe920a3999",
+    "docs/phase-13.2-comparative-reference-candidate-v23.json": "9a9150e618d09d6cdade64baf79f5ef40e4a39ead8095831baf17b003a619b00",
+    "docs/phase-13.2-comparative-contracts-v23.json": "1807d6541a3424e59a0c6b119c051ae6781c675f793c1d8d77b201318b8d539f",
+    "docs/phase-13.2-comparative-rehearsal-v23.json": "18ba08b524cebad2b68e8dbc52243ef5c0db2e753578f85d6139a799e0847d9e",
+    "docs/phase-13.2-comparative-reference-worksheet-v23.md": "d75414746bd9009484d284b211db76033145f8496b9230ef1dba2f1e062684a6",
+    "docs/phase-13.2-comparative-preparation-v23.md": "5b8afadfb5fd61adc2251a5e244147aa651cee998d9bb22bc287c2a416930518"
+  },
+  "tests_passed": 477,
+  "ledger_sha256": "ab786579a132e7c2b959959e5cc91a5ae41289ae3e6df59f093a4e08cfab1b58",
+  "blocking": [
+    "visual_cell_reference_and_reading_convention_review",
+    "transactional_executor_with_telemetry_and_fault_simulation",
+    "complete_budget_audit_and_account_free_tier_confirmation",
+    "finite_external_release_and_specific_authorization"
+  ]
+}

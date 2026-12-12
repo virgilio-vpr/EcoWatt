@@ -1,0 +1,623 @@
+{
+  "version": "13.2-comparative-rehearsal-v23",
+  "external_calls": 0,
+  "credentials_loaded": false,
+  "simulated_cells": 16,
+  "results": [
+    {
+      "document": "v11r2-family-01-case-01",
+      "cell": "A",
+      "task": "reading",
+      "thinking": "MINIMAL",
+      "score": {
+        "expected_lines": 44,
+        "observed_lines": 44,
+        "correct_lines": 44,
+        "expected_cells": 283,
+        "correct_cells": 283,
+        "missing_lines": 0,
+        "extra_lines": 0,
+        "all_exact": true,
+        "cell_definition": "whitespace-separated token at fixed expected line/token index; not visual table cell"
+      },
+      "input_tokens": null,
+      "output_tokens": null,
+      "thinking_tokens": null,
+      "provider_latency_ms": null,
+      "source": "oracle_fixture_not_provider"
+    },
+    {
+      "document": "v11r2-family-01-case-01",
+      "cell": "B",
+      "task": "reading",
+      "thinking": "MINIMAL",
+      "score": {
+        "expected_lines": 44,
+        "observed_lines": 44,
+        "correct_lines": 44,
+        "expected_cells": 283,
+        "correct_cells": 283,
+        "missing_lines": 0,
+        "extra_lines": 0,
+        "all_exact": true,
+        "cell_definition": "whitespace-separated token at fixed expected line/token index; not visual table cell"
+      },
+      "input_tokens": null,
+      "output_tokens": null,
+      "thinking_tokens": null,
+      "provider_latency_ms": null,
+      "source": "oracle_fixture_not_provider"
+    },
+    {
+      "document": "v11r2-family-01-case-01",
+      "cell": "C",
+      "task": "classification",
+      "thinking": "MINIMAL",
+      "score": {
+        "expected": 14,
+        "observed": 14,
+        "correct_joint": 14,
+        "missing_or_invalid": 0,
+        "extra": 0,
+        "duplicates": 0,
+        "all_exact": true,
+        "confusion": [
+          {
+            "expected": "active_consumption",
+            "observed": "active_consumption",
+            "count": 4
+          },
+          {
+            "expected": "demand_overrun",
+            "observed": "demand_overrun",
+            "count": 2
+          },
+          {
+            "expected": "measured_demand",
+            "observed": "measured_demand",
+            "count": 2
+          },
+          {
+            "expected": "other_charge",
+            "observed": "other_charge",
+            "count": 1
+          },
+          {
+            "expected": "reactive_demand_excess",
+            "observed": "reactive_demand_excess",
+            "count": 1
+          },
+          {
+            "expected": "reactive_energy_excess",
+            "observed": "reactive_energy_excess",
+            "count": 3
+          },
+          {
+            "expected": "technical_not_billable",
+            "observed": "technical_not_billable",
+            "count": 1
+          }
+        ]
+      },
+      "input_tokens": null,
+      "output_tokens": null,
+      "thinking_tokens": null,
+      "provider_latency_ms": null,
+      "source": "oracle_fixture_not_provider"
+    },
+    {
+      "document": "v11r2-family-01-case-01",
+      "cell": "D",
+      "task": "classification",
+      "thinking": "HIGH",
+      "score": {
+        "expected": 14,
+        "observed": 14,
+        "correct_joint": 14,
+        "missing_or_invalid": 0,
+        "extra": 0,
+        "duplicates": 0,
+        "all_exact": true,
+        "confusion": [
+          {
+            "expected": "active_consumption",
+            "observed": "active_consumption",
+            "count": 4
+          },
+          {
+            "expected": "demand_overrun",
+            "observed": "demand_overrun",
+            "count": 2
+          },
+          {
+            "expected": "measured_demand",
+            "observed": "measured_demand",
+            "count": 2
+          },
+          {
+            "expected": "other_charge",
+            "observed": "other_charge",
+            "count": 1
+          },
+          {
+            "expected": "reactive_demand_excess",
+            "observed": "reactive_demand_excess",
+            "count": 1
+          },
+          {
+            "expected": "reactive_energy_excess",
+            "observed": "reactive_energy_excess",
+            "count": 3
+          },
+          {
+            "expected": "technical_not_billable",
+            "observed": "technical_not_billable",
+            "count": 1
+          }
+        ]
+      },
+      "input_tokens": null,
+      "output_tokens": null,
+      "thinking_tokens": null,
+      "provider_latency_ms": null,
+      "source": "oracle_fixture_not_provider"
+    },
+    {
+      "document": "v11r2-family-02-case-01",
+      "cell": "B",
+      "task": "reading",
+      "thinking": "MINIMAL",
+      "score": {
+        "expected_lines": 33,
+        "observed_lines": 33,
+        "correct_lines": 33,
+        "expected_cells": 205,
+        "correct_cells": 205,
+        "missing_lines": 0,
+        "extra_lines": 0,
+        "all_exact": true,
+        "cell_definition": "whitespace-separated token at fixed expected line/token index; not visual table cell"
+      },
+      "input_tokens": null,
+      "output_tokens": null,
+      "thinking_tokens": null,
+      "provider_latency_ms": null,
+      "source": "oracle_fixture_not_provider"
+    },
+    {
+      "document": "v11r2-family-02-case-01",
+      "cell": "A",
+      "task": "reading",
+      "thinking": "MINIMAL",
+      "score": {
+        "expected_lines": 33,
+        "observed_lines": 33,
+        "correct_lines": 33,
+        "expected_cells": 205,
+        "correct_cells": 205,
+        "missing_lines": 0,
+        "extra_lines": 0,
+        "all_exact": true,
+        "cell_definition": "whitespace-separated token at fixed expected line/token index; not visual table cell"
+      },
+      "input_tokens": null,
+      "output_tokens": null,
+      "thinking_tokens": null,
+      "provider_latency_ms": null,
+      "source": "oracle_fixture_not_provider"
+    },
+    {
+      "document": "v11r2-family-02-case-01",
+      "cell": "D",
+      "task": "classification",
+      "thinking": "HIGH",
+      "score": {
+        "expected": 8,
+        "observed": 8,
+        "correct_joint": 8,
+        "missing_or_invalid": 0,
+        "extra": 0,
+        "duplicates": 0,
+        "all_exact": true,
+        "confusion": [
+          {
+            "expected": "active_consumption",
+            "observed": "active_consumption",
+            "count": 4
+          },
+          {
+            "expected": "idle_demand",
+            "observed": "idle_demand",
+            "count": 1
+          },
+          {
+            "expected": "measured_demand",
+            "observed": "measured_demand",
+            "count": 1
+          },
+          {
+            "expected": "other_charge",
+            "observed": "other_charge",
+            "count": 1
+          },
+          {
+            "expected": "technical_not_billable",
+            "observed": "technical_not_billable",
+            "count": 1
+          }
+        ]
+      },
+      "input_tokens": null,
+      "output_tokens": null,
+      "thinking_tokens": null,
+      "provider_latency_ms": null,
+      "source": "oracle_fixture_not_provider"
+    },
+    {
+      "document": "v11r2-family-02-case-01",
+      "cell": "C",
+      "task": "classification",
+      "thinking": "MINIMAL",
+      "score": {
+        "expected": 8,
+        "observed": 8,
+        "correct_joint": 8,
+        "missing_or_invalid": 0,
+        "extra": 0,
+        "duplicates": 0,
+        "all_exact": true,
+        "confusion": [
+          {
+            "expected": "active_consumption",
+            "observed": "active_consumption",
+            "count": 4
+          },
+          {
+            "expected": "idle_demand",
+            "observed": "idle_demand",
+            "count": 1
+          },
+          {
+            "expected": "measured_demand",
+            "observed": "measured_demand",
+            "count": 1
+          },
+          {
+            "expected": "other_charge",
+            "observed": "other_charge",
+            "count": 1
+          },
+          {
+            "expected": "technical_not_billable",
+            "observed": "technical_not_billable",
+            "count": 1
+          }
+        ]
+      },
+      "input_tokens": null,
+      "output_tokens": null,
+      "thinking_tokens": null,
+      "provider_latency_ms": null,
+      "source": "oracle_fixture_not_provider"
+    },
+    {
+      "document": "v11r2-family-01-case-02",
+      "cell": "A",
+      "task": "reading",
+      "thinking": "MINIMAL",
+      "score": {
+        "expected_lines": 44,
+        "observed_lines": 44,
+        "correct_lines": 44,
+        "expected_cells": 283,
+        "correct_cells": 283,
+        "missing_lines": 0,
+        "extra_lines": 0,
+        "all_exact": true,
+        "cell_definition": "whitespace-separated token at fixed expected line/token index; not visual table cell"
+      },
+      "input_tokens": null,
+      "output_tokens": null,
+      "thinking_tokens": null,
+      "provider_latency_ms": null,
+      "source": "oracle_fixture_not_provider"
+    },
+    {
+      "document": "v11r2-family-01-case-02",
+      "cell": "B",
+      "task": "reading",
+      "thinking": "MINIMAL",
+      "score": {
+        "expected_lines": 44,
+        "observed_lines": 44,
+        "correct_lines": 44,
+        "expected_cells": 283,
+        "correct_cells": 283,
+        "missing_lines": 0,
+        "extra_lines": 0,
+        "all_exact": true,
+        "cell_definition": "whitespace-separated token at fixed expected line/token index; not visual table cell"
+      },
+      "input_tokens": null,
+      "output_tokens": null,
+      "thinking_tokens": null,
+      "provider_latency_ms": null,
+      "source": "oracle_fixture_not_provider"
+    },
+    {
+      "document": "v11r2-family-01-case-02",
+      "cell": "C",
+      "task": "classification",
+      "thinking": "MINIMAL",
+      "score": {
+        "expected": 14,
+        "observed": 14,
+        "correct_joint": 14,
+        "missing_or_invalid": 0,
+        "extra": 0,
+        "duplicates": 0,
+        "all_exact": true,
+        "confusion": [
+          {
+            "expected": "active_consumption",
+            "observed": "active_consumption",
+            "count": 4
+          },
+          {
+            "expected": "demand_overrun",
+            "observed": "demand_overrun",
+            "count": 2
+          },
+          {
+            "expected": "measured_demand",
+            "observed": "measured_demand",
+            "count": 2
+          },
+          {
+            "expected": "other_charge",
+            "observed": "other_charge",
+            "count": 1
+          },
+          {
+            "expected": "reactive_demand_excess",
+            "observed": "reactive_demand_excess",
+            "count": 1
+          },
+          {
+            "expected": "reactive_energy_excess",
+            "observed": "reactive_energy_excess",
+            "count": 3
+          },
+          {
+            "expected": "technical_not_billable",
+            "observed": "technical_not_billable",
+            "count": 1
+          }
+        ]
+      },
+      "input_tokens": null,
+      "output_tokens": null,
+      "thinking_tokens": null,
+      "provider_latency_ms": null,
+      "source": "oracle_fixture_not_provider"
+    },
+    {
+      "document": "v11r2-family-01-case-02",
+      "cell": "D",
+      "task": "classification",
+      "thinking": "HIGH",
+      "score": {
+        "expected": 14,
+        "observed": 14,
+        "correct_joint": 14,
+        "missing_or_invalid": 0,
+        "extra": 0,
+        "duplicates": 0,
+        "all_exact": true,
+        "confusion": [
+          {
+            "expected": "active_consumption",
+            "observed": "active_consumption",
+            "count": 4
+          },
+          {
+            "expected": "demand_overrun",
+            "observed": "demand_overrun",
+            "count": 2
+          },
+          {
+            "expected": "measured_demand",
+            "observed": "measured_demand",
+            "count": 2
+          },
+          {
+            "expected": "other_charge",
+            "observed": "other_charge",
+            "count": 1
+          },
+          {
+            "expected": "reactive_demand_excess",
+            "observed": "reactive_demand_excess",
+            "count": 1
+          },
+          {
+            "expected": "reactive_energy_excess",
+            "observed": "reactive_energy_excess",
+            "count": 3
+          },
+          {
+            "expected": "technical_not_billable",
+            "observed": "technical_not_billable",
+            "count": 1
+          }
+        ]
+      },
+      "input_tokens": null,
+      "output_tokens": null,
+      "thinking_tokens": null,
+      "provider_latency_ms": null,
+      "source": "oracle_fixture_not_provider"
+    },
+    {
+      "document": "v11r2-family-02-case-03",
+      "cell": "B",
+      "task": "reading",
+      "thinking": "MINIMAL",
+      "score": {
+        "expected_lines": 33,
+        "observed_lines": 33,
+        "correct_lines": 33,
+        "expected_cells": 205,
+        "correct_cells": 205,
+        "missing_lines": 0,
+        "extra_lines": 0,
+        "all_exact": true,
+        "cell_definition": "whitespace-separated token at fixed expected line/token index; not visual table cell"
+      },
+      "input_tokens": null,
+      "output_tokens": null,
+      "thinking_tokens": null,
+      "provider_latency_ms": null,
+      "source": "oracle_fixture_not_provider"
+    },
+    {
+      "document": "v11r2-family-02-case-03",
+      "cell": "A",
+      "task": "reading",
+      "thinking": "MINIMAL",
+      "score": {
+        "expected_lines": 33,
+        "observed_lines": 33,
+        "correct_lines": 33,
+        "expected_cells": 205,
+        "correct_cells": 205,
+        "missing_lines": 0,
+        "extra_lines": 0,
+        "all_exact": true,
+        "cell_definition": "whitespace-separated token at fixed expected line/token index; not visual table cell"
+      },
+      "input_tokens": null,
+      "output_tokens": null,
+      "thinking_tokens": null,
+      "provider_latency_ms": null,
+      "source": "oracle_fixture_not_provider"
+    },
+    {
+      "document": "v11r2-family-02-case-03",
+      "cell": "D",
+      "task": "classification",
+      "thinking": "HIGH",
+      "score": {
+        "expected": 8,
+        "observed": 8,
+        "correct_joint": 8,
+        "missing_or_invalid": 0,
+        "extra": 0,
+        "duplicates": 0,
+        "all_exact": true,
+        "confusion": [
+          {
+            "expected": "active_consumption",
+            "observed": "active_consumption",
+            "count": 4
+          },
+          {
+            "expected": "idle_demand",
+            "observed": "idle_demand",
+            "count": 1
+          },
+          {
+            "expected": "measured_demand",
+            "observed": "measured_demand",
+            "count": 1
+          },
+          {
+            "expected": "other_charge",
+            "observed": "other_charge",
+            "count": 1
+          },
+          {
+            "expected": "technical_not_billable",
+            "observed": "technical_not_billable",
+            "count": 1
+          }
+        ]
+      },
+      "input_tokens": null,
+      "output_tokens": null,
+      "thinking_tokens": null,
+      "provider_latency_ms": null,
+      "source": "oracle_fixture_not_provider"
+    },
+    {
+      "document": "v11r2-family-02-case-03",
+      "cell": "C",
+      "task": "classification",
+      "thinking": "MINIMAL",
+      "score": {
+        "expected": 8,
+        "observed": 8,
+        "correct_joint": 8,
+        "missing_or_invalid": 0,
+        "extra": 0,
+        "duplicates": 0,
+        "all_exact": true,
+        "confusion": [
+          {
+            "expected": "active_consumption",
+            "observed": "active_consumption",
+            "count": 4
+          },
+          {
+            "expected": "idle_demand",
+            "observed": "idle_demand",
+            "count": 1
+          },
+          {
+            "expected": "measured_demand",
+            "observed": "measured_demand",
+            "count": 1
+          },
+          {
+            "expected": "other_charge",
+            "observed": "other_charge",
+            "count": 1
+          },
+          {
+            "expected": "technical_not_billable",
+            "observed": "technical_not_billable",
+            "count": 1
+          }
+        ]
+      },
+      "input_tokens": null,
+      "output_tokens": null,
+      "thinking_tokens": null,
+      "provider_latency_ms": null,
+      "source": "oracle_fixture_not_provider"
+    }
+  ],
+  "budget": {
+    "calls": {
+      "metadata": 1,
+      "count": 16,
+      "inference": 16
+    },
+    "max_new": 33,
+    "after": {
+      "provider_global": 601,
+      "integral": 334,
+      "adaptive": 263
+    },
+    "within_request_caps_and_api_reserve": true,
+    "api_equivalent_increment_limit_usd": "0.50",
+    "local_increment_limit_usd": "0.10",
+    "quotation_verified": false,
+    "cumulative_local_cost_verified": false,
+    "external_authorized": false,
+    "ready": false
+  },
+  "provider_accuracy_measured": false,
+  "ready": false,
+  "limitation": "Oracle fixtures verify validation/scoring/order only; no PDF/text or model comparison occurred."
+}
