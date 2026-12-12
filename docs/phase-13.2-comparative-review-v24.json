@@ -1,0 +1,2836 @@
+{
+  "version": "13.2-comparative-review-v24",
+  "reviewed_by": "agent",
+  "human_reviewed": false,
+  "independent_reviewer": false,
+  "approved_for_measurement": false,
+  "external_calls": 0,
+  "documents": [
+    {
+      "id": "v11r2-family-01-case-01",
+      "asset_sha256": "7af540aa57a4d25c3053507caec3ad93bf484c8d947d75251673da0d8fac0aca",
+      "visual_lines_checked": 44,
+      "visual_rows": 13,
+      "literal_cells_checked": 101,
+      "cells": [
+        {
+          "id": "v11r2-family-01-case-01:billing:01:QTD",
+          "visual_row": 1,
+          "label": "DEMANDA PONTA KW",
+          "column": "QTD",
+          "literal": "115,140",
+          "label_evidence": "reference:p1:l10",
+          "values_evidence": "reference:p1:l11"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:01:PRECO",
+          "visual_row": 1,
+          "label": "DEMANDA PONTA KW",
+          "column": "PRECO",
+          "literal": "26,91375",
+          "label_evidence": "reference:p1:l10",
+          "values_evidence": "reference:p1:l11"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:01:VALOR",
+          "visual_row": 1,
+          "label": "DEMANDA PONTA KW",
+          "column": "VALOR",
+          "literal": "3.098,85",
+          "label_evidence": "reference:p1:l10",
+          "values_evidence": "reference:p1:l11"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:01:PIS/COFINS",
+          "visual_row": 1,
+          "label": "DEMANDA PONTA KW",
+          "column": "PIS/COFINS",
+          "literal": "139,14",
+          "label_evidence": "reference:p1:l10",
+          "values_evidence": "reference:p1:l11"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:01:BASE_ICMS",
+          "visual_row": 1,
+          "label": "DEMANDA PONTA KW",
+          "column": "BASE_ICMS",
+          "literal": "3.098,85",
+          "label_evidence": "reference:p1:l10",
+          "values_evidence": "reference:p1:l11"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:01:ALIQ_ICMS",
+          "visual_row": 1,
+          "label": "DEMANDA PONTA KW",
+          "column": "ALIQ_ICMS",
+          "literal": "18%",
+          "label_evidence": "reference:p1:l10",
+          "values_evidence": "reference:p1:l11"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:01:ICMS",
+          "visual_row": 1,
+          "label": "DEMANDA PONTA KW",
+          "column": "ICMS",
+          "literal": "557,79",
+          "label_evidence": "reference:p1:l10",
+          "values_evidence": "reference:p1:l11"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:01:TARIFA",
+          "visual_row": 1,
+          "label": "DEMANDA PONTA KW",
+          "column": "TARIFA",
+          "literal": "20,86085",
+          "label_evidence": "reference:p1:l10",
+          "values_evidence": "reference:p1:l11"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:02:QTD",
+          "visual_row": 2,
+          "label": "DEMANDA DE ULTRAPASSAGEM PONTA KW",
+          "column": "QTD",
+          "literal": "14,140",
+          "label_evidence": "reference:p1:l12",
+          "values_evidence": "reference:p1:l13"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:02:PRECO",
+          "visual_row": 2,
+          "label": "DEMANDA DE ULTRAPASSAGEM PONTA KW",
+          "column": "PRECO",
+          "literal": "53,82750",
+          "label_evidence": "reference:p1:l12",
+          "values_evidence": "reference:p1:l13"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:02:VALOR",
+          "visual_row": 2,
+          "label": "DEMANDA DE ULTRAPASSAGEM PONTA KW",
+          "column": "VALOR",
+          "literal": "761,12",
+          "label_evidence": "reference:p1:l12",
+          "values_evidence": "reference:p1:l13"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:02:PIS/COFINS",
+          "visual_row": 2,
+          "label": "DEMANDA DE ULTRAPASSAGEM PONTA KW",
+          "column": "PIS/COFINS",
+          "literal": "34,17",
+          "label_evidence": "reference:p1:l12",
+          "values_evidence": "reference:p1:l13"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:02:BASE_ICMS",
+          "visual_row": 2,
+          "label": "DEMANDA DE ULTRAPASSAGEM PONTA KW",
+          "column": "BASE_ICMS",
+          "literal": "761,12",
+          "label_evidence": "reference:p1:l12",
+          "values_evidence": "reference:p1:l13"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:02:ALIQ_ICMS",
+          "visual_row": 2,
+          "label": "DEMANDA DE ULTRAPASSAGEM PONTA KW",
+          "column": "ALIQ_ICMS",
+          "literal": "18%",
+          "label_evidence": "reference:p1:l12",
+          "values_evidence": "reference:p1:l13"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:02:ICMS",
+          "visual_row": 2,
+          "label": "DEMANDA DE ULTRAPASSAGEM PONTA KW",
+          "column": "ICMS",
+          "literal": "137,00",
+          "label_evidence": "reference:p1:l12",
+          "values_evidence": "reference:p1:l13"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:02:TARIFA",
+          "visual_row": 2,
+          "label": "DEMANDA DE ULTRAPASSAGEM PONTA KW",
+          "column": "TARIFA",
+          "literal": "41,72170",
+          "label_evidence": "reference:p1:l12",
+          "values_evidence": "reference:p1:l13"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:03:QTD",
+          "visual_row": 3,
+          "label": "DEMANDA FORA DE PONTA KW",
+          "column": "QTD",
+          "literal": "198,360",
+          "label_evidence": "reference:p1:l14",
+          "values_evidence": "reference:p1:l15"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:03:PRECO",
+          "visual_row": 3,
+          "label": "DEMANDA FORA DE PONTA KW",
+          "column": "PRECO",
+          "literal": "17,82549",
+          "label_evidence": "reference:p1:l14",
+          "values_evidence": "reference:p1:l15"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:03:VALOR",
+          "visual_row": 3,
+          "label": "DEMANDA FORA DE PONTA KW",
+          "column": "VALOR",
+          "literal": "3.535,86",
+          "label_evidence": "reference:p1:l14",
+          "values_evidence": "reference:p1:l15"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:03:PIS/COFINS",
+          "visual_row": 3,
+          "label": "DEMANDA FORA DE PONTA KW",
+          "column": "PIS/COFINS",
+          "literal": "158,76",
+          "label_evidence": "reference:p1:l14",
+          "values_evidence": "reference:p1:l15"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:03:BASE_ICMS",
+          "visual_row": 3,
+          "label": "DEMANDA FORA DE PONTA KW",
+          "column": "BASE_ICMS",
+          "literal": "3.535,86",
+          "label_evidence": "reference:p1:l14",
+          "values_evidence": "reference:p1:l15"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:03:ALIQ_ICMS",
+          "visual_row": 3,
+          "label": "DEMANDA FORA DE PONTA KW",
+          "column": "ALIQ_ICMS",
+          "literal": "18%",
+          "label_evidence": "reference:p1:l14",
+          "values_evidence": "reference:p1:l15"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:03:ICMS",
+          "visual_row": 3,
+          "label": "DEMANDA FORA DE PONTA KW",
+          "column": "ICMS",
+          "literal": "636,45",
+          "label_evidence": "reference:p1:l14",
+          "values_evidence": "reference:p1:l15"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:03:TARIFA",
+          "visual_row": 3,
+          "label": "DEMANDA FORA DE PONTA KW",
+          "column": "TARIFA",
+          "literal": "13,81654",
+          "label_evidence": "reference:p1:l14",
+          "values_evidence": "reference:p1:l15"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:04:QTD",
+          "visual_row": 4,
+          "label": "DEMANDA DE ULTRAPASSAGEM FORA DE PONTA KW",
+          "column": "QTD",
+          "literal": "24,360",
+          "label_evidence": "reference:p1:l16",
+          "values_evidence": "reference:p1:l17"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:04:PRECO",
+          "visual_row": 4,
+          "label": "DEMANDA DE ULTRAPASSAGEM FORA DE PONTA KW",
+          "column": "PRECO",
+          "literal": "35,65098",
+          "label_evidence": "reference:p1:l16",
+          "values_evidence": "reference:p1:l17"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:04:VALOR",
+          "visual_row": 4,
+          "label": "DEMANDA DE ULTRAPASSAGEM FORA DE PONTA KW",
+          "column": "VALOR",
+          "literal": "868,46",
+          "label_evidence": "reference:p1:l16",
+          "values_evidence": "reference:p1:l17"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:04:PIS/COFINS",
+          "visual_row": 4,
+          "label": "DEMANDA DE ULTRAPASSAGEM FORA DE PONTA KW",
+          "column": "PIS/COFINS",
+          "literal": "38,99",
+          "label_evidence": "reference:p1:l16",
+          "values_evidence": "reference:p1:l17"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:04:BASE_ICMS",
+          "visual_row": 4,
+          "label": "DEMANDA DE ULTRAPASSAGEM FORA DE PONTA KW",
+          "column": "BASE_ICMS",
+          "literal": "868,46",
+          "label_evidence": "reference:p1:l16",
+          "values_evidence": "reference:p1:l17"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:04:ALIQ_ICMS",
+          "visual_row": 4,
+          "label": "DEMANDA DE ULTRAPASSAGEM FORA DE PONTA KW",
+          "column": "ALIQ_ICMS",
+          "literal": "18%",
+          "label_evidence": "reference:p1:l16",
+          "values_evidence": "reference:p1:l17"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:04:ICMS",
+          "visual_row": 4,
+          "label": "DEMANDA DE ULTRAPASSAGEM FORA DE PONTA KW",
+          "column": "ICMS",
+          "literal": "156,32",
+          "label_evidence": "reference:p1:l16",
+          "values_evidence": "reference:p1:l17"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:04:TARIFA",
+          "visual_row": 4,
+          "label": "DEMANDA DE ULTRAPASSAGEM FORA DE PONTA KW",
+          "column": "TARIFA",
+          "literal": "27,63307",
+          "label_evidence": "reference:p1:l16",
+          "values_evidence": "reference:p1:l17"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:05:QTD",
+          "visual_row": 5,
+          "label": "CONSUMO ATIVO PONTA TE KWH",
+          "column": "QTD",
+          "literal": "719,413",
+          "label_evidence": "reference:p1:l18",
+          "values_evidence": "reference:p1:l19"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:05:PRECO",
+          "visual_row": 5,
+          "label": "CONSUMO ATIVO PONTA TE KWH",
+          "column": "PRECO",
+          "literal": "0,37123",
+          "label_evidence": "reference:p1:l18",
+          "values_evidence": "reference:p1:l19"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:05:VALOR",
+          "visual_row": 5,
+          "label": "CONSUMO ATIVO PONTA TE KWH",
+          "column": "VALOR",
+          "literal": "267,07",
+          "label_evidence": "reference:p1:l18",
+          "values_evidence": "reference:p1:l19"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:05:PIS/COFINS",
+          "visual_row": 5,
+          "label": "CONSUMO ATIVO PONTA TE KWH",
+          "column": "PIS/COFINS",
+          "literal": "11,99",
+          "label_evidence": "reference:p1:l18",
+          "values_evidence": "reference:p1:l19"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:05:BASE_ICMS",
+          "visual_row": 5,
+          "label": "CONSUMO ATIVO PONTA TE KWH",
+          "column": "BASE_ICMS",
+          "literal": "267,07",
+          "label_evidence": "reference:p1:l18",
+          "values_evidence": "reference:p1:l19"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:05:ALIQ_ICMS",
+          "visual_row": 5,
+          "label": "CONSUMO ATIVO PONTA TE KWH",
+          "column": "ALIQ_ICMS",
+          "literal": "18%",
+          "label_evidence": "reference:p1:l18",
+          "values_evidence": "reference:p1:l19"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:05:ICMS",
+          "visual_row": 5,
+          "label": "CONSUMO ATIVO PONTA TE KWH",
+          "column": "ICMS",
+          "literal": "48,07",
+          "label_evidence": "reference:p1:l18",
+          "values_evidence": "reference:p1:l19"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:05:TARIFA",
+          "visual_row": 5,
+          "label": "CONSUMO ATIVO PONTA TE KWH",
+          "column": "TARIFA",
+          "literal": "0,28774",
+          "label_evidence": "reference:p1:l18",
+          "values_evidence": "reference:p1:l19"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:06:QTD",
+          "visual_row": 6,
+          "label": "CONSUMO ATIVO PONTA TUSD KWH",
+          "column": "QTD",
+          "literal": "719,413",
+          "label_evidence": "reference:p1:l20",
+          "values_evidence": "reference:p1:l21"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:06:PRECO",
+          "visual_row": 6,
+          "label": "CONSUMO ATIVO PONTA TUSD KWH",
+          "column": "PRECO",
+          "literal": "0,84531",
+          "label_evidence": "reference:p1:l20",
+          "values_evidence": "reference:p1:l21"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:06:VALOR",
+          "visual_row": 6,
+          "label": "CONSUMO ATIVO PONTA TUSD KWH",
+          "column": "VALOR",
+          "literal": "608,13",
+          "label_evidence": "reference:p1:l20",
+          "values_evidence": "reference:p1:l21"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:06:PIS/COFINS",
+          "visual_row": 6,
+          "label": "CONSUMO ATIVO PONTA TUSD KWH",
+          "column": "PIS/COFINS",
+          "literal": "27,31",
+          "label_evidence": "reference:p1:l20",
+          "values_evidence": "reference:p1:l21"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:06:BASE_ICMS",
+          "visual_row": 6,
+          "label": "CONSUMO ATIVO PONTA TUSD KWH",
+          "column": "BASE_ICMS",
+          "literal": "608,13",
+          "label_evidence": "reference:p1:l20",
+          "values_evidence": "reference:p1:l21"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:06:ALIQ_ICMS",
+          "visual_row": 6,
+          "label": "CONSUMO ATIVO PONTA TUSD KWH",
+          "column": "ALIQ_ICMS",
+          "literal": "18%",
+          "label_evidence": "reference:p1:l20",
+          "values_evidence": "reference:p1:l21"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:06:ICMS",
+          "visual_row": 6,
+          "label": "CONSUMO ATIVO PONTA TUSD KWH",
+          "column": "ICMS",
+          "literal": "109,46",
+          "label_evidence": "reference:p1:l20",
+          "values_evidence": "reference:p1:l21"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:06:TARIFA",
+          "visual_row": 6,
+          "label": "CONSUMO ATIVO PONTA TUSD KWH",
+          "column": "TARIFA",
+          "literal": "0,65520",
+          "label_evidence": "reference:p1:l20",
+          "values_evidence": "reference:p1:l21"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:07:QTD",
+          "visual_row": 7,
+          "label": "CONSUMO ATIVO FORA DE PONTA TE KWH",
+          "column": "QTD",
+          "literal": "3.811,729",
+          "label_evidence": "reference:p1:l22",
+          "values_evidence": "reference:p1:l23"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:07:PRECO",
+          "visual_row": 7,
+          "label": "CONSUMO ATIVO FORA DE PONTA TE KWH",
+          "column": "PRECO",
+          "literal": "0,37123",
+          "label_evidence": "reference:p1:l22",
+          "values_evidence": "reference:p1:l23"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:07:VALOR",
+          "visual_row": 7,
+          "label": "CONSUMO ATIVO FORA DE PONTA TE KWH",
+          "column": "VALOR",
+          "literal": "1.415,03",
+          "label_evidence": "reference:p1:l22",
+          "values_evidence": "reference:p1:l23"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:07:PIS/COFINS",
+          "visual_row": 7,
+          "label": "CONSUMO ATIVO FORA DE PONTA TE KWH",
+          "column": "PIS/COFINS",
+          "literal": "63,53",
+          "label_evidence": "reference:p1:l22",
+          "values_evidence": "reference:p1:l23"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:07:BASE_ICMS",
+          "visual_row": 7,
+          "label": "CONSUMO ATIVO FORA DE PONTA TE KWH",
+          "column": "BASE_ICMS",
+          "literal": "1.415,03",
+          "label_evidence": "reference:p1:l22",
+          "values_evidence": "reference:p1:l23"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:07:ALIQ_ICMS",
+          "visual_row": 7,
+          "label": "CONSUMO ATIVO FORA DE PONTA TE KWH",
+          "column": "ALIQ_ICMS",
+          "literal": "18%",
+          "label_evidence": "reference:p1:l22",
+          "values_evidence": "reference:p1:l23"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:07:ICMS",
+          "visual_row": 7,
+          "label": "CONSUMO ATIVO FORA DE PONTA TE KWH",
+          "column": "ICMS",
+          "literal": "254,71",
+          "label_evidence": "reference:p1:l22",
+          "values_evidence": "reference:p1:l23"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:07:TARIFA",
+          "visual_row": 7,
+          "label": "CONSUMO ATIVO FORA DE PONTA TE KWH",
+          "column": "TARIFA",
+          "literal": "0,28774",
+          "label_evidence": "reference:p1:l22",
+          "values_evidence": "reference:p1:l23"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:08:QTD",
+          "visual_row": 8,
+          "label": "CONSUMO ATIVO FORA DE PONTA TUSD KWH",
+          "column": "QTD",
+          "literal": "3.811,729",
+          "label_evidence": "reference:p1:l24",
+          "values_evidence": "reference:p1:l25"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:08:PRECO",
+          "visual_row": 8,
+          "label": "CONSUMO ATIVO FORA DE PONTA TUSD KWH",
+          "column": "PRECO",
+          "literal": "0,17957",
+          "label_evidence": "reference:p1:l24",
+          "values_evidence": "reference:p1:l25"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:08:VALOR",
+          "visual_row": 8,
+          "label": "CONSUMO ATIVO FORA DE PONTA TUSD KWH",
+          "column": "VALOR",
+          "literal": "684,47",
+          "label_evidence": "reference:p1:l24",
+          "values_evidence": "reference:p1:l25"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:08:PIS/COFINS",
+          "visual_row": 8,
+          "label": "CONSUMO ATIVO FORA DE PONTA TUSD KWH",
+          "column": "PIS/COFINS",
+          "literal": "30,73",
+          "label_evidence": "reference:p1:l24",
+          "values_evidence": "reference:p1:l25"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:08:BASE_ICMS",
+          "visual_row": 8,
+          "label": "CONSUMO ATIVO FORA DE PONTA TUSD KWH",
+          "column": "BASE_ICMS",
+          "literal": "684,47",
+          "label_evidence": "reference:p1:l24",
+          "values_evidence": "reference:p1:l25"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:08:ALIQ_ICMS",
+          "visual_row": 8,
+          "label": "CONSUMO ATIVO FORA DE PONTA TUSD KWH",
+          "column": "ALIQ_ICMS",
+          "literal": "18%",
+          "label_evidence": "reference:p1:l24",
+          "values_evidence": "reference:p1:l25"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:08:ICMS",
+          "visual_row": 8,
+          "label": "CONSUMO ATIVO FORA DE PONTA TUSD KWH",
+          "column": "ICMS",
+          "literal": "123,20",
+          "label_evidence": "reference:p1:l24",
+          "values_evidence": "reference:p1:l25"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:08:TARIFA",
+          "visual_row": 8,
+          "label": "CONSUMO ATIVO FORA DE PONTA TUSD KWH",
+          "column": "TARIFA",
+          "literal": "0,13918",
+          "label_evidence": "reference:p1:l24",
+          "values_evidence": "reference:p1:l25"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:09:QTD",
+          "visual_row": 9,
+          "label": "UFER PONTA INDU KWH",
+          "column": "QTD",
+          "literal": "16,437",
+          "label_evidence": "reference:p1:l26",
+          "values_evidence": "reference:p1:l27"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:09:PRECO",
+          "visual_row": 9,
+          "label": "UFER PONTA INDU KWH",
+          "column": "PRECO",
+          "literal": "0,37123",
+          "label_evidence": "reference:p1:l26",
+          "values_evidence": "reference:p1:l27"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:09:VALOR",
+          "visual_row": 9,
+          "label": "UFER PONTA INDU KWH",
+          "column": "VALOR",
+          "literal": "6,10",
+          "label_evidence": "reference:p1:l26",
+          "values_evidence": "reference:p1:l27"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:09:PIS/COFINS",
+          "visual_row": 9,
+          "label": "UFER PONTA INDU KWH",
+          "column": "PIS/COFINS",
+          "literal": "0,27",
+          "label_evidence": "reference:p1:l26",
+          "values_evidence": "reference:p1:l27"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:09:BASE_ICMS",
+          "visual_row": 9,
+          "label": "UFER PONTA INDU KWH",
+          "column": "BASE_ICMS",
+          "literal": "6,10",
+          "label_evidence": "reference:p1:l26",
+          "values_evidence": "reference:p1:l27"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:09:ALIQ_ICMS",
+          "visual_row": 9,
+          "label": "UFER PONTA INDU KWH",
+          "column": "ALIQ_ICMS",
+          "literal": "18%",
+          "label_evidence": "reference:p1:l26",
+          "values_evidence": "reference:p1:l27"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:09:ICMS",
+          "visual_row": 9,
+          "label": "UFER PONTA INDU KWH",
+          "column": "ICMS",
+          "literal": "1,10",
+          "label_evidence": "reference:p1:l26",
+          "values_evidence": "reference:p1:l27"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:09:TARIFA",
+          "visual_row": 9,
+          "label": "UFER PONTA INDU KWH",
+          "column": "TARIFA",
+          "literal": "0,28774",
+          "label_evidence": "reference:p1:l26",
+          "values_evidence": "reference:p1:l27"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:10:QTD",
+          "visual_row": 10,
+          "label": "UFER FORA DE PONTA INDU KWH",
+          "column": "QTD",
+          "literal": "27,619",
+          "label_evidence": "reference:p1:l28",
+          "values_evidence": "reference:p1:l29"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:10:PRECO",
+          "visual_row": 10,
+          "label": "UFER FORA DE PONTA INDU KWH",
+          "column": "PRECO",
+          "literal": "0,37123",
+          "label_evidence": "reference:p1:l28",
+          "values_evidence": "reference:p1:l29"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:10:VALOR",
+          "visual_row": 10,
+          "label": "UFER FORA DE PONTA INDU KWH",
+          "column": "VALOR",
+          "literal": "10,25",
+          "label_evidence": "reference:p1:l28",
+          "values_evidence": "reference:p1:l29"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:10:PIS/COFINS",
+          "visual_row": 10,
+          "label": "UFER FORA DE PONTA INDU KWH",
+          "column": "PIS/COFINS",
+          "literal": "0,46",
+          "label_evidence": "reference:p1:l28",
+          "values_evidence": "reference:p1:l29"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:10:BASE_ICMS",
+          "visual_row": 10,
+          "label": "UFER FORA DE PONTA INDU KWH",
+          "column": "BASE_ICMS",
+          "literal": "10,25",
+          "label_evidence": "reference:p1:l28",
+          "values_evidence": "reference:p1:l29"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:10:ALIQ_ICMS",
+          "visual_row": 10,
+          "label": "UFER FORA DE PONTA INDU KWH",
+          "column": "ALIQ_ICMS",
+          "literal": "18%",
+          "label_evidence": "reference:p1:l28",
+          "values_evidence": "reference:p1:l29"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:10:ICMS",
+          "visual_row": 10,
+          "label": "UFER FORA DE PONTA INDU KWH",
+          "column": "ICMS",
+          "literal": "1,85",
+          "label_evidence": "reference:p1:l28",
+          "values_evidence": "reference:p1:l29"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:10:TARIFA",
+          "visual_row": 10,
+          "label": "UFER FORA DE PONTA INDU KWH",
+          "column": "TARIFA",
+          "literal": "0,28774",
+          "label_evidence": "reference:p1:l28",
+          "values_evidence": "reference:p1:l29"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:11:QTD",
+          "visual_row": 11,
+          "label": "UFER MADRUGADA CAP KWH",
+          "column": "QTD",
+          "literal": "7,283",
+          "label_evidence": "reference:p1:l30",
+          "values_evidence": "reference:p1:l31"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:11:PRECO",
+          "visual_row": 11,
+          "label": "UFER MADRUGADA CAP KWH",
+          "column": "PRECO",
+          "literal": "0,37123",
+          "label_evidence": "reference:p1:l30",
+          "values_evidence": "reference:p1:l31"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:11:VALOR",
+          "visual_row": 11,
+          "label": "UFER MADRUGADA CAP KWH",
+          "column": "VALOR",
+          "literal": "2,70",
+          "label_evidence": "reference:p1:l30",
+          "values_evidence": "reference:p1:l31"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:11:PIS/COFINS",
+          "visual_row": 11,
+          "label": "UFER MADRUGADA CAP KWH",
+          "column": "PIS/COFINS",
+          "literal": "0,12",
+          "label_evidence": "reference:p1:l30",
+          "values_evidence": "reference:p1:l31"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:11:BASE_ICMS",
+          "visual_row": 11,
+          "label": "UFER MADRUGADA CAP KWH",
+          "column": "BASE_ICMS",
+          "literal": "2,70",
+          "label_evidence": "reference:p1:l30",
+          "values_evidence": "reference:p1:l31"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:11:ALIQ_ICMS",
+          "visual_row": 11,
+          "label": "UFER MADRUGADA CAP KWH",
+          "column": "ALIQ_ICMS",
+          "literal": "18%",
+          "label_evidence": "reference:p1:l30",
+          "values_evidence": "reference:p1:l31"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:11:ICMS",
+          "visual_row": 11,
+          "label": "UFER MADRUGADA CAP KWH",
+          "column": "ICMS",
+          "literal": "0,49",
+          "label_evidence": "reference:p1:l30",
+          "values_evidence": "reference:p1:l31"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:11:TARIFA",
+          "visual_row": 11,
+          "label": "UFER MADRUGADA CAP KWH",
+          "column": "TARIFA",
+          "literal": "0,28774",
+          "label_evidence": "reference:p1:l30",
+          "values_evidence": "reference:p1:l31"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:12:QTD",
+          "visual_row": 12,
+          "label": "UFDR FORA DE PONTA KW",
+          "column": "QTD",
+          "literal": "11,483",
+          "label_evidence": "reference:p1:l32",
+          "values_evidence": "reference:p1:l33"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:12:PRECO",
+          "visual_row": 12,
+          "label": "UFDR FORA DE PONTA KW",
+          "column": "PRECO",
+          "literal": "17,82549",
+          "label_evidence": "reference:p1:l32",
+          "values_evidence": "reference:p1:l33"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:12:VALOR",
+          "visual_row": 12,
+          "label": "UFDR FORA DE PONTA KW",
+          "column": "VALOR",
+          "literal": "204,69",
+          "label_evidence": "reference:p1:l32",
+          "values_evidence": "reference:p1:l33"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:12:PIS/COFINS",
+          "visual_row": 12,
+          "label": "UFDR FORA DE PONTA KW",
+          "column": "PIS/COFINS",
+          "literal": "9,19",
+          "label_evidence": "reference:p1:l32",
+          "values_evidence": "reference:p1:l33"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:12:BASE_ICMS",
+          "visual_row": 12,
+          "label": "UFDR FORA DE PONTA KW",
+          "column": "BASE_ICMS",
+          "literal": "204,69",
+          "label_evidence": "reference:p1:l32",
+          "values_evidence": "reference:p1:l33"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:12:ALIQ_ICMS",
+          "visual_row": 12,
+          "label": "UFDR FORA DE PONTA KW",
+          "column": "ALIQ_ICMS",
+          "literal": "18%",
+          "label_evidence": "reference:p1:l32",
+          "values_evidence": "reference:p1:l33"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:12:ICMS",
+          "visual_row": 12,
+          "label": "UFDR FORA DE PONTA KW",
+          "column": "ICMS",
+          "literal": "36,84",
+          "label_evidence": "reference:p1:l32",
+          "values_evidence": "reference:p1:l33"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:12:TARIFA",
+          "visual_row": 12,
+          "label": "UFDR FORA DE PONTA KW",
+          "column": "TARIFA",
+          "literal": "13,81654",
+          "label_evidence": "reference:p1:l32",
+          "values_evidence": "reference:p1:l33"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:13:VALOR",
+          "visual_row": 13,
+          "label": "DIC 01/2026",
+          "column": "VALOR",
+          "literal": "-31,41",
+          "label_evidence": "reference:p1:l34",
+          "values_evidence": "reference:p1:l35"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:13:PIS/COFINS",
+          "visual_row": 13,
+          "label": "DIC 01/2026",
+          "column": "PIS/COFINS",
+          "literal": "0,00",
+          "label_evidence": "reference:p1:l34",
+          "values_evidence": "reference:p1:l35"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:13:BASE_ICMS",
+          "visual_row": 13,
+          "label": "DIC 01/2026",
+          "column": "BASE_ICMS",
+          "literal": "0,00",
+          "label_evidence": "reference:p1:l34",
+          "values_evidence": "reference:p1:l35"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:13:ALIQ_ICMS",
+          "visual_row": 13,
+          "label": "DIC 01/2026",
+          "column": "ALIQ_ICMS",
+          "literal": "0%",
+          "label_evidence": "reference:p1:l34",
+          "values_evidence": "reference:p1:l35"
+        },
+        {
+          "id": "v11r2-family-01-case-01:billing:13:ICMS",
+          "visual_row": 13,
+          "label": "DIC 01/2026",
+          "column": "ICMS",
+          "literal": "0,00",
+          "label_evidence": "reference:p1:l34",
+          "values_evidence": "reference:p1:l35"
+        }
+      ],
+      "short_rows_have_unobserved_quantity_price_tariff": 1,
+      "semantic_targets_bound": 14
+    },
+    {
+      "id": "v11r2-family-02-case-01",
+      "asset_sha256": "772cfac17bfd278634b36037264001ad9be7c83697d344087bbf841006ca74d7",
+      "visual_lines_checked": 33,
+      "visual_rows": 7,
+      "literal_cells_checked": 50,
+      "cells": [
+        {
+          "id": "v11r2-family-02-case-01:billing:01:QTD",
+          "visual_row": 1,
+          "label": "DEMANDA KW",
+          "column": "QTD",
+          "literal": "184,080",
+          "label_evidence": "reference:p1:l9",
+          "values_evidence": "reference:p1:l10"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:01:PRECO",
+          "visual_row": 1,
+          "label": "DEMANDA KW",
+          "column": "PRECO",
+          "literal": "22,47513",
+          "label_evidence": "reference:p1:l9",
+          "values_evidence": "reference:p1:l10"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:01:VALOR",
+          "visual_row": 1,
+          "label": "DEMANDA KW",
+          "column": "VALOR",
+          "literal": "4.137,22",
+          "label_evidence": "reference:p1:l9",
+          "values_evidence": "reference:p1:l10"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:01:PIS/COFINS",
+          "visual_row": 1,
+          "label": "DEMANDA KW",
+          "column": "PIS/COFINS",
+          "literal": "185,76",
+          "label_evidence": "reference:p1:l9",
+          "values_evidence": "reference:p1:l10"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:01:BASE_ICMS",
+          "visual_row": 1,
+          "label": "DEMANDA KW",
+          "column": "BASE_ICMS",
+          "literal": "4.137,22",
+          "label_evidence": "reference:p1:l9",
+          "values_evidence": "reference:p1:l10"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:01:ALIQ_ICMS",
+          "visual_row": 1,
+          "label": "DEMANDA KW",
+          "column": "ALIQ_ICMS",
+          "literal": "18%",
+          "label_evidence": "reference:p1:l9",
+          "values_evidence": "reference:p1:l10"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:01:ICMS",
+          "visual_row": 1,
+          "label": "DEMANDA KW",
+          "column": "ICMS",
+          "literal": "744,70",
+          "label_evidence": "reference:p1:l9",
+          "values_evidence": "reference:p1:l10"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:01:TARIFA",
+          "visual_row": 1,
+          "label": "DEMANDA KW",
+          "column": "TARIFA",
+          "literal": "17,42047",
+          "label_evidence": "reference:p1:l9",
+          "values_evidence": "reference:p1:l10"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:02:VALOR",
+          "visual_row": 2,
+          "label": "DEMANDA LEI ESTADUAL 16.886/18",
+          "column": "VALOR",
+          "literal": "956,87",
+          "label_evidence": "reference:p1:l11",
+          "values_evidence": "reference:p1:l12"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:02:PIS/COFINS",
+          "visual_row": 2,
+          "label": "DEMANDA LEI ESTADUAL 16.886/18",
+          "column": "PIS/COFINS",
+          "literal": "52,39",
+          "label_evidence": "reference:p1:l11",
+          "values_evidence": "reference:p1:l12"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:02:BASE_ICMS",
+          "visual_row": 2,
+          "label": "DEMANDA LEI ESTADUAL 16.886/18",
+          "column": "BASE_ICMS",
+          "literal": "956,87",
+          "label_evidence": "reference:p1:l11",
+          "values_evidence": "reference:p1:l12"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:02:ALIQ_ICMS",
+          "visual_row": 2,
+          "label": "DEMANDA LEI ESTADUAL 16.886/18",
+          "column": "ALIQ_ICMS",
+          "literal": "0%",
+          "label_evidence": "reference:p1:l11",
+          "values_evidence": "reference:p1:l12"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:02:ICMS",
+          "visual_row": 2,
+          "label": "DEMANDA LEI ESTADUAL 16.886/18",
+          "column": "ICMS",
+          "literal": "0,00",
+          "label_evidence": "reference:p1:l11",
+          "values_evidence": "reference:p1:l12"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:03:QTD",
+          "visual_row": 3,
+          "label": "CONSUMO ATIVO PONTA TE KWH",
+          "column": "QTD",
+          "literal": "742,413",
+          "label_evidence": "reference:p1:l13",
+          "values_evidence": "reference:p1:l14"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:03:PRECO",
+          "visual_row": 3,
+          "label": "CONSUMO ATIVO PONTA TE KWH",
+          "column": "PRECO",
+          "literal": "0,37123",
+          "label_evidence": "reference:p1:l13",
+          "values_evidence": "reference:p1:l14"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:03:VALOR",
+          "visual_row": 3,
+          "label": "CONSUMO ATIVO PONTA TE KWH",
+          "column": "VALOR",
+          "literal": "275,61",
+          "label_evidence": "reference:p1:l13",
+          "values_evidence": "reference:p1:l14"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:03:PIS/COFINS",
+          "visual_row": 3,
+          "label": "CONSUMO ATIVO PONTA TE KWH",
+          "column": "PIS/COFINS",
+          "literal": "12,37",
+          "label_evidence": "reference:p1:l13",
+          "values_evidence": "reference:p1:l14"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:03:BASE_ICMS",
+          "visual_row": 3,
+          "label": "CONSUMO ATIVO PONTA TE KWH",
+          "column": "BASE_ICMS",
+          "literal": "275,61",
+          "label_evidence": "reference:p1:l13",
+          "values_evidence": "reference:p1:l14"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:03:ALIQ_ICMS",
+          "visual_row": 3,
+          "label": "CONSUMO ATIVO PONTA TE KWH",
+          "column": "ALIQ_ICMS",
+          "literal": "18%",
+          "label_evidence": "reference:p1:l13",
+          "values_evidence": "reference:p1:l14"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:03:ICMS",
+          "visual_row": 3,
+          "label": "CONSUMO ATIVO PONTA TE KWH",
+          "column": "ICMS",
+          "literal": "49,61",
+          "label_evidence": "reference:p1:l13",
+          "values_evidence": "reference:p1:l14"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:03:TARIFA",
+          "visual_row": 3,
+          "label": "CONSUMO ATIVO PONTA TE KWH",
+          "column": "TARIFA",
+          "literal": "0,28774",
+          "label_evidence": "reference:p1:l13",
+          "values_evidence": "reference:p1:l14"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:04:QTD",
+          "visual_row": 4,
+          "label": "CONSUMO ATIVO PONTA TUSD KWH",
+          "column": "QTD",
+          "literal": "742,413",
+          "label_evidence": "reference:p1:l15",
+          "values_evidence": "reference:p1:l16"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:04:PRECO",
+          "visual_row": 4,
+          "label": "CONSUMO ATIVO PONTA TUSD KWH",
+          "column": "PRECO",
+          "literal": "0,84531",
+          "label_evidence": "reference:p1:l15",
+          "values_evidence": "reference:p1:l16"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:04:VALOR",
+          "visual_row": 4,
+          "label": "CONSUMO ATIVO PONTA TUSD KWH",
+          "column": "VALOR",
+          "literal": "627,57",
+          "label_evidence": "reference:p1:l15",
+          "values_evidence": "reference:p1:l16"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:04:PIS/COFINS",
+          "visual_row": 4,
+          "label": "CONSUMO ATIVO PONTA TUSD KWH",
+          "column": "PIS/COFINS",
+          "literal": "28,18",
+          "label_evidence": "reference:p1:l15",
+          "values_evidence": "reference:p1:l16"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:04:BASE_ICMS",
+          "visual_row": 4,
+          "label": "CONSUMO ATIVO PONTA TUSD KWH",
+          "column": "BASE_ICMS",
+          "literal": "627,57",
+          "label_evidence": "reference:p1:l15",
+          "values_evidence": "reference:p1:l16"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:04:ALIQ_ICMS",
+          "visual_row": 4,
+          "label": "CONSUMO ATIVO PONTA TUSD KWH",
+          "column": "ALIQ_ICMS",
+          "literal": "18%",
+          "label_evidence": "reference:p1:l15",
+          "values_evidence": "reference:p1:l16"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:04:ICMS",
+          "visual_row": 4,
+          "label": "CONSUMO ATIVO PONTA TUSD KWH",
+          "column": "ICMS",
+          "literal": "112,96",
+          "label_evidence": "reference:p1:l15",
+          "values_evidence": "reference:p1:l16"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:04:TARIFA",
+          "visual_row": 4,
+          "label": "CONSUMO ATIVO PONTA TUSD KWH",
+          "column": "TARIFA",
+          "literal": "0,65520",
+          "label_evidence": "reference:p1:l15",
+          "values_evidence": "reference:p1:l16"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:05:QTD",
+          "visual_row": 5,
+          "label": "CONSUMO ATIVO FORA DE PONTA TE KWH",
+          "column": "QTD",
+          "literal": "3.852,729",
+          "label_evidence": "reference:p1:l17",
+          "values_evidence": "reference:p1:l18"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:05:PRECO",
+          "visual_row": 5,
+          "label": "CONSUMO ATIVO FORA DE PONTA TE KWH",
+          "column": "PRECO",
+          "literal": "0,37123",
+          "label_evidence": "reference:p1:l17",
+          "values_evidence": "reference:p1:l18"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:05:VALOR",
+          "visual_row": 5,
+          "label": "CONSUMO ATIVO FORA DE PONTA TE KWH",
+          "column": "VALOR",
+          "literal": "1.430,25",
+          "label_evidence": "reference:p1:l17",
+          "values_evidence": "reference:p1:l18"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:05:PIS/COFINS",
+          "visual_row": 5,
+          "label": "CONSUMO ATIVO FORA DE PONTA TE KWH",
+          "column": "PIS/COFINS",
+          "literal": "64,22",
+          "label_evidence": "reference:p1:l17",
+          "values_evidence": "reference:p1:l18"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:05:BASE_ICMS",
+          "visual_row": 5,
+          "label": "CONSUMO ATIVO FORA DE PONTA TE KWH",
+          "column": "BASE_ICMS",
+          "literal": "1.430,25",
+          "label_evidence": "reference:p1:l17",
+          "values_evidence": "reference:p1:l18"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:05:ALIQ_ICMS",
+          "visual_row": 5,
+          "label": "CONSUMO ATIVO FORA DE PONTA TE KWH",
+          "column": "ALIQ_ICMS",
+          "literal": "18%",
+          "label_evidence": "reference:p1:l17",
+          "values_evidence": "reference:p1:l18"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:05:ICMS",
+          "visual_row": 5,
+          "label": "CONSUMO ATIVO FORA DE PONTA TE KWH",
+          "column": "ICMS",
+          "literal": "257,45",
+          "label_evidence": "reference:p1:l17",
+          "values_evidence": "reference:p1:l18"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:05:TARIFA",
+          "visual_row": 5,
+          "label": "CONSUMO ATIVO FORA DE PONTA TE KWH",
+          "column": "TARIFA",
+          "literal": "0,28774",
+          "label_evidence": "reference:p1:l17",
+          "values_evidence": "reference:p1:l18"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:06:QTD",
+          "visual_row": 6,
+          "label": "CONSUMO ATIVO FORA DE PONTA TUSD KWH",
+          "column": "QTD",
+          "literal": "3.852,729",
+          "label_evidence": "reference:p1:l19",
+          "values_evidence": "reference:p1:l20"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:06:PRECO",
+          "visual_row": 6,
+          "label": "CONSUMO ATIVO FORA DE PONTA TUSD KWH",
+          "column": "PRECO",
+          "literal": "0,17957",
+          "label_evidence": "reference:p1:l19",
+          "values_evidence": "reference:p1:l20"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:06:VALOR",
+          "visual_row": 6,
+          "label": "CONSUMO ATIVO FORA DE PONTA TUSD KWH",
+          "column": "VALOR",
+          "literal": "691,83",
+          "label_evidence": "reference:p1:l19",
+          "values_evidence": "reference:p1:l20"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:06:PIS/COFINS",
+          "visual_row": 6,
+          "label": "CONSUMO ATIVO FORA DE PONTA TUSD KWH",
+          "column": "PIS/COFINS",
+          "literal": "31,06",
+          "label_evidence": "reference:p1:l19",
+          "values_evidence": "reference:p1:l20"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:06:BASE_ICMS",
+          "visual_row": 6,
+          "label": "CONSUMO ATIVO FORA DE PONTA TUSD KWH",
+          "column": "BASE_ICMS",
+          "literal": "691,83",
+          "label_evidence": "reference:p1:l19",
+          "values_evidence": "reference:p1:l20"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:06:ALIQ_ICMS",
+          "visual_row": 6,
+          "label": "CONSUMO ATIVO FORA DE PONTA TUSD KWH",
+          "column": "ALIQ_ICMS",
+          "literal": "18%",
+          "label_evidence": "reference:p1:l19",
+          "values_evidence": "reference:p1:l20"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:06:ICMS",
+          "visual_row": 6,
+          "label": "CONSUMO ATIVO FORA DE PONTA TUSD KWH",
+          "column": "ICMS",
+          "literal": "124,53",
+          "label_evidence": "reference:p1:l19",
+          "values_evidence": "reference:p1:l20"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:06:TARIFA",
+          "visual_row": 6,
+          "label": "CONSUMO ATIVO FORA DE PONTA TUSD KWH",
+          "column": "TARIFA",
+          "literal": "0,13918",
+          "label_evidence": "reference:p1:l19",
+          "values_evidence": "reference:p1:l20"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:07:VALOR",
+          "visual_row": 7,
+          "label": "DIC 01/2026",
+          "column": "VALOR",
+          "literal": "-32,41",
+          "label_evidence": "reference:p1:l21",
+          "values_evidence": "reference:p1:l22"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:07:PIS/COFINS",
+          "visual_row": 7,
+          "label": "DIC 01/2026",
+          "column": "PIS/COFINS",
+          "literal": "0,00",
+          "label_evidence": "reference:p1:l21",
+          "values_evidence": "reference:p1:l22"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:07:BASE_ICMS",
+          "visual_row": 7,
+          "label": "DIC 01/2026",
+          "column": "BASE_ICMS",
+          "literal": "0,00",
+          "label_evidence": "reference:p1:l21",
+          "values_evidence": "reference:p1:l22"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:07:ALIQ_ICMS",
+          "visual_row": 7,
+          "label": "DIC 01/2026",
+          "column": "ALIQ_ICMS",
+          "literal": "0%",
+          "label_evidence": "reference:p1:l21",
+          "values_evidence": "reference:p1:l22"
+        },
+        {
+          "id": "v11r2-family-02-case-01:billing:07:ICMS",
+          "visual_row": 7,
+          "label": "DIC 01/2026",
+          "column": "ICMS",
+          "literal": "0,00",
+          "label_evidence": "reference:p1:l21",
+          "values_evidence": "reference:p1:l22"
+        }
+      ],
+      "short_rows_have_unobserved_quantity_price_tariff": 2,
+      "semantic_targets_bound": 8
+    },
+    {
+      "id": "v11r2-family-01-case-02",
+      "asset_sha256": "7a6b24f528b58e64524e41debb46f88a7cab4f5a8d97b7e0dab1a141fdef1023",
+      "visual_lines_checked": 44,
+      "visual_rows": 13,
+      "literal_cells_checked": 101,
+      "cells": [
+        {
+          "id": "v11r2-family-01-case-02:billing:01:QTD",
+          "visual_row": 1,
+          "label": "DEMANDA PONTA KW",
+          "column": "QTD",
+          "literal": "115,443",
+          "label_evidence": "reference:p1:l10",
+          "values_evidence": "reference:p1:l11"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:01:PRECO",
+          "visual_row": 1,
+          "label": "DEMANDA PONTA KW",
+          "column": "PRECO",
+          "literal": "26,91375",
+          "label_evidence": "reference:p1:l10",
+          "values_evidence": "reference:p1:l11"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:01:VALOR",
+          "visual_row": 1,
+          "label": "DEMANDA PONTA KW",
+          "column": "VALOR",
+          "literal": "3.107,00",
+          "label_evidence": "reference:p1:l10",
+          "values_evidence": "reference:p1:l11"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:01:PIS/COFINS",
+          "visual_row": 1,
+          "label": "DEMANDA PONTA KW",
+          "column": "PIS/COFINS",
+          "literal": "139,50",
+          "label_evidence": "reference:p1:l10",
+          "values_evidence": "reference:p1:l11"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:01:BASE_ICMS",
+          "visual_row": 1,
+          "label": "DEMANDA PONTA KW",
+          "column": "BASE_ICMS",
+          "literal": "3.107,00",
+          "label_evidence": "reference:p1:l10",
+          "values_evidence": "reference:p1:l11"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:01:ALIQ_ICMS",
+          "visual_row": 1,
+          "label": "DEMANDA PONTA KW",
+          "column": "ALIQ_ICMS",
+          "literal": "18%",
+          "label_evidence": "reference:p1:l10",
+          "values_evidence": "reference:p1:l11"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:01:ICMS",
+          "visual_row": 1,
+          "label": "DEMANDA PONTA KW",
+          "column": "ICMS",
+          "literal": "559,26",
+          "label_evidence": "reference:p1:l10",
+          "values_evidence": "reference:p1:l11"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:01:TARIFA",
+          "visual_row": 1,
+          "label": "DEMANDA PONTA KW",
+          "column": "TARIFA",
+          "literal": "20,86085",
+          "label_evidence": "reference:p1:l10",
+          "values_evidence": "reference:p1:l11"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:02:QTD",
+          "visual_row": 2,
+          "label": "DEMANDA DE ULTRAPASSAGEM PONTA KW",
+          "column": "QTD",
+          "literal": "14,443",
+          "label_evidence": "reference:p1:l12",
+          "values_evidence": "reference:p1:l13"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:02:PRECO",
+          "visual_row": 2,
+          "label": "DEMANDA DE ULTRAPASSAGEM PONTA KW",
+          "column": "PRECO",
+          "literal": "53,82750",
+          "label_evidence": "reference:p1:l12",
+          "values_evidence": "reference:p1:l13"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:02:VALOR",
+          "visual_row": 2,
+          "label": "DEMANDA DE ULTRAPASSAGEM PONTA KW",
+          "column": "VALOR",
+          "literal": "777,43",
+          "label_evidence": "reference:p1:l12",
+          "values_evidence": "reference:p1:l13"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:02:PIS/COFINS",
+          "visual_row": 2,
+          "label": "DEMANDA DE ULTRAPASSAGEM PONTA KW",
+          "column": "PIS/COFINS",
+          "literal": "34,91",
+          "label_evidence": "reference:p1:l12",
+          "values_evidence": "reference:p1:l13"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:02:BASE_ICMS",
+          "visual_row": 2,
+          "label": "DEMANDA DE ULTRAPASSAGEM PONTA KW",
+          "column": "BASE_ICMS",
+          "literal": "777,43",
+          "label_evidence": "reference:p1:l12",
+          "values_evidence": "reference:p1:l13"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:02:ALIQ_ICMS",
+          "visual_row": 2,
+          "label": "DEMANDA DE ULTRAPASSAGEM PONTA KW",
+          "column": "ALIQ_ICMS",
+          "literal": "18%",
+          "label_evidence": "reference:p1:l12",
+          "values_evidence": "reference:p1:l13"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:02:ICMS",
+          "visual_row": 2,
+          "label": "DEMANDA DE ULTRAPASSAGEM PONTA KW",
+          "column": "ICMS",
+          "literal": "139,94",
+          "label_evidence": "reference:p1:l12",
+          "values_evidence": "reference:p1:l13"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:02:TARIFA",
+          "visual_row": 2,
+          "label": "DEMANDA DE ULTRAPASSAGEM PONTA KW",
+          "column": "TARIFA",
+          "literal": "41,72170",
+          "label_evidence": "reference:p1:l12",
+          "values_evidence": "reference:p1:l13"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:03:QTD",
+          "visual_row": 3,
+          "label": "DEMANDA FORA DE PONTA KW",
+          "column": "QTD",
+          "literal": "198,882",
+          "label_evidence": "reference:p1:l14",
+          "values_evidence": "reference:p1:l15"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:03:PRECO",
+          "visual_row": 3,
+          "label": "DEMANDA FORA DE PONTA KW",
+          "column": "PRECO",
+          "literal": "17,82549",
+          "label_evidence": "reference:p1:l14",
+          "values_evidence": "reference:p1:l15"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:03:VALOR",
+          "visual_row": 3,
+          "label": "DEMANDA FORA DE PONTA KW",
+          "column": "VALOR",
+          "literal": "3.545,17",
+          "label_evidence": "reference:p1:l14",
+          "values_evidence": "reference:p1:l15"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:03:PIS/COFINS",
+          "visual_row": 3,
+          "label": "DEMANDA FORA DE PONTA KW",
+          "column": "PIS/COFINS",
+          "literal": "159,18",
+          "label_evidence": "reference:p1:l14",
+          "values_evidence": "reference:p1:l15"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:03:BASE_ICMS",
+          "visual_row": 3,
+          "label": "DEMANDA FORA DE PONTA KW",
+          "column": "BASE_ICMS",
+          "literal": "3.545,17",
+          "label_evidence": "reference:p1:l14",
+          "values_evidence": "reference:p1:l15"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:03:ALIQ_ICMS",
+          "visual_row": 3,
+          "label": "DEMANDA FORA DE PONTA KW",
+          "column": "ALIQ_ICMS",
+          "literal": "18%",
+          "label_evidence": "reference:p1:l14",
+          "values_evidence": "reference:p1:l15"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:03:ICMS",
+          "visual_row": 3,
+          "label": "DEMANDA FORA DE PONTA KW",
+          "column": "ICMS",
+          "literal": "638,13",
+          "label_evidence": "reference:p1:l14",
+          "values_evidence": "reference:p1:l15"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:03:TARIFA",
+          "visual_row": 3,
+          "label": "DEMANDA FORA DE PONTA KW",
+          "column": "TARIFA",
+          "literal": "13,81654",
+          "label_evidence": "reference:p1:l14",
+          "values_evidence": "reference:p1:l15"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:04:QTD",
+          "visual_row": 4,
+          "label": "DEMANDA DE ULTRAPASSAGEM FORA DE PONTA KW",
+          "column": "QTD",
+          "literal": "24,882",
+          "label_evidence": "reference:p1:l16",
+          "values_evidence": "reference:p1:l17"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:04:PRECO",
+          "visual_row": 4,
+          "label": "DEMANDA DE ULTRAPASSAGEM FORA DE PONTA KW",
+          "column": "PRECO",
+          "literal": "35,65098",
+          "label_evidence": "reference:p1:l16",
+          "values_evidence": "reference:p1:l17"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:04:VALOR",
+          "visual_row": 4,
+          "label": "DEMANDA DE ULTRAPASSAGEM FORA DE PONTA KW",
+          "column": "VALOR",
+          "literal": "887,07",
+          "label_evidence": "reference:p1:l16",
+          "values_evidence": "reference:p1:l17"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:04:PIS/COFINS",
+          "visual_row": 4,
+          "label": "DEMANDA DE ULTRAPASSAGEM FORA DE PONTA KW",
+          "column": "PIS/COFINS",
+          "literal": "39,83",
+          "label_evidence": "reference:p1:l16",
+          "values_evidence": "reference:p1:l17"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:04:BASE_ICMS",
+          "visual_row": 4,
+          "label": "DEMANDA DE ULTRAPASSAGEM FORA DE PONTA KW",
+          "column": "BASE_ICMS",
+          "literal": "887,07",
+          "label_evidence": "reference:p1:l16",
+          "values_evidence": "reference:p1:l17"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:04:ALIQ_ICMS",
+          "visual_row": 4,
+          "label": "DEMANDA DE ULTRAPASSAGEM FORA DE PONTA KW",
+          "column": "ALIQ_ICMS",
+          "literal": "18%",
+          "label_evidence": "reference:p1:l16",
+          "values_evidence": "reference:p1:l17"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:04:ICMS",
+          "visual_row": 4,
+          "label": "DEMANDA DE ULTRAPASSAGEM FORA DE PONTA KW",
+          "column": "ICMS",
+          "literal": "159,67",
+          "label_evidence": "reference:p1:l16",
+          "values_evidence": "reference:p1:l17"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:04:TARIFA",
+          "visual_row": 4,
+          "label": "DEMANDA DE ULTRAPASSAGEM FORA DE PONTA KW",
+          "column": "TARIFA",
+          "literal": "27,63307",
+          "label_evidence": "reference:p1:l16",
+          "values_evidence": "reference:p1:l17"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:05:QTD",
+          "visual_row": 5,
+          "label": "CONSUMO ATIVO PONTA TE KWH",
+          "column": "QTD",
+          "literal": "732,430",
+          "label_evidence": "reference:p1:l18",
+          "values_evidence": "reference:p1:l19"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:05:PRECO",
+          "visual_row": 5,
+          "label": "CONSUMO ATIVO PONTA TE KWH",
+          "column": "PRECO",
+          "literal": "0,37123",
+          "label_evidence": "reference:p1:l18",
+          "values_evidence": "reference:p1:l19"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:05:VALOR",
+          "visual_row": 5,
+          "label": "CONSUMO ATIVO PONTA TE KWH",
+          "column": "VALOR",
+          "literal": "271,90",
+          "label_evidence": "reference:p1:l18",
+          "values_evidence": "reference:p1:l19"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:05:PIS/COFINS",
+          "visual_row": 5,
+          "label": "CONSUMO ATIVO PONTA TE KWH",
+          "column": "PIS/COFINS",
+          "literal": "12,21",
+          "label_evidence": "reference:p1:l18",
+          "values_evidence": "reference:p1:l19"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:05:BASE_ICMS",
+          "visual_row": 5,
+          "label": "CONSUMO ATIVO PONTA TE KWH",
+          "column": "BASE_ICMS",
+          "literal": "271,90",
+          "label_evidence": "reference:p1:l18",
+          "values_evidence": "reference:p1:l19"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:05:ALIQ_ICMS",
+          "visual_row": 5,
+          "label": "CONSUMO ATIVO PONTA TE KWH",
+          "column": "ALIQ_ICMS",
+          "literal": "18%",
+          "label_evidence": "reference:p1:l18",
+          "values_evidence": "reference:p1:l19"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:05:ICMS",
+          "visual_row": 5,
+          "label": "CONSUMO ATIVO PONTA TE KWH",
+          "column": "ICMS",
+          "literal": "48,94",
+          "label_evidence": "reference:p1:l18",
+          "values_evidence": "reference:p1:l19"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:05:TARIFA",
+          "visual_row": 5,
+          "label": "CONSUMO ATIVO PONTA TE KWH",
+          "column": "TARIFA",
+          "literal": "0,28774",
+          "label_evidence": "reference:p1:l18",
+          "values_evidence": "reference:p1:l19"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:06:QTD",
+          "visual_row": 6,
+          "label": "CONSUMO ATIVO PONTA TUSD KWH",
+          "column": "QTD",
+          "literal": "732,430",
+          "label_evidence": "reference:p1:l20",
+          "values_evidence": "reference:p1:l21"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:06:PRECO",
+          "visual_row": 6,
+          "label": "CONSUMO ATIVO PONTA TUSD KWH",
+          "column": "PRECO",
+          "literal": "0,84531",
+          "label_evidence": "reference:p1:l20",
+          "values_evidence": "reference:p1:l21"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:06:VALOR",
+          "visual_row": 6,
+          "label": "CONSUMO ATIVO PONTA TUSD KWH",
+          "column": "VALOR",
+          "literal": "619,13",
+          "label_evidence": "reference:p1:l20",
+          "values_evidence": "reference:p1:l21"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:06:PIS/COFINS",
+          "visual_row": 6,
+          "label": "CONSUMO ATIVO PONTA TUSD KWH",
+          "column": "PIS/COFINS",
+          "literal": "27,80",
+          "label_evidence": "reference:p1:l20",
+          "values_evidence": "reference:p1:l21"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:06:BASE_ICMS",
+          "visual_row": 6,
+          "label": "CONSUMO ATIVO PONTA TUSD KWH",
+          "column": "BASE_ICMS",
+          "literal": "619,13",
+          "label_evidence": "reference:p1:l20",
+          "values_evidence": "reference:p1:l21"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:06:ALIQ_ICMS",
+          "visual_row": 6,
+          "label": "CONSUMO ATIVO PONTA TUSD KWH",
+          "column": "ALIQ_ICMS",
+          "literal": "18%",
+          "label_evidence": "reference:p1:l20",
+          "values_evidence": "reference:p1:l21"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:06:ICMS",
+          "visual_row": 6,
+          "label": "CONSUMO ATIVO PONTA TUSD KWH",
+          "column": "ICMS",
+          "literal": "111,44",
+          "label_evidence": "reference:p1:l20",
+          "values_evidence": "reference:p1:l21"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:06:TARIFA",
+          "visual_row": 6,
+          "label": "CONSUMO ATIVO PONTA TUSD KWH",
+          "column": "TARIFA",
+          "literal": "0,65520",
+          "label_evidence": "reference:p1:l20",
+          "values_evidence": "reference:p1:l21"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:07:QTD",
+          "visual_row": 7,
+          "label": "CONSUMO ATIVO FORA DE PONTA TE KWH",
+          "column": "QTD",
+          "literal": "3.840,760",
+          "label_evidence": "reference:p1:l22",
+          "values_evidence": "reference:p1:l23"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:07:PRECO",
+          "visual_row": 7,
+          "label": "CONSUMO ATIVO FORA DE PONTA TE KWH",
+          "column": "PRECO",
+          "literal": "0,37123",
+          "label_evidence": "reference:p1:l22",
+          "values_evidence": "reference:p1:l23"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:07:VALOR",
+          "visual_row": 7,
+          "label": "CONSUMO ATIVO FORA DE PONTA TE KWH",
+          "column": "VALOR",
+          "literal": "1.425,81",
+          "label_evidence": "reference:p1:l22",
+          "values_evidence": "reference:p1:l23"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:07:PIS/COFINS",
+          "visual_row": 7,
+          "label": "CONSUMO ATIVO FORA DE PONTA TE KWH",
+          "column": "PIS/COFINS",
+          "literal": "64,02",
+          "label_evidence": "reference:p1:l22",
+          "values_evidence": "reference:p1:l23"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:07:BASE_ICMS",
+          "visual_row": 7,
+          "label": "CONSUMO ATIVO FORA DE PONTA TE KWH",
+          "column": "BASE_ICMS",
+          "literal": "1.425,81",
+          "label_evidence": "reference:p1:l22",
+          "values_evidence": "reference:p1:l23"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:07:ALIQ_ICMS",
+          "visual_row": 7,
+          "label": "CONSUMO ATIVO FORA DE PONTA TE KWH",
+          "column": "ALIQ_ICMS",
+          "literal": "18%",
+          "label_evidence": "reference:p1:l22",
+          "values_evidence": "reference:p1:l23"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:07:ICMS",
+          "visual_row": 7,
+          "label": "CONSUMO ATIVO FORA DE PONTA TE KWH",
+          "column": "ICMS",
+          "literal": "256,65",
+          "label_evidence": "reference:p1:l22",
+          "values_evidence": "reference:p1:l23"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:07:TARIFA",
+          "visual_row": 7,
+          "label": "CONSUMO ATIVO FORA DE PONTA TE KWH",
+          "column": "TARIFA",
+          "literal": "0,28774",
+          "label_evidence": "reference:p1:l22",
+          "values_evidence": "reference:p1:l23"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:08:QTD",
+          "visual_row": 8,
+          "label": "CONSUMO ATIVO FORA DE PONTA TUSD KWH",
+          "column": "QTD",
+          "literal": "3.840,760",
+          "label_evidence": "reference:p1:l24",
+          "values_evidence": "reference:p1:l25"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:08:PRECO",
+          "visual_row": 8,
+          "label": "CONSUMO ATIVO FORA DE PONTA TUSD KWH",
+          "column": "PRECO",
+          "literal": "0,17957",
+          "label_evidence": "reference:p1:l24",
+          "values_evidence": "reference:p1:l25"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:08:VALOR",
+          "visual_row": 8,
+          "label": "CONSUMO ATIVO FORA DE PONTA TUSD KWH",
+          "column": "VALOR",
+          "literal": "689,69",
+          "label_evidence": "reference:p1:l24",
+          "values_evidence": "reference:p1:l25"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:08:PIS/COFINS",
+          "visual_row": 8,
+          "label": "CONSUMO ATIVO FORA DE PONTA TUSD KWH",
+          "column": "PIS/COFINS",
+          "literal": "30,97",
+          "label_evidence": "reference:p1:l24",
+          "values_evidence": "reference:p1:l25"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:08:BASE_ICMS",
+          "visual_row": 8,
+          "label": "CONSUMO ATIVO FORA DE PONTA TUSD KWH",
+          "column": "BASE_ICMS",
+          "literal": "689,69",
+          "label_evidence": "reference:p1:l24",
+          "values_evidence": "reference:p1:l25"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:08:ALIQ_ICMS",
+          "visual_row": 8,
+          "label": "CONSUMO ATIVO FORA DE PONTA TUSD KWH",
+          "column": "ALIQ_ICMS",
+          "literal": "18%",
+          "label_evidence": "reference:p1:l24",
+          "values_evidence": "reference:p1:l25"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:08:ICMS",
+          "visual_row": 8,
+          "label": "CONSUMO ATIVO FORA DE PONTA TUSD KWH",
+          "column": "ICMS",
+          "literal": "124,14",
+          "label_evidence": "reference:p1:l24",
+          "values_evidence": "reference:p1:l25"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:08:TARIFA",
+          "visual_row": 8,
+          "label": "CONSUMO ATIVO FORA DE PONTA TUSD KWH",
+          "column": "TARIFA",
+          "literal": "0,13918",
+          "label_evidence": "reference:p1:l24",
+          "values_evidence": "reference:p1:l25"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:09:QTD",
+          "visual_row": 9,
+          "label": "UFER PONTA INDU KWH",
+          "column": "QTD",
+          "literal": "17,150",
+          "label_evidence": "reference:p1:l26",
+          "values_evidence": "reference:p1:l27"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:09:PRECO",
+          "visual_row": 9,
+          "label": "UFER PONTA INDU KWH",
+          "column": "PRECO",
+          "literal": "0,37123",
+          "label_evidence": "reference:p1:l26",
+          "values_evidence": "reference:p1:l27"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:09:VALOR",
+          "visual_row": 9,
+          "label": "UFER PONTA INDU KWH",
+          "column": "VALOR",
+          "literal": "6,37",
+          "label_evidence": "reference:p1:l26",
+          "values_evidence": "reference:p1:l27"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:09:PIS/COFINS",
+          "visual_row": 9,
+          "label": "UFER PONTA INDU KWH",
+          "column": "PIS/COFINS",
+          "literal": "0,29",
+          "label_evidence": "reference:p1:l26",
+          "values_evidence": "reference:p1:l27"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:09:BASE_ICMS",
+          "visual_row": 9,
+          "label": "UFER PONTA INDU KWH",
+          "column": "BASE_ICMS",
+          "literal": "6,37",
+          "label_evidence": "reference:p1:l26",
+          "values_evidence": "reference:p1:l27"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:09:ALIQ_ICMS",
+          "visual_row": 9,
+          "label": "UFER PONTA INDU KWH",
+          "column": "ALIQ_ICMS",
+          "literal": "18%",
+          "label_evidence": "reference:p1:l26",
+          "values_evidence": "reference:p1:l27"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:09:ICMS",
+          "visual_row": 9,
+          "label": "UFER PONTA INDU KWH",
+          "column": "ICMS",
+          "literal": "1,15",
+          "label_evidence": "reference:p1:l26",
+          "values_evidence": "reference:p1:l27"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:09:TARIFA",
+          "visual_row": 9,
+          "label": "UFER PONTA INDU KWH",
+          "column": "TARIFA",
+          "literal": "0,28774",
+          "label_evidence": "reference:p1:l26",
+          "values_evidence": "reference:p1:l27"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:10:QTD",
+          "visual_row": 10,
+          "label": "UFER FORA DE PONTA INDU KWH",
+          "column": "QTD",
+          "literal": "28,332",
+          "label_evidence": "reference:p1:l28",
+          "values_evidence": "reference:p1:l29"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:10:PRECO",
+          "visual_row": 10,
+          "label": "UFER FORA DE PONTA INDU KWH",
+          "column": "PRECO",
+          "literal": "0,37123",
+          "label_evidence": "reference:p1:l28",
+          "values_evidence": "reference:p1:l29"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:10:VALOR",
+          "visual_row": 10,
+          "label": "UFER FORA DE PONTA INDU KWH",
+          "column": "VALOR",
+          "literal": "10,52",
+          "label_evidence": "reference:p1:l28",
+          "values_evidence": "reference:p1:l29"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:10:PIS/COFINS",
+          "visual_row": 10,
+          "label": "UFER FORA DE PONTA INDU KWH",
+          "column": "PIS/COFINS",
+          "literal": "0,47",
+          "label_evidence": "reference:p1:l28",
+          "values_evidence": "reference:p1:l29"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:10:BASE_ICMS",
+          "visual_row": 10,
+          "label": "UFER FORA DE PONTA INDU KWH",
+          "column": "BASE_ICMS",
+          "literal": "10,52",
+          "label_evidence": "reference:p1:l28",
+          "values_evidence": "reference:p1:l29"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:10:ALIQ_ICMS",
+          "visual_row": 10,
+          "label": "UFER FORA DE PONTA INDU KWH",
+          "column": "ALIQ_ICMS",
+          "literal": "18%",
+          "label_evidence": "reference:p1:l28",
+          "values_evidence": "reference:p1:l29"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:10:ICMS",
+          "visual_row": 10,
+          "label": "UFER FORA DE PONTA INDU KWH",
+          "column": "ICMS",
+          "literal": "1,89",
+          "label_evidence": "reference:p1:l28",
+          "values_evidence": "reference:p1:l29"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:10:TARIFA",
+          "visual_row": 10,
+          "label": "UFER FORA DE PONTA INDU KWH",
+          "column": "TARIFA",
+          "literal": "0,28774",
+          "label_evidence": "reference:p1:l28",
+          "values_evidence": "reference:p1:l29"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:11:QTD",
+          "visual_row": 11,
+          "label": "UFER MADRUGADA CAP KWH",
+          "column": "QTD",
+          "literal": "7,996",
+          "label_evidence": "reference:p1:l30",
+          "values_evidence": "reference:p1:l31"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:11:PRECO",
+          "visual_row": 11,
+          "label": "UFER MADRUGADA CAP KWH",
+          "column": "PRECO",
+          "literal": "0,37123",
+          "label_evidence": "reference:p1:l30",
+          "values_evidence": "reference:p1:l31"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:11:VALOR",
+          "visual_row": 11,
+          "label": "UFER MADRUGADA CAP KWH",
+          "column": "VALOR",
+          "literal": "2,97",
+          "label_evidence": "reference:p1:l30",
+          "values_evidence": "reference:p1:l31"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:11:PIS/COFINS",
+          "visual_row": 11,
+          "label": "UFER MADRUGADA CAP KWH",
+          "column": "PIS/COFINS",
+          "literal": "0,13",
+          "label_evidence": "reference:p1:l30",
+          "values_evidence": "reference:p1:l31"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:11:BASE_ICMS",
+          "visual_row": 11,
+          "label": "UFER MADRUGADA CAP KWH",
+          "column": "BASE_ICMS",
+          "literal": "2,97",
+          "label_evidence": "reference:p1:l30",
+          "values_evidence": "reference:p1:l31"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:11:ALIQ_ICMS",
+          "visual_row": 11,
+          "label": "UFER MADRUGADA CAP KWH",
+          "column": "ALIQ_ICMS",
+          "literal": "18%",
+          "label_evidence": "reference:p1:l30",
+          "values_evidence": "reference:p1:l31"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:11:ICMS",
+          "visual_row": 11,
+          "label": "UFER MADRUGADA CAP KWH",
+          "column": "ICMS",
+          "literal": "0,53",
+          "label_evidence": "reference:p1:l30",
+          "values_evidence": "reference:p1:l31"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:11:TARIFA",
+          "visual_row": 11,
+          "label": "UFER MADRUGADA CAP KWH",
+          "column": "TARIFA",
+          "literal": "0,28774",
+          "label_evidence": "reference:p1:l30",
+          "values_evidence": "reference:p1:l31"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:12:QTD",
+          "visual_row": 12,
+          "label": "UFDR FORA DE PONTA KW",
+          "column": "QTD",
+          "literal": "11,800",
+          "label_evidence": "reference:p1:l32",
+          "values_evidence": "reference:p1:l33"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:12:PRECO",
+          "visual_row": 12,
+          "label": "UFDR FORA DE PONTA KW",
+          "column": "PRECO",
+          "literal": "17,82549",
+          "label_evidence": "reference:p1:l32",
+          "values_evidence": "reference:p1:l33"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:12:VALOR",
+          "visual_row": 12,
+          "label": "UFDR FORA DE PONTA KW",
+          "column": "VALOR",
+          "literal": "210,34",
+          "label_evidence": "reference:p1:l32",
+          "values_evidence": "reference:p1:l33"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:12:PIS/COFINS",
+          "visual_row": 12,
+          "label": "UFDR FORA DE PONTA KW",
+          "column": "PIS/COFINS",
+          "literal": "9,44",
+          "label_evidence": "reference:p1:l32",
+          "values_evidence": "reference:p1:l33"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:12:BASE_ICMS",
+          "visual_row": 12,
+          "label": "UFDR FORA DE PONTA KW",
+          "column": "BASE_ICMS",
+          "literal": "210,34",
+          "label_evidence": "reference:p1:l32",
+          "values_evidence": "reference:p1:l33"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:12:ALIQ_ICMS",
+          "visual_row": 12,
+          "label": "UFDR FORA DE PONTA KW",
+          "column": "ALIQ_ICMS",
+          "literal": "18%",
+          "label_evidence": "reference:p1:l32",
+          "values_evidence": "reference:p1:l33"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:12:ICMS",
+          "visual_row": 12,
+          "label": "UFDR FORA DE PONTA KW",
+          "column": "ICMS",
+          "literal": "37,86",
+          "label_evidence": "reference:p1:l32",
+          "values_evidence": "reference:p1:l33"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:12:TARIFA",
+          "visual_row": 12,
+          "label": "UFDR FORA DE PONTA KW",
+          "column": "TARIFA",
+          "literal": "13,81654",
+          "label_evidence": "reference:p1:l32",
+          "values_evidence": "reference:p1:l33"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:13:VALOR",
+          "visual_row": 13,
+          "label": "DIC 02/2026",
+          "column": "VALOR",
+          "literal": "-32,00",
+          "label_evidence": "reference:p1:l34",
+          "values_evidence": "reference:p1:l35"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:13:PIS/COFINS",
+          "visual_row": 13,
+          "label": "DIC 02/2026",
+          "column": "PIS/COFINS",
+          "literal": "0,00",
+          "label_evidence": "reference:p1:l34",
+          "values_evidence": "reference:p1:l35"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:13:BASE_ICMS",
+          "visual_row": 13,
+          "label": "DIC 02/2026",
+          "column": "BASE_ICMS",
+          "literal": "0,00",
+          "label_evidence": "reference:p1:l34",
+          "values_evidence": "reference:p1:l35"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:13:ALIQ_ICMS",
+          "visual_row": 13,
+          "label": "DIC 02/2026",
+          "column": "ALIQ_ICMS",
+          "literal": "0%",
+          "label_evidence": "reference:p1:l34",
+          "values_evidence": "reference:p1:l35"
+        },
+        {
+          "id": "v11r2-family-01-case-02:billing:13:ICMS",
+          "visual_row": 13,
+          "label": "DIC 02/2026",
+          "column": "ICMS",
+          "literal": "0,00",
+          "label_evidence": "reference:p1:l34",
+          "values_evidence": "reference:p1:l35"
+        }
+      ],
+      "short_rows_have_unobserved_quantity_price_tariff": 1,
+      "semantic_targets_bound": 14
+    },
+    {
+      "id": "v11r2-family-02-case-03",
+      "asset_sha256": "dd005a55b8d832c2200af2c7c955b3099ef973821fff0615b7d526246908e75f",
+      "visual_lines_checked": 33,
+      "visual_rows": 7,
+      "literal_cells_checked": 50,
+      "cells": [
+        {
+          "id": "v11r2-family-02-case-03:billing:01:QTD",
+          "visual_row": 1,
+          "label": "DEMANDA KW",
+          "column": "QTD",
+          "literal": "186,440",
+          "label_evidence": "reference:p1:l9",
+          "values_evidence": "reference:p1:l10"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:01:PRECO",
+          "visual_row": 1,
+          "label": "DEMANDA KW",
+          "column": "PRECO",
+          "literal": "22,47513",
+          "label_evidence": "reference:p1:l9",
+          "values_evidence": "reference:p1:l10"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:01:VALOR",
+          "visual_row": 1,
+          "label": "DEMANDA KW",
+          "column": "VALOR",
+          "literal": "4.190,26",
+          "label_evidence": "reference:p1:l9",
+          "values_evidence": "reference:p1:l10"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:01:PIS/COFINS",
+          "visual_row": 1,
+          "label": "DEMANDA KW",
+          "column": "PIS/COFINS",
+          "literal": "188,14",
+          "label_evidence": "reference:p1:l9",
+          "values_evidence": "reference:p1:l10"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:01:BASE_ICMS",
+          "visual_row": 1,
+          "label": "DEMANDA KW",
+          "column": "BASE_ICMS",
+          "literal": "4.190,26",
+          "label_evidence": "reference:p1:l9",
+          "values_evidence": "reference:p1:l10"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:01:ALIQ_ICMS",
+          "visual_row": 1,
+          "label": "DEMANDA KW",
+          "column": "ALIQ_ICMS",
+          "literal": "18%",
+          "label_evidence": "reference:p1:l9",
+          "values_evidence": "reference:p1:l10"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:01:ICMS",
+          "visual_row": 1,
+          "label": "DEMANDA KW",
+          "column": "ICMS",
+          "literal": "754,25",
+          "label_evidence": "reference:p1:l9",
+          "values_evidence": "reference:p1:l10"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:01:TARIFA",
+          "visual_row": 1,
+          "label": "DEMANDA KW",
+          "column": "TARIFA",
+          "literal": "17,42047",
+          "label_evidence": "reference:p1:l9",
+          "values_evidence": "reference:p1:l10"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:02:VALOR",
+          "visual_row": 2,
+          "label": "DEMANDA LEI ESTADUAL 16.886/18",
+          "column": "VALOR",
+          "literal": "913,37",
+          "label_evidence": "reference:p1:l11",
+          "values_evidence": "reference:p1:l12"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:02:PIS/COFINS",
+          "visual_row": 2,
+          "label": "DEMANDA LEI ESTADUAL 16.886/18",
+          "column": "PIS/COFINS",
+          "literal": "50,01",
+          "label_evidence": "reference:p1:l11",
+          "values_evidence": "reference:p1:l12"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:02:BASE_ICMS",
+          "visual_row": 2,
+          "label": "DEMANDA LEI ESTADUAL 16.886/18",
+          "column": "BASE_ICMS",
+          "literal": "913,37",
+          "label_evidence": "reference:p1:l11",
+          "values_evidence": "reference:p1:l12"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:02:ALIQ_ICMS",
+          "visual_row": 2,
+          "label": "DEMANDA LEI ESTADUAL 16.886/18",
+          "column": "ALIQ_ICMS",
+          "literal": "0%",
+          "label_evidence": "reference:p1:l11",
+          "values_evidence": "reference:p1:l12"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:02:ICMS",
+          "visual_row": 2,
+          "label": "DEMANDA LEI ESTADUAL 16.886/18",
+          "column": "ICMS",
+          "literal": "0,00",
+          "label_evidence": "reference:p1:l11",
+          "values_evidence": "reference:p1:l12"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:03:QTD",
+          "visual_row": 3,
+          "label": "CONSUMO ATIVO PONTA TE KWH",
+          "column": "QTD",
+          "literal": "768,447",
+          "label_evidence": "reference:p1:l13",
+          "values_evidence": "reference:p1:l14"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:03:PRECO",
+          "visual_row": 3,
+          "label": "CONSUMO ATIVO PONTA TE KWH",
+          "column": "PRECO",
+          "literal": "0,37123",
+          "label_evidence": "reference:p1:l13",
+          "values_evidence": "reference:p1:l14"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:03:VALOR",
+          "visual_row": 3,
+          "label": "CONSUMO ATIVO PONTA TE KWH",
+          "column": "VALOR",
+          "literal": "285,27",
+          "label_evidence": "reference:p1:l13",
+          "values_evidence": "reference:p1:l14"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:03:PIS/COFINS",
+          "visual_row": 3,
+          "label": "CONSUMO ATIVO PONTA TE KWH",
+          "column": "PIS/COFINS",
+          "literal": "12,81",
+          "label_evidence": "reference:p1:l13",
+          "values_evidence": "reference:p1:l14"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:03:BASE_ICMS",
+          "visual_row": 3,
+          "label": "CONSUMO ATIVO PONTA TE KWH",
+          "column": "BASE_ICMS",
+          "literal": "285,27",
+          "label_evidence": "reference:p1:l13",
+          "values_evidence": "reference:p1:l14"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:03:ALIQ_ICMS",
+          "visual_row": 3,
+          "label": "CONSUMO ATIVO PONTA TE KWH",
+          "column": "ALIQ_ICMS",
+          "literal": "18%",
+          "label_evidence": "reference:p1:l13",
+          "values_evidence": "reference:p1:l14"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:03:ICMS",
+          "visual_row": 3,
+          "label": "CONSUMO ATIVO PONTA TE KWH",
+          "column": "ICMS",
+          "literal": "51,35",
+          "label_evidence": "reference:p1:l13",
+          "values_evidence": "reference:p1:l14"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:03:TARIFA",
+          "visual_row": 3,
+          "label": "CONSUMO ATIVO PONTA TE KWH",
+          "column": "TARIFA",
+          "literal": "0,28774",
+          "label_evidence": "reference:p1:l13",
+          "values_evidence": "reference:p1:l14"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:04:QTD",
+          "visual_row": 4,
+          "label": "CONSUMO ATIVO PONTA TUSD KWH",
+          "column": "QTD",
+          "literal": "768,447",
+          "label_evidence": "reference:p1:l15",
+          "values_evidence": "reference:p1:l16"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:04:PRECO",
+          "visual_row": 4,
+          "label": "CONSUMO ATIVO PONTA TUSD KWH",
+          "column": "PRECO",
+          "literal": "0,84531",
+          "label_evidence": "reference:p1:l15",
+          "values_evidence": "reference:p1:l16"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:04:VALOR",
+          "visual_row": 4,
+          "label": "CONSUMO ATIVO PONTA TUSD KWH",
+          "column": "VALOR",
+          "literal": "649,58",
+          "label_evidence": "reference:p1:l15",
+          "values_evidence": "reference:p1:l16"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:04:PIS/COFINS",
+          "visual_row": 4,
+          "label": "CONSUMO ATIVO PONTA TUSD KWH",
+          "column": "PIS/COFINS",
+          "literal": "29,17",
+          "label_evidence": "reference:p1:l15",
+          "values_evidence": "reference:p1:l16"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:04:BASE_ICMS",
+          "visual_row": 4,
+          "label": "CONSUMO ATIVO PONTA TUSD KWH",
+          "column": "BASE_ICMS",
+          "literal": "649,58",
+          "label_evidence": "reference:p1:l15",
+          "values_evidence": "reference:p1:l16"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:04:ALIQ_ICMS",
+          "visual_row": 4,
+          "label": "CONSUMO ATIVO PONTA TUSD KWH",
+          "column": "ALIQ_ICMS",
+          "literal": "18%",
+          "label_evidence": "reference:p1:l15",
+          "values_evidence": "reference:p1:l16"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:04:ICMS",
+          "visual_row": 4,
+          "label": "CONSUMO ATIVO PONTA TUSD KWH",
+          "column": "ICMS",
+          "literal": "116,92",
+          "label_evidence": "reference:p1:l15",
+          "values_evidence": "reference:p1:l16"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:04:TARIFA",
+          "visual_row": 4,
+          "label": "CONSUMO ATIVO PONTA TUSD KWH",
+          "column": "TARIFA",
+          "literal": "0,65520",
+          "label_evidence": "reference:p1:l15",
+          "values_evidence": "reference:p1:l16"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:05:QTD",
+          "visual_row": 5,
+          "label": "CONSUMO ATIVO FORA DE PONTA TE KWH",
+          "column": "QTD",
+          "literal": "3.910,791",
+          "label_evidence": "reference:p1:l17",
+          "values_evidence": "reference:p1:l18"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:05:PRECO",
+          "visual_row": 5,
+          "label": "CONSUMO ATIVO FORA DE PONTA TE KWH",
+          "column": "PRECO",
+          "literal": "0,37123",
+          "label_evidence": "reference:p1:l17",
+          "values_evidence": "reference:p1:l18"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:05:VALOR",
+          "visual_row": 5,
+          "label": "CONSUMO ATIVO FORA DE PONTA TE KWH",
+          "column": "VALOR",
+          "literal": "1.451,80",
+          "label_evidence": "reference:p1:l17",
+          "values_evidence": "reference:p1:l18"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:05:PIS/COFINS",
+          "visual_row": 5,
+          "label": "CONSUMO ATIVO FORA DE PONTA TE KWH",
+          "column": "PIS/COFINS",
+          "literal": "65,19",
+          "label_evidence": "reference:p1:l17",
+          "values_evidence": "reference:p1:l18"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:05:BASE_ICMS",
+          "visual_row": 5,
+          "label": "CONSUMO ATIVO FORA DE PONTA TE KWH",
+          "column": "BASE_ICMS",
+          "literal": "1.451,80",
+          "label_evidence": "reference:p1:l17",
+          "values_evidence": "reference:p1:l18"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:05:ALIQ_ICMS",
+          "visual_row": 5,
+          "label": "CONSUMO ATIVO FORA DE PONTA TE KWH",
+          "column": "ALIQ_ICMS",
+          "literal": "18%",
+          "label_evidence": "reference:p1:l17",
+          "values_evidence": "reference:p1:l18"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:05:ICMS",
+          "visual_row": 5,
+          "label": "CONSUMO ATIVO FORA DE PONTA TE KWH",
+          "column": "ICMS",
+          "literal": "261,32",
+          "label_evidence": "reference:p1:l17",
+          "values_evidence": "reference:p1:l18"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:05:TARIFA",
+          "visual_row": 5,
+          "label": "CONSUMO ATIVO FORA DE PONTA TE KWH",
+          "column": "TARIFA",
+          "literal": "0,28774",
+          "label_evidence": "reference:p1:l17",
+          "values_evidence": "reference:p1:l18"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:06:QTD",
+          "visual_row": 6,
+          "label": "CONSUMO ATIVO FORA DE PONTA TUSD KWH",
+          "column": "QTD",
+          "literal": "3.910,791",
+          "label_evidence": "reference:p1:l19",
+          "values_evidence": "reference:p1:l20"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:06:PRECO",
+          "visual_row": 6,
+          "label": "CONSUMO ATIVO FORA DE PONTA TUSD KWH",
+          "column": "PRECO",
+          "literal": "0,17957",
+          "label_evidence": "reference:p1:l19",
+          "values_evidence": "reference:p1:l20"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:06:VALOR",
+          "visual_row": 6,
+          "label": "CONSUMO ATIVO FORA DE PONTA TUSD KWH",
+          "column": "VALOR",
+          "literal": "702,26",
+          "label_evidence": "reference:p1:l19",
+          "values_evidence": "reference:p1:l20"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:06:PIS/COFINS",
+          "visual_row": 6,
+          "label": "CONSUMO ATIVO FORA DE PONTA TUSD KWH",
+          "column": "PIS/COFINS",
+          "literal": "31,53",
+          "label_evidence": "reference:p1:l19",
+          "values_evidence": "reference:p1:l20"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:06:BASE_ICMS",
+          "visual_row": 6,
+          "label": "CONSUMO ATIVO FORA DE PONTA TUSD KWH",
+          "column": "BASE_ICMS",
+          "literal": "702,26",
+          "label_evidence": "reference:p1:l19",
+          "values_evidence": "reference:p1:l20"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:06:ALIQ_ICMS",
+          "visual_row": 6,
+          "label": "CONSUMO ATIVO FORA DE PONTA TUSD KWH",
+          "column": "ALIQ_ICMS",
+          "literal": "18%",
+          "label_evidence": "reference:p1:l19",
+          "values_evidence": "reference:p1:l20"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:06:ICMS",
+          "visual_row": 6,
+          "label": "CONSUMO ATIVO FORA DE PONTA TUSD KWH",
+          "column": "ICMS",
+          "literal": "126,41",
+          "label_evidence": "reference:p1:l19",
+          "values_evidence": "reference:p1:l20"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:06:TARIFA",
+          "visual_row": 6,
+          "label": "CONSUMO ATIVO FORA DE PONTA TUSD KWH",
+          "column": "TARIFA",
+          "literal": "0,13918",
+          "label_evidence": "reference:p1:l19",
+          "values_evidence": "reference:p1:l20"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:07:VALOR",
+          "visual_row": 7,
+          "label": "DIC 03/2026",
+          "column": "VALOR",
+          "literal": "-33,59",
+          "label_evidence": "reference:p1:l21",
+          "values_evidence": "reference:p1:l22"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:07:PIS/COFINS",
+          "visual_row": 7,
+          "label": "DIC 03/2026",
+          "column": "PIS/COFINS",
+          "literal": "0,00",
+          "label_evidence": "reference:p1:l21",
+          "values_evidence": "reference:p1:l22"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:07:BASE_ICMS",
+          "visual_row": 7,
+          "label": "DIC 03/2026",
+          "column": "BASE_ICMS",
+          "literal": "0,00",
+          "label_evidence": "reference:p1:l21",
+          "values_evidence": "reference:p1:l22"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:07:ALIQ_ICMS",
+          "visual_row": 7,
+          "label": "DIC 03/2026",
+          "column": "ALIQ_ICMS",
+          "literal": "0%",
+          "label_evidence": "reference:p1:l21",
+          "values_evidence": "reference:p1:l22"
+        },
+        {
+          "id": "v11r2-family-02-case-03:billing:07:ICMS",
+          "visual_row": 7,
+          "label": "DIC 03/2026",
+          "column": "ICMS",
+          "literal": "0,00",
+          "label_evidence": "reference:p1:l21",
+          "values_evidence": "reference:p1:l22"
+        }
+      ],
+      "short_rows_have_unobserved_quantity_price_tariff": 2,
+      "semantic_targets_bound": 8
+    }
+  ],
+  "rows_checked": 40,
+  "literal_cells_checked": 302,
+  "literal_page_lines_checked": 154,
+  "unresolved_semantic_expectations": [
+    {
+      "document": "v11r2-family-01-case-01",
+      "evidence_id": "reference:p1:l26",
+      "field": "component",
+      "candidate_value": "energy_te",
+      "source_label": "UFER PONTA INDU KWH",
+      "finding": "TE is a generator/domain convention, not explicit in this source label."
+    },
+    {
+      "document": "v11r2-family-01-case-01",
+      "evidence_id": "reference:p1:l28",
+      "field": "component",
+      "candidate_value": "energy_te",
+      "source_label": "UFER FORA DE PONTA INDU KWH",
+      "finding": "TE is a generator/domain convention, not explicit in this source label."
+    },
+    {
+      "document": "v11r2-family-01-case-01",
+      "evidence_id": "reference:p1:l30",
+      "field": "component",
+      "candidate_value": "energy_te",
+      "source_label": "UFER MADRUGADA CAP KWH",
+      "finding": "TE is a generator/domain convention, not explicit in this source label."
+    },
+    {
+      "document": "v11r2-family-01-case-02",
+      "evidence_id": "reference:p1:l26",
+      "field": "component",
+      "candidate_value": "energy_te",
+      "source_label": "UFER PONTA INDU KWH",
+      "finding": "TE is a generator/domain convention, not explicit in this source label."
+    },
+    {
+      "document": "v11r2-family-01-case-02",
+      "evidence_id": "reference:p1:l28",
+      "field": "component",
+      "candidate_value": "energy_te",
+      "source_label": "UFER FORA DE PONTA INDU KWH",
+      "finding": "TE is a generator/domain convention, not explicit in this source label."
+    },
+    {
+      "document": "v11r2-family-01-case-02",
+      "evidence_id": "reference:p1:l30",
+      "field": "component",
+      "candidate_value": "energy_te",
+      "source_label": "UFER MADRUGADA CAP KWH",
+      "finding": "TE is a generator/domain convention, not explicit in this source label."
+    }
+  ],
+  "verdict": "literal_billing_cells_match_candidate_but_semantic_reference_requires_revision",
+  "limitations": [
+    "No financial computation/admission.",
+    "Header numbers, meter-memory numbers and contract values are outside the 302 billing-cell denominator.",
+    "No independent human certificate or geometry bounding boxes.",
+    "Other implicit domain mappings still require documented rule provenance."
+  ],
+  "inputs_sha256": {
+    "phase-13.2-comparative-reference-candidate-v23.json": "9a9150e618d09d6cdade64baf79f5ef40e4a39ead8095831baf17b003a619b00",
+    "phase-13.2-comparative-visual-transcription-v24.json": "b1d95f676b0326b9991445b541d45d835b3651d80708ce41d9ffbfe11b34f721"
+  }
+}
