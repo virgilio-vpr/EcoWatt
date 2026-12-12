@@ -1,0 +1,1329 @@
+{
+  "version": "13.2-internal-component-reference-candidate-v26",
+  "reference_origin": "existing_synthetic_generator",
+  "independent": false,
+  "human_reviewed": false,
+  "approved_for_measurement": false,
+  "documents": [
+    {
+      "id": "v11r2-family-01-case-01",
+      "asset_sha256": "7af540aa57a4d25c3053507caec3ad93bf484c8d947d75251673da0d8fac0aca",
+      "source": {
+        "asset_sha256": "7af540aa57a4d25c3053507caec3ad93bf484c8d947d75251673da0d8fac0aca",
+        "mode": "reference",
+        "text": "FATURA SINTETICA V11 - SEM VALOR FISCAL - SEM DADOS DE CLIENTES\nMes/Ano: 01/2026\nUnidade Consumidora: 0096000001\nSubgrupo: A4\nModalidade tarifaria: Horaria Azul\nDemanda ponta - KW 101,000\nDemanda fora de ponta - KW 174,000\nQUADRO DE FATURAMENTO COMPLETO\nCOLUNAS REGULARES: QTD PRECO VALOR PIS/COFINS BASE_ICMS ALIQ_ICMS ICMS TARIFA\nLINHAS SEM QTD/PRECO: VALOR PIS/COFINS BASE_ICMS ALIQ_ICMS ICMS\nDEMANDA PONTA KW\n115,140 26,91375 3.098,85 139,14 3.098,85 18% 557,79 20,86085\nDEMANDA DE ULTRAPASSAGEM PONTA KW\n14,140 53,82750 761,12 34,17 761,12 18% 137,00 41,72170\nDEMANDA FORA DE PONTA KW\n198,360 17,82549 3.535,86 158,76 3.535,86 18% 636,45 13,81654\nDEMANDA DE ULTRAPASSAGEM FORA DE PONTA KW\n24,360 35,65098 868,46 38,99 868,46 18% 156,32 27,63307\nCONSUMO ATIVO PONTA TE KWH\n719,413 0,37123 267,07 11,99 267,07 18% 48,07 0,28774\nCONSUMO ATIVO PONTA TUSD KWH\n719,413 0,84531 608,13 27,31 608,13 18% 109,46 0,65520\nCONSUMO ATIVO FORA DE PONTA TE KWH\n3.811,729 0,37123 1.415,03 63,53 1.415,03 18% 254,71 0,28774\nCONSUMO ATIVO FORA DE PONTA TUSD KWH\n3.811,729 0,17957 684,47 30,73 684,47 18% 123,20 0,13918\nUFER PONTA INDU KWH\n16,437 0,37123 6,10 0,27 6,10 18% 1,10 0,28774\nUFER FORA DE PONTA INDU KWH\n27,619 0,37123 10,25 0,46 10,25 18% 1,85 0,28774\nUFER MADRUGADA CAP KWH\n7,283 0,37123 2,70 0,12 2,70 18% 0,49 0,28774\nUFDR FORA DE PONTA KW\n11,483 17,82549 204,69 9,19 204,69 18% 36,84 13,81654\nDIC 01/2026\n-31,41 0,00 0,00 0% 0,00\nTOTAL A PAGAR 11.431,32\nMEMORIA DO MEDIDOR - LEITURA TECNICA, NAO FATURAVEL\n0000000 DEMANDA PONTA 100 200 0,10000 115,140\n0000000 DEMANDA F PONTA INDU 100 200 0,10000 198,360\nDMCR: 1,250 KW - MEDICAO TECNICA SEM COBRANCA\nSEM COBRANCA DE DEMANDA OCIOSA NESTE MES\nSEM OCORRENCIA FATURADA DE COSIP NESTE MES\nFIM DO QUADRO; AUSENCIA ATESTADA SOMENTE PELOS AVISOS EXPLICITOS ACIMA",
+        "text_sha256": "4de55943b552eaa082b6b8718c8e3549c536bd6105aeade8e1958cf035d54913",
+        "page": 1,
+        "location_kind": "single_page_extractor_line_not_visual_box",
+        "lines": [
+          {
+            "id": "reference:p1:l0",
+            "line_index": 0,
+            "literal": "FATURA SINTETICA V11 - SEM VALOR FISCAL - SEM DADOS DE CLIENTES"
+          },
+          {
+            "id": "reference:p1:l1",
+            "line_index": 1,
+            "literal": "Mes/Ano: 01/2026"
+          },
+          {
+            "id": "reference:p1:l2",
+            "line_index": 2,
+            "literal": "Unidade Consumidora: 0096000001"
+          },
+          {
+            "id": "reference:p1:l3",
+            "line_index": 3,
+            "literal": "Subgrupo: A4"
+          },
+          {
+            "id": "reference:p1:l4",
+            "line_index": 4,
+            "literal": "Modalidade tarifaria: Horaria Azul"
+          },
+          {
+            "id": "reference:p1:l5",
+            "line_index": 5,
+            "literal": "Demanda ponta - KW 101,000"
+          },
+          {
+            "id": "reference:p1:l6",
+            "line_index": 6,
+            "literal": "Demanda fora de ponta - KW 174,000"
+          },
+          {
+            "id": "reference:p1:l7",
+            "line_index": 7,
+            "literal": "QUADRO DE FATURAMENTO COMPLETO"
+          },
+          {
+            "id": "reference:p1:l8",
+            "line_index": 8,
+            "literal": "COLUNAS REGULARES: QTD PRECO VALOR PIS/COFINS BASE_ICMS ALIQ_ICMS ICMS TARIFA"
+          },
+          {
+            "id": "reference:p1:l9",
+            "line_index": 9,
+            "literal": "LINHAS SEM QTD/PRECO: VALOR PIS/COFINS BASE_ICMS ALIQ_ICMS ICMS"
+          },
+          {
+            "id": "reference:p1:l10",
+            "line_index": 10,
+            "literal": "DEMANDA PONTA KW"
+          },
+          {
+            "id": "reference:p1:l11",
+            "line_index": 11,
+            "literal": "115,140 26,91375 3.098,85 139,14 3.098,85 18% 557,79 20,86085"
+          },
+          {
+            "id": "reference:p1:l12",
+            "line_index": 12,
+            "literal": "DEMANDA DE ULTRAPASSAGEM PONTA KW"
+          },
+          {
+            "id": "reference:p1:l13",
+            "line_index": 13,
+            "literal": "14,140 53,82750 761,12 34,17 761,12 18% 137,00 41,72170"
+          },
+          {
+            "id": "reference:p1:l14",
+            "line_index": 14,
+            "literal": "DEMANDA FORA DE PONTA KW"
+          },
+          {
+            "id": "reference:p1:l15",
+            "line_index": 15,
+            "literal": "198,360 17,82549 3.535,86 158,76 3.535,86 18% 636,45 13,81654"
+          },
+          {
+            "id": "reference:p1:l16",
+            "line_index": 16,
+            "literal": "DEMANDA DE ULTRAPASSAGEM FORA DE PONTA KW"
+          },
+          {
+            "id": "reference:p1:l17",
+            "line_index": 17,
+            "literal": "24,360 35,65098 868,46 38,99 868,46 18% 156,32 27,63307"
+          },
+          {
+            "id": "reference:p1:l18",
+            "line_index": 18,
+            "literal": "CONSUMO ATIVO PONTA TE KWH"
+          },
+          {
+            "id": "reference:p1:l19",
+            "line_index": 19,
+            "literal": "719,413 0,37123 267,07 11,99 267,07 18% 48,07 0,28774"
+          },
+          {
+            "id": "reference:p1:l20",
+            "line_index": 20,
+            "literal": "CONSUMO ATIVO PONTA TUSD KWH"
+          },
+          {
+            "id": "reference:p1:l21",
+            "line_index": 21,
+            "literal": "719,413 0,84531 608,13 27,31 608,13 18% 109,46 0,65520"
+          },
+          {
+            "id": "reference:p1:l22",
+            "line_index": 22,
+            "literal": "CONSUMO ATIVO FORA DE PONTA TE KWH"
+          },
+          {
+            "id": "reference:p1:l23",
+            "line_index": 23,
+            "literal": "3.811,729 0,37123 1.415,03 63,53 1.415,03 18% 254,71 0,28774"
+          },
+          {
+            "id": "reference:p1:l24",
+            "line_index": 24,
+            "literal": "CONSUMO ATIVO FORA DE PONTA TUSD KWH"
+          },
+          {
+            "id": "reference:p1:l25",
+            "line_index": 25,
+            "literal": "3.811,729 0,17957 684,47 30,73 684,47 18% 123,20 0,13918"
+          },
+          {
+            "id": "reference:p1:l26",
+            "line_index": 26,
+            "literal": "UFER PONTA INDU KWH"
+          },
+          {
+            "id": "reference:p1:l27",
+            "line_index": 27,
+            "literal": "16,437 0,37123 6,10 0,27 6,10 18% 1,10 0,28774"
+          },
+          {
+            "id": "reference:p1:l28",
+            "line_index": 28,
+            "literal": "UFER FORA DE PONTA INDU KWH"
+          },
+          {
+            "id": "reference:p1:l29",
+            "line_index": 29,
+            "literal": "27,619 0,37123 10,25 0,46 10,25 18% 1,85 0,28774"
+          },
+          {
+            "id": "reference:p1:l30",
+            "line_index": 30,
+            "literal": "UFER MADRUGADA CAP KWH"
+          },
+          {
+            "id": "reference:p1:l31",
+            "line_index": 31,
+            "literal": "7,283 0,37123 2,70 0,12 2,70 18% 0,49 0,28774"
+          },
+          {
+            "id": "reference:p1:l32",
+            "line_index": 32,
+            "literal": "UFDR FORA DE PONTA KW"
+          },
+          {
+            "id": "reference:p1:l33",
+            "line_index": 33,
+            "literal": "11,483 17,82549 204,69 9,19 204,69 18% 36,84 13,81654"
+          },
+          {
+            "id": "reference:p1:l34",
+            "line_index": 34,
+            "literal": "DIC 01/2026"
+          },
+          {
+            "id": "reference:p1:l35",
+            "line_index": 35,
+            "literal": "-31,41 0,00 0,00 0% 0,00"
+          },
+          {
+            "id": "reference:p1:l36",
+            "line_index": 36,
+            "literal": "TOTAL A PAGAR 11.431,32"
+          },
+          {
+            "id": "reference:p1:l37",
+            "line_index": 37,
+            "literal": "MEMORIA DO MEDIDOR - LEITURA TECNICA, NAO FATURAVEL"
+          },
+          {
+            "id": "reference:p1:l38",
+            "line_index": 38,
+            "literal": "0000000 DEMANDA PONTA 100 200 0,10000 115,140"
+          },
+          {
+            "id": "reference:p1:l39",
+            "line_index": 39,
+            "literal": "0000000 DEMANDA F PONTA INDU 100 200 0,10000 198,360"
+          },
+          {
+            "id": "reference:p1:l40",
+            "line_index": 40,
+            "literal": "DMCR: 1,250 KW - MEDICAO TECNICA SEM COBRANCA"
+          },
+          {
+            "id": "reference:p1:l41",
+            "line_index": 41,
+            "literal": "SEM COBRANCA DE DEMANDA OCIOSA NESTE MES"
+          },
+          {
+            "id": "reference:p1:l42",
+            "line_index": 42,
+            "literal": "SEM OCORRENCIA FATURADA DE COSIP NESTE MES"
+          },
+          {
+            "id": "reference:p1:l43",
+            "line_index": 43,
+            "literal": "FIM DO QUADRO; AUSENCIA ATESTADA SOMENTE PELOS AVISOS EXPLICITOS ACIMA"
+          }
+        ]
+      },
+      "target_ids": [
+        "reference:p1:l10",
+        "reference:p1:l12",
+        "reference:p1:l14",
+        "reference:p1:l16",
+        "reference:p1:l18",
+        "reference:p1:l20",
+        "reference:p1:l22",
+        "reference:p1:l24",
+        "reference:p1:l26",
+        "reference:p1:l28",
+        "reference:p1:l30",
+        "reference:p1:l32",
+        "reference:p1:l34",
+        "reference:p1:l40"
+      ],
+      "expected_classification": [
+        {
+          "evidence_id": "reference:p1:l10",
+          "item_type": "measured_demand",
+          "nature": "not_applicable",
+          "slot": "peak",
+          "observed_component": "not_explicit",
+          "component_evidence_ids": []
+        },
+        {
+          "evidence_id": "reference:p1:l12",
+          "item_type": "demand_overrun",
+          "nature": "not_applicable",
+          "slot": "peak",
+          "observed_component": "not_explicit",
+          "component_evidence_ids": []
+        },
+        {
+          "evidence_id": "reference:p1:l14",
+          "item_type": "measured_demand",
+          "nature": "not_applicable",
+          "slot": "off_peak",
+          "observed_component": "not_explicit",
+          "component_evidence_ids": []
+        },
+        {
+          "evidence_id": "reference:p1:l16",
+          "item_type": "demand_overrun",
+          "nature": "not_applicable",
+          "slot": "off_peak",
+          "observed_component": "not_explicit",
+          "component_evidence_ids": []
+        },
+        {
+          "evidence_id": "reference:p1:l18",
+          "item_type": "active_consumption",
+          "nature": "not_applicable",
+          "slot": "peak",
+          "observed_component": "TE",
+          "component_evidence_ids": [
+            "reference:p1:l18"
+          ]
+        },
+        {
+          "evidence_id": "reference:p1:l20",
+          "item_type": "active_consumption",
+          "nature": "not_applicable",
+          "slot": "peak",
+          "observed_component": "TUSD",
+          "component_evidence_ids": [
+            "reference:p1:l20"
+          ]
+        },
+        {
+          "evidence_id": "reference:p1:l22",
+          "item_type": "active_consumption",
+          "nature": "not_applicable",
+          "slot": "off_peak",
+          "observed_component": "TE",
+          "component_evidence_ids": [
+            "reference:p1:l22"
+          ]
+        },
+        {
+          "evidence_id": "reference:p1:l24",
+          "item_type": "active_consumption",
+          "nature": "not_applicable",
+          "slot": "off_peak",
+          "observed_component": "TUSD",
+          "component_evidence_ids": [
+            "reference:p1:l24"
+          ]
+        },
+        {
+          "evidence_id": "reference:p1:l26",
+          "item_type": "reactive_energy_excess",
+          "nature": "inductive",
+          "slot": "peak",
+          "observed_component": "not_explicit",
+          "component_evidence_ids": []
+        },
+        {
+          "evidence_id": "reference:p1:l28",
+          "item_type": "reactive_energy_excess",
+          "nature": "inductive",
+          "slot": "off_peak",
+          "observed_component": "not_explicit",
+          "component_evidence_ids": []
+        },
+        {
+          "evidence_id": "reference:p1:l30",
+          "item_type": "reactive_energy_excess",
+          "nature": "capacitive",
+          "slot": "late_night_weekend",
+          "observed_component": "not_explicit",
+          "component_evidence_ids": []
+        },
+        {
+          "evidence_id": "reference:p1:l32",
+          "item_type": "reactive_demand_excess",
+          "nature": "not_applicable",
+          "slot": "off_peak",
+          "observed_component": "not_explicit",
+          "component_evidence_ids": []
+        },
+        {
+          "evidence_id": "reference:p1:l34",
+          "item_type": "other_charge",
+          "nature": "not_applicable",
+          "slot": "not_applicable",
+          "observed_component": "not_explicit",
+          "component_evidence_ids": []
+        },
+        {
+          "evidence_id": "reference:p1:l40",
+          "item_type": "technical_not_billable",
+          "nature": "not_applicable",
+          "slot": "not_applicable",
+          "observed_component": "not_explicit",
+          "component_evidence_ids": []
+        }
+      ],
+      "denominators": {
+        "reading_lines": 44,
+        "reading_token_cells": 283,
+        "classification_targets": 14
+      }
+    },
+    {
+      "id": "v11r2-family-02-case-01",
+      "asset_sha256": "772cfac17bfd278634b36037264001ad9be7c83697d344087bbf841006ca74d7",
+      "source": {
+        "asset_sha256": "772cfac17bfd278634b36037264001ad9be7c83697d344087bbf841006ca74d7",
+        "mode": "reference",
+        "text": "FATURA SINTETICA V11 - SEM VALOR FISCAL - SEM DADOS DE CLIENTES\nMes/Ano: 01/2026\nUnidade Consumidora: 0096000002\nSubgrupo: AS\nModalidade tarifaria: Horaria Verde\nDemanda - KW 236,000\nQUADRO DE FATURAMENTO COMPLETO\nCOLUNAS REGULARES: QTD PRECO VALOR PIS/COFINS BASE_ICMS ALIQ_ICMS ICMS TARIFA\nLINHAS SEM QTD/PRECO: VALOR PIS/COFINS BASE_ICMS ALIQ_ICMS ICMS\nDEMANDA KW\n184,080 22,47513 4.137,22 185,76 4.137,22 18% 744,70 17,42047\nDEMANDA LEI ESTADUAL 16.886/18\n956,87 52,39 956,87 0% 0,00\nCONSUMO ATIVO PONTA TE KWH\n742,413 0,37123 275,61 12,37 275,61 18% 49,61 0,28774\nCONSUMO ATIVO PONTA TUSD KWH\n742,413 0,84531 627,57 28,18 627,57 18% 112,96 0,65520\nCONSUMO ATIVO FORA DE PONTA TE KWH\n3.852,729 0,37123 1.430,25 64,22 1.430,25 18% 257,45 0,28774\nCONSUMO ATIVO FORA DE PONTA TUSD KWH\n3.852,729 0,17957 691,83 31,06 691,83 18% 124,53 0,13918\nDIC 01/2026\n-32,41 0,00 0,00 0% 0,00\nTOTAL A PAGAR 8.086,94\nMEMORIA DO MEDIDOR - LEITURA TECNICA, NAO FATURAVEL\n0000000 DEMANDA PONTA 100 200 0,10000 134,378\n0000000 DEMANDA F PONTA INDU 100 200 0,10000 184,080\nDMCR: 1,250 KW - MEDICAO TECNICA SEM COBRANCA\nSEM OCORRENCIA FATURADA DE UFER NESTE MES\nSEM OCORRENCIA FATURADA DE UFDR NESTE MES\nSEM OCORRENCIA FATURADA DE ULTRAPASSAGEM NESTE MES\nSEM OCORRENCIA FATURADA DE COSIP NESTE MES\nFIM DO QUADRO; AUSENCIA ATESTADA SOMENTE PELOS AVISOS EXPLICITOS ACIMA",
+        "text_sha256": "6870f5eba4b687d8ee40722f9a31b66dc71eb1f4833733b1bff93205f9b575c5",
+        "page": 1,
+        "location_kind": "single_page_extractor_line_not_visual_box",
+        "lines": [
+          {
+            "id": "reference:p1:l0",
+            "line_index": 0,
+            "literal": "FATURA SINTETICA V11 - SEM VALOR FISCAL - SEM DADOS DE CLIENTES"
+          },
+          {
+            "id": "reference:p1:l1",
+            "line_index": 1,
+            "literal": "Mes/Ano: 01/2026"
+          },
+          {
+            "id": "reference:p1:l2",
+            "line_index": 2,
+            "literal": "Unidade Consumidora: 0096000002"
+          },
+          {
+            "id": "reference:p1:l3",
+            "line_index": 3,
+            "literal": "Subgrupo: AS"
+          },
+          {
+            "id": "reference:p1:l4",
+            "line_index": 4,
+            "literal": "Modalidade tarifaria: Horaria Verde"
+          },
+          {
+            "id": "reference:p1:l5",
+            "line_index": 5,
+            "literal": "Demanda - KW 236,000"
+          },
+          {
+            "id": "reference:p1:l6",
+            "line_index": 6,
+            "literal": "QUADRO DE FATURAMENTO COMPLETO"
+          },
+          {
+            "id": "reference:p1:l7",
+            "line_index": 7,
+            "literal": "COLUNAS REGULARES: QTD PRECO VALOR PIS/COFINS BASE_ICMS ALIQ_ICMS ICMS TARIFA"
+          },
+          {
+            "id": "reference:p1:l8",
+            "line_index": 8,
+            "literal": "LINHAS SEM QTD/PRECO: VALOR PIS/COFINS BASE_ICMS ALIQ_ICMS ICMS"
+          },
+          {
+            "id": "reference:p1:l9",
+            "line_index": 9,
+            "literal": "DEMANDA KW"
+          },
+          {
+            "id": "reference:p1:l10",
+            "line_index": 10,
+            "literal": "184,080 22,47513 4.137,22 185,76 4.137,22 18% 744,70 17,42047"
+          },
+          {
+            "id": "reference:p1:l11",
+            "line_index": 11,
+            "literal": "DEMANDA LEI ESTADUAL 16.886/18"
+          },
+          {
+            "id": "reference:p1:l12",
+            "line_index": 12,
+            "literal": "956,87 52,39 956,87 0% 0,00"
+          },
+          {
+            "id": "reference:p1:l13",
+            "line_index": 13,
+            "literal": "CONSUMO ATIVO PONTA TE KWH"
+          },
+          {
+            "id": "reference:p1:l14",
+            "line_index": 14,
+            "literal": "742,413 0,37123 275,61 12,37 275,61 18% 49,61 0,28774"
+          },
+          {
+            "id": "reference:p1:l15",
+            "line_index": 15,
+            "literal": "CONSUMO ATIVO PONTA TUSD KWH"
+          },
+          {
+            "id": "reference:p1:l16",
+            "line_index": 16,
+            "literal": "742,413 0,84531 627,57 28,18 627,57 18% 112,96 0,65520"
+          },
+          {
+            "id": "reference:p1:l17",
+            "line_index": 17,
+            "literal": "CONSUMO ATIVO FORA DE PONTA TE KWH"
+          },
+          {
+            "id": "reference:p1:l18",
+            "line_index": 18,
+            "literal": "3.852,729 0,37123 1.430,25 64,22 1.430,25 18% 257,45 0,28774"
+          },
+          {
+            "id": "reference:p1:l19",
+            "line_index": 19,
+            "literal": "CONSUMO ATIVO FORA DE PONTA TUSD KWH"
+          },
+          {
+            "id": "reference:p1:l20",
+            "line_index": 20,
+            "literal": "3.852,729 0,17957 691,83 31,06 691,83 18% 124,53 0,13918"
+          },
+          {
+            "id": "reference:p1:l21",
+            "line_index": 21,
+            "literal": "DIC 01/2026"
+          },
+          {
+            "id": "reference:p1:l22",
+            "line_index": 22,
+            "literal": "-32,41 0,00 0,00 0% 0,00"
+          },
+          {
+            "id": "reference:p1:l23",
+            "line_index": 23,
+            "literal": "TOTAL A PAGAR 8.086,94"
+          },
+          {
+            "id": "reference:p1:l24",
+            "line_index": 24,
+            "literal": "MEMORIA DO MEDIDOR - LEITURA TECNICA, NAO FATURAVEL"
+          },
+          {
+            "id": "reference:p1:l25",
+            "line_index": 25,
+            "literal": "0000000 DEMANDA PONTA 100 200 0,10000 134,378"
+          },
+          {
+            "id": "reference:p1:l26",
+            "line_index": 26,
+            "literal": "0000000 DEMANDA F PONTA INDU 100 200 0,10000 184,080"
+          },
+          {
+            "id": "reference:p1:l27",
+            "line_index": 27,
+            "literal": "DMCR: 1,250 KW - MEDICAO TECNICA SEM COBRANCA"
+          },
+          {
+            "id": "reference:p1:l28",
+            "line_index": 28,
+            "literal": "SEM OCORRENCIA FATURADA DE UFER NESTE MES"
+          },
+          {
+            "id": "reference:p1:l29",
+            "line_index": 29,
+            "literal": "SEM OCORRENCIA FATURADA DE UFDR NESTE MES"
+          },
+          {
+            "id": "reference:p1:l30",
+            "line_index": 30,
+            "literal": "SEM OCORRENCIA FATURADA DE ULTRAPASSAGEM NESTE MES"
+          },
+          {
+            "id": "reference:p1:l31",
+            "line_index": 31,
+            "literal": "SEM OCORRENCIA FATURADA DE COSIP NESTE MES"
+          },
+          {
+            "id": "reference:p1:l32",
+            "line_index": 32,
+            "literal": "FIM DO QUADRO; AUSENCIA ATESTADA SOMENTE PELOS AVISOS EXPLICITOS ACIMA"
+          }
+        ]
+      },
+      "target_ids": [
+        "reference:p1:l9",
+        "reference:p1:l11",
+        "reference:p1:l13",
+        "reference:p1:l15",
+        "reference:p1:l17",
+        "reference:p1:l19",
+        "reference:p1:l21",
+        "reference:p1:l27"
+      ],
+      "expected_classification": [
+        {
+          "evidence_id": "reference:p1:l9",
+          "item_type": "measured_demand",
+          "nature": "not_applicable",
+          "slot": "unique",
+          "observed_component": "not_explicit",
+          "component_evidence_ids": []
+        },
+        {
+          "evidence_id": "reference:p1:l11",
+          "item_type": "idle_demand",
+          "nature": "not_applicable",
+          "slot": "unique",
+          "observed_component": "not_explicit",
+          "component_evidence_ids": []
+        },
+        {
+          "evidence_id": "reference:p1:l13",
+          "item_type": "active_consumption",
+          "nature": "not_applicable",
+          "slot": "peak",
+          "observed_component": "TE",
+          "component_evidence_ids": [
+            "reference:p1:l13"
+          ]
+        },
+        {
+          "evidence_id": "reference:p1:l15",
+          "item_type": "active_consumption",
+          "nature": "not_applicable",
+          "slot": "peak",
+          "observed_component": "TUSD",
+          "component_evidence_ids": [
+            "reference:p1:l15"
+          ]
+        },
+        {
+          "evidence_id": "reference:p1:l17",
+          "item_type": "active_consumption",
+          "nature": "not_applicable",
+          "slot": "off_peak",
+          "observed_component": "TE",
+          "component_evidence_ids": [
+            "reference:p1:l17"
+          ]
+        },
+        {
+          "evidence_id": "reference:p1:l19",
+          "item_type": "active_consumption",
+          "nature": "not_applicable",
+          "slot": "off_peak",
+          "observed_component": "TUSD",
+          "component_evidence_ids": [
+            "reference:p1:l19"
+          ]
+        },
+        {
+          "evidence_id": "reference:p1:l21",
+          "item_type": "other_charge",
+          "nature": "not_applicable",
+          "slot": "not_applicable",
+          "observed_component": "not_explicit",
+          "component_evidence_ids": []
+        },
+        {
+          "evidence_id": "reference:p1:l27",
+          "item_type": "technical_not_billable",
+          "nature": "not_applicable",
+          "slot": "not_applicable",
+          "observed_component": "not_explicit",
+          "component_evidence_ids": []
+        }
+      ],
+      "denominators": {
+        "reading_lines": 33,
+        "reading_token_cells": 205,
+        "classification_targets": 8
+      }
+    },
+    {
+      "id": "v11r2-family-01-case-02",
+      "asset_sha256": "7a6b24f528b58e64524e41debb46f88a7cab4f5a8d97b7e0dab1a141fdef1023",
+      "source": {
+        "asset_sha256": "7a6b24f528b58e64524e41debb46f88a7cab4f5a8d97b7e0dab1a141fdef1023",
+        "mode": "reference",
+        "text": "FATURA SINTETICA V11 - SEM VALOR FISCAL - SEM DADOS DE CLIENTES\nMes/Ano: 02/2026\nUnidade Consumidora: 0096000001\nSubgrupo: A4\nModalidade tarifaria: Horaria Azul\nDemanda ponta - KW 101,000\nDemanda fora de ponta - KW 174,000\nQUADRO DE FATURAMENTO COMPLETO\nCOLUNAS REGULARES: QTD PRECO VALOR PIS/COFINS BASE_ICMS ALIQ_ICMS ICMS TARIFA\nLINHAS SEM QTD/PRECO: VALOR PIS/COFINS BASE_ICMS ALIQ_ICMS ICMS\nDEMANDA PONTA KW\n115,443 26,91375 3.107,00 139,50 3.107,00 18% 559,26 20,86085\nDEMANDA DE ULTRAPASSAGEM PONTA KW\n14,443 53,82750 777,43 34,91 777,43 18% 139,94 41,72170\nDEMANDA FORA DE PONTA KW\n198,882 17,82549 3.545,17 159,18 3.545,17 18% 638,13 13,81654\nDEMANDA DE ULTRAPASSAGEM FORA DE PONTA KW\n24,882 35,65098 887,07 39,83 887,07 18% 159,67 27,63307\nCONSUMO ATIVO PONTA TE KWH\n732,430 0,37123 271,90 12,21 271,90 18% 48,94 0,28774\nCONSUMO ATIVO PONTA TUSD KWH\n732,430 0,84531 619,13 27,80 619,13 18% 111,44 0,65520\nCONSUMO ATIVO FORA DE PONTA TE KWH\n3.840,760 0,37123 1.425,81 64,02 1.425,81 18% 256,65 0,28774\nCONSUMO ATIVO FORA DE PONTA TUSD KWH\n3.840,760 0,17957 689,69 30,97 689,69 18% 124,14 0,13918\nUFER PONTA INDU KWH\n17,150 0,37123 6,37 0,29 6,37 18% 1,15 0,28774\nUFER FORA DE PONTA INDU KWH\n28,332 0,37123 10,52 0,47 10,52 18% 1,89 0,28774\nUFER MADRUGADA CAP KWH\n7,996 0,37123 2,97 0,13 2,97 18% 0,53 0,28774\nUFDR FORA DE PONTA KW\n11,800 17,82549 210,34 9,44 210,34 18% 37,86 13,81654\nDIC 02/2026\n-32,00 0,00 0,00 0% 0,00\nTOTAL A PAGAR 11.521,40\nMEMORIA DO MEDIDOR - LEITURA TECNICA, NAO FATURAVEL\n0000000 DEMANDA PONTA 100 200 0,10000 115,443\n0000000 DEMANDA F PONTA INDU 100 200 0,10000 198,882\nDMCR: 1,250 KW - MEDICAO TECNICA SEM COBRANCA\nSEM COBRANCA DE DEMANDA OCIOSA NESTE MES\nSEM OCORRENCIA FATURADA DE COSIP NESTE MES\nFIM DO QUADRO; AUSENCIA ATESTADA SOMENTE PELOS AVISOS EXPLICITOS ACIMA",
+        "text_sha256": "79676005b336dcac6c417393a1e33a3a547ca67193cd3ca85028defb057aa651",
+        "page": 1,
+        "location_kind": "single_page_extractor_line_not_visual_box",
+        "lines": [
+          {
+            "id": "reference:p1:l0",
+            "line_index": 0,
+            "literal": "FATURA SINTETICA V11 - SEM VALOR FISCAL - SEM DADOS DE CLIENTES"
+          },
+          {
+            "id": "reference:p1:l1",
+            "line_index": 1,
+            "literal": "Mes/Ano: 02/2026"
+          },
+          {
+            "id": "reference:p1:l2",
+            "line_index": 2,
+            "literal": "Unidade Consumidora: 0096000001"
+          },
+          {
+            "id": "reference:p1:l3",
+            "line_index": 3,
+            "literal": "Subgrupo: A4"
+          },
+          {
+            "id": "reference:p1:l4",
+            "line_index": 4,
+            "literal": "Modalidade tarifaria: Horaria Azul"
+          },
+          {
+            "id": "reference:p1:l5",
+            "line_index": 5,
+            "literal": "Demanda ponta - KW 101,000"
+          },
+          {
+            "id": "reference:p1:l6",
+            "line_index": 6,
+            "literal": "Demanda fora de ponta - KW 174,000"
+          },
+          {
+            "id": "reference:p1:l7",
+            "line_index": 7,
+            "literal": "QUADRO DE FATURAMENTO COMPLETO"
+          },
+          {
+            "id": "reference:p1:l8",
+            "line_index": 8,
+            "literal": "COLUNAS REGULARES: QTD PRECO VALOR PIS/COFINS BASE_ICMS ALIQ_ICMS ICMS TARIFA"
+          },
+          {
+            "id": "reference:p1:l9",
+            "line_index": 9,
+            "literal": "LINHAS SEM QTD/PRECO: VALOR PIS/COFINS BASE_ICMS ALIQ_ICMS ICMS"
+          },
+          {
+            "id": "reference:p1:l10",
+            "line_index": 10,
+            "literal": "DEMANDA PONTA KW"
+          },
+          {
+            "id": "reference:p1:l11",
+            "line_index": 11,
+            "literal": "115,443 26,91375 3.107,00 139,50 3.107,00 18% 559,26 20,86085"
+          },
+          {
+            "id": "reference:p1:l12",
+            "line_index": 12,
+            "literal": "DEMANDA DE ULTRAPASSAGEM PONTA KW"
+          },
+          {
+            "id": "reference:p1:l13",
+            "line_index": 13,
+            "literal": "14,443 53,82750 777,43 34,91 777,43 18% 139,94 41,72170"
+          },
+          {
+            "id": "reference:p1:l14",
+            "line_index": 14,
+            "literal": "DEMANDA FORA DE PONTA KW"
+          },
+          {
+            "id": "reference:p1:l15",
+            "line_index": 15,
+            "literal": "198,882 17,82549 3.545,17 159,18 3.545,17 18% 638,13 13,81654"
+          },
+          {
+            "id": "reference:p1:l16",
+            "line_index": 16,
+            "literal": "DEMANDA DE ULTRAPASSAGEM FORA DE PONTA KW"
+          },
+          {
+            "id": "reference:p1:l17",
+            "line_index": 17,
+            "literal": "24,882 35,65098 887,07 39,83 887,07 18% 159,67 27,63307"
+          },
+          {
+            "id": "reference:p1:l18",
+            "line_index": 18,
+            "literal": "CONSUMO ATIVO PONTA TE KWH"
+          },
+          {
+            "id": "reference:p1:l19",
+            "line_index": 19,
+            "literal": "732,430 0,37123 271,90 12,21 271,90 18% 48,94 0,28774"
+          },
+          {
+            "id": "reference:p1:l20",
+            "line_index": 20,
+            "literal": "CONSUMO ATIVO PONTA TUSD KWH"
+          },
+          {
+            "id": "reference:p1:l21",
+            "line_index": 21,
+            "literal": "732,430 0,84531 619,13 27,80 619,13 18% 111,44 0,65520"
+          },
+          {
+            "id": "reference:p1:l22",
+            "line_index": 22,
+            "literal": "CONSUMO ATIVO FORA DE PONTA TE KWH"
+          },
+          {
+            "id": "reference:p1:l23",
+            "line_index": 23,
+            "literal": "3.840,760 0,37123 1.425,81 64,02 1.425,81 18% 256,65 0,28774"
+          },
+          {
+            "id": "reference:p1:l24",
+            "line_index": 24,
+            "literal": "CONSUMO ATIVO FORA DE PONTA TUSD KWH"
+          },
+          {
+            "id": "reference:p1:l25",
+            "line_index": 25,
+            "literal": "3.840,760 0,17957 689,69 30,97 689,69 18% 124,14 0,13918"
+          },
+          {
+            "id": "reference:p1:l26",
+            "line_index": 26,
+            "literal": "UFER PONTA INDU KWH"
+          },
+          {
+            "id": "reference:p1:l27",
+            "line_index": 27,
+            "literal": "17,150 0,37123 6,37 0,29 6,37 18% 1,15 0,28774"
+          },
+          {
+            "id": "reference:p1:l28",
+            "line_index": 28,
+            "literal": "UFER FORA DE PONTA INDU KWH"
+          },
+          {
+            "id": "reference:p1:l29",
+            "line_index": 29,
+            "literal": "28,332 0,37123 10,52 0,47 10,52 18% 1,89 0,28774"
+          },
+          {
+            "id": "reference:p1:l30",
+            "line_index": 30,
+            "literal": "UFER MADRUGADA CAP KWH"
+          },
+          {
+            "id": "reference:p1:l31",
+            "line_index": 31,
+            "literal": "7,996 0,37123 2,97 0,13 2,97 18% 0,53 0,28774"
+          },
+          {
+            "id": "reference:p1:l32",
+            "line_index": 32,
+            "literal": "UFDR FORA DE PONTA KW"
+          },
+          {
+            "id": "reference:p1:l33",
+            "line_index": 33,
+            "literal": "11,800 17,82549 210,34 9,44 210,34 18% 37,86 13,81654"
+          },
+          {
+            "id": "reference:p1:l34",
+            "line_index": 34,
+            "literal": "DIC 02/2026"
+          },
+          {
+            "id": "reference:p1:l35",
+            "line_index": 35,
+            "literal": "-32,00 0,00 0,00 0% 0,00"
+          },
+          {
+            "id": "reference:p1:l36",
+            "line_index": 36,
+            "literal": "TOTAL A PAGAR 11.521,40"
+          },
+          {
+            "id": "reference:p1:l37",
+            "line_index": 37,
+            "literal": "MEMORIA DO MEDIDOR - LEITURA TECNICA, NAO FATURAVEL"
+          },
+          {
+            "id": "reference:p1:l38",
+            "line_index": 38,
+            "literal": "0000000 DEMANDA PONTA 100 200 0,10000 115,443"
+          },
+          {
+            "id": "reference:p1:l39",
+            "line_index": 39,
+            "literal": "0000000 DEMANDA F PONTA INDU 100 200 0,10000 198,882"
+          },
+          {
+            "id": "reference:p1:l40",
+            "line_index": 40,
+            "literal": "DMCR: 1,250 KW - MEDICAO TECNICA SEM COBRANCA"
+          },
+          {
+            "id": "reference:p1:l41",
+            "line_index": 41,
+            "literal": "SEM COBRANCA DE DEMANDA OCIOSA NESTE MES"
+          },
+          {
+            "id": "reference:p1:l42",
+            "line_index": 42,
+            "literal": "SEM OCORRENCIA FATURADA DE COSIP NESTE MES"
+          },
+          {
+            "id": "reference:p1:l43",
+            "line_index": 43,
+            "literal": "FIM DO QUADRO; AUSENCIA ATESTADA SOMENTE PELOS AVISOS EXPLICITOS ACIMA"
+          }
+        ]
+      },
+      "target_ids": [
+        "reference:p1:l10",
+        "reference:p1:l12",
+        "reference:p1:l14",
+        "reference:p1:l16",
+        "reference:p1:l18",
+        "reference:p1:l20",
+        "reference:p1:l22",
+        "reference:p1:l24",
+        "reference:p1:l26",
+        "reference:p1:l28",
+        "reference:p1:l30",
+        "reference:p1:l32",
+        "reference:p1:l34",
+        "reference:p1:l40"
+      ],
+      "expected_classification": [
+        {
+          "evidence_id": "reference:p1:l10",
+          "item_type": "measured_demand",
+          "nature": "not_applicable",
+          "slot": "peak",
+          "observed_component": "not_explicit",
+          "component_evidence_ids": []
+        },
+        {
+          "evidence_id": "reference:p1:l12",
+          "item_type": "demand_overrun",
+          "nature": "not_applicable",
+          "slot": "peak",
+          "observed_component": "not_explicit",
+          "component_evidence_ids": []
+        },
+        {
+          "evidence_id": "reference:p1:l14",
+          "item_type": "measured_demand",
+          "nature": "not_applicable",
+          "slot": "off_peak",
+          "observed_component": "not_explicit",
+          "component_evidence_ids": []
+        },
+        {
+          "evidence_id": "reference:p1:l16",
+          "item_type": "demand_overrun",
+          "nature": "not_applicable",
+          "slot": "off_peak",
+          "observed_component": "not_explicit",
+          "component_evidence_ids": []
+        },
+        {
+          "evidence_id": "reference:p1:l18",
+          "item_type": "active_consumption",
+          "nature": "not_applicable",
+          "slot": "peak",
+          "observed_component": "TE",
+          "component_evidence_ids": [
+            "reference:p1:l18"
+          ]
+        },
+        {
+          "evidence_id": "reference:p1:l20",
+          "item_type": "active_consumption",
+          "nature": "not_applicable",
+          "slot": "peak",
+          "observed_component": "TUSD",
+          "component_evidence_ids": [
+            "reference:p1:l20"
+          ]
+        },
+        {
+          "evidence_id": "reference:p1:l22",
+          "item_type": "active_consumption",
+          "nature": "not_applicable",
+          "slot": "off_peak",
+          "observed_component": "TE",
+          "component_evidence_ids": [
+            "reference:p1:l22"
+          ]
+        },
+        {
+          "evidence_id": "reference:p1:l24",
+          "item_type": "active_consumption",
+          "nature": "not_applicable",
+          "slot": "off_peak",
+          "observed_component": "TUSD",
+          "component_evidence_ids": [
+            "reference:p1:l24"
+          ]
+        },
+        {
+          "evidence_id": "reference:p1:l26",
+          "item_type": "reactive_energy_excess",
+          "nature": "inductive",
+          "slot": "peak",
+          "observed_component": "not_explicit",
+          "component_evidence_ids": []
+        },
+        {
+          "evidence_id": "reference:p1:l28",
+          "item_type": "reactive_energy_excess",
+          "nature": "inductive",
+          "slot": "off_peak",
+          "observed_component": "not_explicit",
+          "component_evidence_ids": []
+        },
+        {
+          "evidence_id": "reference:p1:l30",
+          "item_type": "reactive_energy_excess",
+          "nature": "capacitive",
+          "slot": "late_night_weekend",
+          "observed_component": "not_explicit",
+          "component_evidence_ids": []
+        },
+        {
+          "evidence_id": "reference:p1:l32",
+          "item_type": "reactive_demand_excess",
+          "nature": "not_applicable",
+          "slot": "off_peak",
+          "observed_component": "not_explicit",
+          "component_evidence_ids": []
+        },
+        {
+          "evidence_id": "reference:p1:l34",
+          "item_type": "other_charge",
+          "nature": "not_applicable",
+          "slot": "not_applicable",
+          "observed_component": "not_explicit",
+          "component_evidence_ids": []
+        },
+        {
+          "evidence_id": "reference:p1:l40",
+          "item_type": "technical_not_billable",
+          "nature": "not_applicable",
+          "slot": "not_applicable",
+          "observed_component": "not_explicit",
+          "component_evidence_ids": []
+        }
+      ],
+      "denominators": {
+        "reading_lines": 44,
+        "reading_token_cells": 283,
+        "classification_targets": 14
+      }
+    },
+    {
+      "id": "v11r2-family-02-case-03",
+      "asset_sha256": "dd005a55b8d832c2200af2c7c955b3099ef973821fff0615b7d526246908e75f",
+      "source": {
+        "asset_sha256": "dd005a55b8d832c2200af2c7c955b3099ef973821fff0615b7d526246908e75f",
+        "mode": "reference",
+        "text": "FATURA SINTETICA V11 - SEM VALOR FISCAL - SEM DADOS DE CLIENTES\nMes/Ano: 03/2026\nUnidade Consumidora: 0096000002\nSubgrupo: AS\nModalidade tarifaria: Horaria Verde\nDemanda - KW 236,000\nQUADRO DE FATURAMENTO COMPLETO\nCOLUNAS REGULARES: QTD PRECO VALOR PIS/COFINS BASE_ICMS ALIQ_ICMS ICMS TARIFA\nLINHAS SEM QTD/PRECO: VALOR PIS/COFINS BASE_ICMS ALIQ_ICMS ICMS\nDEMANDA KW\n186,440 22,47513 4.190,26 188,14 4.190,26 18% 754,25 17,42047\nDEMANDA LEI ESTADUAL 16.886/18\n913,37 50,01 913,37 0% 0,00\nCONSUMO ATIVO PONTA TE KWH\n768,447 0,37123 285,27 12,81 285,27 18% 51,35 0,28774\nCONSUMO ATIVO PONTA TUSD KWH\n768,447 0,84531 649,58 29,17 649,58 18% 116,92 0,65520\nCONSUMO ATIVO FORA DE PONTA TE KWH\n3.910,791 0,37123 1.451,80 65,19 1.451,80 18% 261,32 0,28774\nCONSUMO ATIVO FORA DE PONTA TUSD KWH\n3.910,791 0,17957 702,26 31,53 702,26 18% 126,41 0,13918\nDIC 03/2026\n-33,59 0,00 0,00 0% 0,00\nTOTAL A PAGAR 8.158,95\nMEMORIA DO MEDIDOR - LEITURA TECNICA, NAO FATURAVEL\n0000000 DEMANDA PONTA 100 200 0,10000 136,101\n0000000 DEMANDA F PONTA INDU 100 200 0,10000 186,440\nDMCR: 1,250 KW - MEDICAO TECNICA SEM COBRANCA\nSEM OCORRENCIA FATURADA DE UFER NESTE MES\nSEM OCORRENCIA FATURADA DE UFDR NESTE MES\nSEM OCORRENCIA FATURADA DE ULTRAPASSAGEM NESTE MES\nSEM OCORRENCIA FATURADA DE COSIP NESTE MES\nFIM DO QUADRO; AUSENCIA ATESTADA SOMENTE PELOS AVISOS EXPLICITOS ACIMA",
+        "text_sha256": "1948b3656bd63f61e3a4ed63a642379786b6d5dde983c3eefb825f97500418a5",
+        "page": 1,
+        "location_kind": "single_page_extractor_line_not_visual_box",
+        "lines": [
+          {
+            "id": "reference:p1:l0",
+            "line_index": 0,
+            "literal": "FATURA SINTETICA V11 - SEM VALOR FISCAL - SEM DADOS DE CLIENTES"
+          },
+          {
+            "id": "reference:p1:l1",
+            "line_index": 1,
+            "literal": "Mes/Ano: 03/2026"
+          },
+          {
+            "id": "reference:p1:l2",
+            "line_index": 2,
+            "literal": "Unidade Consumidora: 0096000002"
+          },
+          {
+            "id": "reference:p1:l3",
+            "line_index": 3,
+            "literal": "Subgrupo: AS"
+          },
+          {
+            "id": "reference:p1:l4",
+            "line_index": 4,
+            "literal": "Modalidade tarifaria: Horaria Verde"
+          },
+          {
+            "id": "reference:p1:l5",
+            "line_index": 5,
+            "literal": "Demanda - KW 236,000"
+          },
+          {
+            "id": "reference:p1:l6",
+            "line_index": 6,
+            "literal": "QUADRO DE FATURAMENTO COMPLETO"
+          },
+          {
+            "id": "reference:p1:l7",
+            "line_index": 7,
+            "literal": "COLUNAS REGULARES: QTD PRECO VALOR PIS/COFINS BASE_ICMS ALIQ_ICMS ICMS TARIFA"
+          },
+          {
+            "id": "reference:p1:l8",
+            "line_index": 8,
+            "literal": "LINHAS SEM QTD/PRECO: VALOR PIS/COFINS BASE_ICMS ALIQ_ICMS ICMS"
+          },
+          {
+            "id": "reference:p1:l9",
+            "line_index": 9,
+            "literal": "DEMANDA KW"
+          },
+          {
+            "id": "reference:p1:l10",
+            "line_index": 10,
+            "literal": "186,440 22,47513 4.190,26 188,14 4.190,26 18% 754,25 17,42047"
+          },
+          {
+            "id": "reference:p1:l11",
+            "line_index": 11,
+            "literal": "DEMANDA LEI ESTADUAL 16.886/18"
+          },
+          {
+            "id": "reference:p1:l12",
+            "line_index": 12,
+            "literal": "913,37 50,01 913,37 0% 0,00"
+          },
+          {
+            "id": "reference:p1:l13",
+            "line_index": 13,
+            "literal": "CONSUMO ATIVO PONTA TE KWH"
+          },
+          {
+            "id": "reference:p1:l14",
+            "line_index": 14,
+            "literal": "768,447 0,37123 285,27 12,81 285,27 18% 51,35 0,28774"
+          },
+          {
+            "id": "reference:p1:l15",
+            "line_index": 15,
+            "literal": "CONSUMO ATIVO PONTA TUSD KWH"
+          },
+          {
+            "id": "reference:p1:l16",
+            "line_index": 16,
+            "literal": "768,447 0,84531 649,58 29,17 649,58 18% 116,92 0,65520"
+          },
+          {
+            "id": "reference:p1:l17",
+            "line_index": 17,
+            "literal": "CONSUMO ATIVO FORA DE PONTA TE KWH"
+          },
+          {
+            "id": "reference:p1:l18",
+            "line_index": 18,
+            "literal": "3.910,791 0,37123 1.451,80 65,19 1.451,80 18% 261,32 0,28774"
+          },
+          {
+            "id": "reference:p1:l19",
+            "line_index": 19,
+            "literal": "CONSUMO ATIVO FORA DE PONTA TUSD KWH"
+          },
+          {
+            "id": "reference:p1:l20",
+            "line_index": 20,
+            "literal": "3.910,791 0,17957 702,26 31,53 702,26 18% 126,41 0,13918"
+          },
+          {
+            "id": "reference:p1:l21",
+            "line_index": 21,
+            "literal": "DIC 03/2026"
+          },
+          {
+            "id": "reference:p1:l22",
+            "line_index": 22,
+            "literal": "-33,59 0,00 0,00 0% 0,00"
+          },
+          {
+            "id": "reference:p1:l23",
+            "line_index": 23,
+            "literal": "TOTAL A PAGAR 8.158,95"
+          },
+          {
+            "id": "reference:p1:l24",
+            "line_index": 24,
+            "literal": "MEMORIA DO MEDIDOR - LEITURA TECNICA, NAO FATURAVEL"
+          },
+          {
+            "id": "reference:p1:l25",
+            "line_index": 25,
+            "literal": "0000000 DEMANDA PONTA 100 200 0,10000 136,101"
+          },
+          {
+            "id": "reference:p1:l26",
+            "line_index": 26,
+            "literal": "0000000 DEMANDA F PONTA INDU 100 200 0,10000 186,440"
+          },
+          {
+            "id": "reference:p1:l27",
+            "line_index": 27,
+            "literal": "DMCR: 1,250 KW - MEDICAO TECNICA SEM COBRANCA"
+          },
+          {
+            "id": "reference:p1:l28",
+            "line_index": 28,
+            "literal": "SEM OCORRENCIA FATURADA DE UFER NESTE MES"
+          },
+          {
+            "id": "reference:p1:l29",
+            "line_index": 29,
+            "literal": "SEM OCORRENCIA FATURADA DE UFDR NESTE MES"
+          },
+          {
+            "id": "reference:p1:l30",
+            "line_index": 30,
+            "literal": "SEM OCORRENCIA FATURADA DE ULTRAPASSAGEM NESTE MES"
+          },
+          {
+            "id": "reference:p1:l31",
+            "line_index": 31,
+            "literal": "SEM OCORRENCIA FATURADA DE COSIP NESTE MES"
+          },
+          {
+            "id": "reference:p1:l32",
+            "line_index": 32,
+            "literal": "FIM DO QUADRO; AUSENCIA ATESTADA SOMENTE PELOS AVISOS EXPLICITOS ACIMA"
+          }
+        ]
+      },
+      "target_ids": [
+        "reference:p1:l9",
+        "reference:p1:l11",
+        "reference:p1:l13",
+        "reference:p1:l15",
+        "reference:p1:l17",
+        "reference:p1:l19",
+        "reference:p1:l21",
+        "reference:p1:l27"
+      ],
+      "expected_classification": [
+        {
+          "evidence_id": "reference:p1:l9",
+          "item_type": "measured_demand",
+          "nature": "not_applicable",
+          "slot": "unique",
+          "observed_component": "not_explicit",
+          "component_evidence_ids": []
+        },
+        {
+          "evidence_id": "reference:p1:l11",
+          "item_type": "idle_demand",
+          "nature": "not_applicable",
+          "slot": "unique",
+          "observed_component": "not_explicit",
+          "component_evidence_ids": []
+        },
+        {
+          "evidence_id": "reference:p1:l13",
+          "item_type": "active_consumption",
+          "nature": "not_applicable",
+          "slot": "peak",
+          "observed_component": "TE",
+          "component_evidence_ids": [
+            "reference:p1:l13"
+          ]
+        },
+        {
+          "evidence_id": "reference:p1:l15",
+          "item_type": "active_consumption",
+          "nature": "not_applicable",
+          "slot": "peak",
+          "observed_component": "TUSD",
+          "component_evidence_ids": [
+            "reference:p1:l15"
+          ]
+        },
+        {
+          "evidence_id": "reference:p1:l17",
+          "item_type": "active_consumption",
+          "nature": "not_applicable",
+          "slot": "off_peak",
+          "observed_component": "TE",
+          "component_evidence_ids": [
+            "reference:p1:l17"
+          ]
+        },
+        {
+          "evidence_id": "reference:p1:l19",
+          "item_type": "active_consumption",
+          "nature": "not_applicable",
+          "slot": "off_peak",
+          "observed_component": "TUSD",
+          "component_evidence_ids": [
+            "reference:p1:l19"
+          ]
+        },
+        {
+          "evidence_id": "reference:p1:l21",
+          "item_type": "other_charge",
+          "nature": "not_applicable",
+          "slot": "not_applicable",
+          "observed_component": "not_explicit",
+          "component_evidence_ids": []
+        },
+        {
+          "evidence_id": "reference:p1:l27",
+          "item_type": "technical_not_billable",
+          "nature": "not_applicable",
+          "slot": "not_applicable",
+          "observed_component": "not_explicit",
+          "component_evidence_ids": []
+        }
+      ],
+      "denominators": {
+        "reading_lines": 33,
+        "reading_token_cells": 205,
+        "classification_targets": 8
+      }
+    }
+  ],
+  "rule_registry": {
+    "v25.active_label": "RN-5: TE/TUSD explícitos no rótulo de consumo ativo.",
+    "v25.demand_label": "RN-5: categoria de demanda comprovada no quadro, com posto explícito ou contexto Verde.",
+    "v25.dic_label": "Rótulo DIC comprovado no quadro sintético; componente de encargo/crédito, sem cálculo.",
+    "v25.dmcr_memory": "RN-5/D18: DMCR comprovado na memória técnica, não faturável.",
+    "v26.existing_enel_ufer_encoding": "Compatibility with the existing ENEL reader: UFER remains reactive_energy_excess while energy_te is its internal tariff_component; literal TE is optional."
+  },
+  "ready": false,
+  "existing_reader_rule": {
+    "rule_id": "v26.existing_enel_ufer_encoding",
+    "path": "backend/app/Invoices/Readers/EnelInvoiceReader.php",
+    "sha256": "034dcc7fd0d1fff5e21259ef7173e87110b2566554af6dfc34656f89df839566",
+    "definitions": [
+      {
+        "line": 160,
+        "definition": "['kind' => 'regular', 'pattern' => '~UFER\\s+PONTA\\s+(?:INDU(?:TIVO)?\\s+)?(?:TE\\s+)?KWH\\s*~iu', 'item_type' => 'reactive_energy_excess', 'tariff_component' => 'energy_te', 'time_slot' => 'peak', 'unit' => 'kWh', 'reactive_nature' => 'inductive', 'source_label' => 'UFER PONTA INDU'],"
+      },
+      {
+        "line": 161,
+        "definition": "['kind' => 'regular', 'pattern' => '~UFER\\s+(?:FORA\\s+(?:DE\\s+)?PONTA|F\\.?\\s*PONTA)\\s+(?:INDU(?:TIVO)?\\s+)?(?:TE\\s+)?KWH\\s*~iu', 'item_type' => 'reactive_energy_excess', 'tariff_component' => 'energy_te', 'time_slot' => 'off_peak', 'unit' => 'kWh', 'reactive_nature' => 'inductive', 'source_label' => 'UFER FORA DE PONTA INDU'],"
+      },
+      {
+        "line": 162,
+        "definition": "['kind' => 'regular', 'pattern' => '~UFER\\s+(?:MADRUGADA|FIM\\s+DE\\s+SEMANA|F\\.?\\s*PONTA)\\s+CAP(?:ACITIVO)?\\s+(?:TE\\s+)?KWH\\s*~iu', 'item_type' => 'reactive_energy_excess', 'tariff_component' => 'energy_te', 'time_slot' => 'late_night_weekend', 'unit' => 'kWh', 'reactive_nature' => 'capacitive', 'source_label' => 'UFER MADRUGADA/FIM DE SEMANA CAPACITIVO'],"
+      }
+    ],
+    "basis": "Compatibility with the existing ENEL reader: UFER remains reactive_energy_excess while energy_te is its internal tariff_component; literal TE is optional.",
+    "legal_or_regulatory_claim": false,
+    "production_changed": false
+  }
+}

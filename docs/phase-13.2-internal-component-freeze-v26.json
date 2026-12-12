@@ -1,0 +1,25 @@
+{
+  "version": "13.2-internal-component-freeze-v26",
+  "ready": false,
+  "external_calls": 0,
+  "tests_passed": 528,
+  "files_sha256": {
+    "docs/extraction_poc_internal_component_v26.py": "415d4df46b9810749289e8bdc550a548a5119a62a4719b1616fb049c3355a5f7",
+    "docs/test_extraction_poc_internal_component_v26.py": "09fd47f3176ef0d27d5eba808efa31e9ba8bcf38c4e1499f4f19fca9aa6ed0d6",
+    "docs/phase-13.2-internal-component-contracts-v26.json": "553ae8f4a7a6f35991511e3909071ed3f17cad12c06f6f46bc1b59420694cb8d",
+    "docs/phase-13.2-internal-component-reference-candidate-v26.json": "b018ebbe78a09bb4f1e0ff845f64199121e8bf572e6f093633179cb83fc138c9",
+    "docs/phase-13.2-internal-component-offline-v26.json": "cdbdab787bdfa3ef71a6d22bdda8f9aa7570b8b2101b6dd5042432290357881f",
+    "docs/phase-13.2-internal-component-correction-v26.md": "1fd91ccfeb12873c7918d3769f4212ec82b1fbb19c54d42245cfdda8a246de8c"
+  },
+  "existing_production_reader_sha256": "034dcc7fd0d1fff5e21259ef7173e87110b2566554af6dfc34656f89df839566",
+  "ledger_sha256": "ab786579a132e7c2b959959e5cc91a5ae41289ae3e6df59f093a4e08cfab1b58",
+  "source_observation_targets": 44,
+  "internal_components_resolved": 44,
+  "invoice_admitted": false,
+  "human_reviewed": false,
+  "blockers": [
+    "complete_cell_matrix_executor_and_fault_telemetry",
+    "independent_reference_criteria_and_budget_review",
+    "finite_release_and_specific_api_authorization"
+  ]
+}

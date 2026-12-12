@@ -1,0 +1,146 @@
+{
+  "version": "13.2-internal-component-contract-v26",
+  "provider_ready": false,
+  "reading": {
+    "instruction": "Transcreva todas as linhas na ordem observada, sem corrigir valores, classificar cobranças ou calcular. Preserve sinais, zeros, percentuais e lacunas. Identifique página e localização observável; não invente coordenadas. Se não conseguir ler, abstenha. Não crie categoria de negócio.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "read",
+            "abstained"
+          ]
+        },
+        "lines": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "page": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "literal": {
+                "type": "string"
+              },
+              "source_location": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "page",
+              "literal",
+              "source_location"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "status",
+        "lines"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "classification": {
+    "instruction": "Classifique somente target_ids nas linhas fornecidas. Retorne item_type/nature/slot e seus IDs, sem valores ou cálculos. observed_component é TE ou TUSD somente se o rótulo explicitar esse literal; cite a linha em component_evidence_ids. Use not_explicit e lista vazia se o rótulo foi lido e não explicita TE/TUSD; use unknown se não puder determinar, nunca como ausência comprovada. Para UFER sem TE/TUSD, não adivinhe componente pela tarifa, natureza ou posto. Não retorne componente de domínio, regra, gabarito ou dado financeiro. DMCR na memória é técnico. Preserve desconhecido e abstenção em conflitos. Cabeçalho Verde pode fundamentar posto único, sem inventar um posto no rótulo.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "classified",
+            "abstained"
+          ]
+        },
+        "rows": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "evidence_id": {
+                "type": "string"
+              },
+              "item_type": {
+                "type": "string",
+                "enum": [
+                  "active_consumption",
+                  "measured_demand",
+                  "reactive_energy_excess",
+                  "reactive_demand_excess",
+                  "demand_overrun",
+                  "idle_demand",
+                  "other_charge",
+                  "technical_not_billable",
+                  "unknown"
+                ]
+              },
+              "nature": {
+                "type": "string",
+                "enum": [
+                  "inductive",
+                  "capacitive",
+                  "not_applicable",
+                  "unknown"
+                ]
+              },
+              "slot": {
+                "type": "string",
+                "enum": [
+                  "peak",
+                  "off_peak",
+                  "unique",
+                  "late_night_weekend",
+                  "not_applicable",
+                  "unknown"
+                ]
+              },
+              "observed_component": {
+                "type": "string",
+                "enum": [
+                  "TE",
+                  "TUSD",
+                  "not_explicit",
+                  "unknown"
+                ]
+              },
+              "component_evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "evidence_id",
+              "item_type",
+              "nature",
+              "slot",
+              "observed_component",
+              "component_evidence_ids"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "status",
+        "rows"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "limitations": [
+    "Offline diagnostic candidate, not provider-ready.",
+    "Model observes TE/TUSD literals; existing-reader encoding is assigned locally with provenance.",
+    "No inference, invoice admission, production integration or financial calculation."
+  ]
+}

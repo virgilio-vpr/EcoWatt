@@ -1,0 +1,785 @@
+{
+  "version": "13.2-internal-component-offline-v26",
+  "external_calls": 0,
+  "credentials_loaded": false,
+  "manual_oracle_fixture": true,
+  "existing_reader_rule": {
+    "rule_id": "v26.existing_enel_ufer_encoding",
+    "path": "backend/app/Invoices/Readers/EnelInvoiceReader.php",
+    "sha256": "034dcc7fd0d1fff5e21259ef7173e87110b2566554af6dfc34656f89df839566",
+    "definitions": [
+      {
+        "line": 160,
+        "definition": "['kind' => 'regular', 'pattern' => '~UFER\\s+PONTA\\s+(?:INDU(?:TIVO)?\\s+)?(?:TE\\s+)?KWH\\s*~iu', 'item_type' => 'reactive_energy_excess', 'tariff_component' => 'energy_te', 'time_slot' => 'peak', 'unit' => 'kWh', 'reactive_nature' => 'inductive', 'source_label' => 'UFER PONTA INDU'],"
+      },
+      {
+        "line": 161,
+        "definition": "['kind' => 'regular', 'pattern' => '~UFER\\s+(?:FORA\\s+(?:DE\\s+)?PONTA|F\\.?\\s*PONTA)\\s+(?:INDU(?:TIVO)?\\s+)?(?:TE\\s+)?KWH\\s*~iu', 'item_type' => 'reactive_energy_excess', 'tariff_component' => 'energy_te', 'time_slot' => 'off_peak', 'unit' => 'kWh', 'reactive_nature' => 'inductive', 'source_label' => 'UFER FORA DE PONTA INDU'],"
+      },
+      {
+        "line": 162,
+        "definition": "['kind' => 'regular', 'pattern' => '~UFER\\s+(?:MADRUGADA|FIM\\s+DE\\s+SEMANA|F\\.?\\s*PONTA)\\s+CAP(?:ACITIVO)?\\s+(?:TE\\s+)?KWH\\s*~iu', 'item_type' => 'reactive_energy_excess', 'tariff_component' => 'energy_te', 'time_slot' => 'late_night_weekend', 'unit' => 'kWh', 'reactive_nature' => 'capacitive', 'source_label' => 'UFER MADRUGADA/FIM DE SEMANA CAPACITIVO'],"
+      }
+    ],
+    "basis": "Compatibility with the existing ENEL reader: UFER remains reactive_energy_excess while energy_te is its internal tariff_component; literal TE is optional.",
+    "legal_or_regulatory_claim": false,
+    "production_changed": false
+  },
+  "documents": [
+    {
+      "document": "v11r2-family-01-case-01",
+      "observation_score": {
+        "expected_targets": 14,
+        "observed_targets": 14,
+        "correct_joint_observation": 14,
+        "missing_or_invalid": 0,
+        "extra_targets": 0,
+        "duplicates": 0,
+        "all_observations_exact": true
+      },
+      "resolved_domain_components": 14,
+      "unresolved_domain_components": 0,
+      "composition_ready": false,
+      "invoice_admitted": false
+    },
+    {
+      "document": "v11r2-family-02-case-01",
+      "observation_score": {
+        "expected_targets": 8,
+        "observed_targets": 8,
+        "correct_joint_observation": 8,
+        "missing_or_invalid": 0,
+        "extra_targets": 0,
+        "duplicates": 0,
+        "all_observations_exact": true
+      },
+      "resolved_domain_components": 8,
+      "unresolved_domain_components": 0,
+      "composition_ready": false,
+      "invoice_admitted": false
+    },
+    {
+      "document": "v11r2-family-01-case-02",
+      "observation_score": {
+        "expected_targets": 14,
+        "observed_targets": 14,
+        "correct_joint_observation": 14,
+        "missing_or_invalid": 0,
+        "extra_targets": 0,
+        "duplicates": 0,
+        "all_observations_exact": true
+      },
+      "resolved_domain_components": 14,
+      "unresolved_domain_components": 0,
+      "composition_ready": false,
+      "invoice_admitted": false
+    },
+    {
+      "document": "v11r2-family-02-case-03",
+      "observation_score": {
+        "expected_targets": 8,
+        "observed_targets": 8,
+        "correct_joint_observation": 8,
+        "missing_or_invalid": 0,
+        "extra_targets": 0,
+        "duplicates": 0,
+        "all_observations_exact": true
+      },
+      "resolved_domain_components": 8,
+      "unresolved_domain_components": 0,
+      "composition_ready": false,
+      "invoice_admitted": false
+    }
+  ],
+  "changes": [
+    {
+      "document": "v11r2-family-01-case-01",
+      "evidence_id": "reference:p1:l10",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "demand",
+        "rule_id": "v25.demand_label",
+        "basis": "RN-5: categoria de demanda comprovada no quadro, com posto explícito ou contexto Verde.",
+        "evidence_ids": [
+          "reference:p1:l10"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-01",
+      "evidence_id": "reference:p1:l12",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "demand",
+        "rule_id": "v25.demand_label",
+        "basis": "RN-5: categoria de demanda comprovada no quadro, com posto explícito ou contexto Verde.",
+        "evidence_ids": [
+          "reference:p1:l12"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-01",
+      "evidence_id": "reference:p1:l14",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "demand",
+        "rule_id": "v25.demand_label",
+        "basis": "RN-5: categoria de demanda comprovada no quadro, com posto explícito ou contexto Verde.",
+        "evidence_ids": [
+          "reference:p1:l14"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-01",
+      "evidence_id": "reference:p1:l16",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "demand",
+        "rule_id": "v25.demand_label",
+        "basis": "RN-5: categoria de demanda comprovada no quadro, com posto explícito ou contexto Verde.",
+        "evidence_ids": [
+          "reference:p1:l16"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-01",
+      "evidence_id": "reference:p1:l18",
+      "observed_component": "TE",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "energy_te",
+        "rule_id": "v25.active_label",
+        "basis": "RN-5: TE/TUSD explícitos no rótulo de consumo ativo.",
+        "evidence_ids": [
+          "reference:p1:l18"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-01",
+      "evidence_id": "reference:p1:l20",
+      "observed_component": "TUSD",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "energy_tusd",
+        "rule_id": "v25.active_label",
+        "basis": "RN-5: TE/TUSD explícitos no rótulo de consumo ativo.",
+        "evidence_ids": [
+          "reference:p1:l20"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-01",
+      "evidence_id": "reference:p1:l22",
+      "observed_component": "TE",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "energy_te",
+        "rule_id": "v25.active_label",
+        "basis": "RN-5: TE/TUSD explícitos no rótulo de consumo ativo.",
+        "evidence_ids": [
+          "reference:p1:l22"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-01",
+      "evidence_id": "reference:p1:l24",
+      "observed_component": "TUSD",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "energy_tusd",
+        "rule_id": "v25.active_label",
+        "basis": "RN-5: TE/TUSD explícitos no rótulo de consumo ativo.",
+        "evidence_ids": [
+          "reference:p1:l24"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-01",
+      "evidence_id": "reference:p1:l26",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "energy_te",
+        "rule_id": "v26.existing_enel_ufer_encoding",
+        "attribution_kind": "existing_internal_encoding",
+        "source_literal_te_observed": false,
+        "basis": "Compatibility with the existing ENEL reader: UFER remains reactive_energy_excess while energy_te is its internal tariff_component; literal TE is optional.",
+        "evidence_ids": [
+          "reference:p1:l26"
+        ],
+        "implementation_evidence": {
+          "path": "backend/app/Invoices/Readers/EnelInvoiceReader.php",
+          "sha256": "034dcc7fd0d1fff5e21259ef7173e87110b2566554af6dfc34656f89df839566",
+          "lines": [
+            160,
+            161,
+            162
+          ]
+        }
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-01",
+      "evidence_id": "reference:p1:l28",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "energy_te",
+        "rule_id": "v26.existing_enel_ufer_encoding",
+        "attribution_kind": "existing_internal_encoding",
+        "source_literal_te_observed": false,
+        "basis": "Compatibility with the existing ENEL reader: UFER remains reactive_energy_excess while energy_te is its internal tariff_component; literal TE is optional.",
+        "evidence_ids": [
+          "reference:p1:l28"
+        ],
+        "implementation_evidence": {
+          "path": "backend/app/Invoices/Readers/EnelInvoiceReader.php",
+          "sha256": "034dcc7fd0d1fff5e21259ef7173e87110b2566554af6dfc34656f89df839566",
+          "lines": [
+            160,
+            161,
+            162
+          ]
+        }
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-01",
+      "evidence_id": "reference:p1:l30",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "energy_te",
+        "rule_id": "v26.existing_enel_ufer_encoding",
+        "attribution_kind": "existing_internal_encoding",
+        "source_literal_te_observed": false,
+        "basis": "Compatibility with the existing ENEL reader: UFER remains reactive_energy_excess while energy_te is its internal tariff_component; literal TE is optional.",
+        "evidence_ids": [
+          "reference:p1:l30"
+        ],
+        "implementation_evidence": {
+          "path": "backend/app/Invoices/Readers/EnelInvoiceReader.php",
+          "sha256": "034dcc7fd0d1fff5e21259ef7173e87110b2566554af6dfc34656f89df839566",
+          "lines": [
+            160,
+            161,
+            162
+          ]
+        }
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-01",
+      "evidence_id": "reference:p1:l32",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "demand",
+        "rule_id": "v25.demand_label",
+        "basis": "RN-5: categoria de demanda comprovada no quadro, com posto explícito ou contexto Verde.",
+        "evidence_ids": [
+          "reference:p1:l32"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-01",
+      "evidence_id": "reference:p1:l34",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "other",
+        "rule_id": "v25.dic_label",
+        "basis": "Rótulo DIC comprovado no quadro sintético; componente de encargo/crédito, sem cálculo.",
+        "evidence_ids": [
+          "reference:p1:l34"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-01",
+      "evidence_id": "reference:p1:l40",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "not_applicable",
+        "rule_id": "v25.dmcr_memory",
+        "basis": "RN-5/D18: DMCR comprovado na memória técnica, não faturável.",
+        "evidence_ids": [
+          "reference:p1:l40"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-02-case-01",
+      "evidence_id": "reference:p1:l9",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "demand",
+        "rule_id": "v25.demand_label",
+        "basis": "RN-5: categoria de demanda comprovada no quadro, com posto explícito ou contexto Verde.",
+        "evidence_ids": [
+          "reference:p1:l9",
+          "reference:p1:l4"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-02-case-01",
+      "evidence_id": "reference:p1:l11",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "demand",
+        "rule_id": "v25.demand_label",
+        "basis": "RN-5: categoria de demanda comprovada no quadro, com posto explícito ou contexto Verde.",
+        "evidence_ids": [
+          "reference:p1:l11",
+          "reference:p1:l4"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-02-case-01",
+      "evidence_id": "reference:p1:l13",
+      "observed_component": "TE",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "energy_te",
+        "rule_id": "v25.active_label",
+        "basis": "RN-5: TE/TUSD explícitos no rótulo de consumo ativo.",
+        "evidence_ids": [
+          "reference:p1:l13"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-02-case-01",
+      "evidence_id": "reference:p1:l15",
+      "observed_component": "TUSD",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "energy_tusd",
+        "rule_id": "v25.active_label",
+        "basis": "RN-5: TE/TUSD explícitos no rótulo de consumo ativo.",
+        "evidence_ids": [
+          "reference:p1:l15"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-02-case-01",
+      "evidence_id": "reference:p1:l17",
+      "observed_component": "TE",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "energy_te",
+        "rule_id": "v25.active_label",
+        "basis": "RN-5: TE/TUSD explícitos no rótulo de consumo ativo.",
+        "evidence_ids": [
+          "reference:p1:l17"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-02-case-01",
+      "evidence_id": "reference:p1:l19",
+      "observed_component": "TUSD",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "energy_tusd",
+        "rule_id": "v25.active_label",
+        "basis": "RN-5: TE/TUSD explícitos no rótulo de consumo ativo.",
+        "evidence_ids": [
+          "reference:p1:l19"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-02-case-01",
+      "evidence_id": "reference:p1:l21",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "other",
+        "rule_id": "v25.dic_label",
+        "basis": "Rótulo DIC comprovado no quadro sintético; componente de encargo/crédito, sem cálculo.",
+        "evidence_ids": [
+          "reference:p1:l21"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-02-case-01",
+      "evidence_id": "reference:p1:l27",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "not_applicable",
+        "rule_id": "v25.dmcr_memory",
+        "basis": "RN-5/D18: DMCR comprovado na memória técnica, não faturável.",
+        "evidence_ids": [
+          "reference:p1:l27"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-02",
+      "evidence_id": "reference:p1:l10",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "demand",
+        "rule_id": "v25.demand_label",
+        "basis": "RN-5: categoria de demanda comprovada no quadro, com posto explícito ou contexto Verde.",
+        "evidence_ids": [
+          "reference:p1:l10"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-02",
+      "evidence_id": "reference:p1:l12",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "demand",
+        "rule_id": "v25.demand_label",
+        "basis": "RN-5: categoria de demanda comprovada no quadro, com posto explícito ou contexto Verde.",
+        "evidence_ids": [
+          "reference:p1:l12"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-02",
+      "evidence_id": "reference:p1:l14",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "demand",
+        "rule_id": "v25.demand_label",
+        "basis": "RN-5: categoria de demanda comprovada no quadro, com posto explícito ou contexto Verde.",
+        "evidence_ids": [
+          "reference:p1:l14"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-02",
+      "evidence_id": "reference:p1:l16",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "demand",
+        "rule_id": "v25.demand_label",
+        "basis": "RN-5: categoria de demanda comprovada no quadro, com posto explícito ou contexto Verde.",
+        "evidence_ids": [
+          "reference:p1:l16"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-02",
+      "evidence_id": "reference:p1:l18",
+      "observed_component": "TE",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "energy_te",
+        "rule_id": "v25.active_label",
+        "basis": "RN-5: TE/TUSD explícitos no rótulo de consumo ativo.",
+        "evidence_ids": [
+          "reference:p1:l18"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-02",
+      "evidence_id": "reference:p1:l20",
+      "observed_component": "TUSD",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "energy_tusd",
+        "rule_id": "v25.active_label",
+        "basis": "RN-5: TE/TUSD explícitos no rótulo de consumo ativo.",
+        "evidence_ids": [
+          "reference:p1:l20"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-02",
+      "evidence_id": "reference:p1:l22",
+      "observed_component": "TE",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "energy_te",
+        "rule_id": "v25.active_label",
+        "basis": "RN-5: TE/TUSD explícitos no rótulo de consumo ativo.",
+        "evidence_ids": [
+          "reference:p1:l22"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-02",
+      "evidence_id": "reference:p1:l24",
+      "observed_component": "TUSD",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "energy_tusd",
+        "rule_id": "v25.active_label",
+        "basis": "RN-5: TE/TUSD explícitos no rótulo de consumo ativo.",
+        "evidence_ids": [
+          "reference:p1:l24"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-02",
+      "evidence_id": "reference:p1:l26",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "energy_te",
+        "rule_id": "v26.existing_enel_ufer_encoding",
+        "attribution_kind": "existing_internal_encoding",
+        "source_literal_te_observed": false,
+        "basis": "Compatibility with the existing ENEL reader: UFER remains reactive_energy_excess while energy_te is its internal tariff_component; literal TE is optional.",
+        "evidence_ids": [
+          "reference:p1:l26"
+        ],
+        "implementation_evidence": {
+          "path": "backend/app/Invoices/Readers/EnelInvoiceReader.php",
+          "sha256": "034dcc7fd0d1fff5e21259ef7173e87110b2566554af6dfc34656f89df839566",
+          "lines": [
+            160,
+            161,
+            162
+          ]
+        }
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-02",
+      "evidence_id": "reference:p1:l28",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "energy_te",
+        "rule_id": "v26.existing_enel_ufer_encoding",
+        "attribution_kind": "existing_internal_encoding",
+        "source_literal_te_observed": false,
+        "basis": "Compatibility with the existing ENEL reader: UFER remains reactive_energy_excess while energy_te is its internal tariff_component; literal TE is optional.",
+        "evidence_ids": [
+          "reference:p1:l28"
+        ],
+        "implementation_evidence": {
+          "path": "backend/app/Invoices/Readers/EnelInvoiceReader.php",
+          "sha256": "034dcc7fd0d1fff5e21259ef7173e87110b2566554af6dfc34656f89df839566",
+          "lines": [
+            160,
+            161,
+            162
+          ]
+        }
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-02",
+      "evidence_id": "reference:p1:l30",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "energy_te",
+        "rule_id": "v26.existing_enel_ufer_encoding",
+        "attribution_kind": "existing_internal_encoding",
+        "source_literal_te_observed": false,
+        "basis": "Compatibility with the existing ENEL reader: UFER remains reactive_energy_excess while energy_te is its internal tariff_component; literal TE is optional.",
+        "evidence_ids": [
+          "reference:p1:l30"
+        ],
+        "implementation_evidence": {
+          "path": "backend/app/Invoices/Readers/EnelInvoiceReader.php",
+          "sha256": "034dcc7fd0d1fff5e21259ef7173e87110b2566554af6dfc34656f89df839566",
+          "lines": [
+            160,
+            161,
+            162
+          ]
+        }
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-02",
+      "evidence_id": "reference:p1:l32",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "demand",
+        "rule_id": "v25.demand_label",
+        "basis": "RN-5: categoria de demanda comprovada no quadro, com posto explícito ou contexto Verde.",
+        "evidence_ids": [
+          "reference:p1:l32"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-02",
+      "evidence_id": "reference:p1:l34",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "other",
+        "rule_id": "v25.dic_label",
+        "basis": "Rótulo DIC comprovado no quadro sintético; componente de encargo/crédito, sem cálculo.",
+        "evidence_ids": [
+          "reference:p1:l34"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-01-case-02",
+      "evidence_id": "reference:p1:l40",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "not_applicable",
+        "rule_id": "v25.dmcr_memory",
+        "basis": "RN-5/D18: DMCR comprovado na memória técnica, não faturável.",
+        "evidence_ids": [
+          "reference:p1:l40"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-02-case-03",
+      "evidence_id": "reference:p1:l9",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "demand",
+        "rule_id": "v25.demand_label",
+        "basis": "RN-5: categoria de demanda comprovada no quadro, com posto explícito ou contexto Verde.",
+        "evidence_ids": [
+          "reference:p1:l9",
+          "reference:p1:l4"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-02-case-03",
+      "evidence_id": "reference:p1:l11",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "demand",
+        "rule_id": "v25.demand_label",
+        "basis": "RN-5: categoria de demanda comprovada no quadro, com posto explícito ou contexto Verde.",
+        "evidence_ids": [
+          "reference:p1:l11",
+          "reference:p1:l4"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-02-case-03",
+      "evidence_id": "reference:p1:l13",
+      "observed_component": "TE",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "energy_te",
+        "rule_id": "v25.active_label",
+        "basis": "RN-5: TE/TUSD explícitos no rótulo de consumo ativo.",
+        "evidence_ids": [
+          "reference:p1:l13"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-02-case-03",
+      "evidence_id": "reference:p1:l15",
+      "observed_component": "TUSD",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "energy_tusd",
+        "rule_id": "v25.active_label",
+        "basis": "RN-5: TE/TUSD explícitos no rótulo de consumo ativo.",
+        "evidence_ids": [
+          "reference:p1:l15"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-02-case-03",
+      "evidence_id": "reference:p1:l17",
+      "observed_component": "TE",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "energy_te",
+        "rule_id": "v25.active_label",
+        "basis": "RN-5: TE/TUSD explícitos no rótulo de consumo ativo.",
+        "evidence_ids": [
+          "reference:p1:l17"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-02-case-03",
+      "evidence_id": "reference:p1:l19",
+      "observed_component": "TUSD",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "energy_tusd",
+        "rule_id": "v25.active_label",
+        "basis": "RN-5: TE/TUSD explícitos no rótulo de consumo ativo.",
+        "evidence_ids": [
+          "reference:p1:l19"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-02-case-03",
+      "evidence_id": "reference:p1:l21",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "other",
+        "rule_id": "v25.dic_label",
+        "basis": "Rótulo DIC comprovado no quadro sintético; componente de encargo/crédito, sem cálculo.",
+        "evidence_ids": [
+          "reference:p1:l21"
+        ]
+      }
+    },
+    {
+      "document": "v11r2-family-02-case-03",
+      "evidence_id": "reference:p1:l27",
+      "observed_component": "not_explicit",
+      "domain_attribution": {
+        "status": "resolved",
+        "component": "not_applicable",
+        "rule_id": "v25.dmcr_memory",
+        "basis": "RN-5/D18: DMCR comprovado na memória técnica, não faturável.",
+        "evidence_ids": [
+          "reference:p1:l27"
+        ]
+      }
+    }
+  ],
+  "ready": false,
+  "architecture_approved": false,
+  "limitation": "Existing internal encoding is now documented; no claim that TE appears on UFER labels, no measured provider accuracy."
+}
