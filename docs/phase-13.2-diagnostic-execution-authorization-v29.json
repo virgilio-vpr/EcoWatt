@@ -1,0 +1,20 @@
+{
+  "version": "13.2-diagnostic-execution-authorization-v29",
+  "authorized_by": "user",
+  "date": "2026-12-12",
+  "user_message": "Autorizado, pode executar o diagnóstico.",
+  "plan_sha256": "ab9280cde71d79f2e913a888ac113935ec4bbc7db53e3ebbf4c84ee4e62bbb3f",
+  "max_new_requests": 33,
+  "free_tier_only": true,
+  "synthetic_only": true,
+  "retry_authorized": false,
+  "comparison_authorized": false,
+  "paid_service_authorized": false,
+  "approved_caps": {
+    "global_provider": 1100,
+    "arm": 600
+  },
+  "architecture_approved": false,
+  "ledger_initial_attempts": 568,
+  "ledger_initial_sha256": "ab786579a132e7c2b959959e5cc91a5ae41289ae3e6df59f093a4e08cfab1b58"
+}
