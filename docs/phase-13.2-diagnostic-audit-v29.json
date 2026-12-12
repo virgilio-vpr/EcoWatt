@@ -1,0 +1,93 @@
+{
+  "scope": "observed_Azul_generation_only",
+  "invoice_admitted": false,
+  "rejected_response_repaired": false,
+  "financial_calculation_performed": false,
+  "reading": [
+    {
+      "cell": "v11r2-family-01-case-01:A",
+      "dmcr_received": "1,250 KW",
+      "dmcr_expected": "DMCR: 1,250 KW - MEDICAO TECNICA SEM COBRANCA",
+      "billing_cells_correct": 101,
+      "billing_cells_expected": 101,
+      "label_order_exact": true,
+      "total_paid_literal_exact": true,
+      "response_repaired": false
+    },
+    {
+      "cell": "v11r2-family-01-case-01:B",
+      "dmcr_received": "1,250 KW",
+      "dmcr_expected": "DMCR: 1,250 KW - MEDICAO TECNICA SEM COBRANCA",
+      "billing_cells_correct": 101,
+      "billing_cells_expected": 101,
+      "label_order_exact": true,
+      "total_paid_literal_exact": true,
+      "response_repaired": false
+    }
+  ],
+  "classification_minimal": {
+    "raw_types_correct": 14,
+    "targets": 14,
+    "raw_joint_correct": 11,
+    "raw_fields_correct": 67,
+    "raw_fields_expected": 70,
+    "correct_by_field": {
+      "item_type": 14,
+      "nature": 13,
+      "slot": 12,
+      "observed_component": 14,
+      "component_evidence_ids": 14
+    },
+    "differences": [
+      {
+        "evidence_id": "reference:p1:l32",
+        "source_label": "UFDR FORA DE PONTA KW",
+        "differences": {
+          "nature": {
+            "expected": "not_applicable",
+            "received": "unknown"
+          }
+        }
+      },
+      {
+        "evidence_id": "reference:p1:l34",
+        "source_label": "DIC 01/2026",
+        "differences": {
+          "slot": {
+            "expected": "not_applicable",
+            "received": "unknown"
+          }
+        }
+      },
+      {
+        "evidence_id": "reference:p1:l40",
+        "source_label": "DMCR: 1,250 KW - MEDICAO TECNICA SEM COBRANCA",
+        "differences": {
+          "slot": {
+            "expected": "not_applicable",
+            "received": "unknown"
+          }
+        }
+      }
+    ],
+    "admission_status": "rejected_source_role_conflict"
+  },
+  "classification_high": {
+    "finish_reason": "MAX_TOKENS",
+    "usage_reported": {
+      "promptTokenCount": 1556,
+      "candidatesTokenCount": 145,
+      "totalTokenCount": 5542,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 1556
+        }
+      ],
+      "thoughtsTokenCount": 3841,
+      "serviceTier": "standard"
+    },
+    "json_response_complete": false,
+    "response_repaired": false
+  }
+}

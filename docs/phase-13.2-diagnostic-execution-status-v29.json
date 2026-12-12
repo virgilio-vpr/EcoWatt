@@ -1,0 +1,22 @@
+{
+  "version": "13.2-diagnostic-execution-status-v29",
+  "status": "executed_stopped_on_high_token_limit",
+  "execution_authorized": true,
+  "execution_started": true,
+  "phase_claimed": true,
+  "authorization_consumed": true,
+  "requests_reserved": 9,
+  "external_calls": 9,
+  "ledger_attempts": 577,
+  "ledger_sha256": "2f2dbec57ab63bd0bf62d6014ad9d0251fe109b3c17d68a7346dbdb455799ffc",
+  "plan_sha256": "ab9280cde71d79f2e913a888ac113935ec4bbc7db53e3ebbf4c84ee4e62bbb3f",
+  "credential_source": "existing_windows_dotenv_read_only",
+  "credential_copied": false,
+  "retry_performed": false,
+  "stop_reason": "provider_response_normalization_failed",
+  "underlying_provider_stop": "MAX_TOKENS",
+  "unused_phase_requests_not_reusable": 24,
+  "new_execution_approval_required": true,
+  "final_comparison_authorized": false,
+  "architecture_approved": false
+}

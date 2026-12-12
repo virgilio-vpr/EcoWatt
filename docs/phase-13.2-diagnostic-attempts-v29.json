@@ -1,0 +1,1153 @@
+[
+  {
+    "id": 569,
+    "operation": "diagnostic-v29:ab9280cde71d79f2e913a888ac113935ec4bbc7db53e3ebbf4c84ee4e62bbb3f:metadata",
+    "arm": "full",
+    "method": "models.get",
+    "created": 1797086547.7541146,
+    "reserved_cost": "0",
+    "result": {
+      "success": true,
+      "operation": "metadata",
+      "cell": null,
+      "reply": {
+        "http_status": 200,
+        "available": true,
+        "model_metadata": {
+          "name": "models/gemini-3.5-flash-lite",
+          "version": "3.5-flash-lite-07-2026",
+          "displayName": "Gemini 3.5 Flash Lite",
+          "description": "Gemini 3.5 Flash Lite",
+          "inputTokenLimit": 1048576,
+          "outputTokenLimit": 65536,
+          "supportedGenerationMethods": [
+            "generateContent",
+            "countTokens",
+            "createCachedContent",
+            "batchGenerateContent"
+          ],
+          "temperature": 1,
+          "topP": 0.95,
+          "topK": 64,
+          "maxTemperature": 2,
+          "thinking": true
+        },
+        "provider_http_ms": 369
+      }
+    }
+  },
+  {
+    "id": 570,
+    "operation": "diagnostic-v29:ab9280cde71d79f2e913a888ac113935ec4bbc7db53e3ebbf4c84ee4e62bbb3f:v11r2-family-01-case-01:A:count",
+    "arm": "full",
+    "method": "countTokens",
+    "created": 1797086548.152069,
+    "reserved_cost": "0",
+    "result": {
+      "success": true,
+      "operation": "count",
+      "cell": "v11r2-family-01-case-01:A",
+      "reply": {
+        "http_status": 200,
+        "input_tokens": 671,
+        "provider_response": {
+          "totalTokens": 671,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 111
+            },
+            {
+              "modality": "DOCUMENT",
+              "tokenCount": 560
+            }
+          ]
+        },
+        "provider_http_ms": 359
+      }
+    }
+  },
+  {
+    "id": 571,
+    "operation": "diagnostic-v29:ab9280cde71d79f2e913a888ac113935ec4bbc7db53e3ebbf4c84ee4e62bbb3f:v11r2-family-01-case-01:A:generate",
+    "arm": "full",
+    "method": "generateContent",
+    "created": 1797086554.0748324,
+    "reserved_cost": "0.0136",
+    "result": {
+      "success": true,
+      "operation": "generate",
+      "cell": "v11r2-family-01-case-01:A",
+      "reply": {
+        "http_status": 200,
+        "finish_reason": "STOP",
+        "value": {
+          "status": "read",
+          "rows": [
+            {
+              "label": "DEMANDA PONTA KW",
+              "page": 1,
+              "source_location": "QUADRO DE FATURAMENTO COMPLETO",
+              "columns": [
+                "QTD",
+                "PRECO",
+                "VALOR",
+                "PIS/COFINS",
+                "BASE_ICMS",
+                "ALIQ_ICMS",
+                "ICMS",
+                "TARIFA"
+              ],
+              "values": [
+                "115,140",
+                "26,91375",
+                "3.098,85",
+                "139,14",
+                "3.098,85",
+                "18%",
+                "557,79",
+                "20,86085"
+              ]
+            },
+            {
+              "label": "DEMANDA DE ULTRAPASSAGEM PONTA KW",
+              "page": 1,
+              "source_location": "QUADRO DE FATURAMENTO COMPLETO",
+              "columns": [
+                "QTD",
+                "PRECO",
+                "VALOR",
+                "PIS/COFINS",
+                "BASE_ICMS",
+                "ALIQ_ICMS",
+                "ICMS",
+                "TARIFA"
+              ],
+              "values": [
+                "14,140",
+                "53,82750",
+                "761,12",
+                "34,17",
+                "761,12",
+                "18%",
+                "137,00",
+                "41,72170"
+              ]
+            },
+            {
+              "label": "DEMANDA FORA DE PONTA KW",
+              "page": 1,
+              "source_location": "QUADRO DE FATURAMENTO COMPLETO",
+              "columns": [
+                "QTD",
+                "PRECO",
+                "VALOR",
+                "PIS/COFINS",
+                "BASE_ICMS",
+                "ALIQ_ICMS",
+                "ICMS",
+                "TARIFA"
+              ],
+              "values": [
+                "198,360",
+                "17,82549",
+                "3.535,86",
+                "158,76",
+                "3.535,86",
+                "18%",
+                "636,45",
+                "13,81654"
+              ]
+            },
+            {
+              "label": "DEMANDA DE ULTRAPASSAGEM FORA DE PONTA KW",
+              "page": 1,
+              "source_location": "QUADRO DE FATURAMENTO COMPLETO",
+              "columns": [
+                "QTD",
+                "PRECO",
+                "VALOR",
+                "PIS/COFINS",
+                "BASE_ICMS",
+                "ALIQ_ICMS",
+                "ICMS",
+                "TARIFA"
+              ],
+              "values": [
+                "24,360",
+                "35,65098",
+                "868,46",
+                "38,99",
+                "868,46",
+                "18%",
+                "156,32",
+                "27,63307"
+              ]
+            },
+            {
+              "label": "CONSUMO ATIVO PONTA TE KWH",
+              "page": 1,
+              "source_location": "QUADRO DE FATURAMENTO COMPLETO",
+              "columns": [
+                "QTD",
+                "PRECO",
+                "VALOR",
+                "PIS/COFINS",
+                "BASE_ICMS",
+                "ALIQ_ICMS",
+                "ICMS",
+                "TARIFA"
+              ],
+              "values": [
+                "719,413",
+                "0,37123",
+                "267,07",
+                "11,99",
+                "267,07",
+                "18%",
+                "48,07",
+                "0,28774"
+              ]
+            },
+            {
+              "label": "CONSUMO ATIVO PONTA TUSD KWH",
+              "page": 1,
+              "source_location": "QUADRO DE FATURAMENTO COMPLETO",
+              "columns": [
+                "QTD",
+                "PRECO",
+                "VALOR",
+                "PIS/COFINS",
+                "BASE_ICMS",
+                "ALIQ_ICMS",
+                "ICMS",
+                "TARIFA"
+              ],
+              "values": [
+                "719,413",
+                "0,84531",
+                "608,13",
+                "27,31",
+                "608,13",
+                "18%",
+                "109,46",
+                "0,65520"
+              ]
+            },
+            {
+              "label": "CONSUMO ATIVO FORA DE PONTA TE KWH",
+              "page": 1,
+              "source_location": "QUADRO DE FATURAMENTO COMPLETO",
+              "columns": [
+                "QTD",
+                "PRECO",
+                "VALOR",
+                "PIS/COFINS",
+                "BASE_ICMS",
+                "ALIQ_ICMS",
+                "ICMS",
+                "TARIFA"
+              ],
+              "values": [
+                "3.811,729",
+                "0,37123",
+                "1.415,03",
+                "63,53",
+                "1.415,03",
+                "18%",
+                "254,71",
+                "0,28774"
+              ]
+            },
+            {
+              "label": "CONSUMO ATIVO FORA DE PONTA TUSD KWH",
+              "page": 1,
+              "source_location": "QUADRO DE FATURAMENTO COMPLETO",
+              "columns": [
+                "QTD",
+                "PRECO",
+                "VALOR",
+                "PIS/COFINS",
+                "BASE_ICMS",
+                "ALIQ_ICMS",
+                "ICMS",
+                "TARIFA"
+              ],
+              "values": [
+                "3.811,729",
+                "0,17957",
+                "684,47",
+                "30,73",
+                "684,47",
+                "18%",
+                "123,20",
+                "0,13918"
+              ]
+            },
+            {
+              "label": "UFER PONTA INDU KWH",
+              "page": 1,
+              "source_location": "QUADRO DE FATURAMENTO COMPLETO",
+              "columns": [
+                "QTD",
+                "PRECO",
+                "VALOR",
+                "PIS/COFINS",
+                "BASE_ICMS",
+                "ALIQ_ICMS",
+                "ICMS",
+                "TARIFA"
+              ],
+              "values": [
+                "16,437",
+                "0,37123",
+                "6,10",
+                "0,27",
+                "6,10",
+                "18%",
+                "1,10",
+                "0,28774"
+              ]
+            },
+            {
+              "label": "UFER FORA DE PONTA INDU KWH",
+              "page": 1,
+              "source_location": "QUADRO DE FATURAMENTO COMPLETO",
+              "columns": [
+                "QTD",
+                "PRECO",
+                "VALOR",
+                "PIS/COFINS",
+                "BASE_ICMS",
+                "ALIQ_ICMS",
+                "ICMS",
+                "TARIFA"
+              ],
+              "values": [
+                "27,619",
+                "0,37123",
+                "10,25",
+                "0,46",
+                "10,25",
+                "18%",
+                "1,85",
+                "0,28774"
+              ]
+            },
+            {
+              "label": "UFER MADRUGADA CAP KWH",
+              "page": 1,
+              "source_location": "QUADRO DE FATURAMENTO COMPLETO",
+              "columns": [
+                "QTD",
+                "PRECO",
+                "VALOR",
+                "PIS/COFINS",
+                "BASE_ICMS",
+                "ALIQ_ICMS",
+                "ICMS",
+                "TARIFA"
+              ],
+              "values": [
+                "7,283",
+                "0,37123",
+                "2,70",
+                "0,12",
+                "2,70",
+                "18%",
+                "0,49",
+                "0,28774"
+              ]
+            },
+            {
+              "label": "UFDR FORA DE PONTA KW",
+              "page": 1,
+              "source_location": "QUADRO DE FATURAMENTO COMPLETO",
+              "columns": [
+                "QTD",
+                "PRECO",
+                "VALOR",
+                "PIS/COFINS",
+                "BASE_ICMS",
+                "ALIQ_ICMS",
+                "ICMS",
+                "TARIFA"
+              ],
+              "values": [
+                "11,483",
+                "17,82549",
+                "204,69",
+                "9,19",
+                "204,69",
+                "18%",
+                "36,84",
+                "13,81654"
+              ]
+            },
+            {
+              "label": "DIC 01/2026",
+              "page": 1,
+              "source_location": "QUADRO DE FATURAMENTO COMPLETO",
+              "columns": [
+                "VALOR",
+                "PIS/COFINS",
+                "BASE_ICMS",
+                "ALIQ_ICMS",
+                "ICMS"
+              ],
+              "values": [
+                "-31,41",
+                "0,00",
+                "0,00",
+                "0%",
+                "0,00"
+              ]
+            }
+          ],
+          "total_paid_literal": "11.431,32",
+          "dmcr_literal": "1,250 KW"
+        },
+        "usage": {
+          "input_tokens": 631,
+          "output_tokens": 2127,
+          "thinking_tokens": null,
+          "output_including_thinking_bound": 2127,
+          "accounting_basis": "reported_total_minus_prompt_upper_bound"
+        },
+        "model_version": "gemini-3.5-flash-lite",
+        "provider_response": {
+          "candidates": [
+            {
+              "content": {
+                "parts": [
+                  {
+                    "text": "{\n  \"status\": \"read\",\n  \"rows\": [\n    {\n      \"label\": \"DEMANDA PONTA KW\",\n      \"page\": 1,\n      \"source_location\": \"QUADRO DE FATURAMENTO COMPLETO\",\n      \"columns\": [\"QTD\", \"PRECO\", \"VALOR\", \"PIS/COFINS\", \"BASE_ICMS\", \"ALIQ_ICMS\", \"ICMS\", \"TARIFA\"],\n      \"values\": [\"115,140\", \"26,91375\", \"3.098,85\", \"139,14\", \"3.098,85\", \"18%\", \"557,79\", \"20,86085\"]\n    },\n    {\n      \"label\": \"DEMANDA DE ULTRAPASSAGEM PONTA KW\",\n      \"page\": 1,\n      \"source_location\": \"QUADRO DE FATURAMENTO COMPLETO\",\n      \"columns\": [\"QTD\", \"PRECO\", \"VALOR\", \"PIS/COFINS\", \"BASE_ICMS\", \"ALIQ_ICMS\", \"ICMS\", \"TARIFA\"],\n      \"values\": [\"14,140\", \"53,82750\", \"761,12\", \"34,17\", \"761,12\", \"18%\", \"137,00\", \"41,72170\"]\n    },\n    {\n      \"label\": \"DEMANDA FORA DE PONTA KW\",\n      \"page\": 1,\n      \"source_location\": \"QUADRO DE FATURAMENTO COMPLETO\",\n      \"columns\": [\"QTD\", \"PRECO\", \"VALOR\", \"PIS/COFINS\", \"BASE_ICMS\", \"ALIQ_ICMS\", \"ICMS\", \"TARIFA\"],\n      \"values\": [\"198,360\", \"17,82549\", \"3.535,86\", \"158,76\", \"3.535,86\", \"18%\", \"636,45\", \"13,81654\"]\n    },\n    {\n      \"label\": \"DEMANDA DE ULTRAPASSAGEM FORA DE PONTA KW\",\n      \"page\": 1,\n      \"source_location\": \"QUADRO DE FATURAMENTO COMPLETO\",\n      \"columns\": [\"QTD\", \"PRECO\", \"VALOR\", \"PIS/COFINS\", \"BASE_ICMS\", \"ALIQ_ICMS\", \"ICMS\", \"TARIFA\"],\n      \"values\": [\"24,360\", \"35,65098\", \"868,46\", \"38,99\", \"868,46\", \"18%\", \"156,32\", \"27,63307\"]\n    },\n    {\n      \"label\": \"CONSUMO ATIVO PONTA TE KWH\",\n      \"page\": 1,\n      \"source_location\": \"QUADRO DE FATURAMENTO COMPLETO\",\n      \"columns\": [\"QTD\", \"PRECO\", \"VALOR\", \"PIS/COFINS\", \"BASE_ICMS\", \"ALIQ_ICMS\", \"ICMS\", \"TARIFA\"],\n      \"values\": [\"719,413\", \"0,37123\", \"267,07\", \"11,99\", \"267,07\", \"18%\", \"48,07\", \"0,28774\"]\n    },\n    {\n      \"label\": \"CONSUMO ATIVO PONTA TUSD KWH\",\n      \"page\": 1,\n      \"source_location\": \"QUADRO DE FATURAMENTO COMPLETO\",\n      \"columns\": [\"QTD\", \"PRECO\", \"VALOR\", \"PIS/COFINS\", \"BASE_ICMS\", \"ALIQ_ICMS\", \"ICMS\", \"TARIFA\"],\n      \"values\": [\"719,413\", \"0,84531\", \"608,13\", \"27,31\", \"608,13\", \"18%\", \"109,46\", \"0,65520\"]\n    },\n    {\n      \"label\": \"CONSUMO ATIVO FORA DE PONTA TE KWH\",\n      \"page\": 1,\n      \"source_location\": \"QUADRO DE FATURAMENTO COMPLETO\",\n      \"columns\": [\"QTD\", \"PRECO\", \"VALOR\", \"PIS/COFINS\", \"BASE_ICMS\", \"ALIQ_ICMS\", \"ICMS\", \"TARIFA\"],\n      \"values\": [\"3.811,729\", \"0,37123\", \"1.415,03\", \"63,53\", \"1.415,03\", \"18%\", \"254,71\", \"0,28774\"]\n    },\n    {\n      \"label\": \"CONSUMO ATIVO FORA DE PONTA TUSD KWH\",\n      \"page\": 1,\n      \"source_location\": \"QUADRO DE FATURAMENTO COMPLETO\",\n      \"columns\": [\"QTD\", \"PRECO\", \"VALOR\", \"PIS/COFINS\", \"BASE_ICMS\", \"ALIQ_ICMS\", \"ICMS\", \"TARIFA\"],\n      \"values\": [\"3.811,729\", \"0,17957\", \"684,47\", \"30,73\", \"684,47\", \"18%\", \"123,20\", \"0,13918\"]\n    },\n    {\n      \"label\": \"UFER PONTA INDU KWH\",\n      \"page\": 1,\n      \"source_location\": \"QUADRO DE FATURAMENTO COMPLETO\",\n      \"columns\": [\"QTD\", \"PRECO\", \"VALOR\", \"PIS/COFINS\", \"BASE_ICMS\", \"ALIQ_ICMS\", \"ICMS\", \"TARIFA\"],\n      \"values\": [\"16,437\", \"0,37123\", \"6,10\", \"0,27\", \"6,10\", \"18%\", \"1,10\", \"0,28774\"]\n    },\n    {\n      \"label\": \"UFER FORA DE PONTA INDU KWH\",\n      \"page\": 1,\n      \"source_location\": \"QUADRO DE FATURAMENTO COMPLETO\",\n      \"columns\": [\"QTD\", \"PRECO\", \"VALOR\", \"PIS/COFINS\", \"BASE_ICMS\", \"ALIQ_ICMS\", \"ICMS\", \"TARIFA\"],\n      \"values\": [\"27,619\", \"0,37123\", \"10,25\", \"0,46\", \"10,25\", \"18%\", \"1,85\", \"0,28774\"]\n    },\n    {\n      \"label\": \"UFER MADRUGADA CAP KWH\",\n      \"page\": 1,\n      \"source_location\": \"QUADRO DE FATURAMENTO COMPLETO\",\n      \"columns\": [\"QTD\", \"PRECO\", \"VALOR\", \"PIS/COFINS\", \"BASE_ICMS\", \"ALIQ_ICMS\", \"ICMS\", \"TARIFA\"],\n      \"values\": [\"7,283\", \"0,37123\", \"2,70\", \"0,12\", \"2,70\", \"18%\", \"0,49\", \"0,28774\"]\n    },\n    {\n      \"label\": \"UFDR FORA DE PONTA KW\",\n      \"page\": 1,\n      \"source_location\": \"QUADRO DE FATURAMENTO COMPLETO\",\n      \"columns\": [\"QTD\", \"PRECO\", \"VALOR\", \"PIS/COFINS\", \"BASE_ICMS\", \"ALIQ_ICMS\", \"ICMS\", \"TARIFA\"],\n      \"values\": [\"11,483\", \"17,82549\", \"204,69\", \"9,19\", \"204,69\", \"18%\", \"36,84\", \"13,81654\"]\n    },\n    {\n      \"label\": \"DIC 01/2026\",\n      \"page\": 1,\n      \"source_location\": \"QUADRO DE FATURAMENTO COMPLETO\",\n      \"columns\": [\"VALOR\", \"PIS/COFINS\", \"BASE_ICMS\", \"ALIQ_ICMS\", \"ICMS\"],\n      \"values\": [\"-31,41\", \"0,00\", \"0,00\", \"0%\", \"0,00\"]\n    }\n  ],\n  \"total_paid_literal\": \"11.431,32\",\n  \"dmcr_literal\": \"1,250 KW\"\n}",
+                    "thoughtSignature": "EqMBCqABAVjVB3sZgvK5fYzlh0SrHSFr98dZ0sQBBVlu5j9y+4keayf2+JRMPK0vhfKSsv5Dci793vmwY30vkcBvHU+CIb2DfkvQMRNvc7klZlGO7UQNOODPTaoVg+doFnz+QDbB46MgFpnbVsAV5sQEmA1ElbPUgvQsbibCHaHjEUoiB+PiOlXJMeeFflMX3K94ltSqnogsILyX8OAID46/ZDTs1w=="
+                  }
+                ],
+                "role": "model"
+              },
+              "finishReason": "STOP",
+              "index": 0
+            }
+          ],
+          "usageMetadata": {
+            "promptTokenCount": 631,
+            "candidatesTokenCount": 2127,
+            "totalTokenCount": 2758,
+            "promptTokensDetails": [
+              {
+                "modality": "IMAGE",
+                "tokenCount": 520
+              },
+              {
+                "modality": "TEXT",
+                "tokenCount": 111
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "modelVersion": "gemini-3.5-flash-lite",
+          "responseId": "X10da77LNbK3xdIPnvOvgQY"
+        },
+        "provider_http_ms": 5465
+      }
+    }
+  },
+  {
+    "id": 572,
+    "operation": "diagnostic-v29:ab9280cde71d79f2e913a888ac113935ec4bbc7db53e3ebbf4c84ee4e62bbb3f:v11r2-family-01-case-01:B:count",
+    "arm": "full",
+    "method": "countTokens",
+    "created": 1797086565.1815298,
+    "reserved_cost": "0",
+    "result": {
+      "success": true,
+      "operation": "count",
+      "cell": "v11r2-family-01-case-01:B",
+      "reply": {
+        "http_status": 200,
+        "input_tokens": 1298,
+        "provider_response": {
+          "totalTokens": 1298,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 1298
+            }
+          ]
+        },
+        "provider_http_ms": 330
+      }
+    }
+  },
+  {
+    "id": 573,
+    "operation": "diagnostic-v29:ab9280cde71d79f2e913a888ac113935ec4bbc7db53e3ebbf4c84ee4e62bbb3f:v11r2-family-01-case-01:B:generate",
+    "arm": "full",
+    "method": "generateContent",
+    "created": 1797086566.0458121,
+    "reserved_cost": "0.0136",
+    "result": {
+      "success": true,
+      "operation": "generate",
+      "cell": "v11r2-family-01-case-01:B",
+      "reply": {
+        "http_status": 200,
+        "finish_reason": "STOP",
+        "value": {
+          "status": "read",
+          "rows": [
+            {
+              "label": "DEMANDA PONTA KW",
+              "page": 1,
+              "source_location": "QUADRO DE FATURAMENTO COMPLETO",
+              "columns": [
+                "QTD",
+                "PRECO",
+                "VALOR",
+                "PIS/COFINS",
+                "BASE_ICMS",
+                "ALIQ_ICMS",
+                "ICMS",
+                "TARIFA"
+              ],
+              "values": [
+                "115,140",
+                "26,91375",
+                "3.098,85",
+                "139,14",
+                "3.098,85",
+                "18%",
+                "557,79",
+                "20,86085"
+              ]
+            },
+            {
+              "label": "DEMANDA DE ULTRAPASSAGEM PONTA KW",
+              "page": 1,
+              "source_location": "QUADRO DE FATURAMENTO COMPLETO",
+              "columns": [
+                "QTD",
+                "PRECO",
+                "VALOR",
+                "PIS/COFINS",
+                "BASE_ICMS",
+                "ALIQ_ICMS",
+                "ICMS",
+                "TARIFA"
+              ],
+              "values": [
+                "14,140",
+                "53,82750",
+                "761,12",
+                "34,17",
+                "761,12",
+                "18%",
+                "137,00",
+                "41,72170"
+              ]
+            },
+            {
+              "label": "DEMANDA FORA DE PONTA KW",
+              "page": 1,
+              "source_location": "QUADRO DE FATURAMENTO COMPLETO",
+              "columns": [
+                "QTD",
+                "PRECO",
+                "VALOR",
+                "PIS/COFINS",
+                "BASE_ICMS",
+                "ALIQ_ICMS",
+                "ICMS",
+                "TARIFA"
+              ],
+              "values": [
+                "198,360",
+                "17,82549",
+                "3.535,86",
+                "158,76",
+                "3.535,86",
+                "18%",
+                "636,45",
+                "13,81654"
+              ]
+            },
+            {
+              "label": "DEMANDA DE ULTRAPASSAGEM FORA DE PONTA KW",
+              "page": 1,
+              "source_location": "QUADRO DE FATURAMENTO COMPLETO",
+              "columns": [
+                "QTD",
+                "PRECO",
+                "VALOR",
+                "PIS/COFINS",
+                "BASE_ICMS",
+                "ALIQ_ICMS",
+                "ICMS",
+                "TARIFA"
+              ],
+              "values": [
+                "24,360",
+                "35,65098",
+                "868,46",
+                "38,99",
+                "868,46",
+                "18%",
+                "156,32",
+                "27,63307"
+              ]
+            },
+            {
+              "label": "CONSUMO ATIVO PONTA TE KWH",
+              "page": 1,
+              "source_location": "QUADRO DE FATURAMENTO COMPLETO",
+              "columns": [
+                "QTD",
+                "PRECO",
+                "VALOR",
+                "PIS/COFINS",
+                "BASE_ICMS",
+                "ALIQ_ICMS",
+                "ICMS",
+                "TARIFA"
+              ],
+              "values": [
+                "719,413",
+                "0,37123",
+                "267,07",
+                "11,99",
+                "267,07",
+                "18%",
+                "48,07",
+                "0,28774"
+              ]
+            },
+            {
+              "label": "CONSUMO ATIVO PONTA TUSD KWH",
+              "page": 1,
+              "source_location": "QUADRO DE FATURAMENTO COMPLETO",
+              "columns": [
+                "QTD",
+                "PRECO",
+                "VALOR",
+                "PIS/COFINS",
+                "BASE_ICMS",
+                "ALIQ_ICMS",
+                "ICMS",
+                "TARIFA"
+              ],
+              "values": [
+                "719,413",
+                "0,84531",
+                "608,13",
+                "27,31",
+                "608,13",
+                "18%",
+                "109,46",
+                "0,65520"
+              ]
+            },
+            {
+              "label": "CONSUMO ATIVO FORA DE PONTA TE KWH",
+              "page": 1,
+              "source_location": "QUADRO DE FATURAMENTO COMPLETO",
+              "columns": [
+                "QTD",
+                "PRECO",
+                "VALOR",
+                "PIS/COFINS",
+                "BASE_ICMS",
+                "ALIQ_ICMS",
+                "ICMS",
+                "TARIFA"
+              ],
+              "values": [
+                "3.811,729",
+                "0,37123",
+                "1.415,03",
+                "63,53",
+                "1.415,03",
+                "18%",
+                "254,71",
+                "0,28774"
+              ]
+            },
+            {
+              "label": "CONSUMO ATIVO FORA DE PONTA TUSD KWH",
+              "page": 1,
+              "source_location": "QUADRO DE FATURAMENTO COMPLETO",
+              "columns": [
+                "QTD",
+                "PRECO",
+                "VALOR",
+                "PIS/COFINS",
+                "BASE_ICMS",
+                "ALIQ_ICMS",
+                "ICMS",
+                "TARIFA"
+              ],
+              "values": [
+                "3.811,729",
+                "0,17957",
+                "684,47",
+                "30,73",
+                "684,47",
+                "18%",
+                "123,20",
+                "0,13918"
+              ]
+            },
+            {
+              "label": "UFER PONTA INDU KWH",
+              "page": 1,
+              "source_location": "QUADRO DE FATURAMENTO COMPLETO",
+              "columns": [
+                "QTD",
+                "PRECO",
+                "VALOR",
+                "PIS/COFINS",
+                "BASE_ICMS",
+                "ALIQ_ICMS",
+                "ICMS",
+                "TARIFA"
+              ],
+              "values": [
+                "16,437",
+                "0,37123",
+                "6,10",
+                "0,27",
+                "6,10",
+                "18%",
+                "1,10",
+                "0,28774"
+              ]
+            },
+            {
+              "label": "UFER FORA DE PONTA INDU KWH",
+              "page": 1,
+              "source_location": "QUADRO DE FATURAMENTO COMPLETO",
+              "columns": [
+                "QTD",
+                "PRECO",
+                "VALOR",
+                "PIS/COFINS",
+                "BASE_ICMS",
+                "ALIQ_ICMS",
+                "ICMS",
+                "TARIFA"
+              ],
+              "values": [
+                "27,619",
+                "0,37123",
+                "10,25",
+                "0,46",
+                "10,25",
+                "18%",
+                "1,85",
+                "0,28774"
+              ]
+            },
+            {
+              "label": "UFER MADRUGADA CAP KWH",
+              "page": 1,
+              "source_location": "QUADRO DE FATURAMENTO COMPLETO",
+              "columns": [
+                "QTD",
+                "PRECO",
+                "VALOR",
+                "PIS/COFINS",
+                "BASE_ICMS",
+                "ALIQ_ICMS",
+                "ICMS",
+                "TARIFA"
+              ],
+              "values": [
+                "7,283",
+                "0,37123",
+                "2,70",
+                "0,12",
+                "2,70",
+                "18%",
+                "0,49",
+                "0,28774"
+              ]
+            },
+            {
+              "label": "UFDR FORA DE PONTA KW",
+              "page": 1,
+              "source_location": "QUADRO DE FATURAMENTO COMPLETO",
+              "columns": [
+                "QTD",
+                "PRECO",
+                "VALOR",
+                "PIS/COFINS",
+                "BASE_ICMS",
+                "ALIQ_ICMS",
+                "ICMS",
+                "TARIFA"
+              ],
+              "values": [
+                "11,483",
+                "17,82549",
+                "204,69",
+                "9,19",
+                "204,69",
+                "18%",
+                "36,84",
+                "13,81654"
+              ]
+            },
+            {
+              "label": "DIC 01/2026",
+              "page": 1,
+              "source_location": "QUADRO DE FATURAMENTO COMPLETO",
+              "columns": [
+                "VALOR",
+                "PIS/COFINS",
+                "BASE_ICMS",
+                "ALIQ_ICMS",
+                "ICMS"
+              ],
+              "values": [
+                "-31,41",
+                "0,00",
+                "0,00",
+                "0%",
+                "0,00"
+              ]
+            }
+          ],
+          "total_paid_literal": "11.431,32",
+          "dmcr_literal": "1,250 KW"
+        },
+        "usage": {
+          "input_tokens": 1298,
+          "output_tokens": 2127,
+          "thinking_tokens": null,
+          "output_including_thinking_bound": 2127,
+          "accounting_basis": "reported_total_minus_prompt_upper_bound"
+        },
+        "model_version": "gemini-3.5-flash-lite",
+        "provider_response": {
+          "candidates": [
+            {
+              "content": {
+                "parts": [
+                  {
+                    "text": "{\n  \"status\": \"read\",\n  \"rows\": [\n    {\n      \"label\": \"DEMANDA PONTA KW\",\n      \"page\": 1,\n      \"source_location\": \"QUADRO DE FATURAMENTO COMPLETO\",\n      \"columns\": [\"QTD\", \"PRECO\", \"VALOR\", \"PIS/COFINS\", \"BASE_ICMS\", \"ALIQ_ICMS\", \"ICMS\", \"TARIFA\"],\n      \"values\": [\"115,140\", \"26,91375\", \"3.098,85\", \"139,14\", \"3.098,85\", \"18%\", \"557,79\", \"20,86085\"]\n    },\n    {\n      \"label\": \"DEMANDA DE ULTRAPASSAGEM PONTA KW\",\n      \"page\": 1,\n      \"source_location\": \"QUADRO DE FATURAMENTO COMPLETO\",\n      \"columns\": [\"QTD\", \"PRECO\", \"VALOR\", \"PIS/COFINS\", \"BASE_ICMS\", \"ALIQ_ICMS\", \"ICMS\", \"TARIFA\"],\n      \"values\": [\"14,140\", \"53,82750\", \"761,12\", \"34,17\", \"761,12\", \"18%\", \"137,00\", \"41,72170\"]\n    },\n    {\n      \"label\": \"DEMANDA FORA DE PONTA KW\",\n      \"page\": 1,\n      \"source_location\": \"QUADRO DE FATURAMENTO COMPLETO\",\n      \"columns\": [\"QTD\", \"PRECO\", \"VALOR\", \"PIS/COFINS\", \"BASE_ICMS\", \"ALIQ_ICMS\", \"ICMS\", \"TARIFA\"],\n      \"values\": [\"198,360\", \"17,82549\", \"3.535,86\", \"158,76\", \"3.535,86\", \"18%\", \"636,45\", \"13,81654\"]\n    },\n    {\n      \"label\": \"DEMANDA DE ULTRAPASSAGEM FORA DE PONTA KW\",\n      \"page\": 1,\n      \"source_location\": \"QUADRO DE FATURAMENTO COMPLETO\",\n      \"columns\": [\"QTD\", \"PRECO\", \"VALOR\", \"PIS/COFINS\", \"BASE_ICMS\", \"ALIQ_ICMS\", \"ICMS\", \"TARIFA\"],\n      \"values\": [\"24,360\", \"35,65098\", \"868,46\", \"38,99\", \"868,46\", \"18%\", \"156,32\", \"27,63307\"]\n    },\n    {\n      \"label\": \"CONSUMO ATIVO PONTA TE KWH\",\n      \"page\": 1,\n      \"source_location\": \"QUADRO DE FATURAMENTO COMPLETO\",\n      \"columns\": [\"QTD\", \"PRECO\", \"VALOR\", \"PIS/COFINS\", \"BASE_ICMS\", \"ALIQ_ICMS\", \"ICMS\", \"TARIFA\"],\n      \"values\": [\"719,413\", \"0,37123\", \"267,07\", \"11,99\", \"267,07\", \"18%\", \"48,07\", \"0,28774\"]\n    },\n    {\n      \"label\": \"CONSUMO ATIVO PONTA TUSD KWH\",\n      \"page\": 1,\n      \"source_location\": \"QUADRO DE FATURAMENTO COMPLETO\",\n      \"columns\": [\"QTD\", \"PRECO\", \"VALOR\", \"PIS/COFINS\", \"BASE_ICMS\", \"ALIQ_ICMS\", \"ICMS\", \"TARIFA\"],\n      \"values\": [\"719,413\", \"0,84531\", \"608,13\", \"27,31\", \"608,13\", \"18%\", \"109,46\", \"0,65520\"]\n    },\n    {\n      \"label\": \"CONSUMO ATIVO FORA DE PONTA TE KWH\",\n      \"page\": 1,\n      \"source_location\": \"QUADRO DE FATURAMENTO COMPLETO\",\n      \"columns\": [\"QTD\", \"PRECO\", \"VALOR\", \"PIS/COFINS\", \"BASE_ICMS\", \"ALIQ_ICMS\", \"ICMS\", \"TARIFA\"],\n      \"values\": [\"3.811,729\", \"0,37123\", \"1.415,03\", \"63,53\", \"1.415,03\", \"18%\", \"254,71\", \"0,28774\"]\n    },\n    {\n      \"label\": \"CONSUMO ATIVO FORA DE PONTA TUSD KWH\",\n      \"page\": 1,\n      \"source_location\": \"QUADRO DE FATURAMENTO COMPLETO\",\n      \"columns\": [\"QTD\", \"PRECO\", \"VALOR\", \"PIS/COFINS\", \"BASE_ICMS\", \"ALIQ_ICMS\", \"ICMS\", \"TARIFA\"],\n      \"values\": [\"3.811,729\", \"0,17957\", \"684,47\", \"30,73\", \"684,47\", \"18%\", \"123,20\", \"0,13918\"]\n    },\n    {\n      \"label\": \"UFER PONTA INDU KWH\",\n      \"page\": 1,\n      \"source_location\": \"QUADRO DE FATURAMENTO COMPLETO\",\n      \"columns\": [\"QTD\", \"PRECO\", \"VALOR\", \"PIS/COFINS\", \"BASE_ICMS\", \"ALIQ_ICMS\", \"ICMS\", \"TARIFA\"],\n      \"values\": [\"16,437\", \"0,37123\", \"6,10\", \"0,27\", \"6,10\", \"18%\", \"1,10\", \"0,28774\"]\n    },\n    {\n      \"label\": \"UFER FORA DE PONTA INDU KWH\",\n      \"page\": 1,\n      \"source_location\": \"QUADRO DE FATURAMENTO COMPLETO\",\n      \"columns\": [\"QTD\", \"PRECO\", \"VALOR\", \"PIS/COFINS\", \"BASE_ICMS\", \"ALIQ_ICMS\", \"ICMS\", \"TARIFA\"],\n      \"values\": [\"27,619\", \"0,37123\", \"10,25\", \"0,46\", \"10,25\", \"18%\", \"1,85\", \"0,28774\"]\n    },\n    {\n      \"label\": \"UFER MADRUGADA CAP KWH\",\n      \"page\": 1,\n      \"source_location\": \"QUADRO DE FATURAMENTO COMPLETO\",\n      \"columns\": [\"QTD\", \"PRECO\", \"VALOR\", \"PIS/COFINS\", \"BASE_ICMS\", \"ALIQ_ICMS\", \"ICMS\", \"TARIFA\"],\n      \"values\": [\"7,283\", \"0,37123\", \"2,70\", \"0,12\", \"2,70\", \"18%\", \"0,49\", \"0,28774\"]\n    },\n    {\n      \"label\": \"UFDR FORA DE PONTA KW\",\n      \"page\": 1,\n      \"source_location\": \"QUADRO DE FATURAMENTO COMPLETO\",\n      \"columns\": [\"QTD\", \"PRECO\", \"VALOR\", \"PIS/COFINS\", \"BASE_ICMS\", \"ALIQ_ICMS\", \"ICMS\", \"TARIFA\"],\n      \"values\": [\"11,483\", \"17,82549\", \"204,69\", \"9,19\", \"204,69\", \"18%\", \"36,84\", \"13,81654\"]\n    },\n    {\n      \"label\": \"DIC 01/2026\",\n      \"page\": 1,\n      \"source_location\": \"QUADRO DE FATURAMENTO COMPLETO\",\n      \"columns\": [\"VALOR\", \"PIS/COFINS\", \"BASE_ICMS\", \"ALIQ_ICMS\", \"ICMS\"],\n      \"values\": [\"-31,41\", \"0,00\", \"0,00\", \"0%\", \"0,00\"]\n    }\n  ],\n  \"total_paid_literal\": \"11.431,32\",\n  \"dmcr_literal\": \"1,250 KW\"\n}",
+                    "thoughtSignature": "EqQBCqEBAVjVB3vrXZFfDhm3g8wTM7cC7DR/CG4+wkqV5Zdxt/IrwLN7OXO5OUgvACFauHY5wtaQpDFWCWmox9RTG9AH6NSBMgOQ0IxZfALlt4z+1FGw+aTLi3vkjLTg5ILiaaJqwbsdOg3QuYsfrqK11Md0Mse9qcpUck2hqEF1ggcRJH/MwXCBAcb5u6kypuupdhZB/9VSGm001j+EQ9uURzhXL2c="
+                  }
+                ],
+                "role": "model"
+              },
+              "finishReason": "STOP",
+              "index": 0
+            }
+          ],
+          "usageMetadata": {
+            "promptTokenCount": 1298,
+            "candidatesTokenCount": 2127,
+            "totalTokenCount": 3425,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 1298
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "modelVersion": "gemini-3.5-flash-lite",
+          "responseId": "a10da7zbMfejuMYPnoG6sAI"
+        },
+        "provider_http_ms": 4561
+      }
+    }
+  },
+  {
+    "id": 574,
+    "operation": "diagnostic-v29:ab9280cde71d79f2e913a888ac113935ec4bbc7db53e3ebbf4c84ee4e62bbb3f:v11r2-family-01-case-01:C:count",
+    "arm": "full",
+    "method": "countTokens",
+    "created": 1797086576.2804413,
+    "reserved_cost": "0",
+    "result": {
+      "success": true,
+      "operation": "count",
+      "cell": "v11r2-family-01-case-01:C",
+      "reply": {
+        "http_status": 200,
+        "input_tokens": 1556,
+        "provider_response": {
+          "totalTokens": 1556,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 1556
+            }
+          ]
+        },
+        "provider_http_ms": 342
+      }
+    }
+  },
+  {
+    "id": 575,
+    "operation": "diagnostic-v29:ab9280cde71d79f2e913a888ac113935ec4bbc7db53e3ebbf4c84ee4e62bbb3f:v11r2-family-01-case-01:C:generate",
+    "arm": "full",
+    "method": "generateContent",
+    "created": 1797086578.0593843,
+    "reserved_cost": "0.0136",
+    "result": {
+      "success": true,
+      "operation": "generate",
+      "cell": "v11r2-family-01-case-01:C",
+      "reply": {
+        "http_status": 200,
+        "finish_reason": "STOP",
+        "value": {
+          "status": "classified",
+          "rows": [
+            {
+              "evidence_id": "reference:p1:l10",
+              "item_type": "measured_demand",
+              "nature": "not_applicable",
+              "slot": "peak",
+              "observed_component": "not_explicit",
+              "component_evidence_ids": []
+            },
+            {
+              "evidence_id": "reference:p1:l12",
+              "item_type": "demand_overrun",
+              "nature": "not_applicable",
+              "slot": "peak",
+              "observed_component": "not_explicit",
+              "component_evidence_ids": []
+            },
+            {
+              "evidence_id": "reference:p1:l14",
+              "item_type": "measured_demand",
+              "nature": "not_applicable",
+              "slot": "off_peak",
+              "observed_component": "not_explicit",
+              "component_evidence_ids": []
+            },
+            {
+              "evidence_id": "reference:p1:l16",
+              "item_type": "demand_overrun",
+              "nature": "not_applicable",
+              "slot": "off_peak",
+              "observed_component": "not_explicit",
+              "component_evidence_ids": []
+            },
+            {
+              "evidence_id": "reference:p1:l18",
+              "item_type": "active_consumption",
+              "nature": "not_applicable",
+              "slot": "peak",
+              "observed_component": "TE",
+              "component_evidence_ids": [
+                "reference:p1:l18"
+              ]
+            },
+            {
+              "evidence_id": "reference:p1:l20",
+              "item_type": "active_consumption",
+              "nature": "not_applicable",
+              "slot": "peak",
+              "observed_component": "TUSD",
+              "component_evidence_ids": [
+                "reference:p1:l20"
+              ]
+            },
+            {
+              "evidence_id": "reference:p1:l22",
+              "item_type": "active_consumption",
+              "nature": "not_applicable",
+              "slot": "off_peak",
+              "observed_component": "TE",
+              "component_evidence_ids": [
+                "reference:p1:l22"
+              ]
+            },
+            {
+              "evidence_id": "reference:p1:l24",
+              "item_type": "active_consumption",
+              "nature": "not_applicable",
+              "slot": "off_peak",
+              "observed_component": "TUSD",
+              "component_evidence_ids": [
+                "reference:p1:l24"
+              ]
+            },
+            {
+              "evidence_id": "reference:p1:l26",
+              "item_type": "reactive_energy_excess",
+              "nature": "inductive",
+              "slot": "peak",
+              "observed_component": "not_explicit",
+              "component_evidence_ids": []
+            },
+            {
+              "evidence_id": "reference:p1:l28",
+              "item_type": "reactive_energy_excess",
+              "nature": "inductive",
+              "slot": "off_peak",
+              "observed_component": "not_explicit",
+              "component_evidence_ids": []
+            },
+            {
+              "evidence_id": "reference:p1:l30",
+              "item_type": "reactive_energy_excess",
+              "nature": "capacitive",
+              "slot": "late_night_weekend",
+              "observed_component": "not_explicit",
+              "component_evidence_ids": []
+            },
+            {
+              "evidence_id": "reference:p1:l32",
+              "item_type": "reactive_demand_excess",
+              "nature": "unknown",
+              "slot": "off_peak",
+              "observed_component": "not_explicit",
+              "component_evidence_ids": []
+            },
+            {
+              "evidence_id": "reference:p1:l34",
+              "item_type": "other_charge",
+              "nature": "not_applicable",
+              "slot": "unknown",
+              "observed_component": "not_explicit",
+              "component_evidence_ids": []
+            },
+            {
+              "evidence_id": "reference:p1:l40",
+              "item_type": "technical_not_billable",
+              "nature": "not_applicable",
+              "slot": "unknown",
+              "observed_component": "not_explicit",
+              "component_evidence_ids": []
+            }
+          ]
+        },
+        "usage": {
+          "input_tokens": 1556,
+          "output_tokens": 1146,
+          "thinking_tokens": null,
+          "output_including_thinking_bound": 1146,
+          "accounting_basis": "reported_total_minus_prompt_upper_bound"
+        },
+        "model_version": "gemini-3.5-flash-lite",
+        "provider_response": {
+          "candidates": [
+            {
+              "content": {
+                "parts": [
+                  {
+                    "text": "{\n  \"status\": \"classified\",\n  \"rows\": [\n    {\n      \"evidence_id\": \"reference:p1:l10\",\n      \"item_type\": \"measured_demand\",\n      \"nature\": \"not_applicable\",\n      \"slot\": \"peak\",\n      \"observed_component\": \"not_explicit\",\n      \"component_evidence_ids\": []\n    },\n    {\n      \"evidence_id\": \"reference:p1:l12\",\n      \"item_type\": \"demand_overrun\",\n      \"nature\": \"not_applicable\",\n      \"slot\": \"peak\",\n      \"observed_component\": \"not_explicit\",\n      \"component_evidence_ids\": []\n    },\n    {\n      \"evidence_id\": \"reference:p1:l14\",\n      \"item_type\": \"measured_demand\",\n      \"nature\": \"not_applicable\",\n      \"slot\": \"off_peak\",\n      \"observed_component\": \"not_explicit\",\n      \"component_evidence_ids\": []\n    },\n    {\n      \"evidence_id\": \"reference:p1:l16\",\n      \"item_type\": \"demand_overrun\",\n      \"nature\": \"not_applicable\",\n      \"slot\": \"off_peak\",\n      \"observed_component\": \"not_explicit\",\n      \"component_evidence_ids\": []\n    },\n    {\n      \"evidence_id\": \"reference:p1:l18\",\n      \"item_type\": \"active_consumption\",\n      \"nature\": \"not_applicable\",\n      \"slot\": \"peak\",\n      \"observed_component\": \"TE\",\n      \"component_evidence_ids\": [\n        \"reference:p1:l18\"\n      ]\n    },\n    {\n      \"evidence_id\": \"reference:p1:l20\",\n      \"item_type\": \"active_consumption\",\n      \"nature\": \"not_applicable\",\n      \"slot\": \"peak\",\n      \"observed_component\": \"TUSD\",\n      \"component_evidence_ids\": [\n        \"reference:p1:l20\"\n      ]\n    },\n    {\n      \"evidence_id\": \"reference:p1:l22\",\n      \"item_type\": \"active_consumption\",\n      \"nature\": \"not_applicable\",\n      \"slot\": \"off_peak\",\n      \"observed_component\": \"TE\",\n      \"component_evidence_ids\": [\n        \"reference:p1:l22\"\n      ]\n    },\n    {\n      \"evidence_id\": \"reference:p1:l24\",\n      \"item_type\": \"active_consumption\",\n      \"nature\": \"not_applicable\",\n      \"slot\": \"off_peak\",\n      \"observed_component\": \"TUSD\",\n      \"component_evidence_ids\": [\n        \"reference:p1:l24\"\n      ]\n    },\n    {\n      \"evidence_id\": \"reference:p1:l26\",\n      \"item_type\": \"reactive_energy_excess\",\n      \"nature\": \"inductive\",\n      \"slot\": \"peak\",\n      \"observed_component\": \"not_explicit\",\n      \"component_evidence_ids\": []\n    },\n    {\n      \"evidence_id\": \"reference:p1:l28\",\n      \"item_type\": \"reactive_energy_excess\",\n      \"nature\": \"inductive\",\n      \"slot\": \"off_peak\",\n      \"observed_component\": \"not_explicit\",\n      \"component_evidence_ids\": []\n    },\n    {\n      \"evidence_id\": \"reference:p1:l30\",\n      \"item_type\": \"reactive_energy_excess\",\n      \"nature\": \"capacitive\",\n      \"slot\": \"late_night_weekend\",\n      \"observed_component\": \"not_explicit\",\n      \"component_evidence_ids\": []\n    },\n    {\n      \"evidence_id\": \"reference:p1:l32\",\n      \"item_type\": \"reactive_demand_excess\",\n      \"nature\": \"unknown\",\n      \"slot\": \"off_peak\",\n      \"observed_component\": \"not_explicit\",\n      \"component_evidence_ids\": []\n    },\n    {\n      \"evidence_id\": \"reference:p1:l34\",\n      \"item_type\": \"other_charge\",\n      \"nature\": \"not_applicable\",\n      \"slot\": \"unknown\",\n      \"observed_component\": \"not_explicit\",\n      \"component_evidence_ids\": []\n    },\n    {\n      \"evidence_id\": \"reference:p1:l40\",\n      \"item_type\": \"technical_not_billable\",\n      \"nature\": \"not_applicable\",\n      \"slot\": \"unknown\",\n      \"observed_component\": \"not_explicit\",\n      \"component_evidence_ids\": []\n    }\n  ]\n}",
+                    "thoughtSignature": "EqQBCqEBAVjVB3u+pPprQD2xh/cvFS8uDsOT+8FnoIRXyGbnQi2BZQ6Mfz+gWZP7yDd+sY+unyYyYjbsgkPrP3a3KWFbkOqirpIPRREkiFzunZlssOrehOJBDEo1DYh9CuhRHaN1R1bsPIJrvhPZM59jA71iG7jGt1bRLDh74ktZQgqwtCe8KouSJ5Lk1Z3w9U6TAPG+N6D4yGyIsALk4SEYaaIWOwQ="
+                  }
+                ],
+                "role": "model"
+              },
+              "finishReason": "STOP",
+              "index": 0
+            }
+          ],
+          "usageMetadata": {
+            "promptTokenCount": 1556,
+            "candidatesTokenCount": 1146,
+            "totalTokenCount": 2702,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 1556
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "modelVersion": "gemini-3.5-flash-lite",
+          "responseId": "d10da-e4NaOfuMYP1KXayQQ"
+        },
+        "provider_http_ms": 2735
+      }
+    }
+  },
+  {
+    "id": 576,
+    "operation": "diagnostic-v29:ab9280cde71d79f2e913a888ac113935ec4bbc7db53e3ebbf4c84ee4e62bbb3f:v11r2-family-01-case-01:D:count",
+    "arm": "full",
+    "method": "countTokens",
+    "created": 1797086586.3831642,
+    "reserved_cost": "0",
+    "result": {
+      "success": true,
+      "operation": "count",
+      "cell": "v11r2-family-01-case-01:D",
+      "reply": {
+        "http_status": 200,
+        "input_tokens": 1556,
+        "provider_response": {
+          "totalTokens": 1556,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 1556
+            }
+          ]
+        },
+        "provider_http_ms": 338
+      }
+    }
+  },
+  {
+    "id": 577,
+    "operation": "diagnostic-v29:ab9280cde71d79f2e913a888ac113935ec4bbc7db53e3ebbf4c84ee4e62bbb3f:v11r2-family-01-case-01:D:generate",
+    "arm": "full",
+    "method": "generateContent",
+    "created": 1797086589.9856994,
+    "reserved_cost": "0.0136",
+    "result": {
+      "success": true,
+      "operation": "generate",
+      "cell": "v11r2-family-01-case-01:D",
+      "reply": {
+        "http_status": 200,
+        "normalization_error": "Unterminated string starting at: line 17 column 7 (char 413)",
+        "provider_response": {
+          "candidates": [
+            {
+              "content": {
+                "parts": [
+                  {
+                    "text": "{\n  \"status\": \"classified\",\n  \"rows\": [\n    {\n      \"evidence_id\": \"reference:p1:l10\",\n      \"item_type\": \"measured_demand\",\n      \"nature\": \"not_applicable\",\n      \"slot\": \"peak\",\n      \"observed_component\": \"not_explicit\",\n      \"component_evidence_ids\": []\n    },\n    {\n      \"evidence_id\": \"reference:p1:l12\",\n      \"item_type\": \"demand_overrun\",\n      \"nature\": \"not_applicable\",\n      \"slot\": \"peak\",\n      \"observed",
+                    "thoughtSignature": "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"
+                  }
+                ],
+                "role": "model"
+              },
+              "finishReason": "MAX_TOKENS",
+              "index": 0
+            }
+          ],
+          "usageMetadata": {
+            "promptTokenCount": 1556,
+            "candidatesTokenCount": 145,
+            "totalTokenCount": 5542,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 1556
+              }
+            ],
+            "thoughtsTokenCount": 3841,
+            "serviceTier": "standard"
+          },
+          "modelVersion": "gemini-3.5-flash-lite",
+          "responseId": "g10da8-XNty0xdIPoMS9oAY"
+        },
+        "provider_http_ms": 9425
+      }
+    }
+  }
+]

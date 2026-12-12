@@ -6,7 +6,11 @@ import tempfile
 import extraction_poc_comparative_v21
 from decimal import Decimal
 from extraction_poc_completion_budget_v28 import route,approved_caps
+from poc_test_support import restore_historical_fixture
 class CompletionBudgetTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        restore_historical_fixture(Path(extraction_poc_comparative_v21.__file__).resolve().parent.parent)
     def authorization(self):
         root=Path(extraction_poc_comparative_v21.__file__).resolve().parent.parent
         return json.loads((root/'docs/phase-13.2-completion-cap-authorization-v28.json').read_text())

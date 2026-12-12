@@ -6,12 +6,17 @@ import tempfile
 import unittest
 import extraction_poc_comparative_v21
 from extraction_poc_matrix_v27 import Oracle,run,reading_contract,validate_reading,oracle_reading,reading_score
+from poc_test_support import HistoricalMatrixRoot
 ROOT=Path(extraction_poc_comparative_v21.__file__).resolve().parent.parent
 ASSETS=Path('/tmp/ecowatt-v22/assets')
 
 class MatrixTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
+        live_root=ROOT;fixture=HistoricalMatrixRoot(live_root)
+        cls.addClassCleanup(lambda:globals().__setitem__('ROOT',live_root))
+        cls.addClassCleanup(fixture.close)
+        globals()['ROOT']=fixture.root
         # Recreate only the four generation/development fixtures if temporary assets expired.
         if not all((ASSETS/(d['id']+'.pdf')).is_file() for d in Oracle(ROOT).reference['documents']):
             from extraction_poc_final_corpus_v11 import cases

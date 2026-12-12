@@ -1,0 +1,97 @@
+{
+  "version": "13.2-diagnostic-summary-v29",
+  "code_commit": "3c5aa77",
+  "authorization_commit": "db662e7",
+  "status": "stopped",
+  "stop_reason": "provider_response_normalization_failed",
+  "underlying_provider_stop": "MAX_TOKENS_on_HIGH_partial_JSON",
+  "new_requests": 9,
+  "request_ids": {
+    "first": 569,
+    "last": 577
+  },
+  "metadata": 1,
+  "counts": 4,
+  "generations": 4,
+  "http_statuses": [
+    200
+  ],
+  "retries": 0,
+  "ledger_before": 568,
+  "ledger_after": {
+    "attempts": 577,
+    "by_arm": {
+      "adaptive": 151,
+      "full": 198,
+      "historical": 4,
+      "shared_context": 224
+    },
+    "sha256": "2f2dbec57ab63bd0bf62d6014ad9d0251fe109b3c17d68a7346dbdb455799ffc",
+    "reserved_cost_equivalent_usd": "4.7192",
+    "interrupted": 0,
+    "paused": false
+  },
+  "history_568_preserved": true,
+  "history_568_sha256": "37ae9251c2f04b7dbbe616410c768b4e20052d86a5218cecb1f6eabd03d1b839",
+  "phase_state": {
+    "next": 9,
+    "pending": null,
+    "consumed": true
+  },
+  "authorization_consumed": true,
+  "unused_phase_requests_not_reusable": 24,
+  "approved_caps": {
+    "global_provider": 1100,
+    "arm": 600
+  },
+  "attribution_after": {
+    "integral": 310,
+    "adaptive": 263
+  },
+  "new_api_equivalent_reservation_usd": "0.0544",
+  "equivalent_from_reported_new_generation_tokens_usd": "0.0249773",
+  "reported_generation_prompt_tokens": 5041,
+  "reported_generation_candidate_tokens": 5545,
+  "reported_generation_total_tokens": 14427,
+  "new_local_equivalent_usd": "0.000043826527",
+  "real_billing_verified": false,
+  "free_tier_expected": true,
+  "model_versions": [
+    "gemini-3.5-flash-lite"
+  ],
+  "scored_cells": 3,
+  "fully_exact_cells_under_frozen_contract": 0,
+  "unique_documents_inferred": 1,
+  "verdes_scans_hybrid_not_inferred": true,
+  "patterns_admitted": 0,
+  "financial_calculations": 0,
+  "architecture_approved": false,
+  "future_comparison_493_projection": {
+    "global_provider": 1070,
+    "integral": 551,
+    "adaptive": 516,
+    "authorized": false
+  },
+  "limitations": [
+    "One already-observed Azul native generation invoice, not independent evaluation.",
+    "A/B exact billing cells but frozen DMCR full-line convention not met.",
+    "C has three safe unknown fields; no canonical admission.",
+    "D truncated, no valid HIGH classification score.",
+    "No causal Free Tier inference or financial/architecture acceptance."
+  ],
+  "evidence_sha256": {
+    "phase-13.2-diagnostic-results-v29.json.gz": "84c082cc3d9b44004aaaf3330beed114eaf0deff8c46748fd795a242dfbba96c",
+    "phase-13.2-matrix-test-source-v27.py.gz": "5136f89dcc9b94fd82477eb71a5e80fd58e96a18d6cc2362f78eadaebd7d8231",
+    "phase-13.2-diagnostic-attempts-v29.json": "1f16027c7e7d497afe376317914051529f320b7945da495b88ad61f20c140bcf",
+    "phase-13.2-diagnostic-audit-v29.json": "bee197f1838b473c6a6ecaa1d5a55d1baf3a0231434f0920b32fa2390432f56d"
+  },
+  "verification": {
+    "before_execution_docs_tests_passed": 599,
+    "after_execution_tests_total": 599,
+    "after_execution_tests_passed": 598,
+    "after_execution_tests_skipped": 1,
+    "historical_test_fixture_isolation_updated": true,
+    "frozen_v29_code_and_inputs_unchanged": true,
+    "preexisting_untracked_files_preserved": 51
+  }
+}
