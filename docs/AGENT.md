@@ -4,20 +4,23 @@ Sistema web que lê faturas de energia do Grupo A (suporte atual ENEL) e simula 
 
 ## Spec
 - `PROJECT_SPEC.md` é a fonte da verdade (fases, tarefas, regras). Não duplique seu conteúdo aqui.
-- Ao receber "faça a Fase N": leia só a seção 0, a Fase N e as seções citadas em `Ref:`. Não leia o arquivo inteiro.
+- Ao receber uma tarefa, leia a seção 0, a tarefa solicitada e as seções citadas em `Ref:`. Leia [HYBRID_EXTRACTION.md](HYBRID_EXTRACTION.md) quando atuar na Fase 13. Consulte os aprendizados históricos somente quando pertinentes; não percorra toda a antiga PoC.
 - Se este arquivo e o spec divergirem, vale o spec.
 
 ## Retomada do projeto
 - Leia a seção 0 do spec e o início da fase solicitada para conferir o estado atual. Fase 11 encerrada no escopo local até 11.5; Fase 12 encerrada no escopo entregue até 12.2. Implantação e pendências finais estão na Fase 15.
-- As tarefas **12.1 e 12.2** foram concluídas; métricas, linha de base, metas e comparação de ambientes estão no README e nos JSONs de desempenho em `docs/`. Próxima tarefa **13.1**. Fase 13: extração adaptativa e multimodal; 13.2 é prova de conceito com decisão explícita antes de implementar definitivamente. Fase 14: desempenho, concorrência e controle operacional. Fase 15: implantação.
+- As tarefas **12.1 e 12.2** foram concluídas; métricas no README e JSONs em `docs/`. Branch ativa prevista `fase-13-hibrida`; `fase-12` é a referência e `fase-13` o arquivo histórico. Próxima tarefa **13.1**, com regressão ainda pendente. Fase 13: leitura convencional primeiro, LLM auxiliar somente em falha elegível, não geração automática de padrões. As Fases 14 e 15 preservam desempenho e implantação; Fase 16 opcional.
 - Ambiente ativo desde 22/11/2026: `/home/vpr/projetos/EcoWatt`, no sistema de arquivos Linux do WSL. Execute as próximas tarefas nessa pasta. A origem em `/mnt/c/users/virgi/documents/projetos/ecowatt` foi preservada, com seus servidores parados. PostgreSQL continua no mesmo container/volume; os 19 jobs pendentes foram mantidos, sem consumir a fila original durante a validação. O roteiro e a ferramenta opt-in de cópia estão no README e em `docs/wsl_workspace.py`.
 - O estado descrito no spec distingue código existente de comportamento planejado: ainda há leitura/cálculo síncronos no fluxo individual e trava exclusiva no OCR. Não afirmar suporte a cinco usuários simultâneos sem o teste de carga previsto.
-- Em um novo chat: “Leia docs/AGENT.md e a seção 0 de docs/PROJECT_SPEC.md. Inicie exclusivamente a tarefa 13.1, seguindo as referências e os critérios de teste; preserve o trabalho local existente e as regras de cálculo.”
+- Em novo chat: “Leia AGENTS.md, docs/AGENT.md e a seção 0 do spec. Execute exclusivamente 13.1, preserve a fase 12 e o trabalho local, teste em ambiente isolado, sem chamadas externas nem código de produção; pare e apresente evidências.”
 
 ## Fluxo
-- Uma tarefa por vez, na ordem. Em tarefas com vários arquivos, use plan mode e espere aprovação.
+- Uma tarefa por vez, na ordem e somente mediante solicitação. Em tarefas com vários arquivos, apresente plano e espere aprovação. Ao terminar, pare e aguarde autorização para a próxima tarefa; não suponha que autorização documental autoriza implementação.
+- Antes de editar, confira branch, `git status` e alterações locais; não faça reset, force push, exclusão de branches, merge ou migração destrutiva sem aprovação.
+- Priorize funções existentes e testes pequenos com hipótese explícita. Não multiplique scripts e versões de tentativas; se houver bloqueio, registre a causa e proponha alternativa antes de continuar.
+- Fase 13: mocks primeiro; chamadas externas (inclusive gratuitas) exigem autorização específica, limites, privacidade e critérios definidos antes. A flag fica desligada por padrão.
 - Marque `[x]` no `PROJECT_SPEC.md` só depois de implementar **e** o teste da tarefa passar.
-- Faça commit ao concluir cada tarefa.
+- Faça commit ao concluir cada tarefa autorizada, após conferir diff e testes; não altere `main`, `fase-12` ou a branch histórica `fase-13`.
 - No fim de cada fase, resuma o que foi feito e sugira `/clear` antes da próxima.
 
 ## Testes
@@ -41,9 +44,9 @@ O "como testar" de cada tarefa está na linha `Teste:` do spec. Regras gerais:
 ## Regras fixas
 - Código, pastas, tabelas, métodos e comentários em inglês. Interface, mensagens e relatórios em português (BR). Responda ao usuário em português.
 - Dinheiro sempre em decimal, nunca float. Parâmetros regulatórios vêm da tabela `regulatory_parameters`, nunca do código.
-- Originais de faturas ficam apenas em temporário privado durante processamento e novas tentativas; apagar após sucesso, falha definitiva ou cancelamento. Não armazenar originais, texto integral ou dados pessoais na biblioteca de padrões.
+- Originais de faturas ficam apenas em temporário privado durante processamento e novas tentativas; apagar após sucesso, falha definitiva ou cancelamento. Não implementar biblioteca global de padrões na Fase 13. Não armazenar originais, texto integral, prompts/respostas integrais ou dados pessoais em logs/cache compartilhado.
 - SQL só com bindings; validação em Form Requests; autorização por policies; nunca commitar `.env`.
 - Laravel e React rodam sem container no desenvolvimento; só o PostgreSQL usa Docker.
 - Orçamento etapa 2 (tarefa 10.3): já autorizado e concluído no spec; mudanças de escopo continuam exigindo instrução do usuário.
-- Não altere as regras de cálculo (RC) nem as decisões D1 a D24 sem confirmar com o usuário. Plano B é preferencial, não homologado; não avance além de 13.2 sem aprovação explícita. Não envie faturas reais a terceiros nem faça chamadas pagas sem avaliação de privacidade e orçamento/autorização pertinentes.
+- Não altere as regras de cálculo (RC) nem as decisões D1 a D24 sem confirmar com o usuário. Opção B simplificada é a direção aprovada, não homologada. Não avance entre tarefas sem autorização explícita. Não faça chamadas externas gratuitas ou pagas, nem envie faturas reais a terceiros sem autorização específica e avaliação de privacidade pertinente.
 - Tarifas da ANEEL são sem tributos: converter para a base da fatura só pelo fator `k` (RC-1c). Nunca usar percentual fixo entre Azul e Verde.

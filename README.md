@@ -6,13 +6,18 @@ Sistema web para análise de faturas de energia do Grupo A. O repositório cont�
 
 A fonte da verdade é [docs/PROJECT_SPEC.md](docs/PROJECT_SPEC.md); as instruções de execução ficam em [docs/AGENT.md](docs/AGENT.md).
 
-Em 21/11/2026, a **Fase 11 foi encerrada no escopo local entregue até 11.5**. Em 26/11/2026, a **Fase 12 foi encerrada no escopo entregue até 12.2**, preservando medições e transferindo tarefas pendentes. O próximo passo é **13.1 — diagnóstico e avaliação tecnológica**. Fase 13: extração inteligente, adaptativa e multimodal, com Plano B preferencial condicionado à prova de conceito 13.2 e aprovação explícita. Fase 14: desempenho, concorrência e controle operacional (incluindo protocolo único e limites de custos). Fase 15: implantação e pendências finais. Os detalhes e testes ficam no [spec](docs/PROJECT_SPEC.md). Nenhuma dessas novas tarefas foi implementada nesta revisão documental.
+Em 21/11/2026, a **Fase 11 foi encerrada no escopo local até 11.5**; em 26/11/2026, a **Fase 12 foi encerrada no escopo até 12.2**. A continuidade aprovada é a branch `fase-13-hibrida`, criada a partir da `fase-12`; a antiga `fase-13` permanece como histórico experimental. O próximo passo é **13.1 — reestruturação e regressão da base**. Esta atualização é documental; as tarefas da nova fase não estão implementadas nem homologadas.
 
-No estado atual, o envio individual lê cada documento durante a requisição e o cálculo das faturas salvas também ocorre pela API. O OCR permite uma leitura por vez por host/volume e pode responder que está ocupado. A fila `database` já existe para o fluxo antigo em lote e o e-mail do fluxo atual. A tarefa 12.1 entregou a instrumentação opcional e a linha de base sintética documentadas abaixo. A tarefa 12.2 validou a cópia para o sistema de arquivos Linux do WSL. As próximas fases preveem LLM sob demanda para layouts desconhecidos ou falhas de leitura, padrões declarativos homologados reutilizados por PDF/OCR, biblioteca central sem dados pessoais, leitura assíncrona, concorrência controlada, eliminação de trabalho repetido, avaliação do cálculo, cache, testes com 1/3/5 usuários simultâneos e preparação de desempenho para produção. A leitura atual continua operacional; cálculos permanecem determinísticos. Essas próximas tarefas permanecem pendentes; não houve teste de carga que comprove cinco usuários simultâneos.
+- [Especificação oficial e tarefas](docs/PROJECT_SPEC.md)
+- [Orientações de trabalho do Codex](docs/AGENT.md)
+- [Arquitetura híbrida e limites](docs/HYBRID_EXTRACTION.md)
+- [Aprendizados dos experimentos anteriores](docs/PHASE_13_LESSONS.md)
 
-Para retomar em outro chat:
+A leitura atual continua operacional, com leitor ENEL, PDF texto e OCR local. O envio individual ainda lê cada documento durante a requisição e o cálculo das faturas salvas ocorre pela API; OCR permite uma leitura por vez por host/volume. A fila `database` existe para o fluxo antigo em lote e e-mail. A nova Fase 13 prevê leitura convencional primeiro e Gemini auxiliar em falha elegível, com validação determinística do JSON; sem criação automática de padrões ou ampliação comercial de distribuidoras sem homologação. A Fase 14 mantém desempenho, concorrência, custos, teste com 1/3/5 usuários e filas; a Fase 15 trata implantação; Fase 16 é opcional. Não há comprovação de cinco usuários simultâneos, nem autorização de chamadas externas neste replanejamento.
 
-> Leia docs/AGENT.md e a seção 0 de docs/PROJECT_SPEC.md. Inicie exclusivamente a Fase 13 pela tarefa 13.1, seguindo as referências e os critérios de teste; preserve o trabalho local existente e as regras de cálculo.
+Para retomar no VS Code (após guardar alterações locais e conferir a branch):
+
+> Leia AGENTS.md, docs/AGENT.md e a seção 0 de docs/PROJECT_SPEC.md. Execute exclusivamente a tarefa 13.1: confira o diff documental e valide a regressão da fase 12 em ambiente isolado. Não altere código de produção, não chame a API Gemini, não consuma a fila ou banco reais e não avance à 13.2 sem autorização. Apresente resultados, skips e pendências.
 
 ## Atualização de EnerDiag para EcoWatt
 
@@ -142,7 +147,7 @@ npm audit
 
 ## OCR de faturas — entrega local da etapa 11.5
 
-A Fase 11 está encerrada nesse recorte. As instruções abaixo descrevem a instalação e as limitações locais atuais; a evolução adaptativa pertence à Fase 13, otimizações à Fase 14 e implantação/validação final à Fase 15, conforme o [spec](docs/PROJECT_SPEC.md).
+A Fase 11 está encerrada nesse recorte. As instruções abaixo descrevem a instalação e as limitações locais atuais; a evolução híbrida simplificada pertence à Fase 13, otimizações à Fase 14 e implantação/validação final à Fase 15, conforme o [spec](docs/PROJECT_SPEC.md).
 
 O seletor aceita PDF, PNG e JPEG. PDFs mantêm a leitura nativa pelo Smalot; Tesseract local apoia leituras incompletas e processa imagens. Instale no Ubuntu/Debian antes de iniciar a API e o worker:
 
