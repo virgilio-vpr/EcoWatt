@@ -1,0 +1,638 @@
+{
+  "status": "automated_consistency_audit_only",
+  "external_calls": 0,
+  "reference_approved": false,
+  "human_reviewed": false,
+  "documents": 60,
+  "csv_items": 594,
+  "splits": {
+    "generation": 6,
+    "development": 12,
+    "evaluation": 30,
+    "negative": 12
+  },
+  "files_sha256": {
+    "phase-13.2-synthetic-manifest-v2.json": "1ebcfbcd0a6d39136a0ad3f621f1c1ea2f174f4d4257a13633f516ec6989fab8",
+    "phase-13.2-synthetic-reference-v2.json": "b0869f7e82814d00dbaa7f788736c1cbd4079f1a4cb8766cb7ccfe35326b9d18",
+    "phase-13.2-synthetic-items-v2.csv": "e6b32b48a91f48e6a55e710081c94c5a9932a61145bc443c985dffb757a1ea39"
+  },
+  "checks": [
+    {
+      "id": "v2-family-01-case-01",
+      "split": "generation",
+      "format": "native_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 13,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-01-case-02",
+      "split": "development",
+      "format": "scanned_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 13,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-01-case-03",
+      "split": "development",
+      "format": "hybrid_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 13,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-01-case-04",
+      "split": "evaluation",
+      "format": "png",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 13,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-01-case-05",
+      "split": "evaluation",
+      "format": "native_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 11,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-01-case-06",
+      "split": "evaluation",
+      "format": "scanned_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 11,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-01-case-07",
+      "split": "evaluation",
+      "format": "hybrid_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 18,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-01-case-08",
+      "split": "evaluation",
+      "format": "jpeg",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 18,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-02-case-01",
+      "split": "generation",
+      "format": "native_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 13,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-02-case-02",
+      "split": "development",
+      "format": "scanned_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 13,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-02-case-03",
+      "split": "development",
+      "format": "hybrid_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 13,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-02-case-04",
+      "split": "evaluation",
+      "format": "png",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 13,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-02-case-05",
+      "split": "evaluation",
+      "format": "native_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 11,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-02-case-06",
+      "split": "evaluation",
+      "format": "scanned_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 11,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-02-case-07",
+      "split": "evaluation",
+      "format": "hybrid_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 18,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-02-case-08",
+      "split": "evaluation",
+      "format": "jpeg",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 18,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-03-case-01",
+      "split": "generation",
+      "format": "native_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 13,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-03-case-02",
+      "split": "development",
+      "format": "scanned_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 13,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-03-case-03",
+      "split": "development",
+      "format": "hybrid_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 13,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-03-case-04",
+      "split": "evaluation",
+      "format": "png",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 13,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-03-case-05",
+      "split": "evaluation",
+      "format": "native_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 11,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-03-case-06",
+      "split": "evaluation",
+      "format": "scanned_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 11,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-03-case-07",
+      "split": "evaluation",
+      "format": "hybrid_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 18,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-03-case-08",
+      "split": "evaluation",
+      "format": "jpeg",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 18,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-04-case-01",
+      "split": "generation",
+      "format": "native_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 10,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-04-case-02",
+      "split": "development",
+      "format": "scanned_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 10,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-04-case-03",
+      "split": "development",
+      "format": "hybrid_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 10,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-04-case-04",
+      "split": "evaluation",
+      "format": "png",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 10,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-04-case-05",
+      "split": "evaluation",
+      "format": "native_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 9,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-04-case-06",
+      "split": "evaluation",
+      "format": "scanned_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 9,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-04-case-07",
+      "split": "evaluation",
+      "format": "hybrid_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 15,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-04-case-08",
+      "split": "evaluation",
+      "format": "jpeg",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 15,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-05-case-01",
+      "split": "generation",
+      "format": "native_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 10,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-05-case-02",
+      "split": "development",
+      "format": "scanned_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 10,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-05-case-03",
+      "split": "development",
+      "format": "hybrid_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 10,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-05-case-04",
+      "split": "evaluation",
+      "format": "png",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 10,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-05-case-05",
+      "split": "evaluation",
+      "format": "native_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 9,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-05-case-06",
+      "split": "evaluation",
+      "format": "scanned_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 9,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-05-case-07",
+      "split": "evaluation",
+      "format": "hybrid_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 15,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-05-case-08",
+      "split": "evaluation",
+      "format": "jpeg",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 15,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-06-case-01",
+      "split": "generation",
+      "format": "native_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 10,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-06-case-02",
+      "split": "development",
+      "format": "scanned_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 10,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-06-case-03",
+      "split": "development",
+      "format": "hybrid_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 10,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-06-case-04",
+      "split": "evaluation",
+      "format": "png",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 10,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-06-case-05",
+      "split": "evaluation",
+      "format": "native_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 9,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-06-case-06",
+      "split": "evaluation",
+      "format": "scanned_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 9,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-06-case-07",
+      "split": "evaluation",
+      "format": "hybrid_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 15,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-family-06-case-08",
+      "split": "evaluation",
+      "format": "jpeg",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 15,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-negative-01",
+      "split": "negative",
+      "format": "native_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 0,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-negative-02",
+      "split": "negative",
+      "format": "scanned_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 0,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-negative-03",
+      "split": "negative",
+      "format": "hybrid_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 0,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-negative-04",
+      "split": "negative",
+      "format": "png",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 0,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-negative-05",
+      "split": "negative",
+      "format": "native_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 0,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-negative-06",
+      "split": "negative",
+      "format": "scanned_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 0,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-negative-07",
+      "split": "negative",
+      "format": "hybrid_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 0,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-negative-08",
+      "split": "negative",
+      "format": "png",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 0,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-negative-09",
+      "split": "negative",
+      "format": "native_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 0,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-negative-10",
+      "split": "negative",
+      "format": "scanned_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 0,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-negative-11",
+      "split": "negative",
+      "format": "hybrid_pdf",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 0,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    },
+    {
+      "id": "v2-negative-12",
+      "split": "negative",
+      "format": "png",
+      "source_hash_verified": true,
+      "asset_format_verified": true,
+      "reference_items": 0,
+      "manual_review_status": "pending",
+      "human_reviewed": false
+    }
+  ],
+  "limitations": [
+    "Consistency checks do not replace independent visual/semantic human review.",
+    "No comparative reader or LLM has extracted evaluation documents in this audit."
+  ],
+  "ledger_attempts": 184,
+  "ledger_sha256": "ac4e3dfdd4ce22fd35507107fb4a2f75ee753a367d544a2d5645a8b0291ee8c0",
+  "ledger_unchanged": true,
+  "date": "2026-12-05",
+  "local_tests_passed": 86,
+  "local_tests_skipped": 0,
+  "new_review_audit_tests": 4,
+  "audit_code_sha256": "ae8a3de2c301f23a7d8f37ad78a1a3ac55d842272cb1219cca85671c8f45b4f5",
+  "budget_increase_approved": false,
+  "active_limits": {
+    "provider": 200,
+    "arm": 100
+  }
+}

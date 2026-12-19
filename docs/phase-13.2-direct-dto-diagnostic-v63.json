@@ -1,0 +1,146 @@
+{
+  "http_status": 200,
+  "guard_status": "rejected",
+  "guard_reason": "canonical_contract_validation_failed",
+  "guard_diagnostic": "missing_or_duplicate_critical_item",
+  "contract_error": "missing_or_duplicate_critical_item",
+  "field_differences": [
+    {
+      "field": "items/idle_demand/demand/off_peak/not_applicable//1/pis_cofins_amount",
+      "observed": "0.00",
+      "expected": "36.64"
+    },
+    {
+      "field": "items/idle_demand/demand/off_peak/not_applicable//1/quantity",
+      "observed": "36.640",
+      "expected": null
+    },
+    {
+      "field": "items/idle_demand/demand/peak/not_applicable//1/pis_cofins_amount",
+      "observed": "0.00",
+      "expected": "31.35"
+    },
+    {
+      "field": "items/idle_demand/demand/peak/not_applicable//1/quantity",
+      "observed": "31.350",
+      "expected": null
+    },
+    {
+      "field": "items/metered_demand/demand/off_peak/not_applicable//1/amount",
+      "observed": null,
+      "expected": "0.00"
+    },
+    {
+      "field": "items/metered_demand/demand/off_peak/not_applicable//1/icms_amount",
+      "observed": null,
+      "expected": "0.00"
+    },
+    {
+      "field": "items/metered_demand/demand/off_peak/not_applicable//1/icms_base",
+      "observed": null,
+      "expected": "0.00"
+    },
+    {
+      "field": "items/metered_demand/demand/off_peak/not_applicable//1/icms_rate",
+      "observed": null,
+      "expected": "0.0000"
+    },
+    {
+      "field": "items/metered_demand/demand/off_peak/not_applicable//1/item_type",
+      "observed": null,
+      "expected": "metered_demand"
+    },
+    {
+      "field": "items/metered_demand/demand/off_peak/not_applicable//1/pis_cofins_amount",
+      "observed": null,
+      "expected": "0.00"
+    },
+    {
+      "field": "items/metered_demand/demand/off_peak/not_applicable//1/quantity",
+      "observed": null,
+      "expected": "154.840"
+    },
+    {
+      "field": "items/metered_demand/demand/off_peak/not_applicable//1/reactive_nature",
+      "observed": null,
+      "expected": "not_applicable"
+    },
+    {
+      "field": "items/metered_demand/demand/off_peak/not_applicable//1/tariff_component",
+      "observed": null,
+      "expected": "demand"
+    },
+    {
+      "field": "items/metered_demand/demand/off_peak/not_applicable//1/time_slot",
+      "observed": null,
+      "expected": "off_peak"
+    },
+    {
+      "field": "items/metered_demand/demand/off_peak/not_applicable//1/unit",
+      "observed": null,
+      "expected": "kW"
+    },
+    {
+      "field": "items/metered_demand/demand/peak/not_applicable//1/amount",
+      "observed": null,
+      "expected": "0.00"
+    },
+    {
+      "field": "items/metered_demand/demand/peak/not_applicable//1/icms_amount",
+      "observed": null,
+      "expected": "0.00"
+    },
+    {
+      "field": "items/metered_demand/demand/peak/not_applicable//1/icms_base",
+      "observed": null,
+      "expected": "0.00"
+    },
+    {
+      "field": "items/metered_demand/demand/peak/not_applicable//1/icms_rate",
+      "observed": null,
+      "expected": "0.0000"
+    },
+    {
+      "field": "items/metered_demand/demand/peak/not_applicable//1/item_type",
+      "observed": null,
+      "expected": "metered_demand"
+    },
+    {
+      "field": "items/metered_demand/demand/peak/not_applicable//1/pis_cofins_amount",
+      "observed": null,
+      "expected": "0.00"
+    },
+    {
+      "field": "items/metered_demand/demand/peak/not_applicable//1/quantity",
+      "observed": null,
+      "expected": "90.850"
+    },
+    {
+      "field": "items/metered_demand/demand/peak/not_applicable//1/reactive_nature",
+      "observed": null,
+      "expected": "not_applicable"
+    },
+    {
+      "field": "items/metered_demand/demand/peak/not_applicable//1/tariff_component",
+      "observed": null,
+      "expected": "demand"
+    },
+    {
+      "field": "items/metered_demand/demand/peak/not_applicable//1/time_slot",
+      "observed": null,
+      "expected": "peak"
+    },
+    {
+      "field": "items/metered_demand/demand/peak/not_applicable//1/unit",
+      "observed": null,
+      "expected": "kW"
+    }
+  ],
+  "date": "2026-12-15",
+  "version": "13.2-direct-dto-diagnostic-v63",
+  "original_report": "phase-13.2-direct-dto-report-v63.json",
+  "original_report_sha256": "1b0f634fc8f0f472679016ffe580425ed7be7bdde0d3e064596021256b78420a",
+  "source_response_preserved": true,
+  "new_external_calls": 0,
+  "explanation": "Unidades passaram ao refinamento de schema, mas a resposta omitiu as duas leituras tecnicas e colocou tributos em quantidade de demanda ociosa. Nenhum reparo nem admissao."
+}

@@ -10,3 +10,6 @@
 CHANGELOG.md export-ignore
 .styleci.yml export-ignore
 *.pdf binary
+
+# Frozen synthetic corpus: preserve the recorded byte hash and line endings.
+docs/phase-13.2-synthetic-items-v2.csv -text -eol whitespace=cr-at-eol

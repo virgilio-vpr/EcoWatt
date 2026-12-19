@@ -1,0 +1,39 @@
+{
+  "version": "13.2-live-authorization-v2",
+  "date": "2026-12-05",
+  "authorized_by": "user",
+  "user_message": "Autorizo",
+  "approved_proposal": "Exploratory synthetic-only Gemini Free Tier comparison; cumulative provider limit 400 and arm limit 200; global monetary budget USD 20 unchanged.",
+  "scope": "exploratory_synthetic_comparison_only",
+  "external_round_authorized": true,
+  "free_tier_confirmed": true,
+  "limits": {
+    "provider": 400,
+    "arm": 200,
+    "global_requests": 600,
+    "input_tokens": 12000,
+    "output_tokens": 4000
+  },
+  "budget_usd": {
+    "global": "20.00",
+    "api_reserved": "15.00",
+    "local_estimate": "3.00",
+    "charges_reserve": "2.00"
+  },
+  "paid_service_authorized": false,
+  "real_invoices_authorized": false,
+  "architecture_approved": false,
+  "advance_to_13_3_authorized": false,
+  "blind_evaluation_claim_allowed": false,
+  "independent_reference_approval": false,
+  "ledger_attempts_at_authorization": 184,
+  "ledger_sha256_at_authorization": "ac4e3dfdd4ce22fd35507107fb4a2f75ee753a367d544a2d5645a8b0291ee8c0",
+  "reference_files_sha256": {
+    "phase-13.2-synthetic-manifest-v2.json": "1ebcfbcd0a6d39136a0ad3f621f1c1ea2f174f4d4257a13633f516ec6989fab8",
+    "phase-13.2-synthetic-reference-v2.json": "b0869f7e82814d00dbaa7f788736c1cbd4079f1a4cb8766cb7ccfe35326b9d18",
+    "phase-13.2-synthetic-items-v2.csv": "e6b32b48a91f48e6a55e710081c94c5a9932a61145bc443c985dffb757a1ea39"
+  },
+  "technical_review_sha256": "2a5dc6101399f57ca0e373f07dfb90a3de1a0cf630281f70afee3f1181b30e38",
+  "protocol_amendment_sha256": "95bfa7ca2694168e7cf394db8b7da5cf3bbfc50ceac3148af48e1f6e08e9c25f",
+  "ledger_initial_rows_sha256": "37105520dae69dc22065ec7f2ab1807a02a236f06c8e15574380c23f08d229f9"
+}

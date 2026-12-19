@@ -1,0 +1,595 @@
+document_id,item_type,tariff_component,time_slot,reactive_nature,quantity,unit,unit_price_taxed,tariff_rate,amount,pis_cofins_amount,icms_base,icms_rate,icms_amount,source_label
+v2-family-01-case-01,contracted_demand,demand,peak,not_applicable,83.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-01-case-01,measured_demand,demand,peak,not_applicable,52.290,kW,16.37291,12.69064,856.14,38.44,856.14,0.1800,154.11,DEMANDA PONTA
+v2-family-01-case-01,contracted_demand,demand,off_peak,not_applicable,137.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-01-case-01,measured_demand,demand,off_peak,not_applicable,86.310,kW,18.47608,14.32081,1594.67,71.60,1594.67,0.1800,287.04,DEMANDA FORA DE PONTA
+v2-family-01-case-01,active_consumption,energy_tusd,peak,not_applicable,317.219,kWh,0.67231,0.52111,213.27,9.58,213.27,0.1800,38.39,CONSUMO ATIVO PONTA TUSD
+v2-family-01-case-01,active_consumption,energy_te,peak,not_applicable,317.219,kWh,0.31973,0.24782,101.42,4.55,101.42,0.1800,18.26,CONSUMO ATIVO PONTA TE
+v2-family-01-case-01,active_consumption,energy_tusd,off_peak,not_applicable,1853.637,kWh,0.13719,0.10634,254.30,11.42,254.30,0.1800,45.77,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-01-case-01,active_consumption,energy_te,off_peak,not_applicable,1853.637,kWh,0.31973,0.24782,592.66,26.61,592.66,0.1800,106.68,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-01-case-01,idle_demand,demand,off_peak,not_applicable,,kW,,,767.97,42.05,767.97,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-01-case-01,idle_demand,demand,peak,not_applicable,,kW,,,412.31,22.58,412.31,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-01-case-01,other_charge,other,not_applicable,not_applicable,,,,,-23.17,0.00,0.00,0.0000,0.00,DIC 01/2025
+v2-family-01-case-01,metered_demand,demand,peak,not_applicable,52.290,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-01-case-01,metered_demand,demand,off_peak,not_applicable,86.310,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-01-case-02,contracted_demand,demand,peak,not_applicable,83.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-01-case-02,measured_demand,demand,peak,not_applicable,64.740,kW,16.37291,12.69064,1059.98,47.59,1059.98,0.1800,190.80,DEMANDA PONTA
+v2-family-01-case-02,contracted_demand,demand,off_peak,not_applicable,137.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-01-case-02,measured_demand,demand,off_peak,not_applicable,106.860,kW,18.47608,14.32081,1974.35,88.65,1974.35,0.1800,355.38,DEMANDA FORA DE PONTA
+v2-family-01-case-02,active_consumption,energy_tusd,peak,not_applicable,336.232,kWh,0.67231,0.52111,226.05,10.15,226.05,0.1800,40.69,CONSUMO ATIVO PONTA TUSD
+v2-family-01-case-02,active_consumption,energy_te,peak,not_applicable,336.232,kWh,0.31973,0.24782,107.50,4.83,107.50,0.1800,19.35,CONSUMO ATIVO PONTA TE
+v2-family-01-case-02,active_consumption,energy_tusd,off_peak,not_applicable,1872.650,kWh,0.13719,0.10634,256.91,11.54,256.91,0.1800,46.24,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-01-case-02,active_consumption,energy_te,off_peak,not_applicable,1872.650,kWh,0.31973,0.24782,598.74,26.88,598.74,0.1800,107.77,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-01-case-02,idle_demand,demand,peak,not_applicable,,kW,,,245.15,13.42,245.15,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-01-case-02,idle_demand,demand,off_peak,not_applicable,,kW,,,456.63,25.00,456.63,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-01-case-02,other_charge,other,not_applicable,not_applicable,,,,,-24.30,0.00,0.00,0.0000,0.00,DIC 02/2025
+v2-family-01-case-02,metered_demand,demand,peak,not_applicable,64.740,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-01-case-02,metered_demand,demand,off_peak,not_applicable,106.860,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-01-case-03,contracted_demand,demand,peak,not_applicable,83.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-01-case-03,measured_demand,demand,peak,not_applicable,75.530,kW,16.37291,12.69064,1236.65,55.53,1236.65,0.1800,222.60,DEMANDA PONTA
+v2-family-01-case-03,contracted_demand,demand,off_peak,not_applicable,137.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-01-case-03,measured_demand,demand,off_peak,not_applicable,124.670,kW,18.47608,14.32081,2303.41,103.42,2303.41,0.1800,414.61,DEMANDA FORA DE PONTA
+v2-family-01-case-03,active_consumption,energy_tusd,peak,not_applicable,355.245,kWh,0.67231,0.52111,238.83,10.72,238.83,0.1800,42.99,CONSUMO ATIVO PONTA TUSD
+v2-family-01-case-03,active_consumption,energy_te,peak,not_applicable,355.245,kWh,0.31973,0.24782,113.58,5.10,113.58,0.1800,20.44,CONSUMO ATIVO PONTA TE
+v2-family-01-case-03,active_consumption,energy_tusd,off_peak,not_applicable,1891.663,kWh,0.13719,0.10634,259.52,11.65,259.52,0.1800,46.71,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-01-case-03,active_consumption,energy_te,off_peak,not_applicable,1891.663,kWh,0.31973,0.24782,604.82,27.16,604.82,0.1800,108.87,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-01-case-03,idle_demand,demand,off_peak,not_applicable,,kW,,,186.80,10.23,186.80,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-01-case-03,idle_demand,demand,peak,not_applicable,,kW,,,100.29,5.49,100.29,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-01-case-03,other_charge,other,not_applicable,not_applicable,,,,,-25.43,0.00,0.00,0.0000,0.00,DIC 03/2025
+v2-family-01-case-03,metered_demand,demand,peak,not_applicable,75.530,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-01-case-03,metered_demand,demand,off_peak,not_applicable,124.670,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-01-case-04,contracted_demand,demand,peak,not_applicable,83.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-01-case-04,measured_demand,demand,peak,not_applicable,47.310,kW,16.37291,12.69064,774.60,34.78,774.60,0.1800,139.43,DEMANDA PONTA
+v2-family-01-case-04,contracted_demand,demand,off_peak,not_applicable,137.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-01-case-04,measured_demand,demand,off_peak,not_applicable,78.090,kW,18.47608,14.32081,1442.80,64.78,1442.80,0.1800,259.70,DEMANDA FORA DE PONTA
+v2-family-01-case-04,active_consumption,energy_tusd,peak,not_applicable,374.258,kWh,0.67231,0.52111,251.62,11.30,251.62,0.1800,45.29,CONSUMO ATIVO PONTA TUSD
+v2-family-01-case-04,active_consumption,energy_te,peak,not_applicable,374.258,kWh,0.31973,0.24782,119.66,5.37,119.66,0.1800,21.54,CONSUMO ATIVO PONTA TE
+v2-family-01-case-04,active_consumption,energy_tusd,off_peak,not_applicable,1910.676,kWh,0.13719,0.10634,262.13,11.77,262.13,0.1800,47.18,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-01-case-04,active_consumption,energy_te,off_peak,not_applicable,1910.676,kWh,0.31973,0.24782,610.90,27.43,610.90,0.1800,109.96,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-01-case-04,idle_demand,demand,peak,not_applicable,,kW,,,479.17,26.24,479.17,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-01-case-04,idle_demand,demand,off_peak,not_applicable,,kW,,,892.51,48.87,892.51,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-01-case-04,other_charge,other,not_applicable,not_applicable,,,,,-26.56,0.00,0.00,0.0000,0.00,DIC 04/2025
+v2-family-01-case-04,metered_demand,demand,peak,not_applicable,47.310,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-01-case-04,metered_demand,demand,off_peak,not_applicable,78.090,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-01-case-05,contracted_demand,demand,peak,not_applicable,83.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-01-case-05,measured_demand,demand,peak,not_applicable,83.000,kW,16.37291,12.69064,1358.95,61.02,1358.95,0.1800,244.61,DEMANDA PONTA
+v2-family-01-case-05,contracted_demand,demand,off_peak,not_applicable,137.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-01-case-05,measured_demand,demand,off_peak,not_applicable,137.000,kW,18.47608,14.32081,2531.22,113.65,2531.22,0.1800,455.62,DEMANDA FORA DE PONTA
+v2-family-01-case-05,active_consumption,energy_tusd,peak,not_applicable,393.271,kWh,0.67231,0.52111,264.40,11.87,264.40,0.1800,47.59,CONSUMO ATIVO PONTA TUSD
+v2-family-01-case-05,active_consumption,energy_te,peak,not_applicable,393.271,kWh,0.31973,0.24782,125.74,5.65,125.74,0.1800,22.63,CONSUMO ATIVO PONTA TE
+v2-family-01-case-05,active_consumption,energy_tusd,off_peak,not_applicable,1929.689,kWh,0.13719,0.10634,264.73,11.89,264.73,0.1800,47.65,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-01-case-05,active_consumption,energy_te,off_peak,not_applicable,1929.689,kWh,0.31973,0.24782,616.98,27.70,616.98,0.1800,111.06,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-01-case-05,other_charge,other,not_applicable,not_applicable,,,,,-27.69,0.00,0.00,0.0000,0.00,DIC 05/2025
+v2-family-01-case-05,metered_demand,demand,peak,not_applicable,83.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-01-case-05,metered_demand,demand,off_peak,not_applicable,137.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-01-case-06,contracted_demand,demand,peak,not_applicable,83.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-01-case-06,measured_demand,demand,peak,not_applicable,87.150,kW,16.37291,12.69064,1426.90,64.07,1426.90,0.1800,256.84,DEMANDA PONTA
+v2-family-01-case-06,contracted_demand,demand,off_peak,not_applicable,137.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-01-case-06,measured_demand,demand,off_peak,not_applicable,143.850,kW,18.47608,14.32081,2657.78,119.33,2657.78,0.1800,478.40,DEMANDA FORA DE PONTA
+v2-family-01-case-06,active_consumption,energy_tusd,peak,not_applicable,412.284,kWh,0.67231,0.52111,277.18,12.45,277.18,0.1800,49.89,CONSUMO ATIVO PONTA TUSD
+v2-family-01-case-06,active_consumption,energy_te,peak,not_applicable,412.284,kWh,0.31973,0.24782,131.82,5.92,131.82,0.1800,23.73,CONSUMO ATIVO PONTA TE
+v2-family-01-case-06,active_consumption,energy_tusd,off_peak,not_applicable,1948.702,kWh,0.13719,0.10634,267.34,12.00,267.34,0.1800,48.12,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-01-case-06,active_consumption,energy_te,off_peak,not_applicable,1948.702,kWh,0.31973,0.24782,623.06,27.98,623.06,0.1800,112.15,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-01-case-06,other_charge,other,not_applicable,not_applicable,,,,,-28.82,0.00,0.00,0.0000,0.00,DIC 06/2025
+v2-family-01-case-06,metered_demand,demand,peak,not_applicable,87.150,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-01-case-06,metered_demand,demand,off_peak,not_applicable,143.850,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-01-case-07,contracted_demand,demand,peak,not_applicable,83.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-01-case-07,measured_demand,demand,peak,not_applicable,92.960,kW,16.37291,12.69064,1522.03,68.34,1522.03,0.1800,273.97,DEMANDA PONTA
+v2-family-01-case-07,demand_overrun,demand,peak,not_applicable,9.960,kW,32.74582,25.38129,326.15,14.64,326.15,0.1800,58.71,DEMANDA DE ULTRAPASSAGEM PONTA
+v2-family-01-case-07,contracted_demand,demand,off_peak,not_applicable,137.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-01-case-07,measured_demand,demand,off_peak,not_applicable,153.440,kW,18.47608,14.32081,2834.97,127.29,2834.97,0.1800,510.29,DEMANDA FORA DE PONTA
+v2-family-01-case-07,demand_overrun,demand,off_peak,not_applicable,16.440,kW,36.95216,28.64162,607.49,27.28,607.49,0.1800,109.35,DEMANDA DE ULTRAPASSAGEM FORA DE PONTA
+v2-family-01-case-07,active_consumption,energy_tusd,peak,not_applicable,431.297,kWh,0.67231,0.52111,289.97,13.02,289.97,0.1800,52.19,CONSUMO ATIVO PONTA TUSD
+v2-family-01-case-07,active_consumption,energy_te,peak,not_applicable,431.297,kWh,0.31973,0.24782,137.90,6.19,137.90,0.1800,24.82,CONSUMO ATIVO PONTA TE
+v2-family-01-case-07,active_consumption,energy_tusd,off_peak,not_applicable,1967.715,kWh,0.13719,0.10634,269.95,12.12,269.95,0.1800,48.59,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-01-case-07,active_consumption,energy_te,off_peak,not_applicable,1967.715,kWh,0.31973,0.24782,629.14,28.25,629.14,0.1800,113.25,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-01-case-07,other_charge,other,not_applicable,not_applicable,,,,,-29.95,0.00,0.00,0.0000,0.00,DIC 07/2025
+v2-family-01-case-07,reactive_energy_excess,energy_te,peak,inductive,17.319,kWh,0.31973,0.24782,5.54,0.25,5.54,0.1800,1.00,UFER PONTA INDU
+v2-family-01-case-07,reactive_energy_excess,energy_te,off_peak,inductive,29.713,kWh,0.31973,0.24782,9.50,0.43,9.50,0.1800,1.71,UFER FORA DE PONTA INDU
+v2-family-01-case-07,reactive_energy_excess,energy_te,late_night_weekend,capacitive,8.117,kWh,0.31973,0.24782,2.60,0.12,2.60,0.1800,0.47,UFER MADRUGADA CAP
+v2-family-01-case-07,reactive_demand_excess,demand,off_peak,not_applicable,7.317,kW,18.47608,14.32081,135.19,6.07,135.19,0.1800,24.33,DUR FORA DE PONTA
+v2-family-01-case-07,other_charge,other,not_applicable,not_applicable,,,,,37.19,0.00,0.00,0.0000,0.00,COSIP - SAO PAULO - MUNICIPAL
+v2-family-01-case-07,metered_demand,demand,peak,not_applicable,92.960,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-01-case-07,metered_demand,demand,off_peak,not_applicable,153.440,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-01-case-08,contracted_demand,demand,peak,not_applicable,83.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-01-case-08,measured_demand,demand,peak,not_applicable,69.720,kW,16.37291,12.69064,1141.52,51.25,1141.52,0.1800,205.47,DEMANDA PONTA
+v2-family-01-case-08,contracted_demand,demand,off_peak,not_applicable,137.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-01-case-08,measured_demand,demand,off_peak,not_applicable,115.080,kW,18.47608,14.32081,2126.23,95.47,2126.23,0.1800,382.72,DEMANDA FORA DE PONTA
+v2-family-01-case-08,active_consumption,energy_tusd,peak,not_applicable,450.310,kWh,0.67231,0.52111,302.75,13.59,302.75,0.1800,54.50,CONSUMO ATIVO PONTA TUSD
+v2-family-01-case-08,active_consumption,energy_te,peak,not_applicable,450.310,kWh,0.31973,0.24782,143.98,6.46,143.98,0.1800,25.92,CONSUMO ATIVO PONTA TE
+v2-family-01-case-08,active_consumption,energy_tusd,off_peak,not_applicable,1986.728,kWh,0.13719,0.10634,272.56,12.24,272.56,0.1800,49.06,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-01-case-08,active_consumption,energy_te,off_peak,not_applicable,1986.728,kWh,0.31973,0.24782,635.22,28.52,635.22,0.1800,114.34,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-01-case-08,idle_demand,demand,peak,not_applicable,,kW,,,178.29,9.76,178.29,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-01-case-08,idle_demand,demand,off_peak,not_applicable,,kW,,,332.10,18.18,332.10,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-01-case-08,other_charge,other,not_applicable,not_applicable,,,,,-31.08,0.00,0.00,0.0000,0.00,DIC 08/2025
+v2-family-01-case-08,reactive_energy_excess,energy_te,peak,inductive,17.319,kWh,0.31973,0.24782,5.54,0.25,5.54,0.1800,1.00,UFER PONTA INDU
+v2-family-01-case-08,reactive_energy_excess,energy_te,off_peak,inductive,29.713,kWh,0.31973,0.24782,9.50,0.43,9.50,0.1800,1.71,UFER FORA DE PONTA INDU
+v2-family-01-case-08,reactive_energy_excess,energy_te,late_night_weekend,capacitive,8.117,kWh,0.31973,0.24782,2.60,0.12,2.60,0.1800,0.47,UFER MADRUGADA CAP
+v2-family-01-case-08,reactive_demand_excess,demand,off_peak,not_applicable,7.317,kW,18.47608,14.32081,135.19,6.07,135.19,0.1800,24.33,DUR FORA DE PONTA
+v2-family-01-case-08,other_charge,other,not_applicable,not_applicable,,,,,37.19,0.00,0.00,0.0000,0.00,COSIP - SAO PAULO - MUNICIPAL
+v2-family-01-case-08,metered_demand,demand,peak,not_applicable,69.720,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-01-case-08,metered_demand,demand,off_peak,not_applicable,115.080,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-02-case-01,contracted_demand,demand,peak,not_applicable,94.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-02-case-01,measured_demand,demand,peak,not_applicable,59.220,kW,17.37291,13.46574,1028.82,46.19,1028.82,0.1800,185.19,DEMANDA PONTA
+v2-family-02-case-01,contracted_demand,demand,off_peak,not_applicable,150.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-02-case-01,measured_demand,demand,off_peak,not_applicable,94.500,kW,19.47608,15.09591,1840.49,82.64,1840.49,0.1800,331.29,DEMANDA FORA DE PONTA
+v2-family-02-case-01,active_consumption,energy_tusd,peak,not_applicable,348.336,kWh,0.67231,0.52111,234.19,10.52,234.19,0.1800,42.15,CONSUMO ATIVO PONTA TUSD
+v2-family-02-case-01,active_consumption,energy_te,peak,not_applicable,348.336,kWh,0.31973,0.24782,111.37,5.00,111.37,0.1800,20.05,CONSUMO ATIVO PONTA TE
+v2-family-02-case-01,active_consumption,energy_tusd,off_peak,not_applicable,1884.754,kWh,0.13719,0.10634,258.57,11.61,258.57,0.1800,46.54,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-02-case-01,active_consumption,energy_te,off_peak,not_applicable,1884.754,kWh,0.31973,0.24782,602.61,27.06,602.61,0.1800,108.47,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-02-case-01,idle_demand,demand,off_peak,not_applicable,,kW,,,886.36,48.53,886.36,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-02-case-01,idle_demand,demand,peak,not_applicable,,kW,,,495.47,27.13,495.47,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-02-case-01,other_charge,other,not_applicable,not_applicable,,,,,-24.17,0.00,0.00,0.0000,0.00,DIC 01/2025
+v2-family-02-case-01,metered_demand,demand,peak,not_applicable,59.220,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-02-case-01,metered_demand,demand,off_peak,not_applicable,94.500,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-02-case-02,contracted_demand,demand,peak,not_applicable,94.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-02-case-02,measured_demand,demand,peak,not_applicable,73.320,kW,17.37291,13.46574,1273.78,57.19,1273.78,0.1800,229.28,DEMANDA PONTA
+v2-family-02-case-02,contracted_demand,demand,off_peak,not_applicable,150.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-02-case-02,measured_demand,demand,off_peak,not_applicable,117.000,kW,19.47608,15.09591,2278.70,102.31,2278.70,0.1800,410.17,DEMANDA FORA DE PONTA
+v2-family-02-case-02,active_consumption,energy_tusd,peak,not_applicable,367.349,kWh,0.67231,0.52111,246.97,11.09,246.97,0.1800,44.45,CONSUMO ATIVO PONTA TUSD
+v2-family-02-case-02,active_consumption,energy_te,peak,not_applicable,367.349,kWh,0.31973,0.24782,117.45,5.27,117.45,0.1800,21.14,CONSUMO ATIVO PONTA TE
+v2-family-02-case-02,active_consumption,energy_tusd,off_peak,not_applicable,1903.767,kWh,0.13719,0.10634,261.18,11.73,261.18,0.1800,47.01,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-02-case-02,active_consumption,energy_te,off_peak,not_applicable,1903.767,kWh,0.31973,0.24782,608.69,27.33,608.69,0.1800,109.56,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-02-case-02,idle_demand,demand,peak,not_applicable,,kW,,,294.60,16.13,294.60,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-02-case-02,idle_demand,demand,off_peak,not_applicable,,kW,,,527.02,28.86,527.02,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-02-case-02,other_charge,other,not_applicable,not_applicable,,,,,-25.30,0.00,0.00,0.0000,0.00,DIC 02/2025
+v2-family-02-case-02,metered_demand,demand,peak,not_applicable,73.320,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-02-case-02,metered_demand,demand,off_peak,not_applicable,117.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-02-case-03,contracted_demand,demand,peak,not_applicable,94.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-02-case-03,measured_demand,demand,peak,not_applicable,85.540,kW,17.37291,13.46574,1486.08,66.72,1486.08,0.1800,267.49,DEMANDA PONTA
+v2-family-02-case-03,contracted_demand,demand,off_peak,not_applicable,150.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-02-case-03,measured_demand,demand,off_peak,not_applicable,136.500,kW,19.47608,15.09591,2658.48,119.37,2658.48,0.1800,478.53,DEMANDA FORA DE PONTA
+v2-family-02-case-03,active_consumption,energy_tusd,peak,not_applicable,386.362,kWh,0.67231,0.52111,259.76,11.66,259.76,0.1800,46.76,CONSUMO ATIVO PONTA TUSD
+v2-family-02-case-03,active_consumption,energy_te,peak,not_applicable,386.362,kWh,0.31973,0.24782,123.53,5.55,123.53,0.1800,22.24,CONSUMO ATIVO PONTA TE
+v2-family-02-case-03,active_consumption,energy_tusd,off_peak,not_applicable,1922.780,kWh,0.13719,0.10634,263.79,11.84,263.79,0.1800,47.48,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-02-case-03,active_consumption,energy_te,off_peak,not_applicable,1922.780,kWh,0.31973,0.24782,614.77,27.60,614.77,0.1800,110.66,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-02-case-03,idle_demand,demand,off_peak,not_applicable,,kW,,,215.60,11.81,215.60,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-02-case-03,idle_demand,demand,peak,not_applicable,,kW,,,120.52,6.60,120.52,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-02-case-03,other_charge,other,not_applicable,not_applicable,,,,,-26.43,0.00,0.00,0.0000,0.00,DIC 03/2025
+v2-family-02-case-03,metered_demand,demand,peak,not_applicable,85.540,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-02-case-03,metered_demand,demand,off_peak,not_applicable,136.500,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-02-case-04,contracted_demand,demand,peak,not_applicable,94.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-02-case-04,measured_demand,demand,peak,not_applicable,53.580,kW,17.37291,13.46574,930.84,41.79,930.84,0.1800,167.55,DEMANDA PONTA
+v2-family-02-case-04,contracted_demand,demand,off_peak,not_applicable,150.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-02-case-04,measured_demand,demand,off_peak,not_applicable,85.500,kW,19.47608,15.09591,1665.20,74.77,1665.20,0.1800,299.74,DEMANDA FORA DE PONTA
+v2-family-02-case-04,active_consumption,energy_tusd,peak,not_applicable,405.375,kWh,0.67231,0.52111,272.54,12.24,272.54,0.1800,49.06,CONSUMO ATIVO PONTA TUSD
+v2-family-02-case-04,active_consumption,energy_te,peak,not_applicable,405.375,kWh,0.31973,0.24782,129.61,5.82,129.61,0.1800,23.33,CONSUMO ATIVO PONTA TE
+v2-family-02-case-04,active_consumption,energy_tusd,off_peak,not_applicable,1941.793,kWh,0.13719,0.10634,266.39,11.96,266.39,0.1800,47.95,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-02-case-04,active_consumption,energy_te,off_peak,not_applicable,1941.793,kWh,0.31973,0.24782,620.85,27.88,620.85,0.1800,111.75,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-02-case-04,idle_demand,demand,peak,not_applicable,,kW,,,575.81,31.53,575.81,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-02-case-04,idle_demand,demand,off_peak,not_applicable,,kW,,,1030.09,56.40,1030.09,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-02-case-04,other_charge,other,not_applicable,not_applicable,,,,,-27.56,0.00,0.00,0.0000,0.00,DIC 04/2025
+v2-family-02-case-04,metered_demand,demand,peak,not_applicable,53.580,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-02-case-04,metered_demand,demand,off_peak,not_applicable,85.500,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-02-case-05,contracted_demand,demand,peak,not_applicable,94.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-02-case-05,measured_demand,demand,peak,not_applicable,94.000,kW,17.37291,13.46574,1633.05,73.32,1633.05,0.1800,293.95,DEMANDA PONTA
+v2-family-02-case-05,contracted_demand,demand,off_peak,not_applicable,150.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-02-case-05,measured_demand,demand,off_peak,not_applicable,150.000,kW,19.47608,15.09591,2921.41,131.17,2921.41,0.1800,525.85,DEMANDA FORA DE PONTA
+v2-family-02-case-05,active_consumption,energy_tusd,peak,not_applicable,424.388,kWh,0.67231,0.52111,285.32,12.81,285.32,0.1800,51.36,CONSUMO ATIVO PONTA TUSD
+v2-family-02-case-05,active_consumption,energy_te,peak,not_applicable,424.388,kWh,0.31973,0.24782,135.69,6.09,135.69,0.1800,24.42,CONSUMO ATIVO PONTA TE
+v2-family-02-case-05,active_consumption,energy_tusd,off_peak,not_applicable,1960.806,kWh,0.13719,0.10634,269.00,12.08,269.00,0.1800,48.42,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-02-case-05,active_consumption,energy_te,off_peak,not_applicable,1960.806,kWh,0.31973,0.24782,626.93,28.15,626.93,0.1800,112.85,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-02-case-05,other_charge,other,not_applicable,not_applicable,,,,,-28.69,0.00,0.00,0.0000,0.00,DIC 05/2025
+v2-family-02-case-05,metered_demand,demand,peak,not_applicable,94.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-02-case-05,metered_demand,demand,off_peak,not_applicable,150.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-02-case-06,contracted_demand,demand,peak,not_applicable,94.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-02-case-06,measured_demand,demand,peak,not_applicable,98.700,kW,17.37291,13.46574,1714.71,76.99,1714.71,0.1800,308.65,DEMANDA PONTA
+v2-family-02-case-06,contracted_demand,demand,off_peak,not_applicable,150.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-02-case-06,measured_demand,demand,off_peak,not_applicable,157.500,kW,19.47608,15.09591,3067.48,137.73,3067.48,0.1800,552.15,DEMANDA FORA DE PONTA
+v2-family-02-case-06,active_consumption,energy_tusd,peak,not_applicable,443.401,kWh,0.67231,0.52111,298.10,13.38,298.10,0.1800,53.66,CONSUMO ATIVO PONTA TUSD
+v2-family-02-case-06,active_consumption,energy_te,peak,not_applicable,443.401,kWh,0.31973,0.24782,141.77,6.37,141.77,0.1800,25.52,CONSUMO ATIVO PONTA TE
+v2-family-02-case-06,active_consumption,energy_tusd,off_peak,not_applicable,1979.819,kWh,0.13719,0.10634,271.61,12.20,271.61,0.1800,48.89,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-02-case-06,active_consumption,energy_te,off_peak,not_applicable,1979.819,kWh,0.31973,0.24782,633.01,28.42,633.01,0.1800,113.94,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-02-case-06,other_charge,other,not_applicable,not_applicable,,,,,-29.82,0.00,0.00,0.0000,0.00,DIC 06/2025
+v2-family-02-case-06,metered_demand,demand,peak,not_applicable,98.700,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-02-case-06,metered_demand,demand,off_peak,not_applicable,157.500,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-02-case-07,contracted_demand,demand,peak,not_applicable,94.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-02-case-07,measured_demand,demand,peak,not_applicable,105.280,kW,17.37291,13.46574,1829.02,82.12,1829.02,0.1800,329.22,DEMANDA PONTA
+v2-family-02-case-07,demand_overrun,demand,peak,not_applicable,11.280,kW,34.74582,26.93149,391.93,17.60,391.93,0.1800,70.55,DEMANDA DE ULTRAPASSAGEM PONTA
+v2-family-02-case-07,contracted_demand,demand,off_peak,not_applicable,150.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-02-case-07,measured_demand,demand,off_peak,not_applicable,168.000,kW,19.47608,15.09591,3271.98,146.91,3271.98,0.1800,588.96,DEMANDA FORA DE PONTA
+v2-family-02-case-07,demand_overrun,demand,off_peak,not_applicable,18.000,kW,38.95216,30.19182,701.14,31.48,701.14,0.1800,126.21,DEMANDA DE ULTRAPASSAGEM FORA DE PONTA
+v2-family-02-case-07,active_consumption,energy_tusd,peak,not_applicable,462.414,kWh,0.67231,0.52111,310.89,13.96,310.89,0.1800,55.96,CONSUMO ATIVO PONTA TUSD
+v2-family-02-case-07,active_consumption,energy_te,peak,not_applicable,462.414,kWh,0.31973,0.24782,147.85,6.64,147.85,0.1800,26.61,CONSUMO ATIVO PONTA TE
+v2-family-02-case-07,active_consumption,energy_tusd,off_peak,not_applicable,1998.832,kWh,0.13719,0.10634,274.22,12.31,274.22,0.1800,49.36,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-02-case-07,active_consumption,energy_te,off_peak,not_applicable,1998.832,kWh,0.31973,0.24782,639.09,28.70,639.09,0.1800,115.04,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-02-case-07,other_charge,other,not_applicable,not_applicable,,,,,-30.95,0.00,0.00,0.0000,0.00,DIC 07/2025
+v2-family-02-case-07,reactive_energy_excess,energy_te,peak,inductive,17.319,kWh,0.31973,0.24782,5.54,0.25,5.54,0.1800,1.00,UFER PONTA INDU
+v2-family-02-case-07,reactive_energy_excess,energy_te,off_peak,inductive,29.713,kWh,0.31973,0.24782,9.50,0.43,9.50,0.1800,1.71,UFER FORA DE PONTA INDU
+v2-family-02-case-07,reactive_energy_excess,energy_te,late_night_weekend,capacitive,8.117,kWh,0.31973,0.24782,2.60,0.12,2.60,0.1800,0.47,UFER MADRUGADA CAP
+v2-family-02-case-07,reactive_demand_excess,demand,off_peak,not_applicable,8.317,kW,19.47608,15.09591,161.98,7.27,161.98,0.1800,29.16,DEMANDA REATIVA EXCEDENTE FORA DE PONTA
+v2-family-02-case-07,other_charge,other,not_applicable,not_applicable,,,,,38.19,0.00,0.00,0.0000,0.00,COSIP - SAO PAULO - MUNICIPAL
+v2-family-02-case-07,metered_demand,demand,peak,not_applicable,105.280,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-02-case-07,metered_demand,demand,off_peak,not_applicable,168.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-02-case-08,contracted_demand,demand,peak,not_applicable,94.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-02-case-08,measured_demand,demand,peak,not_applicable,78.960,kW,17.37291,13.46574,1371.76,61.59,1371.76,0.1800,246.92,DEMANDA PONTA
+v2-family-02-case-08,contracted_demand,demand,off_peak,not_applicable,150.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-02-case-08,measured_demand,demand,off_peak,not_applicable,126.000,kW,19.47608,15.09591,2453.99,110.18,2453.99,0.1800,441.72,DEMANDA FORA DE PONTA
+v2-family-02-case-08,active_consumption,energy_tusd,peak,not_applicable,481.427,kWh,0.67231,0.52111,323.67,14.53,323.67,0.1800,58.26,CONSUMO ATIVO PONTA TUSD
+v2-family-02-case-08,active_consumption,energy_te,peak,not_applicable,481.427,kWh,0.31973,0.24782,153.93,6.91,153.93,0.1800,27.71,CONSUMO ATIVO PONTA TE
+v2-family-02-case-08,active_consumption,energy_tusd,off_peak,not_applicable,2017.845,kWh,0.13719,0.10634,276.83,12.43,276.83,0.1800,49.83,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-02-case-08,active_consumption,energy_te,off_peak,not_applicable,2017.845,kWh,0.31973,0.24782,645.17,28.97,645.17,0.1800,116.13,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-02-case-08,idle_demand,demand,peak,not_applicable,,kW,,,214.26,11.73,214.26,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-02-case-08,idle_demand,demand,off_peak,not_applicable,,kW,,,383.29,20.99,383.29,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-02-case-08,other_charge,other,not_applicable,not_applicable,,,,,-32.08,0.00,0.00,0.0000,0.00,DIC 08/2025
+v2-family-02-case-08,reactive_energy_excess,energy_te,peak,inductive,17.319,kWh,0.31973,0.24782,5.54,0.25,5.54,0.1800,1.00,UFER PONTA INDU
+v2-family-02-case-08,reactive_energy_excess,energy_te,off_peak,inductive,29.713,kWh,0.31973,0.24782,9.50,0.43,9.50,0.1800,1.71,UFER FORA DE PONTA INDU
+v2-family-02-case-08,reactive_energy_excess,energy_te,late_night_weekend,capacitive,8.117,kWh,0.31973,0.24782,2.60,0.12,2.60,0.1800,0.47,UFER MADRUGADA CAP
+v2-family-02-case-08,reactive_demand_excess,demand,off_peak,not_applicable,8.317,kW,19.47608,15.09591,161.98,7.27,161.98,0.1800,29.16,DEMANDA REATIVA EXCEDENTE FORA DE PONTA
+v2-family-02-case-08,other_charge,other,not_applicable,not_applicable,,,,,38.19,0.00,0.00,0.0000,0.00,COSIP - SAO PAULO - MUNICIPAL
+v2-family-02-case-08,metered_demand,demand,peak,not_applicable,78.960,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-02-case-08,metered_demand,demand,off_peak,not_applicable,126.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-03-case-01,contracted_demand,demand,peak,not_applicable,105.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-03-case-01,measured_demand,demand,peak,not_applicable,66.150,kW,18.37291,14.24084,1215.37,54.57,1215.37,0.1800,218.77,DEMANDA PONTA
+v2-family-03-case-01,contracted_demand,demand,off_peak,not_applicable,163.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-03-case-01,measured_demand,demand,off_peak,not_applicable,102.690,kW,20.47608,15.87101,2102.69,94.41,2102.69,0.1800,378.48,DEMANDA FORA DE PONTA
+v2-family-03-case-01,active_consumption,energy_tusd,peak,not_applicable,379.453,kWh,0.67231,0.52111,255.11,11.45,255.11,0.1800,45.92,CONSUMO ATIVO PONTA TUSD
+v2-family-03-case-01,active_consumption,energy_te,peak,not_applicable,379.453,kWh,0.31973,0.24782,121.32,5.45,121.32,0.1800,21.84,CONSUMO ATIVO PONTA TE
+v2-family-03-case-01,active_consumption,energy_tusd,off_peak,not_applicable,1915.871,kWh,0.13719,0.10634,262.84,11.80,262.84,0.1800,47.31,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-03-case-01,active_consumption,energy_te,off_peak,not_applicable,1915.871,kWh,0.31973,0.24782,612.56,27.50,612.56,0.1800,110.26,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-03-case-01,idle_demand,demand,off_peak,not_applicable,,kW,,,1012.63,55.45,1012.63,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-03-case-01,idle_demand,demand,peak,not_applicable,,kW,,,585.31,32.05,585.31,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-03-case-01,other_charge,other,not_applicable,not_applicable,,,,,-25.17,0.00,0.00,0.0000,0.00,DIC 01/2025
+v2-family-03-case-01,metered_demand,demand,peak,not_applicable,66.150,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-03-case-01,metered_demand,demand,off_peak,not_applicable,102.690,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-03-case-02,contracted_demand,demand,peak,not_applicable,105.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-03-case-02,measured_demand,demand,peak,not_applicable,81.900,kW,18.37291,14.24084,1504.74,67.56,1504.74,0.1800,270.85,DEMANDA PONTA
+v2-family-03-case-02,contracted_demand,demand,off_peak,not_applicable,163.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-03-case-02,measured_demand,demand,off_peak,not_applicable,127.140,kW,20.47608,15.87101,2603.33,116.89,2603.33,0.1800,468.60,DEMANDA FORA DE PONTA
+v2-family-03-case-02,active_consumption,energy_tusd,peak,not_applicable,398.466,kWh,0.67231,0.52111,267.89,12.03,267.89,0.1800,48.22,CONSUMO ATIVO PONTA TUSD
+v2-family-03-case-02,active_consumption,energy_te,peak,not_applicable,398.466,kWh,0.31973,0.24782,127.40,5.72,127.40,0.1800,22.93,CONSUMO ATIVO PONTA TE
+v2-family-03-case-02,active_consumption,energy_tusd,off_peak,not_applicable,1934.884,kWh,0.13719,0.10634,265.45,11.92,265.45,0.1800,47.78,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-03-case-02,active_consumption,energy_te,off_peak,not_applicable,1934.884,kWh,0.31973,0.24782,618.64,27.78,618.64,0.1800,111.36,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-03-case-02,idle_demand,demand,peak,not_applicable,,kW,,,348.02,19.06,348.02,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-03-case-02,idle_demand,demand,off_peak,not_applicable,,kW,,,602.10,32.97,602.10,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-03-case-02,other_charge,other,not_applicable,not_applicable,,,,,-26.30,0.00,0.00,0.0000,0.00,DIC 02/2025
+v2-family-03-case-02,metered_demand,demand,peak,not_applicable,81.900,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-03-case-02,metered_demand,demand,off_peak,not_applicable,127.140,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-03-case-03,contracted_demand,demand,peak,not_applicable,105.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-03-case-03,measured_demand,demand,peak,not_applicable,95.550,kW,18.37291,14.24084,1755.53,78.82,1755.53,0.1800,316.00,DEMANDA PONTA
+v2-family-03-case-03,contracted_demand,demand,off_peak,not_applicable,163.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-03-case-03,measured_demand,demand,off_peak,not_applicable,148.330,kW,20.47608,15.87101,3037.22,136.37,3037.22,0.1800,546.70,DEMANDA FORA DE PONTA
+v2-family-03-case-03,active_consumption,energy_tusd,peak,not_applicable,417.479,kWh,0.67231,0.52111,280.68,12.60,280.68,0.1800,50.52,CONSUMO ATIVO PONTA TUSD
+v2-family-03-case-03,active_consumption,energy_te,peak,not_applicable,417.479,kWh,0.31973,0.24782,133.48,5.99,133.48,0.1800,24.03,CONSUMO ATIVO PONTA TE
+v2-family-03-case-03,active_consumption,energy_tusd,off_peak,not_applicable,1953.897,kWh,0.13719,0.10634,268.06,12.04,268.06,0.1800,48.25,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-03-case-03,active_consumption,energy_te,off_peak,not_applicable,1953.897,kWh,0.31973,0.24782,624.72,28.05,624.72,0.1800,112.45,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-03-case-03,idle_demand,demand,off_peak,not_applicable,,kW,,,246.31,13.49,246.31,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-03-case-03,idle_demand,demand,peak,not_applicable,,kW,,,142.37,7.80,142.37,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-03-case-03,other_charge,other,not_applicable,not_applicable,,,,,-27.43,0.00,0.00,0.0000,0.00,DIC 03/2025
+v2-family-03-case-03,metered_demand,demand,peak,not_applicable,95.550,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-03-case-03,metered_demand,demand,off_peak,not_applicable,148.330,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-03-case-04,contracted_demand,demand,peak,not_applicable,105.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-03-case-04,measured_demand,demand,peak,not_applicable,59.850,kW,18.37291,14.24084,1099.62,49.37,1099.62,0.1800,197.93,DEMANDA PONTA
+v2-family-03-case-04,contracted_demand,demand,off_peak,not_applicable,163.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-03-case-04,measured_demand,demand,off_peak,not_applicable,92.910,kW,20.47608,15.87101,1902.43,85.42,1902.43,0.1800,342.44,DEMANDA FORA DE PONTA
+v2-family-03-case-04,active_consumption,energy_tusd,peak,not_applicable,436.492,kWh,0.67231,0.52111,293.46,13.18,293.46,0.1800,52.82,CONSUMO ATIVO PONTA TUSD
+v2-family-03-case-04,active_consumption,energy_te,peak,not_applicable,436.492,kWh,0.31973,0.24782,139.56,6.27,139.56,0.1800,25.12,CONSUMO ATIVO PONTA TE
+v2-family-03-case-04,active_consumption,energy_tusd,off_peak,not_applicable,1972.910,kWh,0.13719,0.10634,270.66,12.15,270.66,0.1800,48.72,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-03-case-04,active_consumption,energy_te,off_peak,not_applicable,1972.910,kWh,0.31973,0.24782,630.80,28.32,630.80,0.1800,113.54,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-03-case-04,idle_demand,demand,peak,not_applicable,,kW,,,680.22,37.25,680.22,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-03-case-04,idle_demand,demand,off_peak,not_applicable,,kW,,,1176.84,64.44,1176.84,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-03-case-04,other_charge,other,not_applicable,not_applicable,,,,,-28.56,0.00,0.00,0.0000,0.00,DIC 04/2025
+v2-family-03-case-04,metered_demand,demand,peak,not_applicable,59.850,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-03-case-04,metered_demand,demand,off_peak,not_applicable,92.910,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-03-case-05,contracted_demand,demand,peak,not_applicable,105.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-03-case-05,measured_demand,demand,peak,not_applicable,105.000,kW,18.37291,14.24084,1929.16,86.62,1929.16,0.1800,347.25,DEMANDA PONTA
+v2-family-03-case-05,contracted_demand,demand,off_peak,not_applicable,163.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-03-case-05,measured_demand,demand,off_peak,not_applicable,163.000,kW,20.47608,15.87101,3337.60,149.86,3337.60,0.1800,600.77,DEMANDA FORA DE PONTA
+v2-family-03-case-05,active_consumption,energy_tusd,peak,not_applicable,455.505,kWh,0.67231,0.52111,306.24,13.75,306.24,0.1800,55.12,CONSUMO ATIVO PONTA TUSD
+v2-family-03-case-05,active_consumption,energy_te,peak,not_applicable,455.505,kWh,0.31973,0.24782,145.64,6.54,145.64,0.1800,26.22,CONSUMO ATIVO PONTA TE
+v2-family-03-case-05,active_consumption,energy_tusd,off_peak,not_applicable,1991.923,kWh,0.13719,0.10634,273.27,12.27,273.27,0.1800,49.19,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-03-case-05,active_consumption,energy_te,off_peak,not_applicable,1991.923,kWh,0.31973,0.24782,636.88,28.60,636.88,0.1800,114.64,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-03-case-05,other_charge,other,not_applicable,not_applicable,,,,,-29.69,0.00,0.00,0.0000,0.00,DIC 05/2025
+v2-family-03-case-05,metered_demand,demand,peak,not_applicable,105.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-03-case-05,metered_demand,demand,off_peak,not_applicable,163.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-03-case-06,contracted_demand,demand,peak,not_applicable,105.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-03-case-06,measured_demand,demand,peak,not_applicable,110.250,kW,18.37291,14.24084,2025.61,90.95,2025.61,0.1800,364.61,DEMANDA PONTA
+v2-family-03-case-06,contracted_demand,demand,off_peak,not_applicable,163.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-03-case-06,measured_demand,demand,off_peak,not_applicable,171.150,kW,20.47608,15.87101,3504.48,157.35,3504.48,0.1800,630.81,DEMANDA FORA DE PONTA
+v2-family-03-case-06,active_consumption,energy_tusd,peak,not_applicable,474.518,kWh,0.67231,0.52111,319.02,14.32,319.02,0.1800,57.42,CONSUMO ATIVO PONTA TUSD
+v2-family-03-case-06,active_consumption,energy_te,peak,not_applicable,474.518,kWh,0.31973,0.24782,151.72,6.81,151.72,0.1800,27.31,CONSUMO ATIVO PONTA TE
+v2-family-03-case-06,active_consumption,energy_tusd,off_peak,not_applicable,2010.936,kWh,0.13719,0.10634,275.88,12.39,275.88,0.1800,49.66,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-03-case-06,active_consumption,energy_te,off_peak,not_applicable,2010.936,kWh,0.31973,0.24782,642.96,28.87,642.96,0.1800,115.73,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-03-case-06,other_charge,other,not_applicable,not_applicable,,,,,-30.82,0.00,0.00,0.0000,0.00,DIC 06/2025
+v2-family-03-case-06,metered_demand,demand,peak,not_applicable,110.250,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-03-case-06,metered_demand,demand,off_peak,not_applicable,171.150,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-03-case-07,contracted_demand,demand,peak,not_applicable,105.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-03-case-07,measured_demand,demand,peak,not_applicable,117.600,kW,18.37291,14.24084,2160.65,97.01,2160.65,0.1800,388.92,DEMANDA PONTA
+v2-family-03-case-07,demand_overrun,demand,peak,not_applicable,12.600,kW,36.74582,28.48169,463.00,20.79,463.00,0.1800,83.34,DEMANDA DE ULTRAPASSAGEM PONTA
+v2-family-03-case-07,contracted_demand,demand,off_peak,not_applicable,163.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-03-case-07,measured_demand,demand,off_peak,not_applicable,182.560,kW,20.47608,15.87101,3738.11,167.84,3738.11,0.1800,672.86,DEMANDA FORA DE PONTA
+v2-family-03-case-07,demand_overrun,demand,off_peak,not_applicable,19.560,kW,40.95216,31.74202,801.02,35.97,801.02,0.1800,144.18,DEMANDA DE ULTRAPASSAGEM FORA DE PONTA
+v2-family-03-case-07,active_consumption,energy_tusd,peak,not_applicable,493.531,kWh,0.67231,0.52111,331.81,14.90,331.81,0.1800,59.73,CONSUMO ATIVO PONTA TUSD
+v2-family-03-case-07,active_consumption,energy_te,peak,not_applicable,493.531,kWh,0.31973,0.24782,157.80,7.09,157.80,0.1800,28.40,CONSUMO ATIVO PONTA TE
+v2-family-03-case-07,active_consumption,energy_tusd,off_peak,not_applicable,2029.949,kWh,0.13719,0.10634,278.49,12.50,278.49,0.1800,50.13,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-03-case-07,active_consumption,energy_te,off_peak,not_applicable,2029.949,kWh,0.31973,0.24782,649.04,29.14,649.04,0.1800,116.83,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-03-case-07,other_charge,other,not_applicable,not_applicable,,,,,-31.95,0.00,0.00,0.0000,0.00,DIC 07/2025
+v2-family-03-case-07,reactive_energy_excess,energy_te,peak,inductive,17.319,kWh,0.31973,0.24782,5.54,0.25,5.54,0.1800,1.00,UFER PONTA INDU
+v2-family-03-case-07,reactive_energy_excess,energy_te,off_peak,inductive,29.713,kWh,0.31973,0.24782,9.50,0.43,9.50,0.1800,1.71,UFER FORA DE PONTA INDU
+v2-family-03-case-07,reactive_energy_excess,energy_te,late_night_weekend,capacitive,8.117,kWh,0.31973,0.24782,2.60,0.12,2.60,0.1800,0.47,UFER MADRUGADA CAP
+v2-family-03-case-07,reactive_demand_excess,demand,off_peak,not_applicable,9.317,kW,20.47608,15.87101,190.78,8.57,190.78,0.1800,34.34,UFDR FORA DE PONTA
+v2-family-03-case-07,other_charge,other,not_applicable,not_applicable,,,,,39.19,0.00,0.00,0.0000,0.00,COSIP - SAO PAULO - MUNICIPAL
+v2-family-03-case-07,metered_demand,demand,peak,not_applicable,117.600,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-03-case-07,metered_demand,demand,off_peak,not_applicable,182.560,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-03-case-08,contracted_demand,demand,peak,not_applicable,105.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-03-case-08,measured_demand,demand,peak,not_applicable,88.200,kW,18.37291,14.24084,1620.49,72.76,1620.49,0.1800,291.69,DEMANDA PONTA
+v2-family-03-case-08,contracted_demand,demand,off_peak,not_applicable,163.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-03-case-08,measured_demand,demand,off_peak,not_applicable,136.920,kW,20.47608,15.87101,2803.58,125.88,2803.58,0.1800,504.64,DEMANDA FORA DE PONTA
+v2-family-03-case-08,active_consumption,energy_tusd,peak,not_applicable,512.544,kWh,0.67231,0.52111,344.59,15.47,344.59,0.1800,62.03,CONSUMO ATIVO PONTA TUSD
+v2-family-03-case-08,active_consumption,energy_te,peak,not_applicable,512.544,kWh,0.31973,0.24782,163.88,7.36,163.88,0.1800,29.50,CONSUMO ATIVO PONTA TE
+v2-family-03-case-08,active_consumption,energy_tusd,off_peak,not_applicable,2048.962,kWh,0.13719,0.10634,281.10,12.62,281.10,0.1800,50.60,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-03-case-08,active_consumption,energy_te,off_peak,not_applicable,2048.962,kWh,0.31973,0.24782,655.11,29.41,655.11,0.1800,117.92,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-03-case-08,idle_demand,demand,peak,not_applicable,,kW,,,253.11,13.86,253.11,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-03-case-08,idle_demand,demand,off_peak,not_applicable,,kW,,,437.89,23.98,437.89,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-03-case-08,other_charge,other,not_applicable,not_applicable,,,,,-33.08,0.00,0.00,0.0000,0.00,DIC 08/2025
+v2-family-03-case-08,reactive_energy_excess,energy_te,peak,inductive,17.319,kWh,0.31973,0.24782,5.54,0.25,5.54,0.1800,1.00,UFER PONTA INDU
+v2-family-03-case-08,reactive_energy_excess,energy_te,off_peak,inductive,29.713,kWh,0.31973,0.24782,9.50,0.43,9.50,0.1800,1.71,UFER FORA DE PONTA INDU
+v2-family-03-case-08,reactive_energy_excess,energy_te,late_night_weekend,capacitive,8.117,kWh,0.31973,0.24782,2.60,0.12,2.60,0.1800,0.47,UFER MADRUGADA CAP
+v2-family-03-case-08,reactive_demand_excess,demand,off_peak,not_applicable,9.317,kW,20.47608,15.87101,190.78,8.57,190.78,0.1800,34.34,UFDR FORA DE PONTA
+v2-family-03-case-08,other_charge,other,not_applicable,not_applicable,,,,,39.19,0.00,0.00,0.0000,0.00,COSIP - SAO PAULO - MUNICIPAL
+v2-family-03-case-08,metered_demand,demand,peak,not_applicable,88.200,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-03-case-08,metered_demand,demand,off_peak,not_applicable,136.920,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-04-case-01,contracted_demand,demand,unique,not_applicable,224.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-04-case-01,measured_demand,demand,unique,not_applicable,141.120,kW,19.37291,15.01594,2733.91,122.75,2733.91,0.1800,492.10,DEMANDA
+v2-family-04-case-01,active_consumption,energy_tusd,peak,not_applicable,410.570,kWh,0.67231,0.52111,276.03,12.39,276.03,0.1800,49.69,CONSUMO ATIVO PONTA TUSD
+v2-family-04-case-01,active_consumption,energy_te,peak,not_applicable,410.570,kWh,0.31973,0.24782,131.27,5.89,131.27,0.1800,23.63,CONSUMO ATIVO PONTA TE
+v2-family-04-case-01,active_consumption,energy_tusd,off_peak,not_applicable,1946.988,kWh,0.13719,0.10634,267.11,11.99,267.11,0.1800,48.08,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-04-case-01,active_consumption,energy_te,off_peak,not_applicable,1946.988,kWh,0.31973,0.24782,622.51,27.95,622.51,0.1800,112.05,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-04-case-01,idle_demand,demand,unique,not_applicable,,kW,,,1316.61,72.09,1316.61,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-04-case-01,other_charge,other,not_applicable,not_applicable,,,,,-26.17,0.00,0.00,0.0000,0.00,DIC 01/2025
+v2-family-04-case-01,metered_demand,demand,peak,not_applicable,100.195,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-04-case-01,metered_demand,demand,off_peak,not_applicable,141.120,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-04-case-02,contracted_demand,demand,unique,not_applicable,224.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-04-case-02,measured_demand,demand,unique,not_applicable,174.720,kW,19.37291,15.01594,3384.83,151.98,3384.83,0.1800,609.27,DEMANDA
+v2-family-04-case-02,active_consumption,energy_tusd,peak,not_applicable,429.583,kWh,0.67231,0.52111,288.81,12.97,288.81,0.1800,51.99,CONSUMO ATIVO PONTA TUSD
+v2-family-04-case-02,active_consumption,energy_te,peak,not_applicable,429.583,kWh,0.31973,0.24782,137.35,6.17,137.35,0.1800,24.72,CONSUMO ATIVO PONTA TE
+v2-family-04-case-02,active_consumption,energy_tusd,off_peak,not_applicable,1966.001,kWh,0.13719,0.10634,269.72,12.11,269.72,0.1800,48.55,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-04-case-02,active_consumption,energy_te,off_peak,not_applicable,1966.001,kWh,0.31973,0.24782,628.59,28.22,628.59,0.1800,113.15,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-04-case-02,idle_demand,demand,unique,not_applicable,,kW,,,782.85,42.87,782.85,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-04-case-02,other_charge,other,not_applicable,not_applicable,,,,,-27.30,0.00,0.00,0.0000,0.00,DIC 02/2025
+v2-family-04-case-02,metered_demand,demand,peak,not_applicable,124.051,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-04-case-02,metered_demand,demand,off_peak,not_applicable,174.720,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-04-case-03,contracted_demand,demand,unique,not_applicable,224.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-04-case-03,measured_demand,demand,unique,not_applicable,203.840,kW,19.37291,15.01594,3948.97,177.31,3948.97,0.1800,710.81,DEMANDA
+v2-family-04-case-03,active_consumption,energy_tusd,peak,not_applicable,448.596,kWh,0.67231,0.52111,301.60,13.54,301.60,0.1800,54.29,CONSUMO ATIVO PONTA TUSD
+v2-family-04-case-03,active_consumption,energy_te,peak,not_applicable,448.596,kWh,0.31973,0.24782,143.43,6.44,143.43,0.1800,25.82,CONSUMO ATIVO PONTA TE
+v2-family-04-case-03,active_consumption,energy_tusd,off_peak,not_applicable,1985.014,kWh,0.13719,0.10634,272.32,12.23,272.32,0.1800,49.02,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-04-case-03,active_consumption,energy_te,off_peak,not_applicable,1985.014,kWh,0.31973,0.24782,634.67,28.50,634.67,0.1800,114.24,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-04-case-03,idle_demand,demand,unique,not_applicable,,kW,,,320.26,17.54,320.26,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-04-case-03,other_charge,other,not_applicable,not_applicable,,,,,-28.43,0.00,0.00,0.0000,0.00,DIC 03/2025
+v2-family-04-case-03,metered_demand,demand,peak,not_applicable,144.726,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-04-case-03,metered_demand,demand,off_peak,not_applicable,203.840,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-04-case-04,contracted_demand,demand,unique,not_applicable,224.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-04-case-04,measured_demand,demand,unique,not_applicable,127.680,kW,19.37291,15.01594,2473.53,111.06,2473.53,0.1800,445.24,DEMANDA
+v2-family-04-case-04,active_consumption,energy_tusd,peak,not_applicable,467.609,kWh,0.67231,0.52111,314.38,14.12,314.38,0.1800,56.59,CONSUMO ATIVO PONTA TUSD
+v2-family-04-case-04,active_consumption,energy_te,peak,not_applicable,467.609,kWh,0.31973,0.24782,149.51,6.71,149.51,0.1800,26.91,CONSUMO ATIVO PONTA TE
+v2-family-04-case-04,active_consumption,energy_tusd,off_peak,not_applicable,2004.027,kWh,0.13719,0.10634,274.93,12.34,274.93,0.1800,49.49,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-04-case-04,active_consumption,energy_te,off_peak,not_applicable,2004.027,kWh,0.31973,0.24782,640.75,28.77,640.75,0.1800,115.34,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-04-case-04,idle_demand,demand,unique,not_applicable,,kW,,,1530.12,83.78,1530.12,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-04-case-04,other_charge,other,not_applicable,not_applicable,,,,,-29.56,0.00,0.00,0.0000,0.00,DIC 04/2025
+v2-family-04-case-04,metered_demand,demand,peak,not_applicable,90.653,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-04-case-04,metered_demand,demand,off_peak,not_applicable,127.680,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-04-case-05,contracted_demand,demand,unique,not_applicable,224.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-04-case-05,measured_demand,demand,unique,not_applicable,224.000,kW,19.37291,15.01594,4339.53,194.84,4339.53,0.1800,781.12,DEMANDA
+v2-family-04-case-05,active_consumption,energy_tusd,peak,not_applicable,486.622,kWh,0.67231,0.52111,327.16,14.69,327.16,0.1800,58.89,CONSUMO ATIVO PONTA TUSD
+v2-family-04-case-05,active_consumption,energy_te,peak,not_applicable,486.622,kWh,0.31973,0.24782,155.59,6.99,155.59,0.1800,28.01,CONSUMO ATIVO PONTA TE
+v2-family-04-case-05,active_consumption,energy_tusd,off_peak,not_applicable,2023.040,kWh,0.13719,0.10634,277.54,12.46,277.54,0.1800,49.96,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-04-case-05,active_consumption,energy_te,off_peak,not_applicable,2023.040,kWh,0.31973,0.24782,646.83,29.04,646.83,0.1800,116.43,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-04-case-05,other_charge,other,not_applicable,not_applicable,,,,,-30.69,0.00,0.00,0.0000,0.00,DIC 05/2025
+v2-family-04-case-05,metered_demand,demand,peak,not_applicable,159.040,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-04-case-05,metered_demand,demand,off_peak,not_applicable,224.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-04-case-06,contracted_demand,demand,unique,not_applicable,224.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-04-case-06,measured_demand,demand,unique,not_applicable,235.200,kW,19.37291,15.01594,4556.51,204.59,4556.51,0.1800,820.17,DEMANDA
+v2-family-04-case-06,active_consumption,energy_tusd,peak,not_applicable,505.635,kWh,0.67231,0.52111,339.94,15.26,339.94,0.1800,61.19,CONSUMO ATIVO PONTA TUSD
+v2-family-04-case-06,active_consumption,energy_te,peak,not_applicable,505.635,kWh,0.31973,0.24782,161.67,7.26,161.67,0.1800,29.10,CONSUMO ATIVO PONTA TE
+v2-family-04-case-06,active_consumption,energy_tusd,off_peak,not_applicable,2042.053,kWh,0.13719,0.10634,280.15,12.58,280.15,0.1800,50.43,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-04-case-06,active_consumption,energy_te,off_peak,not_applicable,2042.053,kWh,0.31973,0.24782,652.91,29.32,652.91,0.1800,117.52,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-04-case-06,other_charge,other,not_applicable,not_applicable,,,,,-31.82,0.00,0.00,0.0000,0.00,DIC 06/2025
+v2-family-04-case-06,metered_demand,demand,peak,not_applicable,166.992,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-04-case-06,metered_demand,demand,off_peak,not_applicable,235.200,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-04-case-07,contracted_demand,demand,unique,not_applicable,224.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-04-case-07,measured_demand,demand,unique,not_applicable,250.880,kW,19.37291,15.01594,4860.28,218.23,4860.28,0.1800,874.85,DEMANDA
+v2-family-04-case-07,demand_overrun,demand,unique,not_applicable,26.880,kW,38.74582,30.03189,1041.49,46.76,1041.49,0.1800,187.47,DEMANDA DE ULTRAPASSAGEM UNICA
+v2-family-04-case-07,active_consumption,energy_tusd,peak,not_applicable,524.648,kWh,0.67231,0.52111,352.73,15.84,352.73,0.1800,63.49,CONSUMO ATIVO PONTA TUSD
+v2-family-04-case-07,active_consumption,energy_te,peak,not_applicable,524.648,kWh,0.31973,0.24782,167.75,7.53,167.75,0.1800,30.20,CONSUMO ATIVO PONTA TE
+v2-family-04-case-07,active_consumption,energy_tusd,off_peak,not_applicable,2061.066,kWh,0.13719,0.10634,282.76,12.70,282.76,0.1800,50.90,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-04-case-07,active_consumption,energy_te,off_peak,not_applicable,2061.066,kWh,0.31973,0.24782,658.98,29.59,658.98,0.1800,118.62,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-04-case-07,other_charge,other,not_applicable,not_applicable,,,,,-32.95,0.00,0.00,0.0000,0.00,DIC 07/2025
+v2-family-04-case-07,reactive_energy_excess,energy_te,peak,inductive,17.319,kWh,0.31973,0.24782,5.54,0.25,5.54,0.1800,1.00,UFER PONTA INDU
+v2-family-04-case-07,reactive_energy_excess,energy_te,off_peak,inductive,29.713,kWh,0.31973,0.24782,9.50,0.43,9.50,0.1800,1.71,UFER FORA DE PONTA INDU
+v2-family-04-case-07,reactive_energy_excess,energy_te,late_night_weekend,capacitive,8.117,kWh,0.31973,0.24782,2.60,0.12,2.60,0.1800,0.47,UFER MADRUGADA CAP
+v2-family-04-case-07,reactive_demand_excess,demand,unique,not_applicable,10.317,kW,19.37291,15.01594,199.87,8.97,199.87,0.1800,35.98,DUR UNICA
+v2-family-04-case-07,other_charge,other,not_applicable,not_applicable,,,,,40.19,0.00,0.00,0.0000,0.00,COSIP - SAO PAULO - MUNICIPAL
+v2-family-04-case-07,metered_demand,demand,peak,not_applicable,178.125,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-04-case-07,metered_demand,demand,off_peak,not_applicable,250.880,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-04-case-08,contracted_demand,demand,unique,not_applicable,224.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-04-case-08,measured_demand,demand,unique,not_applicable,188.160,kW,19.37291,15.01594,3645.21,163.67,3645.21,0.1800,656.14,DEMANDA
+v2-family-04-case-08,active_consumption,energy_tusd,peak,not_applicable,543.661,kWh,0.67231,0.52111,365.51,16.41,365.51,0.1800,65.79,CONSUMO ATIVO PONTA TUSD
+v2-family-04-case-08,active_consumption,energy_te,peak,not_applicable,543.661,kWh,0.31973,0.24782,173.82,7.80,173.82,0.1800,31.29,CONSUMO ATIVO PONTA TE
+v2-family-04-case-08,active_consumption,energy_tusd,off_peak,not_applicable,2080.079,kWh,0.13719,0.10634,285.37,12.81,285.37,0.1800,51.37,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-04-case-08,active_consumption,energy_te,off_peak,not_applicable,2080.079,kWh,0.31973,0.24782,665.06,29.86,665.06,0.1800,119.71,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-04-case-08,idle_demand,demand,unique,not_applicable,,kW,,,569.35,31.18,569.35,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-04-case-08,other_charge,other,not_applicable,not_applicable,,,,,-34.08,0.00,0.00,0.0000,0.00,DIC 08/2025
+v2-family-04-case-08,reactive_energy_excess,energy_te,peak,inductive,17.319,kWh,0.31973,0.24782,5.54,0.25,5.54,0.1800,1.00,UFER PONTA INDU
+v2-family-04-case-08,reactive_energy_excess,energy_te,off_peak,inductive,29.713,kWh,0.31973,0.24782,9.50,0.43,9.50,0.1800,1.71,UFER FORA DE PONTA INDU
+v2-family-04-case-08,reactive_energy_excess,energy_te,late_night_weekend,capacitive,8.117,kWh,0.31973,0.24782,2.60,0.12,2.60,0.1800,0.47,UFER MADRUGADA CAP
+v2-family-04-case-08,reactive_demand_excess,demand,unique,not_applicable,10.317,kW,19.37291,15.01594,199.87,8.97,199.87,0.1800,35.98,DUR UNICA
+v2-family-04-case-08,other_charge,other,not_applicable,not_applicable,,,,,40.19,0.00,0.00,0.0000,0.00,COSIP - SAO PAULO - MUNICIPAL
+v2-family-04-case-08,metered_demand,demand,peak,not_applicable,133.594,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-04-case-08,metered_demand,demand,off_peak,not_applicable,188.160,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-05-case-01,contracted_demand,demand,unique,not_applicable,241.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-05-case-01,measured_demand,demand,unique,not_applicable,151.830,kW,20.37291,15.79104,3093.22,138.89,3093.22,0.1800,556.78,DEMANDA
+v2-family-05-case-01,active_consumption,energy_tusd,peak,not_applicable,441.687,kWh,0.67231,0.52111,296.95,13.33,296.95,0.1800,53.45,CONSUMO ATIVO PONTA TUSD
+v2-family-05-case-01,active_consumption,energy_te,peak,not_applicable,441.687,kWh,0.31973,0.24782,141.22,6.34,141.22,0.1800,25.42,CONSUMO ATIVO PONTA TE
+v2-family-05-case-01,active_consumption,energy_tusd,off_peak,not_applicable,1978.105,kWh,0.13719,0.10634,271.38,12.18,271.38,0.1800,48.85,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-05-case-01,active_consumption,energy_te,off_peak,not_applicable,1978.105,kWh,0.31973,0.24782,632.46,28.40,632.46,0.1800,113.84,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-05-case-01,idle_demand,demand,unique,not_applicable,,kW,,,1489.65,81.57,1489.65,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-05-case-01,other_charge,other,not_applicable,not_applicable,,,,,-27.17,0.00,0.00,0.0000,0.00,DIC 01/2025
+v2-family-05-case-01,metered_demand,demand,peak,not_applicable,107.799,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-05-case-01,metered_demand,demand,off_peak,not_applicable,151.830,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-05-case-02,contracted_demand,demand,unique,not_applicable,241.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-05-case-02,measured_demand,demand,unique,not_applicable,187.980,kW,20.37291,15.79104,3829.70,171.95,3829.70,0.1800,689.35,DEMANDA
+v2-family-05-case-02,active_consumption,energy_tusd,peak,not_applicable,460.700,kWh,0.67231,0.52111,309.73,13.91,309.73,0.1800,55.75,CONSUMO ATIVO PONTA TUSD
+v2-family-05-case-02,active_consumption,energy_te,peak,not_applicable,460.700,kWh,0.31973,0.24782,147.30,6.61,147.30,0.1800,26.51,CONSUMO ATIVO PONTA TE
+v2-family-05-case-02,active_consumption,energy_tusd,off_peak,not_applicable,1997.118,kWh,0.13719,0.10634,273.98,12.30,273.98,0.1800,49.32,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-05-case-02,active_consumption,energy_te,off_peak,not_applicable,1997.118,kWh,0.31973,0.24782,638.54,28.67,638.54,0.1800,114.94,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-05-case-02,idle_demand,demand,unique,not_applicable,,kW,,,885.74,48.50,885.74,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-05-case-02,other_charge,other,not_applicable,not_applicable,,,,,-28.30,0.00,0.00,0.0000,0.00,DIC 02/2025
+v2-family-05-case-02,metered_demand,demand,peak,not_applicable,133.466,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-05-case-02,metered_demand,demand,off_peak,not_applicable,187.980,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-05-case-03,contracted_demand,demand,unique,not_applicable,241.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-05-case-03,measured_demand,demand,unique,not_applicable,219.310,kW,20.37291,15.79104,4467.98,200.61,4467.98,0.1800,804.24,DEMANDA
+v2-family-05-case-03,active_consumption,energy_tusd,peak,not_applicable,479.713,kWh,0.67231,0.52111,322.52,14.48,322.52,0.1800,58.05,CONSUMO ATIVO PONTA TUSD
+v2-family-05-case-03,active_consumption,energy_te,peak,not_applicable,479.713,kWh,0.31973,0.24782,153.38,6.89,153.38,0.1800,27.61,CONSUMO ATIVO PONTA TE
+v2-family-05-case-03,active_consumption,energy_tusd,off_peak,not_applicable,2016.131,kWh,0.13719,0.10634,276.59,12.42,276.59,0.1800,49.79,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-05-case-03,active_consumption,energy_te,off_peak,not_applicable,2016.131,kWh,0.31973,0.24782,644.62,28.94,644.62,0.1800,116.03,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-05-case-03,idle_demand,demand,unique,not_applicable,,kW,,,362.35,19.84,362.35,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-05-case-03,other_charge,other,not_applicable,not_applicable,,,,,-29.43,0.00,0.00,0.0000,0.00,DIC 03/2025
+v2-family-05-case-03,metered_demand,demand,peak,not_applicable,155.710,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-05-case-03,metered_demand,demand,off_peak,not_applicable,219.310,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-05-case-04,contracted_demand,demand,unique,not_applicable,241.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-05-case-04,measured_demand,demand,unique,not_applicable,137.370,kW,20.37291,15.79104,2798.63,125.66,2798.63,0.1800,503.75,DEMANDA
+v2-family-05-case-04,active_consumption,energy_tusd,peak,not_applicable,498.726,kWh,0.67231,0.52111,335.30,15.05,335.30,0.1800,60.35,CONSUMO ATIVO PONTA TUSD
+v2-family-05-case-04,active_consumption,energy_te,peak,not_applicable,498.726,kWh,0.31973,0.24782,159.46,7.16,159.46,0.1800,28.70,CONSUMO ATIVO PONTA TE
+v2-family-05-case-04,active_consumption,energy_tusd,off_peak,not_applicable,2035.144,kWh,0.13719,0.10634,279.20,12.54,279.20,0.1800,50.26,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-05-case-04,active_consumption,energy_te,off_peak,not_applicable,2035.144,kWh,0.31973,0.24782,650.70,29.22,650.70,0.1800,117.13,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-05-case-04,idle_demand,demand,unique,not_applicable,,kW,,,1731.22,94.79,1731.22,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-05-case-04,other_charge,other,not_applicable,not_applicable,,,,,-30.56,0.00,0.00,0.0000,0.00,DIC 04/2025
+v2-family-05-case-04,metered_demand,demand,peak,not_applicable,97.533,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-05-case-04,metered_demand,demand,off_peak,not_applicable,137.370,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-05-case-05,contracted_demand,demand,unique,not_applicable,241.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-05-case-05,measured_demand,demand,unique,not_applicable,241.000,kW,20.37291,15.79104,4909.87,220.45,4909.87,0.1800,883.78,DEMANDA
+v2-family-05-case-05,active_consumption,energy_tusd,peak,not_applicable,517.739,kWh,0.67231,0.52111,348.08,15.63,348.08,0.1800,62.65,CONSUMO ATIVO PONTA TUSD
+v2-family-05-case-05,active_consumption,energy_te,peak,not_applicable,517.739,kWh,0.31973,0.24782,165.54,7.43,165.54,0.1800,29.80,CONSUMO ATIVO PONTA TE
+v2-family-05-case-05,active_consumption,energy_tusd,off_peak,not_applicable,2054.157,kWh,0.13719,0.10634,281.81,12.65,281.81,0.1800,50.73,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-05-case-05,active_consumption,energy_te,off_peak,not_applicable,2054.157,kWh,0.31973,0.24782,656.78,29.49,656.78,0.1800,118.22,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-05-case-05,other_charge,other,not_applicable,not_applicable,,,,,-31.69,0.00,0.00,0.0000,0.00,DIC 05/2025
+v2-family-05-case-05,metered_demand,demand,peak,not_applicable,171.110,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-05-case-05,metered_demand,demand,off_peak,not_applicable,241.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-05-case-06,contracted_demand,demand,unique,not_applicable,241.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-05-case-06,measured_demand,demand,unique,not_applicable,253.050,kW,20.37291,15.79104,5155.36,231.48,5155.36,0.1800,927.96,DEMANDA
+v2-family-05-case-06,active_consumption,energy_tusd,peak,not_applicable,536.752,kWh,0.67231,0.52111,360.86,16.20,360.86,0.1800,64.95,CONSUMO ATIVO PONTA TUSD
+v2-family-05-case-06,active_consumption,energy_te,peak,not_applicable,536.752,kWh,0.31973,0.24782,171.62,7.71,171.62,0.1800,30.89,CONSUMO ATIVO PONTA TE
+v2-family-05-case-06,active_consumption,energy_tusd,off_peak,not_applicable,2073.170,kWh,0.13719,0.10634,284.42,12.77,284.42,0.1800,51.20,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-05-case-06,active_consumption,energy_te,off_peak,not_applicable,2073.170,kWh,0.31973,0.24782,662.85,29.76,662.85,0.1800,119.31,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-05-case-06,other_charge,other,not_applicable,not_applicable,,,,,-32.82,0.00,0.00,0.0000,0.00,DIC 06/2025
+v2-family-05-case-06,metered_demand,demand,peak,not_applicable,179.666,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-05-case-06,metered_demand,demand,off_peak,not_applicable,253.050,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-05-case-07,contracted_demand,demand,unique,not_applicable,241.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-05-case-07,measured_demand,demand,unique,not_applicable,269.920,kW,20.37291,15.79104,5499.06,246.91,5499.06,0.1800,989.83,DEMANDA
+v2-family-05-case-07,demand_overrun,demand,unique,not_applicable,28.920,kW,40.74582,31.58209,1178.37,52.91,1178.37,0.1800,212.11,DEMANDA DE ULTRAPASSAGEM UNICA
+v2-family-05-case-07,active_consumption,energy_tusd,peak,not_applicable,555.765,kWh,0.67231,0.52111,373.65,16.78,373.65,0.1800,67.26,CONSUMO ATIVO PONTA TUSD
+v2-family-05-case-07,active_consumption,energy_te,peak,not_applicable,555.765,kWh,0.31973,0.24782,177.69,7.98,177.69,0.1800,31.98,CONSUMO ATIVO PONTA TE
+v2-family-05-case-07,active_consumption,energy_tusd,off_peak,not_applicable,2092.183,kWh,0.13719,0.10634,287.03,12.89,287.03,0.1800,51.67,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-05-case-07,active_consumption,energy_te,off_peak,not_applicable,2092.183,kWh,0.31973,0.24782,668.93,30.03,668.93,0.1800,120.41,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-05-case-07,other_charge,other,not_applicable,not_applicable,,,,,-33.95,0.00,0.00,0.0000,0.00,DIC 07/2025
+v2-family-05-case-07,reactive_energy_excess,energy_te,peak,inductive,17.319,kWh,0.31973,0.24782,5.54,0.25,5.54,0.1800,1.00,UFER PONTA INDU
+v2-family-05-case-07,reactive_energy_excess,energy_te,off_peak,inductive,29.713,kWh,0.31973,0.24782,9.50,0.43,9.50,0.1800,1.71,UFER FORA DE PONTA INDU
+v2-family-05-case-07,reactive_energy_excess,energy_te,late_night_weekend,capacitive,8.117,kWh,0.31973,0.24782,2.60,0.12,2.60,0.1800,0.47,UFER MADRUGADA CAP
+v2-family-05-case-07,reactive_demand_excess,demand,unique,not_applicable,11.317,kW,20.37291,15.79104,230.56,10.35,230.56,0.1800,41.50,DEMANDA REATIVA EXCEDENTE UNICA
+v2-family-05-case-07,other_charge,other,not_applicable,not_applicable,,,,,41.19,0.00,0.00,0.0000,0.00,COSIP - SAO PAULO - MUNICIPAL
+v2-family-05-case-07,metered_demand,demand,peak,not_applicable,191.643,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-05-case-07,metered_demand,demand,off_peak,not_applicable,269.920,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-05-case-08,contracted_demand,demand,unique,not_applicable,241.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-05-case-08,measured_demand,demand,unique,not_applicable,202.440,kW,20.37291,15.79104,4124.29,185.18,4124.29,0.1800,742.37,DEMANDA
+v2-family-05-case-08,active_consumption,energy_tusd,peak,not_applicable,574.778,kWh,0.67231,0.52111,386.43,17.35,386.43,0.1800,69.56,CONSUMO ATIVO PONTA TUSD
+v2-family-05-case-08,active_consumption,energy_te,peak,not_applicable,574.778,kWh,0.31973,0.24782,183.77,8.25,183.77,0.1800,33.08,CONSUMO ATIVO PONTA TE
+v2-family-05-case-08,active_consumption,energy_tusd,off_peak,not_applicable,2111.196,kWh,0.13719,0.10634,289.63,13.00,289.63,0.1800,52.13,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-05-case-08,active_consumption,energy_te,off_peak,not_applicable,2111.196,kWh,0.31973,0.24782,675.01,30.31,675.01,0.1800,121.50,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-05-case-08,idle_demand,demand,unique,not_applicable,,kW,,,644.18,35.27,644.18,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-05-case-08,other_charge,other,not_applicable,not_applicable,,,,,-35.08,0.00,0.00,0.0000,0.00,DIC 08/2025
+v2-family-05-case-08,reactive_energy_excess,energy_te,peak,inductive,17.319,kWh,0.31973,0.24782,5.54,0.25,5.54,0.1800,1.00,UFER PONTA INDU
+v2-family-05-case-08,reactive_energy_excess,energy_te,off_peak,inductive,29.713,kWh,0.31973,0.24782,9.50,0.43,9.50,0.1800,1.71,UFER FORA DE PONTA INDU
+v2-family-05-case-08,reactive_energy_excess,energy_te,late_night_weekend,capacitive,8.117,kWh,0.31973,0.24782,2.60,0.12,2.60,0.1800,0.47,UFER MADRUGADA CAP
+v2-family-05-case-08,reactive_demand_excess,demand,unique,not_applicable,11.317,kW,20.37291,15.79104,230.56,10.35,230.56,0.1800,41.50,DEMANDA REATIVA EXCEDENTE UNICA
+v2-family-05-case-08,other_charge,other,not_applicable,not_applicable,,,,,41.19,0.00,0.00,0.0000,0.00,COSIP - SAO PAULO - MUNICIPAL
+v2-family-05-case-08,metered_demand,demand,peak,not_applicable,143.732,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-05-case-08,metered_demand,demand,off_peak,not_applicable,202.440,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-06-case-01,contracted_demand,demand,unique,not_applicable,258.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-06-case-01,measured_demand,demand,unique,not_applicable,162.540,kW,21.37291,16.56614,3473.95,155.98,3473.95,0.1800,625.31,DEMANDA
+v2-family-06-case-01,active_consumption,energy_tusd,peak,not_applicable,472.804,kWh,0.67231,0.52111,317.87,14.27,317.87,0.1800,57.22,CONSUMO ATIVO PONTA TUSD
+v2-family-06-case-01,active_consumption,energy_te,peak,not_applicable,472.804,kWh,0.31973,0.24782,151.17,6.79,151.17,0.1800,27.21,CONSUMO ATIVO PONTA TE
+v2-family-06-case-01,active_consumption,energy_tusd,off_peak,not_applicable,2009.222,kWh,0.13719,0.10634,275.65,12.38,275.65,0.1800,49.62,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-06-case-01,active_consumption,energy_te,off_peak,not_applicable,2009.222,kWh,0.31973,0.24782,642.41,28.84,642.41,0.1800,115.63,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-06-case-01,idle_demand,demand,unique,not_applicable,,kW,,,1673.01,91.61,1673.01,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-06-case-01,other_charge,other,not_applicable,not_applicable,,,,,-28.17,0.00,0.00,0.0000,0.00,DIC 01/2025
+v2-family-06-case-01,metered_demand,demand,peak,not_applicable,115.403,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-06-case-01,metered_demand,demand,off_peak,not_applicable,162.540,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-06-case-02,contracted_demand,demand,unique,not_applicable,258.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-06-case-02,measured_demand,demand,unique,not_applicable,201.240,kW,21.37291,16.56614,4301.08,193.12,4301.08,0.1800,774.19,DEMANDA
+v2-family-06-case-02,active_consumption,energy_tusd,peak,not_applicable,491.817,kWh,0.67231,0.52111,330.65,14.85,330.65,0.1800,59.52,CONSUMO ATIVO PONTA TUSD
+v2-family-06-case-02,active_consumption,energy_te,peak,not_applicable,491.817,kWh,0.31973,0.24782,157.25,7.06,157.25,0.1800,28.31,CONSUMO ATIVO PONTA TE
+v2-family-06-case-02,active_consumption,energy_tusd,off_peak,not_applicable,2028.235,kWh,0.13719,0.10634,278.25,12.49,278.25,0.1800,50.09,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-06-case-02,active_consumption,energy_te,off_peak,not_applicable,2028.235,kWh,0.31973,0.24782,648.49,29.12,648.49,0.1800,116.73,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-06-case-02,idle_demand,demand,unique,not_applicable,,kW,,,994.76,54.47,994.76,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-06-case-02,other_charge,other,not_applicable,not_applicable,,,,,-29.30,0.00,0.00,0.0000,0.00,DIC 02/2025
+v2-family-06-case-02,metered_demand,demand,peak,not_applicable,142.880,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-06-case-02,metered_demand,demand,off_peak,not_applicable,201.240,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-06-case-03,contracted_demand,demand,unique,not_applicable,258.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-06-case-03,measured_demand,demand,unique,not_applicable,234.780,kW,21.37291,16.56614,5017.93,225.31,5017.93,0.1800,903.23,DEMANDA
+v2-family-06-case-03,active_consumption,energy_tusd,peak,not_applicable,510.830,kWh,0.67231,0.52111,343.44,15.42,343.44,0.1800,61.82,CONSUMO ATIVO PONTA TUSD
+v2-family-06-case-03,active_consumption,energy_te,peak,not_applicable,510.830,kWh,0.31973,0.24782,163.33,7.33,163.33,0.1800,29.40,CONSUMO ATIVO PONTA TE
+v2-family-06-case-03,active_consumption,energy_tusd,off_peak,not_applicable,2047.248,kWh,0.13719,0.10634,280.86,12.61,280.86,0.1800,50.55,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-06-case-03,active_consumption,energy_te,off_peak,not_applicable,2047.248,kWh,0.31973,0.24782,654.57,29.39,654.57,0.1800,117.82,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-06-case-03,idle_demand,demand,unique,not_applicable,,kW,,,406.95,22.28,406.95,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-06-case-03,other_charge,other,not_applicable,not_applicable,,,,,-30.43,0.00,0.00,0.0000,0.00,DIC 03/2025
+v2-family-06-case-03,metered_demand,demand,peak,not_applicable,166.694,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-06-case-03,metered_demand,demand,off_peak,not_applicable,234.780,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-06-case-04,contracted_demand,demand,unique,not_applicable,258.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-06-case-04,measured_demand,demand,unique,not_applicable,147.060,kW,21.37291,16.56614,3143.10,141.13,3143.10,0.1800,565.76,DEMANDA
+v2-family-06-case-04,active_consumption,energy_tusd,peak,not_applicable,529.843,kWh,0.67231,0.52111,356.22,15.99,356.22,0.1800,64.12,CONSUMO ATIVO PONTA TUSD
+v2-family-06-case-04,active_consumption,energy_te,peak,not_applicable,529.843,kWh,0.31973,0.24782,169.41,7.61,169.41,0.1800,30.49,CONSUMO ATIVO PONTA TE
+v2-family-06-case-04,active_consumption,energy_tusd,off_peak,not_applicable,2066.261,kWh,0.13719,0.10634,283.47,12.73,283.47,0.1800,51.02,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-06-case-04,active_consumption,energy_te,off_peak,not_applicable,2066.261,kWh,0.31973,0.24782,660.65,29.66,660.65,0.1800,118.92,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-06-case-04,idle_demand,demand,unique,not_applicable,,kW,,,1944.31,106.46,1944.31,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-06-case-04,other_charge,other,not_applicable,not_applicable,,,,,-31.56,0.00,0.00,0.0000,0.00,DIC 04/2025
+v2-family-06-case-04,metered_demand,demand,peak,not_applicable,104.413,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-06-case-04,metered_demand,demand,off_peak,not_applicable,147.060,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-06-case-05,contracted_demand,demand,unique,not_applicable,258.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-06-case-05,measured_demand,demand,unique,not_applicable,258.000,kW,21.37291,16.56614,5514.21,247.59,5514.21,0.1800,992.56,DEMANDA
+v2-family-06-case-05,active_consumption,energy_tusd,peak,not_applicable,548.856,kWh,0.67231,0.52111,369.00,16.57,369.00,0.1800,66.42,CONSUMO ATIVO PONTA TUSD
+v2-family-06-case-05,active_consumption,energy_te,peak,not_applicable,548.856,kWh,0.31973,0.24782,175.49,7.88,175.49,0.1800,31.59,CONSUMO ATIVO PONTA TE
+v2-family-06-case-05,active_consumption,energy_tusd,off_peak,not_applicable,2085.274,kWh,0.13719,0.10634,286.08,12.84,286.08,0.1800,51.49,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-06-case-05,active_consumption,energy_te,off_peak,not_applicable,2085.274,kWh,0.31973,0.24782,666.72,29.94,666.72,0.1800,120.01,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-06-case-05,other_charge,other,not_applicable,not_applicable,,,,,-32.69,0.00,0.00,0.0000,0.00,DIC 05/2025
+v2-family-06-case-05,metered_demand,demand,peak,not_applicable,183.180,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-06-case-05,metered_demand,demand,off_peak,not_applicable,258.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-06-case-06,contracted_demand,demand,unique,not_applicable,258.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-06-case-06,measured_demand,demand,unique,not_applicable,270.900,kW,21.37291,16.56614,5789.92,259.97,5789.92,0.1800,1042.19,DEMANDA
+v2-family-06-case-06,active_consumption,energy_tusd,peak,not_applicable,567.869,kWh,0.67231,0.52111,381.78,17.14,381.78,0.1800,68.72,CONSUMO ATIVO PONTA TUSD
+v2-family-06-case-06,active_consumption,energy_te,peak,not_applicable,567.869,kWh,0.31973,0.24782,181.56,8.15,181.56,0.1800,32.68,CONSUMO ATIVO PONTA TE
+v2-family-06-case-06,active_consumption,energy_tusd,off_peak,not_applicable,2104.287,kWh,0.13719,0.10634,288.69,12.96,288.69,0.1800,51.96,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-06-case-06,active_consumption,energy_te,off_peak,not_applicable,2104.287,kWh,0.31973,0.24782,672.80,30.21,672.80,0.1800,121.10,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-06-case-06,other_charge,other,not_applicable,not_applicable,,,,,-33.82,0.00,0.00,0.0000,0.00,DIC 06/2025
+v2-family-06-case-06,metered_demand,demand,peak,not_applicable,192.339,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-06-case-06,metered_demand,demand,off_peak,not_applicable,270.900,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-06-case-07,contracted_demand,demand,unique,not_applicable,258.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-06-case-07,measured_demand,demand,unique,not_applicable,288.960,kW,21.37291,16.56614,6175.92,277.30,6175.92,0.1800,1111.67,DEMANDA
+v2-family-06-case-07,demand_overrun,demand,unique,not_applicable,30.960,kW,42.74582,33.13229,1323.41,59.42,1323.41,0.1800,238.21,DEMANDA DE ULTRAPASSAGEM UNICA
+v2-family-06-case-07,active_consumption,energy_tusd,peak,not_applicable,586.882,kWh,0.67231,0.52111,394.57,17.72,394.57,0.1800,71.02,CONSUMO ATIVO PONTA TUSD
+v2-family-06-case-07,active_consumption,energy_te,peak,not_applicable,586.882,kWh,0.31973,0.24782,187.64,8.43,187.64,0.1800,33.78,CONSUMO ATIVO PONTA TE
+v2-family-06-case-07,active_consumption,energy_tusd,off_peak,not_applicable,2123.300,kWh,0.13719,0.10634,291.30,13.08,291.30,0.1800,52.43,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-06-case-07,active_consumption,energy_te,off_peak,not_applicable,2123.300,kWh,0.31973,0.24782,678.88,30.48,678.88,0.1800,122.20,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-06-case-07,other_charge,other,not_applicable,not_applicable,,,,,-34.95,0.00,0.00,0.0000,0.00,DIC 07/2025
+v2-family-06-case-07,reactive_energy_excess,energy_te,peak,inductive,17.319,kWh,0.31973,0.24782,5.54,0.25,5.54,0.1800,1.00,UFER PONTA INDU
+v2-family-06-case-07,reactive_energy_excess,energy_te,off_peak,inductive,29.713,kWh,0.31973,0.24782,9.50,0.43,9.50,0.1800,1.71,UFER FORA DE PONTA INDU
+v2-family-06-case-07,reactive_energy_excess,energy_te,late_night_weekend,capacitive,8.117,kWh,0.31973,0.24782,2.60,0.12,2.60,0.1800,0.47,UFER MADRUGADA CAP
+v2-family-06-case-07,reactive_demand_excess,demand,unique,not_applicable,12.317,kW,21.37291,16.56614,263.25,11.82,263.25,0.1800,47.39,UFDR UNICA
+v2-family-06-case-07,other_charge,other,not_applicable,not_applicable,,,,,42.19,0.00,0.00,0.0000,0.00,COSIP - SAO PAULO - MUNICIPAL
+v2-family-06-case-07,metered_demand,demand,peak,not_applicable,205.162,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-06-case-07,metered_demand,demand,off_peak,not_applicable,288.960,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak
+v2-family-06-case-08,contracted_demand,demand,unique,not_applicable,258.000,kW,,,0.00,0.00,0.00,0.0000,0.00,Demanda Contratada
+v2-family-06-case-08,measured_demand,demand,unique,not_applicable,216.720,kW,21.37291,16.56614,4631.94,207.97,4631.94,0.1800,833.75,DEMANDA
+v2-family-06-case-08,active_consumption,energy_tusd,peak,not_applicable,605.895,kWh,0.67231,0.52111,407.35,18.29,407.35,0.1800,73.32,CONSUMO ATIVO PONTA TUSD
+v2-family-06-case-08,active_consumption,energy_te,peak,not_applicable,605.895,kWh,0.31973,0.24782,193.72,8.70,193.72,0.1800,34.87,CONSUMO ATIVO PONTA TE
+v2-family-06-case-08,active_consumption,energy_tusd,off_peak,not_applicable,2142.313,kWh,0.13719,0.10634,293.90,13.20,293.90,0.1800,52.90,CONSUMO ATIVO FORA DE PONTA TUSD
+v2-family-06-case-08,active_consumption,energy_te,off_peak,not_applicable,2142.313,kWh,0.31973,0.24782,684.96,30.75,684.96,0.1800,123.29,CONSUMO ATIVO FORA DE PONTA TE
+v2-family-06-case-08,idle_demand,demand,unique,not_applicable,,kW,,,723.46,39.61,723.46,0.0000,0.00,DEMANDA LEI ESTADUAL 16.886/18
+v2-family-06-case-08,other_charge,other,not_applicable,not_applicable,,,,,-36.08,0.00,0.00,0.0000,0.00,DIC 08/2025
+v2-family-06-case-08,reactive_energy_excess,energy_te,peak,inductive,17.319,kWh,0.31973,0.24782,5.54,0.25,5.54,0.1800,1.00,UFER PONTA INDU
+v2-family-06-case-08,reactive_energy_excess,energy_te,off_peak,inductive,29.713,kWh,0.31973,0.24782,9.50,0.43,9.50,0.1800,1.71,UFER FORA DE PONTA INDU
+v2-family-06-case-08,reactive_energy_excess,energy_te,late_night_weekend,capacitive,8.117,kWh,0.31973,0.24782,2.60,0.12,2.60,0.1800,0.47,UFER MADRUGADA CAP
+v2-family-06-case-08,reactive_demand_excess,demand,unique,not_applicable,12.317,kW,21.37291,16.56614,263.25,11.82,263.25,0.1800,47.39,UFDR UNICA
+v2-family-06-case-08,other_charge,other,not_applicable,not_applicable,,,,,42.19,0.00,0.00,0.0000,0.00,COSIP - SAO PAULO - MUNICIPAL
+v2-family-06-case-08,metered_demand,demand,peak,not_applicable,153.871,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda peak
+v2-family-06-case-08,metered_demand,demand,off_peak,not_applicable,216.720,kW,,,0.00,0.00,0.00,0.0000,0.00,Dados de medicao: demanda off_peak

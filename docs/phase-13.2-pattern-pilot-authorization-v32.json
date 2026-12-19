@@ -1,0 +1,23 @@
+{
+  "version": "13.2-pattern-pilot-authorization-v32",
+  "authorized_by": "user",
+  "date": "2026-12-12",
+  "user_message": "está autorizado a seguir, manter o memso plano anterior, só quero fazer um teste para saber se o sistema está fazendo a leitura e devolvendo o resultado de forma que o sistema consiga usar para gerar um padrão de leitura para as proximas faturas sem gerar nova leitura de LLM.",
+  "plan_sha256": "92ea323dea43ed48e2fc56ffd0f8ef4d5be226cc9a83b1a10cb4912afec0e48d",
+  "max_new_requests": 2,
+  "free_tier_only": true,
+  "synthetic_only": true,
+  "retry_authorized": false,
+  "paid_service_authorized": false,
+  "pattern_generation_authorized": true,
+  "local_replay_required": true,
+  "approved_caps": {
+    "global_provider": 1100,
+    "arm": 600
+  },
+  "ledger_initial_attempts": 577,
+  "ledger_initial_sha256": "2f2dbec57ab63bd0bf62d6014ad9d0251fe109b3c17d68a7346dbdb455799ffc",
+  "architecture_approved": false,
+  "final_comparison_authorized": false,
+  "advance_13_3": false
+}

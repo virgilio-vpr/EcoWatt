@@ -1,0 +1,1070 @@
+{
+  "status": "post_measurement_financial_metadata_diagnostic",
+  "external_calls": 0,
+  "comparative_reextractions": 0,
+  "frozen_results_changed": false,
+  "financial_engine_changed": false,
+  "documents": [
+    {
+      "id": "v2-family-01-case-04",
+      "inputs_exact": true,
+      "frozen_snapshot_mismatches": [
+        "k_values"
+      ],
+      "diagnostic_raw_mismatches": [
+        "k_values"
+      ],
+      "after_position_identity_mismatches": [],
+      "all_outputs_equal_after_position_identity": true,
+      "reference_k_values": {
+        "2025-04": {
+          "factor": "1.290152",
+          "item_factors": {
+            "1": "1.290156",
+            "3": "1.290156",
+            "4": "1.290150",
+            "5": "1.290170",
+            "6": "1.290107",
+            "7": "1.290170"
+          }
+        }
+      },
+      "observed_k_values": {
+        "2025-04": {
+          "factor": "1.290152",
+          "item_factors": {
+            "2": "1.290156",
+            "3": "1.290156",
+            "4": "1.290150",
+            "5": "1.290170",
+            "6": "1.290107",
+            "7": "1.290170"
+          }
+        }
+      },
+      "reference_k_values_by_identity": {
+        "2025-04": {
+          "factor": "1.290152",
+          "item_factors": {
+            "measured_demand/demand/peak/not_applicable": "1.290156",
+            "measured_demand/demand/off_peak/not_applicable": "1.290156",
+            "active_consumption/energy_tusd/peak/not_applicable": "1.290150",
+            "active_consumption/energy_te/peak/not_applicable": "1.290170",
+            "active_consumption/energy_tusd/off_peak/not_applicable": "1.290107",
+            "active_consumption/energy_te/off_peak/not_applicable": "1.290170"
+          }
+        }
+      },
+      "observed_k_values_by_identity": {
+        "2025-04": {
+          "factor": "1.290152",
+          "item_factors": {
+            "measured_demand/demand/peak/not_applicable": "1.290156",
+            "measured_demand/demand/off_peak/not_applicable": "1.290156",
+            "active_consumption/energy_tusd/peak/not_applicable": "1.290150",
+            "active_consumption/energy_te/peak/not_applicable": "1.290170",
+            "active_consumption/energy_tusd/off_peak/not_applicable": "1.290107",
+            "active_consumption/energy_te/off_peak/not_applicable": "1.290170"
+          }
+        }
+      }
+    },
+    {
+      "id": "v2-family-01-case-05",
+      "inputs_exact": true,
+      "frozen_snapshot_mismatches": [
+        "k_values"
+      ],
+      "diagnostic_raw_mismatches": [
+        "k_values"
+      ],
+      "after_position_identity_mismatches": [],
+      "all_outputs_equal_after_position_identity": true,
+      "reference_k_values": {
+        "2025-05": {
+          "factor": "1.290152",
+          "item_factors": {
+            "1": "1.290156",
+            "3": "1.290156",
+            "4": "1.290150",
+            "5": "1.290170",
+            "6": "1.290107",
+            "7": "1.290170"
+          }
+        }
+      },
+      "observed_k_values": {
+        "2025-05": {
+          "factor": "1.290152",
+          "item_factors": {
+            "2": "1.290156",
+            "3": "1.290156",
+            "4": "1.290150",
+            "5": "1.290170",
+            "6": "1.290107",
+            "7": "1.290170"
+          }
+        }
+      },
+      "reference_k_values_by_identity": {
+        "2025-05": {
+          "factor": "1.290152",
+          "item_factors": {
+            "measured_demand/demand/peak/not_applicable": "1.290156",
+            "measured_demand/demand/off_peak/not_applicable": "1.290156",
+            "active_consumption/energy_tusd/peak/not_applicable": "1.290150",
+            "active_consumption/energy_te/peak/not_applicable": "1.290170",
+            "active_consumption/energy_tusd/off_peak/not_applicable": "1.290107",
+            "active_consumption/energy_te/off_peak/not_applicable": "1.290170"
+          }
+        }
+      },
+      "observed_k_values_by_identity": {
+        "2025-05": {
+          "factor": "1.290152",
+          "item_factors": {
+            "measured_demand/demand/peak/not_applicable": "1.290156",
+            "measured_demand/demand/off_peak/not_applicable": "1.290156",
+            "active_consumption/energy_tusd/peak/not_applicable": "1.290150",
+            "active_consumption/energy_te/peak/not_applicable": "1.290170",
+            "active_consumption/energy_tusd/off_peak/not_applicable": "1.290107",
+            "active_consumption/energy_te/off_peak/not_applicable": "1.290170"
+          }
+        }
+      }
+    },
+    {
+      "id": "v2-family-01-case-06",
+      "inputs_exact": true,
+      "frozen_snapshot_mismatches": [
+        "k_values"
+      ],
+      "diagnostic_raw_mismatches": [
+        "k_values"
+      ],
+      "after_position_identity_mismatches": [],
+      "all_outputs_equal_after_position_identity": true,
+      "reference_k_values": {
+        "2025-06": {
+          "factor": "1.290152",
+          "item_factors": {
+            "1": "1.290156",
+            "3": "1.290156",
+            "4": "1.290150",
+            "5": "1.290170",
+            "6": "1.290107",
+            "7": "1.290170"
+          }
+        }
+      },
+      "observed_k_values": {
+        "2025-06": {
+          "factor": "1.290152",
+          "item_factors": {
+            "2": "1.290156",
+            "3": "1.290156",
+            "4": "1.290150",
+            "5": "1.290170",
+            "6": "1.290107",
+            "7": "1.290170"
+          }
+        }
+      },
+      "reference_k_values_by_identity": {
+        "2025-06": {
+          "factor": "1.290152",
+          "item_factors": {
+            "measured_demand/demand/peak/not_applicable": "1.290156",
+            "measured_demand/demand/off_peak/not_applicable": "1.290156",
+            "active_consumption/energy_tusd/peak/not_applicable": "1.290150",
+            "active_consumption/energy_te/peak/not_applicable": "1.290170",
+            "active_consumption/energy_tusd/off_peak/not_applicable": "1.290107",
+            "active_consumption/energy_te/off_peak/not_applicable": "1.290170"
+          }
+        }
+      },
+      "observed_k_values_by_identity": {
+        "2025-06": {
+          "factor": "1.290152",
+          "item_factors": {
+            "measured_demand/demand/peak/not_applicable": "1.290156",
+            "measured_demand/demand/off_peak/not_applicable": "1.290156",
+            "active_consumption/energy_tusd/peak/not_applicable": "1.290150",
+            "active_consumption/energy_te/peak/not_applicable": "1.290170",
+            "active_consumption/energy_tusd/off_peak/not_applicable": "1.290107",
+            "active_consumption/energy_te/off_peak/not_applicable": "1.290170"
+          }
+        }
+      }
+    },
+    {
+      "id": "v2-family-01-case-08",
+      "inputs_exact": true,
+      "frozen_snapshot_mismatches": [
+        "k_values"
+      ],
+      "diagnostic_raw_mismatches": [
+        "k_values"
+      ],
+      "after_position_identity_mismatches": [],
+      "all_outputs_equal_after_position_identity": true,
+      "reference_k_values": {
+        "2025-08": {
+          "factor": "1.290158",
+          "item_factors": {
+            "1": "1.290156",
+            "3": "1.290156",
+            "4": "1.290150",
+            "5": "1.290170",
+            "6": "1.290107",
+            "7": "1.290170",
+            "11": "1.290170",
+            "12": "1.290170",
+            "13": "1.290170",
+            "14": "1.290156"
+          }
+        }
+      },
+      "observed_k_values": {
+        "2025-08": {
+          "factor": "1.290158",
+          "item_factors": {
+            "2": "1.290156",
+            "3": "1.290156",
+            "4": "1.290150",
+            "5": "1.290170",
+            "6": "1.290107",
+            "7": "1.290170",
+            "9": "1.290170",
+            "10": "1.290170",
+            "11": "1.290170",
+            "12": "1.290156"
+          }
+        }
+      },
+      "reference_k_values_by_identity": {
+        "2025-08": {
+          "factor": "1.290158",
+          "item_factors": {
+            "measured_demand/demand/peak/not_applicable": "1.290156",
+            "measured_demand/demand/off_peak/not_applicable": "1.290156",
+            "active_consumption/energy_tusd/peak/not_applicable": "1.290150",
+            "active_consumption/energy_te/peak/not_applicable": "1.290170",
+            "active_consumption/energy_tusd/off_peak/not_applicable": "1.290107",
+            "active_consumption/energy_te/off_peak/not_applicable": "1.290170",
+            "reactive_energy_excess/energy_te/peak/inductive": "1.290170",
+            "reactive_energy_excess/energy_te/off_peak/inductive": "1.290170",
+            "reactive_energy_excess/energy_te/late_night_weekend/capacitive": "1.290170",
+            "reactive_demand_excess/demand/off_peak/not_applicable": "1.290156"
+          }
+        }
+      },
+      "observed_k_values_by_identity": {
+        "2025-08": {
+          "factor": "1.290158",
+          "item_factors": {
+            "measured_demand/demand/peak/not_applicable": "1.290156",
+            "measured_demand/demand/off_peak/not_applicable": "1.290156",
+            "active_consumption/energy_tusd/peak/not_applicable": "1.290150",
+            "active_consumption/energy_te/peak/not_applicable": "1.290170",
+            "active_consumption/energy_tusd/off_peak/not_applicable": "1.290107",
+            "active_consumption/energy_te/off_peak/not_applicable": "1.290170",
+            "reactive_energy_excess/energy_te/peak/inductive": "1.290170",
+            "reactive_energy_excess/energy_te/off_peak/inductive": "1.290170",
+            "reactive_energy_excess/energy_te/late_night_weekend/capacitive": "1.290170",
+            "reactive_demand_excess/demand/off_peak/not_applicable": "1.290156"
+          }
+        }
+      }
+    },
+    {
+      "id": "v2-family-02-case-07",
+      "inputs_exact": true,
+      "frozen_snapshot_mismatches": [
+        "k_values"
+      ],
+      "diagnostic_raw_mismatches": [
+        "k_values"
+      ],
+      "after_position_identity_mismatches": [],
+      "all_outputs_equal_after_position_identity": true,
+      "reference_k_values": {
+        "2025-07": {
+          "factor": "1.290157",
+          "item_factors": {
+            "1": "1.290156",
+            "2": "1.290156",
+            "4": "1.290156",
+            "5": "1.290156",
+            "6": "1.290150",
+            "7": "1.290170",
+            "8": "1.290107",
+            "9": "1.290170",
+            "11": "1.290170",
+            "12": "1.290170",
+            "13": "1.290170",
+            "14": "1.290156"
+          }
+        }
+      },
+      "observed_k_values": {
+        "2025-07": {
+          "factor": "1.290157",
+          "item_factors": {
+            "2": "1.290156",
+            "3": "1.290156",
+            "4": "1.290156",
+            "5": "1.290156",
+            "6": "1.290150",
+            "7": "1.290170",
+            "8": "1.290107",
+            "9": "1.290170",
+            "11": "1.290170",
+            "12": "1.290170",
+            "13": "1.290170",
+            "14": "1.290156"
+          }
+        }
+      },
+      "reference_k_values_by_identity": {
+        "2025-07": {
+          "factor": "1.290157",
+          "item_factors": {
+            "measured_demand/demand/peak/not_applicable": "1.290156",
+            "demand_overrun/demand/peak/not_applicable": "1.290156",
+            "measured_demand/demand/off_peak/not_applicable": "1.290156",
+            "demand_overrun/demand/off_peak/not_applicable": "1.290156",
+            "active_consumption/energy_tusd/peak/not_applicable": "1.290150",
+            "active_consumption/energy_te/peak/not_applicable": "1.290170",
+            "active_consumption/energy_tusd/off_peak/not_applicable": "1.290107",
+            "active_consumption/energy_te/off_peak/not_applicable": "1.290170",
+            "reactive_energy_excess/energy_te/peak/inductive": "1.290170",
+            "reactive_energy_excess/energy_te/off_peak/inductive": "1.290170",
+            "reactive_energy_excess/energy_te/late_night_weekend/capacitive": "1.290170",
+            "reactive_demand_excess/demand/off_peak/not_applicable": "1.290156"
+          }
+        }
+      },
+      "observed_k_values_by_identity": {
+        "2025-07": {
+          "factor": "1.290157",
+          "item_factors": {
+            "measured_demand/demand/peak/not_applicable": "1.290156",
+            "demand_overrun/demand/peak/not_applicable": "1.290156",
+            "measured_demand/demand/off_peak/not_applicable": "1.290156",
+            "demand_overrun/demand/off_peak/not_applicable": "1.290156",
+            "active_consumption/energy_tusd/peak/not_applicable": "1.290150",
+            "active_consumption/energy_te/peak/not_applicable": "1.290170",
+            "active_consumption/energy_tusd/off_peak/not_applicable": "1.290107",
+            "active_consumption/energy_te/off_peak/not_applicable": "1.290170",
+            "reactive_energy_excess/energy_te/peak/inductive": "1.290170",
+            "reactive_energy_excess/energy_te/off_peak/inductive": "1.290170",
+            "reactive_energy_excess/energy_te/late_night_weekend/capacitive": "1.290170",
+            "reactive_demand_excess/demand/off_peak/not_applicable": "1.290156"
+          }
+        }
+      }
+    },
+    {
+      "id": "v2-family-03-case-04",
+      "inputs_exact": true,
+      "frozen_snapshot_mismatches": [
+        "k_values"
+      ],
+      "diagnostic_raw_mismatches": [
+        "k_values"
+      ],
+      "after_position_identity_mismatches": [],
+      "all_outputs_equal_after_position_identity": true,
+      "reference_k_values": {
+        "2025-04": {
+          "factor": "1.290152",
+          "item_factors": {
+            "1": "1.290156",
+            "3": "1.290156",
+            "4": "1.290150",
+            "5": "1.290170",
+            "6": "1.290107",
+            "7": "1.290170"
+          }
+        }
+      },
+      "observed_k_values": {
+        "2025-04": {
+          "factor": "1.290152",
+          "item_factors": {
+            "2": "1.290156",
+            "3": "1.290156",
+            "4": "1.290150",
+            "5": "1.290170",
+            "6": "1.290107",
+            "7": "1.290170"
+          }
+        }
+      },
+      "reference_k_values_by_identity": {
+        "2025-04": {
+          "factor": "1.290152",
+          "item_factors": {
+            "measured_demand/demand/peak/not_applicable": "1.290156",
+            "measured_demand/demand/off_peak/not_applicable": "1.290156",
+            "active_consumption/energy_tusd/peak/not_applicable": "1.290150",
+            "active_consumption/energy_te/peak/not_applicable": "1.290170",
+            "active_consumption/energy_tusd/off_peak/not_applicable": "1.290107",
+            "active_consumption/energy_te/off_peak/not_applicable": "1.290170"
+          }
+        }
+      },
+      "observed_k_values_by_identity": {
+        "2025-04": {
+          "factor": "1.290152",
+          "item_factors": {
+            "measured_demand/demand/peak/not_applicable": "1.290156",
+            "measured_demand/demand/off_peak/not_applicable": "1.290156",
+            "active_consumption/energy_tusd/peak/not_applicable": "1.290150",
+            "active_consumption/energy_te/peak/not_applicable": "1.290170",
+            "active_consumption/energy_tusd/off_peak/not_applicable": "1.290107",
+            "active_consumption/energy_te/off_peak/not_applicable": "1.290170"
+          }
+        }
+      }
+    },
+    {
+      "id": "v2-family-03-case-05",
+      "inputs_exact": true,
+      "frozen_snapshot_mismatches": [
+        "k_values"
+      ],
+      "diagnostic_raw_mismatches": [
+        "k_values"
+      ],
+      "after_position_identity_mismatches": [],
+      "all_outputs_equal_after_position_identity": true,
+      "reference_k_values": {
+        "2025-05": {
+          "factor": "1.290152",
+          "item_factors": {
+            "1": "1.290156",
+            "3": "1.290156",
+            "4": "1.290150",
+            "5": "1.290170",
+            "6": "1.290107",
+            "7": "1.290170"
+          }
+        }
+      },
+      "observed_k_values": {
+        "2025-05": {
+          "factor": "1.290152",
+          "item_factors": {
+            "2": "1.290156",
+            "3": "1.290156",
+            "4": "1.290150",
+            "5": "1.290170",
+            "6": "1.290107",
+            "7": "1.290170"
+          }
+        }
+      },
+      "reference_k_values_by_identity": {
+        "2025-05": {
+          "factor": "1.290152",
+          "item_factors": {
+            "measured_demand/demand/peak/not_applicable": "1.290156",
+            "measured_demand/demand/off_peak/not_applicable": "1.290156",
+            "active_consumption/energy_tusd/peak/not_applicable": "1.290150",
+            "active_consumption/energy_te/peak/not_applicable": "1.290170",
+            "active_consumption/energy_tusd/off_peak/not_applicable": "1.290107",
+            "active_consumption/energy_te/off_peak/not_applicable": "1.290170"
+          }
+        }
+      },
+      "observed_k_values_by_identity": {
+        "2025-05": {
+          "factor": "1.290152",
+          "item_factors": {
+            "measured_demand/demand/peak/not_applicable": "1.290156",
+            "measured_demand/demand/off_peak/not_applicable": "1.290156",
+            "active_consumption/energy_tusd/peak/not_applicable": "1.290150",
+            "active_consumption/energy_te/peak/not_applicable": "1.290170",
+            "active_consumption/energy_tusd/off_peak/not_applicable": "1.290107",
+            "active_consumption/energy_te/off_peak/not_applicable": "1.290170"
+          }
+        }
+      }
+    },
+    {
+      "id": "v2-family-03-case-06",
+      "inputs_exact": true,
+      "frozen_snapshot_mismatches": [
+        "k_values"
+      ],
+      "diagnostic_raw_mismatches": [
+        "k_values"
+      ],
+      "after_position_identity_mismatches": [],
+      "all_outputs_equal_after_position_identity": true,
+      "reference_k_values": {
+        "2025-06": {
+          "factor": "1.290152",
+          "item_factors": {
+            "1": "1.290156",
+            "3": "1.290156",
+            "4": "1.290150",
+            "5": "1.290170",
+            "6": "1.290107",
+            "7": "1.290170"
+          }
+        }
+      },
+      "observed_k_values": {
+        "2025-06": {
+          "factor": "1.290152",
+          "item_factors": {
+            "2": "1.290156",
+            "3": "1.290156",
+            "4": "1.290150",
+            "5": "1.290170",
+            "6": "1.290107",
+            "7": "1.290170"
+          }
+        }
+      },
+      "reference_k_values_by_identity": {
+        "2025-06": {
+          "factor": "1.290152",
+          "item_factors": {
+            "measured_demand/demand/peak/not_applicable": "1.290156",
+            "measured_demand/demand/off_peak/not_applicable": "1.290156",
+            "active_consumption/energy_tusd/peak/not_applicable": "1.290150",
+            "active_consumption/energy_te/peak/not_applicable": "1.290170",
+            "active_consumption/energy_tusd/off_peak/not_applicable": "1.290107",
+            "active_consumption/energy_te/off_peak/not_applicable": "1.290170"
+          }
+        }
+      },
+      "observed_k_values_by_identity": {
+        "2025-06": {
+          "factor": "1.290152",
+          "item_factors": {
+            "measured_demand/demand/peak/not_applicable": "1.290156",
+            "measured_demand/demand/off_peak/not_applicable": "1.290156",
+            "active_consumption/energy_tusd/peak/not_applicable": "1.290150",
+            "active_consumption/energy_te/peak/not_applicable": "1.290170",
+            "active_consumption/energy_tusd/off_peak/not_applicable": "1.290107",
+            "active_consumption/energy_te/off_peak/not_applicable": "1.290170"
+          }
+        }
+      }
+    },
+    {
+      "id": "v2-family-03-case-07",
+      "inputs_exact": true,
+      "frozen_snapshot_mismatches": [
+        "k_values"
+      ],
+      "diagnostic_raw_mismatches": [
+        "k_values"
+      ],
+      "after_position_identity_mismatches": [],
+      "all_outputs_equal_after_position_identity": true,
+      "reference_k_values": {
+        "2025-07": {
+          "factor": "1.290157",
+          "item_factors": {
+            "1": "1.290156",
+            "2": "1.290156",
+            "4": "1.290156",
+            "5": "1.290156",
+            "6": "1.290150",
+            "7": "1.290170",
+            "8": "1.290107",
+            "9": "1.290170",
+            "11": "1.290170",
+            "12": "1.290170",
+            "13": "1.290170",
+            "14": "1.290156"
+          }
+        }
+      },
+      "observed_k_values": {
+        "2025-07": {
+          "factor": "1.290157",
+          "item_factors": {
+            "2": "1.290156",
+            "3": "1.290156",
+            "4": "1.290156",
+            "5": "1.290156",
+            "6": "1.290150",
+            "7": "1.290170",
+            "8": "1.290107",
+            "9": "1.290170",
+            "11": "1.290170",
+            "12": "1.290170",
+            "13": "1.290170",
+            "14": "1.290156"
+          }
+        }
+      },
+      "reference_k_values_by_identity": {
+        "2025-07": {
+          "factor": "1.290157",
+          "item_factors": {
+            "measured_demand/demand/peak/not_applicable": "1.290156",
+            "demand_overrun/demand/peak/not_applicable": "1.290156",
+            "measured_demand/demand/off_peak/not_applicable": "1.290156",
+            "demand_overrun/demand/off_peak/not_applicable": "1.290156",
+            "active_consumption/energy_tusd/peak/not_applicable": "1.290150",
+            "active_consumption/energy_te/peak/not_applicable": "1.290170",
+            "active_consumption/energy_tusd/off_peak/not_applicable": "1.290107",
+            "active_consumption/energy_te/off_peak/not_applicable": "1.290170",
+            "reactive_energy_excess/energy_te/peak/inductive": "1.290170",
+            "reactive_energy_excess/energy_te/off_peak/inductive": "1.290170",
+            "reactive_energy_excess/energy_te/late_night_weekend/capacitive": "1.290170",
+            "reactive_demand_excess/demand/off_peak/not_applicable": "1.290156"
+          }
+        }
+      },
+      "observed_k_values_by_identity": {
+        "2025-07": {
+          "factor": "1.290157",
+          "item_factors": {
+            "measured_demand/demand/peak/not_applicable": "1.290156",
+            "demand_overrun/demand/peak/not_applicable": "1.290156",
+            "measured_demand/demand/off_peak/not_applicable": "1.290156",
+            "demand_overrun/demand/off_peak/not_applicable": "1.290156",
+            "active_consumption/energy_tusd/peak/not_applicable": "1.290150",
+            "active_consumption/energy_te/peak/not_applicable": "1.290170",
+            "active_consumption/energy_tusd/off_peak/not_applicable": "1.290107",
+            "active_consumption/energy_te/off_peak/not_applicable": "1.290170",
+            "reactive_energy_excess/energy_te/peak/inductive": "1.290170",
+            "reactive_energy_excess/energy_te/off_peak/inductive": "1.290170",
+            "reactive_energy_excess/energy_te/late_night_weekend/capacitive": "1.290170",
+            "reactive_demand_excess/demand/off_peak/not_applicable": "1.290156"
+          }
+        }
+      }
+    },
+    {
+      "id": "v2-family-03-case-08",
+      "inputs_exact": true,
+      "frozen_snapshot_mismatches": [
+        "k_values"
+      ],
+      "diagnostic_raw_mismatches": [
+        "k_values"
+      ],
+      "after_position_identity_mismatches": [],
+      "all_outputs_equal_after_position_identity": true,
+      "reference_k_values": {
+        "2025-08": {
+          "factor": "1.290158",
+          "item_factors": {
+            "1": "1.290156",
+            "3": "1.290156",
+            "4": "1.290150",
+            "5": "1.290170",
+            "6": "1.290107",
+            "7": "1.290170",
+            "11": "1.290170",
+            "12": "1.290170",
+            "13": "1.290170",
+            "14": "1.290156"
+          }
+        }
+      },
+      "observed_k_values": {
+        "2025-08": {
+          "factor": "1.290158",
+          "item_factors": {
+            "2": "1.290156",
+            "3": "1.290156",
+            "4": "1.290150",
+            "5": "1.290170",
+            "6": "1.290107",
+            "7": "1.290170",
+            "9": "1.290170",
+            "10": "1.290170",
+            "11": "1.290170",
+            "12": "1.290156"
+          }
+        }
+      },
+      "reference_k_values_by_identity": {
+        "2025-08": {
+          "factor": "1.290158",
+          "item_factors": {
+            "measured_demand/demand/peak/not_applicable": "1.290156",
+            "measured_demand/demand/off_peak/not_applicable": "1.290156",
+            "active_consumption/energy_tusd/peak/not_applicable": "1.290150",
+            "active_consumption/energy_te/peak/not_applicable": "1.290170",
+            "active_consumption/energy_tusd/off_peak/not_applicable": "1.290107",
+            "active_consumption/energy_te/off_peak/not_applicable": "1.290170",
+            "reactive_energy_excess/energy_te/peak/inductive": "1.290170",
+            "reactive_energy_excess/energy_te/off_peak/inductive": "1.290170",
+            "reactive_energy_excess/energy_te/late_night_weekend/capacitive": "1.290170",
+            "reactive_demand_excess/demand/off_peak/not_applicable": "1.290156"
+          }
+        }
+      },
+      "observed_k_values_by_identity": {
+        "2025-08": {
+          "factor": "1.290158",
+          "item_factors": {
+            "measured_demand/demand/peak/not_applicable": "1.290156",
+            "measured_demand/demand/off_peak/not_applicable": "1.290156",
+            "active_consumption/energy_tusd/peak/not_applicable": "1.290150",
+            "active_consumption/energy_te/peak/not_applicable": "1.290170",
+            "active_consumption/energy_tusd/off_peak/not_applicable": "1.290107",
+            "active_consumption/energy_te/off_peak/not_applicable": "1.290170",
+            "reactive_energy_excess/energy_te/peak/inductive": "1.290170",
+            "reactive_energy_excess/energy_te/off_peak/inductive": "1.290170",
+            "reactive_energy_excess/energy_te/late_night_weekend/capacitive": "1.290170",
+            "reactive_demand_excess/demand/off_peak/not_applicable": "1.290156"
+          }
+        }
+      }
+    },
+    {
+      "id": "v2-family-04-case-04",
+      "inputs_exact": true,
+      "frozen_snapshot_mismatches": [],
+      "diagnostic_raw_mismatches": [],
+      "after_position_identity_mismatches": [],
+      "all_outputs_equal_after_position_identity": true,
+      "reference_k_values": {
+        "2025-04": {
+          "factor": "1.290151",
+          "item_factors": {
+            "1": "1.290156",
+            "2": "1.290150",
+            "3": "1.290170",
+            "4": "1.290107",
+            "5": "1.290170"
+          }
+        }
+      },
+      "observed_k_values": {
+        "2025-04": {
+          "factor": "1.290151",
+          "item_factors": {
+            "1": "1.290156",
+            "2": "1.290150",
+            "3": "1.290170",
+            "4": "1.290107",
+            "5": "1.290170"
+          }
+        }
+      },
+      "reference_k_values_by_identity": {
+        "2025-04": {
+          "factor": "1.290151",
+          "item_factors": {
+            "measured_demand/demand/unique/not_applicable": "1.290156",
+            "active_consumption/energy_tusd/peak/not_applicable": "1.290150",
+            "active_consumption/energy_te/peak/not_applicable": "1.290170",
+            "active_consumption/energy_tusd/off_peak/not_applicable": "1.290107",
+            "active_consumption/energy_te/off_peak/not_applicable": "1.290170"
+          }
+        }
+      },
+      "observed_k_values_by_identity": {
+        "2025-04": {
+          "factor": "1.290151",
+          "item_factors": {
+            "measured_demand/demand/unique/not_applicable": "1.290156",
+            "active_consumption/energy_tusd/peak/not_applicable": "1.290150",
+            "active_consumption/energy_te/peak/not_applicable": "1.290170",
+            "active_consumption/energy_tusd/off_peak/not_applicable": "1.290107",
+            "active_consumption/energy_te/off_peak/not_applicable": "1.290170"
+          }
+        }
+      }
+    },
+    {
+      "id": "v2-family-04-case-05",
+      "inputs_exact": true,
+      "frozen_snapshot_mismatches": [],
+      "diagnostic_raw_mismatches": [],
+      "after_position_identity_mismatches": [],
+      "all_outputs_equal_after_position_identity": true,
+      "reference_k_values": {
+        "2025-05": {
+          "factor": "1.290151",
+          "item_factors": {
+            "1": "1.290156",
+            "2": "1.290150",
+            "3": "1.290170",
+            "4": "1.290107",
+            "5": "1.290170"
+          }
+        }
+      },
+      "observed_k_values": {
+        "2025-05": {
+          "factor": "1.290151",
+          "item_factors": {
+            "1": "1.290156",
+            "2": "1.290150",
+            "3": "1.290170",
+            "4": "1.290107",
+            "5": "1.290170"
+          }
+        }
+      },
+      "reference_k_values_by_identity": {
+        "2025-05": {
+          "factor": "1.290151",
+          "item_factors": {
+            "measured_demand/demand/unique/not_applicable": "1.290156",
+            "active_consumption/energy_tusd/peak/not_applicable": "1.290150",
+            "active_consumption/energy_te/peak/not_applicable": "1.290170",
+            "active_consumption/energy_tusd/off_peak/not_applicable": "1.290107",
+            "active_consumption/energy_te/off_peak/not_applicable": "1.290170"
+          }
+        }
+      },
+      "observed_k_values_by_identity": {
+        "2025-05": {
+          "factor": "1.290151",
+          "item_factors": {
+            "measured_demand/demand/unique/not_applicable": "1.290156",
+            "active_consumption/energy_tusd/peak/not_applicable": "1.290150",
+            "active_consumption/energy_te/peak/not_applicable": "1.290170",
+            "active_consumption/energy_tusd/off_peak/not_applicable": "1.290107",
+            "active_consumption/energy_te/off_peak/not_applicable": "1.290170"
+          }
+        }
+      }
+    },
+    {
+      "id": "v2-family-04-case-06",
+      "inputs_exact": true,
+      "frozen_snapshot_mismatches": [],
+      "diagnostic_raw_mismatches": [],
+      "after_position_identity_mismatches": [],
+      "all_outputs_equal_after_position_identity": true,
+      "reference_k_values": {
+        "2025-06": {
+          "factor": "1.290151",
+          "item_factors": {
+            "1": "1.290156",
+            "2": "1.290150",
+            "3": "1.290170",
+            "4": "1.290107",
+            "5": "1.290170"
+          }
+        }
+      },
+      "observed_k_values": {
+        "2025-06": {
+          "factor": "1.290151",
+          "item_factors": {
+            "1": "1.290156",
+            "2": "1.290150",
+            "3": "1.290170",
+            "4": "1.290107",
+            "5": "1.290170"
+          }
+        }
+      },
+      "reference_k_values_by_identity": {
+        "2025-06": {
+          "factor": "1.290151",
+          "item_factors": {
+            "measured_demand/demand/unique/not_applicable": "1.290156",
+            "active_consumption/energy_tusd/peak/not_applicable": "1.290150",
+            "active_consumption/energy_te/peak/not_applicable": "1.290170",
+            "active_consumption/energy_tusd/off_peak/not_applicable": "1.290107",
+            "active_consumption/energy_te/off_peak/not_applicable": "1.290170"
+          }
+        }
+      },
+      "observed_k_values_by_identity": {
+        "2025-06": {
+          "factor": "1.290151",
+          "item_factors": {
+            "measured_demand/demand/unique/not_applicable": "1.290156",
+            "active_consumption/energy_tusd/peak/not_applicable": "1.290150",
+            "active_consumption/energy_te/peak/not_applicable": "1.290170",
+            "active_consumption/energy_tusd/off_peak/not_applicable": "1.290107",
+            "active_consumption/energy_te/off_peak/not_applicable": "1.290170"
+          }
+        }
+      }
+    },
+    {
+      "id": "v2-family-06-case-04",
+      "inputs_exact": true,
+      "frozen_snapshot_mismatches": [],
+      "diagnostic_raw_mismatches": [],
+      "after_position_identity_mismatches": [],
+      "all_outputs_equal_after_position_identity": true,
+      "reference_k_values": {
+        "2025-04": {
+          "factor": "1.290151",
+          "item_factors": {
+            "1": "1.290156",
+            "2": "1.290150",
+            "3": "1.290170",
+            "4": "1.290107",
+            "5": "1.290170"
+          }
+        }
+      },
+      "observed_k_values": {
+        "2025-04": {
+          "factor": "1.290151",
+          "item_factors": {
+            "1": "1.290156",
+            "2": "1.290150",
+            "3": "1.290170",
+            "4": "1.290107",
+            "5": "1.290170"
+          }
+        }
+      },
+      "reference_k_values_by_identity": {
+        "2025-04": {
+          "factor": "1.290151",
+          "item_factors": {
+            "measured_demand/demand/unique/not_applicable": "1.290156",
+            "active_consumption/energy_tusd/peak/not_applicable": "1.290150",
+            "active_consumption/energy_te/peak/not_applicable": "1.290170",
+            "active_consumption/energy_tusd/off_peak/not_applicable": "1.290107",
+            "active_consumption/energy_te/off_peak/not_applicable": "1.290170"
+          }
+        }
+      },
+      "observed_k_values_by_identity": {
+        "2025-04": {
+          "factor": "1.290151",
+          "item_factors": {
+            "measured_demand/demand/unique/not_applicable": "1.290156",
+            "active_consumption/energy_tusd/peak/not_applicable": "1.290150",
+            "active_consumption/energy_te/peak/not_applicable": "1.290170",
+            "active_consumption/energy_tusd/off_peak/not_applicable": "1.290107",
+            "active_consumption/energy_te/off_peak/not_applicable": "1.290170"
+          }
+        }
+      }
+    },
+    {
+      "id": "v2-family-06-case-05",
+      "inputs_exact": true,
+      "frozen_snapshot_mismatches": [],
+      "diagnostic_raw_mismatches": [],
+      "after_position_identity_mismatches": [],
+      "all_outputs_equal_after_position_identity": true,
+      "reference_k_values": {
+        "2025-05": {
+          "factor": "1.290151",
+          "item_factors": {
+            "1": "1.290156",
+            "2": "1.290150",
+            "3": "1.290170",
+            "4": "1.290107",
+            "5": "1.290170"
+          }
+        }
+      },
+      "observed_k_values": {
+        "2025-05": {
+          "factor": "1.290151",
+          "item_factors": {
+            "1": "1.290156",
+            "2": "1.290150",
+            "3": "1.290170",
+            "4": "1.290107",
+            "5": "1.290170"
+          }
+        }
+      },
+      "reference_k_values_by_identity": {
+        "2025-05": {
+          "factor": "1.290151",
+          "item_factors": {
+            "measured_demand/demand/unique/not_applicable": "1.290156",
+            "active_consumption/energy_tusd/peak/not_applicable": "1.290150",
+            "active_consumption/energy_te/peak/not_applicable": "1.290170",
+            "active_consumption/energy_tusd/off_peak/not_applicable": "1.290107",
+            "active_consumption/energy_te/off_peak/not_applicable": "1.290170"
+          }
+        }
+      },
+      "observed_k_values_by_identity": {
+        "2025-05": {
+          "factor": "1.290151",
+          "item_factors": {
+            "measured_demand/demand/unique/not_applicable": "1.290156",
+            "active_consumption/energy_tusd/peak/not_applicable": "1.290150",
+            "active_consumption/energy_te/peak/not_applicable": "1.290170",
+            "active_consumption/energy_tusd/off_peak/not_applicable": "1.290107",
+            "active_consumption/energy_te/off_peak/not_applicable": "1.290170"
+          }
+        }
+      }
+    },
+    {
+      "id": "v2-family-06-case-06",
+      "inputs_exact": true,
+      "frozen_snapshot_mismatches": [],
+      "diagnostic_raw_mismatches": [],
+      "after_position_identity_mismatches": [],
+      "all_outputs_equal_after_position_identity": true,
+      "reference_k_values": {
+        "2025-06": {
+          "factor": "1.290151",
+          "item_factors": {
+            "1": "1.290156",
+            "2": "1.290150",
+            "3": "1.290170",
+            "4": "1.290107",
+            "5": "1.290170"
+          }
+        }
+      },
+      "observed_k_values": {
+        "2025-06": {
+          "factor": "1.290151",
+          "item_factors": {
+            "1": "1.290156",
+            "2": "1.290150",
+            "3": "1.290170",
+            "4": "1.290107",
+            "5": "1.290170"
+          }
+        }
+      },
+      "reference_k_values_by_identity": {
+        "2025-06": {
+          "factor": "1.290151",
+          "item_factors": {
+            "measured_demand/demand/unique/not_applicable": "1.290156",
+            "active_consumption/energy_tusd/peak/not_applicable": "1.290150",
+            "active_consumption/energy_te/peak/not_applicable": "1.290170",
+            "active_consumption/energy_tusd/off_peak/not_applicable": "1.290107",
+            "active_consumption/energy_te/off_peak/not_applicable": "1.290170"
+          }
+        }
+      },
+      "observed_k_values_by_identity": {
+        "2025-06": {
+          "factor": "1.290151",
+          "item_factors": {
+            "measured_demand/demand/unique/not_applicable": "1.290156",
+            "active_consumption/energy_tusd/peak/not_applicable": "1.290150",
+            "active_consumption/energy_te/peak/not_applicable": "1.290170",
+            "active_consumption/energy_tusd/off_peak/not_applicable": "1.290107",
+            "active_consumption/energy_te/off_peak/not_applicable": "1.290170"
+          }
+        }
+      }
+    }
+  ],
+  "accepted_evaluations_diagnosed": 16,
+  "raw_snapshots_equal": 6,
+  "equal_after_position_identity": 16,
+  "scope": "Only k_values.item_factors positional keys remapped to unique input-item identities. All values, factors, warnings and other outputs compared unchanged.",
+  "not_a_new_extraction_or_latency_measurement": true
+}

@@ -1,0 +1,45 @@
+{
+  "status": "stopped_ValueError",
+  "generation_status": "generated",
+  "http_status": 200,
+  "response_fields": [
+    "status",
+    "invoice"
+  ],
+  "wire_schema_valid": true,
+  "role_errors": [
+    {
+      "index": 3,
+      "kind": "idle_demand",
+      "slot": "unresolved",
+      "source_label": "DEMANDA LEI ESTADUAL",
+      "error": "demand_semantics_conflict"
+    },
+    {
+      "index": 5,
+      "kind": "idle_demand",
+      "slot": "unresolved",
+      "source_label": "DEMANDA LEI ESTADUAL",
+      "error": "demand_semantics_conflict"
+    }
+  ],
+  "canonical_contract_error": "demand_semantics_conflict",
+  "date": "2026-12-15",
+  "original_report": "phase-13.2-direct-dto-report-v62.json",
+  "original_report_sha256": "e922c60484ae78b7436cd93b0e8ecce6ae91400a56f52d3814468e8b006576fb",
+  "original_response_preserved": true,
+  "field_comparison_after_existing_idle_resolution": [
+    {
+      "field": "items/idle_demand/demand/off_peak/not_applicable//1/unit",
+      "observed": null,
+      "expected": "kW"
+    },
+    {
+      "field": "items/idle_demand/demand/peak/not_applicable//1/unit",
+      "observed": null,
+      "expected": "kW"
+    }
+  ],
+  "new_external_calls": 0,
+  "explanation": "Resposta possui o formato DTO e valores exatos neste diagnostico, mas as duas demandas ociosas vieram com unit null em vez de kW; o contrato rejeitou e nenhum arquivo foi admitido para uso. A comparacao diagnostica nao reabilita a resposta."
+}

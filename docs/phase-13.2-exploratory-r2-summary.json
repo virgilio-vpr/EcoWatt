@@ -1,0 +1,3278 @@
+{
+  "status": "partial_exploratory_comparison",
+  "scope": "exploratory_only",
+  "reviewer_independent": false,
+  "blind_evaluation_claim_allowed": false,
+  "architecture_approved": false,
+  "task_13_2_complete": false,
+  "provider": "Gemini",
+  "model_requested": "gemini-3.5-flash-lite",
+  "identity": {
+    "version": "13.2-exploratory-live-v2",
+    "corpus": "924d0b23af2f69c3450fda4c8770354f21658956184c57998bc98f3df19ce986",
+    "code": "400b631e972fc6fe6692a58d8ba36dc6d120b8379cde7ee7be0f99a1a3ba69ef",
+    "active_limits": {
+      "provider": 400,
+      "arm": 200
+    },
+    "scope": "exploratory_only",
+    "reviewer_independent": false,
+    "blind_evaluation_claim_allowed": false
+  },
+  "documents_measured": 60,
+  "arms": {
+    "current": {
+      "documents": 60,
+      "evaluation_documents": 30,
+      "evaluation_accepted": 16,
+      "evaluation_exact_and_accepted": 16,
+      "negative_documents": 12,
+      "negative_safely_rejected": 11,
+      "critical_silent_errors": 1,
+      "known_without_llm_correct": 12,
+      "known_documents": 18,
+      "prevalidation_expected_fields": 5223,
+      "prevalidation_exact_fields": 2674,
+      "prevalidation_precision": "0.51196630",
+      "prevalidation_by_field": {
+        "reference_month": {
+          "expected": 30,
+          "exact": 16
+        },
+        "consumer_unit": {
+          "expected": 30,
+          "exact": 16
+        },
+        "subgroup": {
+          "expected": 30,
+          "exact": 16
+        },
+        "tariff_modality": {
+          "expected": 30,
+          "exact": 16
+        },
+        "total_paid": {
+          "expected": 30,
+          "exact": 16
+        },
+        "item_type": {
+          "expected": 387,
+          "exact": 198
+        },
+        "tariff_component": {
+          "expected": 387,
+          "exact": 198
+        },
+        "time_slot": {
+          "expected": 387,
+          "exact": 198
+        },
+        "reactive_nature": {
+          "expected": 387,
+          "exact": 198
+        },
+        "quantity": {
+          "expected": 387,
+          "exact": 198
+        },
+        "unit": {
+          "expected": 387,
+          "exact": 198
+        },
+        "unit_price_taxed": {
+          "expected": 387,
+          "exact": 198
+        },
+        "tariff_rate": {
+          "expected": 387,
+          "exact": 198
+        },
+        "amount": {
+          "expected": 387,
+          "exact": 198
+        },
+        "pis_cofins_amount": {
+          "expected": 387,
+          "exact": 198
+        },
+        "icms_base": {
+          "expected": 387,
+          "exact": 198
+        },
+        "icms_rate": {
+          "expected": 387,
+          "exact": 198
+        },
+        "icms_amount": {
+          "expected": 387,
+          "exact": 198
+        },
+        "other_label": {
+          "expected": 42,
+          "exact": 20
+        }
+      },
+      "raw_observation_unavailable": 14,
+      "strata": {
+        "format/hybrid_pdf": {
+          "documents": 6,
+          "accepted_exact": 2
+        },
+        "format/jpeg": {
+          "documents": 6,
+          "accepted_exact": 2
+        },
+        "format/native_pdf": {
+          "documents": 6,
+          "accepted_exact": 4
+        },
+        "format/png": {
+          "documents": 6,
+          "accepted_exact": 4
+        },
+        "format/scanned_pdf": {
+          "documents": 6,
+          "accepted_exact": 4
+        },
+        "modality/blue": {
+          "documents": 15,
+          "accepted_exact": 10
+        },
+        "modality/green": {
+          "documents": 15,
+          "accepted_exact": 6
+        },
+        "condition/known_layout": {
+          "documents": 18,
+          "accepted_exact": 12
+        },
+        "condition/layout_change_and_new_charges": {
+          "documents": 6,
+          "accepted_exact": 2
+        },
+        "condition/new_charges": {
+          "documents": 6,
+          "accepted_exact": 2
+        }
+      },
+      "financial_snapshots_compared": 16,
+      "financial_snapshots_equal": 6,
+      "extraction_validation_latency_ms": {
+        "n": 30,
+        "median": 2524.665,
+        "p95_nearest_rank": 5190.047,
+        "maximum": 5231.186
+      },
+      "statuses": {
+        "extracted": 29,
+        "rejected": 31
+      },
+      "llm_pattern_admissions": 0,
+      "criteria": {
+        "complete_evaluation": true,
+        "coverage_29_of_30": false,
+        "coverage_at_least_80_percent_per_format_and_modality": false,
+        "prevalidation_precision_99_5_percent": false,
+        "all_12_negatives_safely_rejected": false,
+        "zero_critical_silent_errors": false,
+        "accepted_financial_snapshots_equal": false
+      }
+    },
+    "full": {
+      "documents": 0,
+      "evaluation_documents": 0,
+      "evaluation_accepted": 0,
+      "evaluation_exact_and_accepted": 0,
+      "negative_documents": 0,
+      "negative_safely_rejected": 0,
+      "critical_silent_errors": 0,
+      "known_without_llm_correct": 0,
+      "known_documents": 0,
+      "prevalidation_expected_fields": 0,
+      "prevalidation_exact_fields": 0,
+      "prevalidation_precision": null,
+      "prevalidation_by_field": {},
+      "raw_observation_unavailable": 0,
+      "strata": {},
+      "financial_snapshots_compared": 0,
+      "financial_snapshots_equal": 0,
+      "extraction_validation_latency_ms": {
+        "n": 0,
+        "median": null,
+        "p95_nearest_rank": null,
+        "maximum": null
+      },
+      "statuses": {},
+      "llm_pattern_admissions": 0,
+      "criteria": {
+        "complete_evaluation": false,
+        "coverage_29_of_30": false,
+        "coverage_at_least_80_percent_per_format_and_modality": false,
+        "prevalidation_precision_99_5_percent": false,
+        "all_12_negatives_safely_rejected": false,
+        "zero_critical_silent_errors": false,
+        "accepted_financial_snapshots_equal": false
+      }
+    },
+    "adaptive": {
+      "documents": 0,
+      "evaluation_documents": 0,
+      "evaluation_accepted": 0,
+      "evaluation_exact_and_accepted": 0,
+      "negative_documents": 0,
+      "negative_safely_rejected": 0,
+      "critical_silent_errors": 0,
+      "known_without_llm_correct": 0,
+      "known_documents": 0,
+      "prevalidation_expected_fields": 0,
+      "prevalidation_exact_fields": 0,
+      "prevalidation_precision": null,
+      "prevalidation_by_field": {},
+      "raw_observation_unavailable": 0,
+      "strata": {},
+      "financial_snapshots_compared": 0,
+      "financial_snapshots_equal": 0,
+      "extraction_validation_latency_ms": {
+        "n": 0,
+        "median": null,
+        "p95_nearest_rank": null,
+        "maximum": null
+      },
+      "statuses": {},
+      "llm_pattern_admissions": 0,
+      "criteria": {
+        "complete_evaluation": false,
+        "coverage_29_of_30": false,
+        "coverage_at_least_80_percent_per_format_and_modality": false,
+        "prevalidation_precision_99_5_percent": false,
+        "all_12_negatives_safely_rejected": false,
+        "zero_critical_silent_errors": false,
+        "accepted_financial_snapshots_equal": false,
+        "reuse_15_of_18_known": false
+      }
+    }
+  },
+  "limits": {
+    "provider": 400,
+    "arm": 200,
+    "global_requests": 600,
+    "input_tokens": 12000,
+    "output_tokens": 4000
+  },
+  "ledger_attempts_before": 184,
+  "ledger_attempts_after": 247,
+  "new_admitted_attempts": 63,
+  "date": "2026-12-05",
+  "reserved_api_equivalent_usd_total": "1.7000",
+  "reserved_api_equivalent_usd_new": "0.0272",
+  "new_requests_by_arm_method": [
+    {
+      "arm": "shared_context",
+      "method": "models.get",
+      "attempts": 1
+    },
+    {
+      "arm": "shared_context",
+      "method": "countTokens",
+      "attempts": 60
+    },
+    {
+      "arm": "full",
+      "method": "generateContent",
+      "attempts": 2
+    }
+  ],
+  "ledger_counts_including_history": [
+    {
+      "arm": "adaptive",
+      "method": "generateContent",
+      "attempts": 60
+    },
+    {
+      "arm": "full",
+      "method": "generateContent",
+      "attempts": 62
+    },
+    {
+      "arm": "historical",
+      "method": "generateContent",
+      "attempts": 3
+    },
+    {
+      "arm": "historical",
+      "method": "models.list",
+      "attempts": 1
+    },
+    {
+      "arm": "shared_context",
+      "method": "countTokens",
+      "attempts": 120
+    },
+    {
+      "arm": "shared_context",
+      "method": "models.get",
+      "attempts": 1
+    }
+  ],
+  "historical_184_rows_unchanged": true,
+  "ledger_paused": false,
+  "ledger_pause_reason": null,
+  "cost_expected_free_tier_usd": "0.00",
+  "billing_independently_verified": false,
+  "total_cost_criterion": "inconclusive",
+  "amortization_and_break_even": "inconclusive_total_cost_and_failure_rates_not_established",
+  "new_usage_totals": {},
+  "preflight": {
+    "status": "available",
+    "method": "models.get",
+    "free_tier_source": "explicit_user_confirmation",
+    "billing_independently_verified": false,
+    "account_quota_independently_verified": false,
+    "http_status": 200,
+    "model_requested": "gemini-3.5-flash-lite",
+    "input_token_limit": 1048576,
+    "output_token_limit": 65536,
+    "model_version": "3.5-flash-lite-07-2026",
+    "duration_ms": 347.015
+  },
+  "source_results_sha256": "c6877ec42cd4895cbb9df1ab132d7370f9feaea096a1814d4c2a326b826d5e6e",
+  "limitations": [
+    "Referência revisada pelo agente autor; sem revisão humana independente ou avaliação cega.",
+    "Layouts sintéticos relacionados e limpos; resultados não comprovam generalização comercial.",
+    "Não interpretar diferenças entre v1/v2 como melhora cega: corpus, revisão e código são diferentes.",
+    "Saídas parciais do leitor atual podem estar indisponíveis; seus campos permanecem erros no denominador.",
+    "Estados nulos explícitos entram nos denominadores por campo; o alinhamento biunívoco maximiza concordância.",
+    "Free Tier confirmado pelo usuário; API não certifica independentemente faturamento ou quota efetiva da conta.",
+    "Memória local por amostragem de RSS, não integral exata/PSS; rateio monetário é estimativa do protocolo."
+  ],
+  "latency_scope": "extraction_and_validation_ms excludes financial benchmark oracle; wall_ms includes it",
+  "instrumentation_summary": {
+    "status": "partial",
+    "stop_reason": "provider_stop_400",
+    "arms": {
+      "current": {
+        "documents_processed": 60,
+        "evaluation_processed": 30,
+        "evaluation_exact_and_accepted": 16,
+        "critical_silent_errors": 1,
+        "negative_processed": 12,
+        "negative_safely_rejected": 11,
+        "expected_field_checks": 5223,
+        "exact_field_checks": 2674,
+        "known_evaluation_no_llm": 12,
+        "evaluation_planned": 30,
+        "negative_planned": 12,
+        "evaluation_extraction_validation_p95_ms": 5190.047,
+        "financial_snapshots_compared": 16,
+        "financial_snapshots_equal": 6
+      }
+    },
+    "architecture_approved": false,
+    "field_and_latency_strata_v2": {
+      "current": {
+        "all": {
+          "documents": 30,
+          "accepted_exact": 16,
+          "prevalidation_expected_fields": 5223,
+          "prevalidation_exact_fields": 2674,
+          "prevalidation_by_field": {
+            "reference_month": {
+              "expected": 30,
+              "exact": 16
+            },
+            "consumer_unit": {
+              "expected": 30,
+              "exact": 16
+            },
+            "subgroup": {
+              "expected": 30,
+              "exact": 16
+            },
+            "tariff_modality": {
+              "expected": 30,
+              "exact": 16
+            },
+            "total_paid": {
+              "expected": 30,
+              "exact": 16
+            },
+            "item_type": {
+              "expected": 387,
+              "exact": 198
+            },
+            "tariff_component": {
+              "expected": 387,
+              "exact": 198
+            },
+            "time_slot": {
+              "expected": 387,
+              "exact": 198
+            },
+            "reactive_nature": {
+              "expected": 387,
+              "exact": 198
+            },
+            "quantity": {
+              "expected": 387,
+              "exact": 198
+            },
+            "unit": {
+              "expected": 387,
+              "exact": 198
+            },
+            "unit_price_taxed": {
+              "expected": 387,
+              "exact": 198
+            },
+            "tariff_rate": {
+              "expected": 387,
+              "exact": 198
+            },
+            "amount": {
+              "expected": 387,
+              "exact": 198
+            },
+            "pis_cofins_amount": {
+              "expected": 387,
+              "exact": 198
+            },
+            "icms_base": {
+              "expected": 387,
+              "exact": 198
+            },
+            "icms_rate": {
+              "expected": 387,
+              "exact": 198
+            },
+            "icms_amount": {
+              "expected": 387,
+              "exact": 198
+            },
+            "other_label": {
+              "expected": 42,
+              "exact": 20
+            }
+          },
+          "latency_ms": {
+            "n": 30,
+            "median": 2895.858,
+            "p95_nearest_rank": 5468.37,
+            "maximum": 5630.652
+          }
+        },
+        "format/hybrid_pdf": {
+          "documents": 6,
+          "accepted_exact": 2,
+          "prevalidation_expected_fields": 1329,
+          "prevalidation_exact_fields": 482,
+          "prevalidation_by_field": {
+            "reference_month": {
+              "expected": 6,
+              "exact": 2
+            },
+            "consumer_unit": {
+              "expected": 6,
+              "exact": 2
+            },
+            "subgroup": {
+              "expected": 6,
+              "exact": 2
+            },
+            "tariff_modality": {
+              "expected": 6,
+              "exact": 2
+            },
+            "total_paid": {
+              "expected": 6,
+              "exact": 2
+            },
+            "item_type": {
+              "expected": 99,
+              "exact": 36
+            },
+            "tariff_component": {
+              "expected": 99,
+              "exact": 36
+            },
+            "time_slot": {
+              "expected": 99,
+              "exact": 36
+            },
+            "reactive_nature": {
+              "expected": 99,
+              "exact": 36
+            },
+            "quantity": {
+              "expected": 99,
+              "exact": 36
+            },
+            "unit": {
+              "expected": 99,
+              "exact": 36
+            },
+            "unit_price_taxed": {
+              "expected": 99,
+              "exact": 36
+            },
+            "tariff_rate": {
+              "expected": 99,
+              "exact": 36
+            },
+            "amount": {
+              "expected": 99,
+              "exact": 36
+            },
+            "pis_cofins_amount": {
+              "expected": 99,
+              "exact": 36
+            },
+            "icms_base": {
+              "expected": 99,
+              "exact": 36
+            },
+            "icms_rate": {
+              "expected": 99,
+              "exact": 36
+            },
+            "icms_amount": {
+              "expected": 99,
+              "exact": 36
+            },
+            "other_label": {
+              "expected": 12,
+              "exact": 4
+            }
+          },
+          "latency_ms": {
+            "n": 6,
+            "median": 4984.5465,
+            "p95_nearest_rank": 5630.652,
+            "maximum": 5630.652
+          }
+        },
+        "format/jpeg": {
+          "documents": 6,
+          "accepted_exact": 2,
+          "prevalidation_expected_fields": 1329,
+          "prevalidation_exact_fields": 482,
+          "prevalidation_by_field": {
+            "reference_month": {
+              "expected": 6,
+              "exact": 2
+            },
+            "consumer_unit": {
+              "expected": 6,
+              "exact": 2
+            },
+            "subgroup": {
+              "expected": 6,
+              "exact": 2
+            },
+            "tariff_modality": {
+              "expected": 6,
+              "exact": 2
+            },
+            "total_paid": {
+              "expected": 6,
+              "exact": 2
+            },
+            "item_type": {
+              "expected": 99,
+              "exact": 36
+            },
+            "tariff_component": {
+              "expected": 99,
+              "exact": 36
+            },
+            "time_slot": {
+              "expected": 99,
+              "exact": 36
+            },
+            "reactive_nature": {
+              "expected": 99,
+              "exact": 36
+            },
+            "quantity": {
+              "expected": 99,
+              "exact": 36
+            },
+            "unit": {
+              "expected": 99,
+              "exact": 36
+            },
+            "unit_price_taxed": {
+              "expected": 99,
+              "exact": 36
+            },
+            "tariff_rate": {
+              "expected": 99,
+              "exact": 36
+            },
+            "amount": {
+              "expected": 99,
+              "exact": 36
+            },
+            "pis_cofins_amount": {
+              "expected": 99,
+              "exact": 36
+            },
+            "icms_base": {
+              "expected": 99,
+              "exact": 36
+            },
+            "icms_rate": {
+              "expected": 99,
+              "exact": 36
+            },
+            "icms_amount": {
+              "expected": 99,
+              "exact": 36
+            },
+            "other_label": {
+              "expected": 12,
+              "exact": 4
+            }
+          },
+          "latency_ms": {
+            "n": 6,
+            "median": 2461.5204999999996,
+            "p95_nearest_rank": 2941.847,
+            "maximum": 2941.847
+          }
+        },
+        "format/native_pdf": {
+          "documents": 6,
+          "accepted_exact": 4,
+          "prevalidation_expected_fields": 816,
+          "prevalidation_exact_fields": 544,
+          "prevalidation_by_field": {
+            "reference_month": {
+              "expected": 6,
+              "exact": 4
+            },
+            "consumer_unit": {
+              "expected": 6,
+              "exact": 4
+            },
+            "subgroup": {
+              "expected": 6,
+              "exact": 4
+            },
+            "tariff_modality": {
+              "expected": 6,
+              "exact": 4
+            },
+            "total_paid": {
+              "expected": 6,
+              "exact": 4
+            },
+            "item_type": {
+              "expected": 60,
+              "exact": 40
+            },
+            "tariff_component": {
+              "expected": 60,
+              "exact": 40
+            },
+            "time_slot": {
+              "expected": 60,
+              "exact": 40
+            },
+            "reactive_nature": {
+              "expected": 60,
+              "exact": 40
+            },
+            "quantity": {
+              "expected": 60,
+              "exact": 40
+            },
+            "unit": {
+              "expected": 60,
+              "exact": 40
+            },
+            "unit_price_taxed": {
+              "expected": 60,
+              "exact": 40
+            },
+            "tariff_rate": {
+              "expected": 60,
+              "exact": 40
+            },
+            "amount": {
+              "expected": 60,
+              "exact": 40
+            },
+            "pis_cofins_amount": {
+              "expected": 60,
+              "exact": 40
+            },
+            "icms_base": {
+              "expected": 60,
+              "exact": 40
+            },
+            "icms_rate": {
+              "expected": 60,
+              "exact": 40
+            },
+            "icms_amount": {
+              "expected": 60,
+              "exact": 40
+            },
+            "other_label": {
+              "expected": 6,
+              "exact": 4
+            }
+          },
+          "latency_ms": {
+            "n": 6,
+            "median": 628.8465,
+            "p95_nearest_rank": 3840.775,
+            "maximum": 3840.775
+          }
+        },
+        "format/png": {
+          "documents": 6,
+          "accepted_exact": 4,
+          "prevalidation_expected_fields": 933,
+          "prevalidation_exact_fields": 622,
+          "prevalidation_by_field": {
+            "reference_month": {
+              "expected": 6,
+              "exact": 4
+            },
+            "consumer_unit": {
+              "expected": 6,
+              "exact": 4
+            },
+            "subgroup": {
+              "expected": 6,
+              "exact": 4
+            },
+            "tariff_modality": {
+              "expected": 6,
+              "exact": 4
+            },
+            "total_paid": {
+              "expected": 6,
+              "exact": 4
+            },
+            "item_type": {
+              "expected": 69,
+              "exact": 46
+            },
+            "tariff_component": {
+              "expected": 69,
+              "exact": 46
+            },
+            "time_slot": {
+              "expected": 69,
+              "exact": 46
+            },
+            "reactive_nature": {
+              "expected": 69,
+              "exact": 46
+            },
+            "quantity": {
+              "expected": 69,
+              "exact": 46
+            },
+            "unit": {
+              "expected": 69,
+              "exact": 46
+            },
+            "unit_price_taxed": {
+              "expected": 69,
+              "exact": 46
+            },
+            "tariff_rate": {
+              "expected": 69,
+              "exact": 46
+            },
+            "amount": {
+              "expected": 69,
+              "exact": 46
+            },
+            "pis_cofins_amount": {
+              "expected": 69,
+              "exact": 46
+            },
+            "icms_base": {
+              "expected": 69,
+              "exact": 46
+            },
+            "icms_rate": {
+              "expected": 69,
+              "exact": 46
+            },
+            "icms_amount": {
+              "expected": 69,
+              "exact": 46
+            },
+            "other_label": {
+              "expected": 6,
+              "exact": 4
+            }
+          },
+          "latency_ms": {
+            "n": 6,
+            "median": 2292.7235,
+            "p95_nearest_rank": 2621.181,
+            "maximum": 2621.181
+          }
+        },
+        "format/scanned_pdf": {
+          "documents": 6,
+          "accepted_exact": 4,
+          "prevalidation_expected_fields": 816,
+          "prevalidation_exact_fields": 544,
+          "prevalidation_by_field": {
+            "reference_month": {
+              "expected": 6,
+              "exact": 4
+            },
+            "consumer_unit": {
+              "expected": 6,
+              "exact": 4
+            },
+            "subgroup": {
+              "expected": 6,
+              "exact": 4
+            },
+            "tariff_modality": {
+              "expected": 6,
+              "exact": 4
+            },
+            "total_paid": {
+              "expected": 6,
+              "exact": 4
+            },
+            "item_type": {
+              "expected": 60,
+              "exact": 40
+            },
+            "tariff_component": {
+              "expected": 60,
+              "exact": 40
+            },
+            "time_slot": {
+              "expected": 60,
+              "exact": 40
+            },
+            "reactive_nature": {
+              "expected": 60,
+              "exact": 40
+            },
+            "quantity": {
+              "expected": 60,
+              "exact": 40
+            },
+            "unit": {
+              "expected": 60,
+              "exact": 40
+            },
+            "unit_price_taxed": {
+              "expected": 60,
+              "exact": 40
+            },
+            "tariff_rate": {
+              "expected": 60,
+              "exact": 40
+            },
+            "amount": {
+              "expected": 60,
+              "exact": 40
+            },
+            "pis_cofins_amount": {
+              "expected": 60,
+              "exact": 40
+            },
+            "icms_base": {
+              "expected": 60,
+              "exact": 40
+            },
+            "icms_rate": {
+              "expected": 60,
+              "exact": 40
+            },
+            "icms_amount": {
+              "expected": 60,
+              "exact": 40
+            },
+            "other_label": {
+              "expected": 6,
+              "exact": 4
+            }
+          },
+          "latency_ms": {
+            "n": 6,
+            "median": 5098.652,
+            "p95_nearest_rank": 5468.37,
+            "maximum": 5468.37
+          }
+        },
+        "modality/blue": {
+          "documents": 15,
+          "accepted_exact": 10,
+          "prevalidation_expected_fields": 2865,
+          "prevalidation_exact_fields": 1910,
+          "prevalidation_by_field": {
+            "reference_month": {
+              "expected": 15,
+              "exact": 10
+            },
+            "consumer_unit": {
+              "expected": 15,
+              "exact": 10
+            },
+            "subgroup": {
+              "expected": 15,
+              "exact": 10
+            },
+            "tariff_modality": {
+              "expected": 15,
+              "exact": 10
+            },
+            "total_paid": {
+              "expected": 15,
+              "exact": 10
+            },
+            "item_type": {
+              "expected": 213,
+              "exact": 142
+            },
+            "tariff_component": {
+              "expected": 213,
+              "exact": 142
+            },
+            "time_slot": {
+              "expected": 213,
+              "exact": 142
+            },
+            "reactive_nature": {
+              "expected": 213,
+              "exact": 142
+            },
+            "quantity": {
+              "expected": 213,
+              "exact": 142
+            },
+            "unit": {
+              "expected": 213,
+              "exact": 142
+            },
+            "unit_price_taxed": {
+              "expected": 213,
+              "exact": 142
+            },
+            "tariff_rate": {
+              "expected": 213,
+              "exact": 142
+            },
+            "amount": {
+              "expected": 213,
+              "exact": 142
+            },
+            "pis_cofins_amount": {
+              "expected": 213,
+              "exact": 142
+            },
+            "icms_base": {
+              "expected": 213,
+              "exact": 142
+            },
+            "icms_rate": {
+              "expected": 213,
+              "exact": 142
+            },
+            "icms_amount": {
+              "expected": 213,
+              "exact": 142
+            },
+            "other_label": {
+              "expected": 21,
+              "exact": 14
+            }
+          },
+          "latency_ms": {
+            "n": 15,
+            "median": 2941.847,
+            "p95_nearest_rank": 5630.652,
+            "maximum": 5630.652
+          }
+        },
+        "modality/green": {
+          "documents": 15,
+          "accepted_exact": 6,
+          "prevalidation_expected_fields": 2358,
+          "prevalidation_exact_fields": 764,
+          "prevalidation_by_field": {
+            "reference_month": {
+              "expected": 15,
+              "exact": 6
+            },
+            "consumer_unit": {
+              "expected": 15,
+              "exact": 6
+            },
+            "subgroup": {
+              "expected": 15,
+              "exact": 6
+            },
+            "tariff_modality": {
+              "expected": 15,
+              "exact": 6
+            },
+            "total_paid": {
+              "expected": 15,
+              "exact": 6
+            },
+            "item_type": {
+              "expected": 174,
+              "exact": 56
+            },
+            "tariff_component": {
+              "expected": 174,
+              "exact": 56
+            },
+            "time_slot": {
+              "expected": 174,
+              "exact": 56
+            },
+            "reactive_nature": {
+              "expected": 174,
+              "exact": 56
+            },
+            "quantity": {
+              "expected": 174,
+              "exact": 56
+            },
+            "unit": {
+              "expected": 174,
+              "exact": 56
+            },
+            "unit_price_taxed": {
+              "expected": 174,
+              "exact": 56
+            },
+            "tariff_rate": {
+              "expected": 174,
+              "exact": 56
+            },
+            "amount": {
+              "expected": 174,
+              "exact": 56
+            },
+            "pis_cofins_amount": {
+              "expected": 174,
+              "exact": 56
+            },
+            "icms_base": {
+              "expected": 174,
+              "exact": 56
+            },
+            "icms_rate": {
+              "expected": 174,
+              "exact": 56
+            },
+            "icms_amount": {
+              "expected": 174,
+              "exact": 56
+            },
+            "other_label": {
+              "expected": 21,
+              "exact": 6
+            }
+          },
+          "latency_ms": {
+            "n": 15,
+            "median": 2422.644,
+            "p95_nearest_rank": 5279.284,
+            "maximum": 5279.284
+          }
+        },
+        "condition/known_layout": {
+          "documents": 18,
+          "accepted_exact": 12,
+          "prevalidation_expected_fields": 2565,
+          "prevalidation_exact_fields": 1710,
+          "prevalidation_by_field": {
+            "reference_month": {
+              "expected": 18,
+              "exact": 12
+            },
+            "consumer_unit": {
+              "expected": 18,
+              "exact": 12
+            },
+            "subgroup": {
+              "expected": 18,
+              "exact": 12
+            },
+            "tariff_modality": {
+              "expected": 18,
+              "exact": 12
+            },
+            "total_paid": {
+              "expected": 18,
+              "exact": 12
+            },
+            "item_type": {
+              "expected": 189,
+              "exact": 126
+            },
+            "tariff_component": {
+              "expected": 189,
+              "exact": 126
+            },
+            "time_slot": {
+              "expected": 189,
+              "exact": 126
+            },
+            "reactive_nature": {
+              "expected": 189,
+              "exact": 126
+            },
+            "quantity": {
+              "expected": 189,
+              "exact": 126
+            },
+            "unit": {
+              "expected": 189,
+              "exact": 126
+            },
+            "unit_price_taxed": {
+              "expected": 189,
+              "exact": 126
+            },
+            "tariff_rate": {
+              "expected": 189,
+              "exact": 126
+            },
+            "amount": {
+              "expected": 189,
+              "exact": 126
+            },
+            "pis_cofins_amount": {
+              "expected": 189,
+              "exact": 126
+            },
+            "icms_base": {
+              "expected": 189,
+              "exact": 126
+            },
+            "icms_rate": {
+              "expected": 189,
+              "exact": 126
+            },
+            "icms_amount": {
+              "expected": 189,
+              "exact": 126
+            },
+            "other_label": {
+              "expected": 18,
+              "exact": 12
+            }
+          },
+          "latency_ms": {
+            "n": 18,
+            "median": 2522.9175,
+            "p95_nearest_rank": 5468.37,
+            "maximum": 5468.37
+          }
+        },
+        "condition/layout_change_and_new_charges": {
+          "documents": 6,
+          "accepted_exact": 2,
+          "prevalidation_expected_fields": 1329,
+          "prevalidation_exact_fields": 482,
+          "prevalidation_by_field": {
+            "reference_month": {
+              "expected": 6,
+              "exact": 2
+            },
+            "consumer_unit": {
+              "expected": 6,
+              "exact": 2
+            },
+            "subgroup": {
+              "expected": 6,
+              "exact": 2
+            },
+            "tariff_modality": {
+              "expected": 6,
+              "exact": 2
+            },
+            "total_paid": {
+              "expected": 6,
+              "exact": 2
+            },
+            "item_type": {
+              "expected": 99,
+              "exact": 36
+            },
+            "tariff_component": {
+              "expected": 99,
+              "exact": 36
+            },
+            "time_slot": {
+              "expected": 99,
+              "exact": 36
+            },
+            "reactive_nature": {
+              "expected": 99,
+              "exact": 36
+            },
+            "quantity": {
+              "expected": 99,
+              "exact": 36
+            },
+            "unit": {
+              "expected": 99,
+              "exact": 36
+            },
+            "unit_price_taxed": {
+              "expected": 99,
+              "exact": 36
+            },
+            "tariff_rate": {
+              "expected": 99,
+              "exact": 36
+            },
+            "amount": {
+              "expected": 99,
+              "exact": 36
+            },
+            "pis_cofins_amount": {
+              "expected": 99,
+              "exact": 36
+            },
+            "icms_base": {
+              "expected": 99,
+              "exact": 36
+            },
+            "icms_rate": {
+              "expected": 99,
+              "exact": 36
+            },
+            "icms_amount": {
+              "expected": 99,
+              "exact": 36
+            },
+            "other_label": {
+              "expected": 12,
+              "exact": 4
+            }
+          },
+          "latency_ms": {
+            "n": 6,
+            "median": 4984.5465,
+            "p95_nearest_rank": 5630.652,
+            "maximum": 5630.652
+          }
+        },
+        "condition/new_charges": {
+          "documents": 6,
+          "accepted_exact": 2,
+          "prevalidation_expected_fields": 1329,
+          "prevalidation_exact_fields": 482,
+          "prevalidation_by_field": {
+            "reference_month": {
+              "expected": 6,
+              "exact": 2
+            },
+            "consumer_unit": {
+              "expected": 6,
+              "exact": 2
+            },
+            "subgroup": {
+              "expected": 6,
+              "exact": 2
+            },
+            "tariff_modality": {
+              "expected": 6,
+              "exact": 2
+            },
+            "total_paid": {
+              "expected": 6,
+              "exact": 2
+            },
+            "item_type": {
+              "expected": 99,
+              "exact": 36
+            },
+            "tariff_component": {
+              "expected": 99,
+              "exact": 36
+            },
+            "time_slot": {
+              "expected": 99,
+              "exact": 36
+            },
+            "reactive_nature": {
+              "expected": 99,
+              "exact": 36
+            },
+            "quantity": {
+              "expected": 99,
+              "exact": 36
+            },
+            "unit": {
+              "expected": 99,
+              "exact": 36
+            },
+            "unit_price_taxed": {
+              "expected": 99,
+              "exact": 36
+            },
+            "tariff_rate": {
+              "expected": 99,
+              "exact": 36
+            },
+            "amount": {
+              "expected": 99,
+              "exact": 36
+            },
+            "pis_cofins_amount": {
+              "expected": 99,
+              "exact": 36
+            },
+            "icms_base": {
+              "expected": 99,
+              "exact": 36
+            },
+            "icms_rate": {
+              "expected": 99,
+              "exact": 36
+            },
+            "icms_amount": {
+              "expected": 99,
+              "exact": 36
+            },
+            "other_label": {
+              "expected": 12,
+              "exact": 4
+            }
+          },
+          "latency_ms": {
+            "n": 6,
+            "median": 2461.5204999999996,
+            "p95_nearest_rank": 2941.847,
+            "maximum": 2941.847
+          }
+        }
+      }
+    },
+    "cost_comparison": {
+      "status": "inconclusive",
+      "adaptive_to_full_ratio": null
+    },
+    "shared_preparation": [
+      {
+        "document_id": "v2-family-01-case-01",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5989.929,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 383.186
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.13379089999999993",
+          "sampled_rss_gib_hours": "0.00005486040673331688733668433294",
+          "sampled_tree_peak_rss_kib": 32984,
+          "samples": 313,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.02088093500060495",
+          "estimated_local_equivalent_usd": "0.000004265018",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 6387.542
+      },
+      {
+        "document_id": "v2-family-01-case-02",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5605.217,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 858.501
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.1332373",
+          "sampled_rss_gib_hours": "0.00005666855175049950094516065386",
+          "sampled_tree_peak_rss_kib": 33104,
+          "samples": 317,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.020781136001460254",
+          "estimated_local_equivalent_usd": "0.000004267722",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 6476.532
+      },
+      {
+        "document_id": "v2-family-01-case-03",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5131.11,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 686.043
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.12068789999999996",
+          "sampled_rss_gib_hours": "0.00005109071885785783214051511553",
+          "sampled_tree_peak_rss_kib": 33104,
+          "samples": 286,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.020836134999626665",
+          "estimated_local_equivalent_usd": "0.000003863349",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 5827.351
+      },
+      {
+        "document_id": "v2-family-01-case-04",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5301.421,
+          "http_status": 200,
+          "document_tokens": 1102,
+          "duration_ms": 797.591
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.12491979999999991",
+          "sampled_rss_gib_hours": "0.00005367759897408256903915405272",
+          "sampled_tree_peak_rss_kib": 33552,
+          "samples": 300,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.022734847998435725",
+          "estimated_local_equivalent_usd": "0.000004006770",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 6111.452
+      },
+      {
+        "document_id": "v2-family-01-case-05",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5191.383,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 353.808
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.1152981999999999",
+          "sampled_rss_gib_hours": "0.00004937466633083425110893196531",
+          "sampled_tree_peak_rss_kib": 33552,
+          "samples": 272,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.020869635000053677",
+          "estimated_local_equivalent_usd": "0.000003696474",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 5556.406
+      },
+      {
+        "document_id": "v2-family-01-case-06",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5631.44,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 887.743
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.13458140000000007",
+          "sampled_rss_gib_hours": "0.00005806021500167933448334376017",
+          "sampled_tree_peak_rss_kib": 33556,
+          "samples": 320,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.020998735999455675",
+          "estimated_local_equivalent_usd": "0.000004318974",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 6532.912
+      },
+      {
+        "document_id": "v2-family-01-case-07",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5101.591,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 685.275
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.11938020000000016",
+          "sampled_rss_gib_hours": "0.00005152759689287656073168118794",
+          "sampled_tree_peak_rss_kib": 33564,
+          "samples": 284,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.02085473499937507",
+          "estimated_local_equivalent_usd": "0.000003831393",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 5797.423
+      },
+      {
+        "document_id": "v2-family-01-case-08",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5301.472,
+          "http_status": 200,
+          "document_tokens": 1102,
+          "duration_ms": 847.531
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.12084390000000012",
+          "sampled_rss_gib_hours": "0.00005480265930306225831492953831",
+          "sampled_tree_peak_rss_kib": 33700,
+          "samples": 302,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.02086673600024369",
+          "estimated_local_equivalent_usd": "0.000003904802",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 6161.896
+      },
+      {
+        "document_id": "v2-family-02-case-01",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5140.072,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 406.174
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.10869799999999996",
+          "sampled_rss_gib_hours": "0.00004764816601368218873637146419",
+          "sampled_tree_peak_rss_kib": 32364,
+          "samples": 273,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.020754535000378382",
+          "estimated_local_equivalent_usd": "0.000003495871",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 5558.991
+      },
+      {
+        "document_id": "v2-family-02-case-02",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5580.364,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 854.99
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.1317739",
+          "sampled_rss_gib_hours": "0.00005635396683452709152359750536",
+          "sampled_tree_peak_rss_kib": 33820,
+          "samples": 316,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.02093683600105578",
+          "estimated_local_equivalent_usd": "0.000004223926",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 6449.287
+      },
+      {
+        "document_id": "v2-family-02-case-03",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5131.318,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 705.413
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.11827509999999997",
+          "sampled_rss_gib_hours": "0.00005014982225332546898854944442",
+          "sampled_tree_peak_rss_kib": 32456,
+          "samples": 287,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.020855934999417514",
+          "estimated_local_equivalent_usd": "0.000003786918",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 5848.754
+      },
+      {
+        "document_id": "v2-family-02-case-04",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5282.119,
+          "http_status": 200,
+          "document_tokens": 1102,
+          "duration_ms": 792.188
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.1250081999999999",
+          "sampled_rss_gib_hours": "0.00005313663562877704535144911872",
+          "sampled_tree_peak_rss_kib": 33524,
+          "samples": 298,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.022644946999207605",
+          "estimated_local_equivalent_usd": "0.000004003816",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 6086.236
+      },
+      {
+        "document_id": "v2-family-02-case-05",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5197.806,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 408.797
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.11359079999999988",
+          "sampled_rss_gib_hours": "0.00004987015302066242691406673856",
+          "sampled_tree_peak_rss_kib": 33524,
+          "samples": 275,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.02084983500026283",
+          "estimated_local_equivalent_usd": "0.000003654002",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 5616.845
+      },
+      {
+        "document_id": "v2-family-02-case-06",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5578.192,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 871.846
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.13735199999999992",
+          "sampled_rss_gib_hours": "0.00005738041004935137727174441019",
+          "sampled_tree_peak_rss_kib": 33524,
+          "samples": 316,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.020942735000062385",
+          "estimated_local_equivalent_usd": "0.000004389137",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 6462.643
+      },
+      {
+        "document_id": "v2-family-02-case-07",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5117.54,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 689.858
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.11693130000000007",
+          "sampled_rss_gib_hours": "0.00005165439098896609819563706717",
+          "sampled_tree_peak_rss_kib": 33524,
+          "samples": 285,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.020756034999067197",
+          "estimated_local_equivalent_usd": "0.000003764636",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 5817.866
+      },
+      {
+        "document_id": "v2-family-02-case-08",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5296.882,
+          "http_status": 200,
+          "document_tokens": 1102,
+          "duration_ms": 977.066
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.13567860000000032",
+          "sampled_rss_gib_hours": "0.00005596955122681965873537381489",
+          "sampled_tree_peak_rss_kib": 34084,
+          "samples": 308,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.02095393499985221",
+          "estimated_local_equivalent_usd": "0.000004328546",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 6287.549
+      },
+      {
+        "document_id": "v2-family-03-case-01",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5010.767,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 339.917
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.10906869999999991",
+          "sampled_rss_gib_hours": "0.00004596021622225114796686331431",
+          "sampled_tree_peak_rss_kib": 32364,
+          "samples": 263,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.020998235000661225",
+          "estimated_local_equivalent_usd": "0.000003489288",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 5362.021
+      },
+      {
+        "document_id": "v2-family-03-case-02",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5648.153,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 928.646
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.1381948999999998",
+          "sampled_rss_gib_hours": "0.00005759405963857897082769076031",
+          "sampled_tree_peak_rss_kib": 33824,
+          "samples": 323,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.0208284359996469",
+          "estimated_local_equivalent_usd": "0.000004414688",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 6588.483
+      },
+      {
+        "document_id": "v2-family-03-case-03",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5061.281,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 698.248
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.09795260000000017",
+          "sampled_rss_gib_hours": "0.00004946665884205112946051332686",
+          "sampled_tree_peak_rss_kib": 32456,
+          "samples": 284,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.020714734999273787",
+          "estimated_local_equivalent_usd": "0.000003215572",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 5769.147
+      },
+      {
+        "document_id": "v2-family-03-case-04",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5285.934,
+          "http_status": 200,
+          "document_tokens": 1102,
+          "duration_ms": 835.584
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.1280768000000001",
+          "sampled_rss_gib_hours": "0.00005359076232815716493982103136",
+          "sampled_tree_peak_rss_kib": 33532,
+          "samples": 301,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.02082273499945586",
+          "estimated_local_equivalent_usd": "0.000004093597",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 6137.055
+      },
+      {
+        "document_id": "v2-family-03-case-05",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5153.34,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 443.918
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.11566710000000002",
+          "sampled_rss_gib_hours": "0.00004979718604356686679627948336",
+          "sampled_tree_peak_rss_kib": 33532,
+          "samples": 275,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.02094223600033729",
+          "estimated_local_equivalent_usd": "0.000003710947",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 5607.224
+      },
+      {
+        "document_id": "v2-family-03-case-06",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5541.988,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 829.46
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.10454349999999968",
+          "sampled_rss_gib_hours": "0.00005670243688163745478843794928",
+          "sampled_tree_peak_rss_kib": 33532,
+          "samples": 314,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.02128443800029345",
+          "estimated_local_equivalent_usd": "0.000003471010",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 6384.659
+      },
+      {
+        "document_id": "v2-family-03-case-07",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5159.206,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 689.285
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.11292599999999986",
+          "sampled_rss_gib_hours": "0.00005203034960000982261189831628",
+          "sampled_tree_peak_rss_kib": 33532,
+          "samples": 288,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.02074813500075834",
+          "estimated_local_equivalent_usd": "0.000003657137",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 5858.637
+      },
+      {
+        "document_id": "v2-family-03-case-08",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5299.567,
+          "http_status": 200,
+          "document_tokens": 1102,
+          "duration_ms": 879.444
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.1324337",
+          "sampled_rss_gib_hours": "0.00005500001266623279250733269586",
+          "sampled_tree_peak_rss_kib": 33616,
+          "samples": 303,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.020788334999451763",
+          "estimated_local_equivalent_usd": "0.000004228714",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 6191.277
+      },
+      {
+        "document_id": "v2-family-04-case-01",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5108.455,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 345.132
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.10959249999999976",
+          "sampled_rss_gib_hours": "0.00004684110870039470750877062481",
+          "sampled_tree_peak_rss_kib": 32364,
+          "samples": 268,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.020847634999881848",
+          "estimated_local_equivalent_usd": "0.000003512647",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 5464.882
+      },
+      {
+        "document_id": "v2-family-04-case-02",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5641.31,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 964.898
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.13091339999999985",
+          "sampled_rss_gib_hours": "0.000057674343486691735068195396",
+          "sampled_tree_peak_rss_kib": 33392,
+          "samples": 325,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.022584747001019423",
+          "estimated_local_equivalent_usd": "0.000004213227",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 6619.732
+      },
+      {
+        "document_id": "v2-family-04-case-03",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5021.725,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 687.945
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.12218379999999973",
+          "sampled_rss_gib_hours": "0.00005060553153442005967220783233",
+          "sampled_tree_peak_rss_kib": 33392,
+          "samples": 280,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.021002936000513728",
+          "estimated_local_equivalent_usd": "0.000003900050",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 5722.211
+      },
+      {
+        "document_id": "v2-family-04-case-04",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5298.242,
+          "http_status": 200,
+          "document_tokens": 1102,
+          "duration_ms": 912.914
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.13415610000000022",
+          "sampled_rss_gib_hours": "0.00005512208754027176757375982072",
+          "sampled_tree_peak_rss_kib": 33720,
+          "samples": 305,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.021093237000968657",
+          "estimated_local_equivalent_usd": "0.000004277779",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 6224.138
+      },
+      {
+        "document_id": "v2-family-04-case-05",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5075.963,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 322.427
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.10766149999999985",
+          "sampled_rss_gib_hours": "0.00004635950649485272747435569764",
+          "sampled_tree_peak_rss_kib": 32364,
+          "samples": 265,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.02082993499971053",
+          "estimated_local_equivalent_usd": "0.000003454192",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 5408.675
+      },
+      {
+        "document_id": "v2-family-04-case-06",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5664.631,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 822.027
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.13773949999999946",
+          "sampled_rss_gib_hours": "0.00005666037536209316258772320217",
+          "sampled_tree_peak_rss_kib": 33664,
+          "samples": 318,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.020856664999882923",
+          "estimated_local_equivalent_usd": "0.000004392701",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 6499.706
+      },
+      {
+        "document_id": "v2-family-04-case-07",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5165.358,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 707.644
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.12123650000000019",
+          "sampled_rss_gib_hours": "0.00005044997457538222339443524678",
+          "sampled_tree_peak_rss_kib": 32372,
+          "samples": 288,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.020848477000981802",
+          "estimated_local_equivalent_usd": "0.000003872180",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 5884.953
+      },
+      {
+        "document_id": "v2-family-04-case-08",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5279.104,
+          "http_status": 200,
+          "document_tokens": 1102,
+          "duration_ms": 800.236
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.12583119999999948",
+          "sampled_rss_gib_hours": "0.00005356237470666030268430662156",
+          "sampled_tree_peak_rss_kib": 33496,
+          "samples": 299,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.022272743999565137",
+          "estimated_local_equivalent_usd": "0.000004030935",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 6091.593
+      },
+      {
+        "document_id": "v2-family-05-case-01",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5188.694,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 412.137
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.11343770000000042",
+          "sampled_rss_gib_hours": "0.00004977895289008476897788259719",
+          "sampled_tree_peak_rss_kib": 33496,
+          "samples": 275,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.020835901001191814",
+          "estimated_local_equivalent_usd": "0.000003648837",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 5611.355
+      },
+      {
+        "document_id": "v2-family-05-case-02",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5574.557,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 904.18
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.13787280000000024",
+          "sampled_rss_gib_hours": "0.00005758909794766084763154347739",
+          "sampled_tree_peak_rss_kib": 33496,
+          "samples": 318,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.020879992000118364",
+          "estimated_local_equivalent_usd": "0.000004405691",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 6492.252
+      },
+      {
+        "document_id": "v2-family-05-case-03",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5082.762,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 679.964
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.11962399999999995",
+          "sampled_rss_gib_hours": "0.00005123117556521428049973434872",
+          "sampled_tree_peak_rss_kib": 33496,
+          "samples": 283,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.02095661699968332",
+          "estimated_local_equivalent_usd": "0.000003835201",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 5775.069
+      },
+      {
+        "document_id": "v2-family-05-case-04",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5306.119,
+          "http_status": 200,
+          "document_tokens": 1102,
+          "duration_ms": 901.216
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.13001180000000012",
+          "sampled_rss_gib_hours": "0.00005522183173917768457796255747",
+          "sampled_tree_peak_rss_kib": 33652,
+          "samples": 305,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.020883872000922565",
+          "estimated_local_equivalent_usd": "0.000004163657",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 6220.583
+      },
+      {
+        "document_id": "v2-family-05-case-05",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5087.232,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 320.974
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.10839409999999994",
+          "sampled_rss_gib_hours": "0.00004828685618837810945273505317",
+          "sampled_tree_peak_rss_kib": 33652,
+          "samples": 266,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.020967737998944358",
+          "estimated_local_equivalent_usd": "0.000003493816",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 5417.849
+      },
+      {
+        "document_id": "v2-family-05-case-06",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5667.396,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 916.229
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.13833830000000003",
+          "sampled_rss_gib_hours": "0.00005880285744227515116433885361",
+          "sampled_tree_peak_rss_kib": 33676,
+          "samples": 323,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.02079689399943163",
+          "estimated_local_equivalent_usd": "0.000004430759",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 6596.326
+      },
+      {
+        "document_id": "v2-family-05-case-07",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5069.098,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 718.733
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.11506460000000018",
+          "sampled_rss_gib_hours": "0.00005173974430725395332912815942",
+          "sampled_tree_peak_rss_kib": 33676,
+          "samples": 285,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.02102427899990289",
+          "estimated_local_equivalent_usd": "0.000003713636",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 5801.348
+      },
+      {
+        "document_id": "v2-family-05-case-08",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5265.278,
+          "http_status": 200,
+          "document_tokens": 1102,
+          "duration_ms": 820.241
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.1306485000000004",
+          "sampled_rss_gib_hours": "0.00005441727486537126641257550981",
+          "sampled_tree_peak_rss_kib": 33676,
+          "samples": 299,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.02088985800037335",
+          "estimated_local_equivalent_usd": "0.000004173298",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 6101.289
+      },
+      {
+        "document_id": "v2-family-06-case-01",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5164.629,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 420.658
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.11717140000000015",
+          "sampled_rss_gib_hours": "0.00004994296165654053869469589658",
+          "sampled_tree_peak_rss_kib": 33676,
+          "samples": 274,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.021034534000136773",
+          "estimated_local_equivalent_usd": "0.000003754191",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 5599.676
+      },
+      {
+        "document_id": "v2-family-06-case-02",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5563.253,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 855.132
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.10941359999999989",
+          "sampled_rss_gib_hours": "0.00005736676780401561334204551908",
+          "sampled_tree_peak_rss_kib": 33684,
+          "samples": 317,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.020884888999717077",
+          "estimated_local_equivalent_usd": "0.000003612934",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 6431.713
+      },
+      {
+        "document_id": "v2-family-06-case-03",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5133.526,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 679.841
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.11491629999999997",
+          "sampled_rss_gib_hours": "0.00005195904814008858144563568964",
+          "sampled_tree_peak_rss_kib": 33684,
+          "samples": 286,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.020795790000192937",
+          "estimated_local_equivalent_usd": "0.000003711710",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 5824.294
+      },
+      {
+        "document_id": "v2-family-06-case-04",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5306.644,
+          "http_status": 200,
+          "document_tokens": 1102,
+          "duration_ms": 826.855
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.12620620000000038",
+          "sampled_rss_gib_hours": "0.00005484208203003955035057438744",
+          "sampled_tree_peak_rss_kib": 33684,
+          "samples": 301,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.02091468700018595",
+          "estimated_local_equivalent_usd": "0.000004054149",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 6147.393
+      },
+      {
+        "document_id": "v2-family-06-case-05",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5161.563,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 378.665
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.11633009999999988",
+          "sampled_rss_gib_hours": "0.00004950847841556759697572125328",
+          "sampled_tree_peak_rss_kib": 33684,
+          "samples": 272,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.020794886000658153",
+          "estimated_local_equivalent_usd": "0.000003726476",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 5549.687
+      },
+      {
+        "document_id": "v2-family-06-case-06",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5608.862,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 905.814
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.13167680000000015",
+          "sampled_rss_gib_hours": "0.00005822798197019678624339527553",
+          "sampled_tree_peak_rss_kib": 33684,
+          "samples": 320,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.02076958300131082",
+          "estimated_local_equivalent_usd": "0.000004239969",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 6527.069
+      },
+      {
+        "document_id": "v2-family-06-case-07",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5081.361,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 652.02
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.11598099999999967",
+          "sampled_rss_gib_hours": "0.00005125165003570046259381055831",
+          "sampled_tree_peak_rss_kib": 33684,
+          "samples": 282,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.02100206400064053",
+          "estimated_local_equivalent_usd": "0.000003734211",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 5744.993
+      },
+      {
+        "document_id": "v2-family-06-case-08",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5335.366,
+          "http_status": 200,
+          "document_tokens": 1102,
+          "duration_ms": 851.157
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.12817339999999966",
+          "sampled_rss_gib_hours": "0.00005530048221439093047778871325",
+          "sampled_tree_peak_rss_kib": 33684,
+          "samples": 304,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.02078322400120669",
+          "estimated_local_equivalent_usd": "0.000004113377",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 6198.917
+      },
+      {
+        "document_id": "v2-negative-01",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5136.932,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 380.718
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.11363900000000005",
+          "sampled_rss_gib_hours": "0.00004932344316712876958077112833",
+          "sampled_tree_peak_rss_kib": 33684,
+          "samples": 271,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.02098158100125147",
+          "estimated_local_equivalent_usd": "0.000003649873",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 5528.902
+      },
+      {
+        "document_id": "v2-negative-02",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5605.534,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 880.601
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.13604299999999991",
+          "sampled_rss_gib_hours": "0.00005797925089493455629963821836",
+          "sampled_tree_peak_rss_kib": 33684,
+          "samples": 318,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.020942176999596995",
+          "estimated_local_equivalent_usd": "0.000004358765",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 6499.086
+      },
+      {
+        "document_id": "v2-negative-03",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5106.246,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 728.296
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.12176570000000009",
+          "sampled_rss_gib_hours": "0.00005215929640055893421401818594",
+          "sampled_tree_peak_rss_kib": 33684,
+          "samples": 287,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.020928773999912664",
+          "estimated_local_equivalent_usd": "0.000003903974",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 5846.77
+      },
+      {
+        "document_id": "v2-negative-04",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5257.843,
+          "http_status": 200,
+          "document_tokens": 1102,
+          "duration_ms": 769.819
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.10850699999999946",
+          "sampled_rss_gib_hours": "0.00005389404657314378108811696369",
+          "sampled_tree_peak_rss_kib": 33684,
+          "samples": 297,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.02089690499997232",
+          "estimated_local_equivalent_usd": "0.000003553024",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 6041.128
+      },
+      {
+        "document_id": "v2-negative-05",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5218.889,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 386.139
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.10709999999999997",
+          "sampled_rss_gib_hours": "0.00005008767904076549069034417469",
+          "sampled_tree_peak_rss_kib": 33684,
+          "samples": 276,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.020749178000187385",
+          "estimated_local_equivalent_usd": "0.000003475877",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 5614.642
+      },
+      {
+        "document_id": "v2-negative-06",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5600.408,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 846.263
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.13354619999999962",
+          "sampled_rss_gib_hours": "0.00005761799160667932128186066944",
+          "sampled_tree_peak_rss_kib": 33688,
+          "samples": 316,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.02085817999977735",
+          "estimated_local_equivalent_usd": "0.000004285797",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 6458.49
+      },
+      {
+        "document_id": "v2-negative-07",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5142.382,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 665.909
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.11763380000000012",
+          "sampled_rss_gib_hours": "0.00005192491028054808667296992408",
+          "sampled_tree_peak_rss_kib": 33688,
+          "samples": 285,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.020791781000298215",
+          "estimated_local_equivalent_usd": "0.000003786855",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 5819.707
+      },
+      {
+        "document_id": "v2-negative-08",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5321.315,
+          "http_status": 200,
+          "document_tokens": 1102,
+          "duration_ms": 846.111
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.12628329999999988",
+          "sampled_rss_gib_hours": "0.00005513365159541099563314437867",
+          "sampled_tree_peak_rss_kib": 33688,
+          "samples": 303,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.021096681000926765",
+          "estimated_local_equivalent_usd": "0.000004059206",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 6179.342
+      },
+      {
+        "document_id": "v2-negative-09",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5143.313,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 348.328
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.10792259999999931",
+          "sampled_rss_gib_hours": "0.00004908717553470241321054246692",
+          "sampled_tree_peak_rss_kib": 33688,
+          "samples": 270,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.020732680000946857",
+          "estimated_local_equivalent_usd": "0.000003488722",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 5501.753
+      },
+      {
+        "document_id": "v2-negative-10",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5638.741,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 856.168
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.11823120000000031",
+          "sampled_rss_gib_hours": "0.00005806013225928026116181929906",
+          "sampled_tree_peak_rss_kib": 33688,
+          "samples": 320,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.020965276000424637",
+          "estimated_local_equivalent_usd": "0.000003864801",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 6507.447
+      },
+      {
+        "document_id": "v2-negative-11",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5130.512,
+          "http_status": 200,
+          "document_tokens": 560,
+          "duration_ms": 685.193
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.11744690000000002",
+          "sampled_rss_gib_hours": "0.00005199029760440236995379765828",
+          "sampled_tree_peak_rss_kib": 33688,
+          "samples": 286,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.02094737100014754",
+          "estimated_local_equivalent_usd": "0.000003782317",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 5827.253
+      },
+      {
+        "document_id": "v2-negative-12",
+        "response": {
+          "status": "counted",
+          "method": "countTokens",
+          "wait_ms": 5301.025,
+          "http_status": 200,
+          "document_tokens": 1102,
+          "duration_ms": 799.88
+        },
+        "resources": {
+          "scope": "python_and_descendants_extraction_only",
+          "cpu_seconds": "0.1274495",
+          "sampled_rss_gib_hours": "0.00005455450499987253754991955228",
+          "sampled_tree_peak_rss_kib": 33688,
+          "samples": 300,
+          "requested_interval_ms": "20.00",
+          "maximum_sample_gap_seconds": "0.02122544600024412",
+          "estimated_local_equivalent_usd": "0.000004085809",
+          "rate_convention": {
+            "cpu_hour_usd": "0.10",
+            "rss_gib_hour_usd": "0.01"
+          },
+          "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+          "limitations": [
+            "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+            "Polling overhead is included; benchmark financial oracle is excluded."
+          ]
+        },
+        "wall_ms": 6114.567
+      }
+    ],
+    "estimated_local_equivalent_usd_by_arm": {
+      "current": "0.005711953527"
+    },
+    "cost_scope": "local_estimate_only_api_billing_and_human_hours_pending",
+    "resource_limitations": [
+      "GNU time peak RSS is per subprocess, not integrated aggregate memory.",
+      "Reader-internal rejected partial outputs may be unavailable.",
+      "Process-tree RSS integral is sampled; human review hours and actual billing are unverified."
+    ],
+    "scope": "exploratory_only",
+    "reviewer_independent": false,
+    "blind_evaluation_claim_allowed": false,
+    "task_13_2_complete": false,
+    "ledger_counts_including_history": [
+      {
+        "arm": "adaptive",
+        "method": "generateContent",
+        "attempts": 60
+      },
+      {
+        "arm": "full",
+        "method": "generateContent",
+        "attempts": 61
+      },
+      {
+        "arm": "historical",
+        "method": "generateContent",
+        "attempts": 3
+      },
+      {
+        "arm": "historical",
+        "method": "models.list",
+        "attempts": 1
+      },
+      {
+        "arm": "shared_context",
+        "method": "countTokens",
+        "attempts": 120
+      },
+      {
+        "arm": "shared_context",
+        "method": "models.get",
+        "attempts": 1
+      }
+    ]
+  },
+  "reporter_sha256": "df0f6bac222933b920a5b63a44417168e4397f2fa367faf2f82341263d5139c7"
+}

@@ -1,0 +1,34 @@
+{
+  "version": "13.2-pattern-pilot-authorization-v40",
+  "authorized_by": "user",
+  "user_message": "Estou dando todas as autorizações para continuar até conseguir passar para finalizar 13.2",
+  "date": "2026-12-12",
+  "continuation_authorization": "phase-13.2-continuation-authorization-2026-12-12.json",
+  "plan_sha256": "a1e793c694a02e7913ab71b5ab16ed534174e45360fc6f93f8da5cd9e04766aa",
+  "max_new_requests": 2,
+  "free_tier_only": true,
+  "synthetic_only": true,
+  "retry_authorized": false,
+  "paid_service_authorized": false,
+  "pattern_generation_authorized": true,
+  "local_replay_required": true,
+  "count_reused": false,
+  "count_complete_request": true,
+  "compact_json_requested": true,
+  "candidate_contract": {
+    "version": "13.2-pattern-offline-correction-v39",
+    "local_schema_sha256": "1f9b9fb4477aecb4787c245d382cec1925308efc586dbd57917dba07df3a1be7",
+    "wire_schema_sha256": "84ef9bc34c3a12f9c2e84319dd353624e62c3ed3a81e81ef2219ebdbb3e09785",
+    "instruction_sha256": "584720faa30f0da2b6169fbb4ccca7747114f77ae2ce2a0ad45e0ce8aa5ae930"
+  },
+  "wire_schema_policy": "remove_array_bounds_keep_local_validation",
+  "approved_caps": {
+    "global_provider": 1100,
+    "arm": 600
+  },
+  "ledger_initial_attempts": 586,
+  "ledger_initial_sha256": "0e3a797896a75182045a23fee7adce18026189c24e66183a044f8ada1897ce10",
+  "architecture_approved": false,
+  "final_comparison_authorized": false,
+  "advance_13_3": false
+}

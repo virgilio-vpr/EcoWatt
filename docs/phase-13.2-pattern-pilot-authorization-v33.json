@@ -1,0 +1,26 @@
+{
+  "version": "13.2-pattern-pilot-authorization-v33",
+  "authorized_by": "user",
+  "date": "2026-12-12",
+  "user_message": "Pode alterar na estrutura do plano e seguir com o teste.",
+  "plan_sha256": "5aec83de28c4b5d7e3b4d088ea3978004c4052a22b2d936f9d4167582abe89e7",
+  "max_new_requests": 1,
+  "free_tier_only": true,
+  "synthetic_only": true,
+  "retry_authorized": false,
+  "paid_service_authorized": false,
+  "pattern_generation_authorized": true,
+  "local_replay_required": true,
+  "count_reused": true,
+  "count_cached_attempt_id": 578,
+  "wire_schema_policy": "remove_array_bounds_keep_local_validation",
+  "approved_caps": {
+    "global_provider": 1100,
+    "arm": 600
+  },
+  "ledger_initial_attempts": 579,
+  "ledger_initial_sha256": "3d5f2f42c5d919b7bdcc82a3b3dff8a094d255d79908fb1e62890a23f190f6c1",
+  "architecture_approved": false,
+  "final_comparison_authorized": false,
+  "advance_13_3": false
+}

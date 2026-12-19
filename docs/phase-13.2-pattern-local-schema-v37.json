@@ -1,0 +1,550 @@
+{
+  "type": "object",
+  "properties": {
+    "status": {
+      "type": "string",
+      "enum": [
+        "extracted",
+        "rejected"
+      ]
+    },
+    "invoice": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "reference_month": {
+              "type": "string",
+              "pattern": "^20[0-9]{2}-(?:0[1-9]|1[0-2])$"
+            },
+            "consumer_unit": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 100
+            },
+            "subgroup": {
+              "type": "string",
+              "enum": [
+                "A4",
+                "AS"
+              ]
+            },
+            "tariff_modality": {
+              "type": "string",
+              "enum": [
+                "blue",
+                "green"
+              ]
+            },
+            "total_paid": {
+              "type": "string",
+              "pattern": "^(?:0|[1-9][0-9]{0,11})\\.[0-9]{2}$"
+            },
+            "items": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 120,
+              "items": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "item_type": {
+                        "type": "string",
+                        "enum": [
+                          "contracted_demand",
+                          "metered_demand",
+                          "measured_demand",
+                          "active_consumption",
+                          "demand_overrun",
+                          "reactive_energy_excess",
+                          "reactive_demand_excess"
+                        ]
+                      },
+                      "tariff_component": {
+                        "type": "string",
+                        "enum": [
+                          "demand",
+                          "energy_te",
+                          "energy_tusd",
+                          "other"
+                        ]
+                      },
+                      "time_slot": {
+                        "type": "string",
+                        "enum": [
+                          "peak",
+                          "off_peak",
+                          "unique",
+                          "late_night_weekend",
+                          "not_applicable",
+                          "unresolved"
+                        ]
+                      },
+                      "reactive_nature": {
+                        "type": "string",
+                        "enum": [
+                          "inductive",
+                          "capacitive",
+                          "not_applicable"
+                        ]
+                      },
+                      "quantity": {
+                        "type": "string",
+                        "pattern": "^(?:0|[1-9][0-9]{0,10})\\.[0-9]{3}$"
+                      },
+                      "unit": {
+                        "anyOf": [
+                          {
+                            "type": "string",
+                            "enum": [
+                              "kW",
+                              "kWh"
+                            ]
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      },
+                      "unit_price_taxed": {
+                        "anyOf": [
+                          {
+                            "type": "string",
+                            "pattern": "^(?:0|[1-9][0-9]{0,8})\\.[0-9]{5}$"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      },
+                      "tariff_rate": {
+                        "anyOf": [
+                          {
+                            "type": "string",
+                            "pattern": "^(?:0|[1-9][0-9]{0,8})\\.[0-9]{5}$"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      },
+                      "amount": {
+                        "type": "string",
+                        "pattern": "^-?(?:0|[1-9][0-9]{0,11})\\.[0-9]{2}$"
+                      },
+                      "pis_cofins_amount": {
+                        "type": "string",
+                        "pattern": "^-?(?:0|[1-9][0-9]{0,11})\\.[0-9]{2}$"
+                      },
+                      "icms_base": {
+                        "type": "string",
+                        "pattern": "^-?(?:0|[1-9][0-9]{0,11})\\.[0-9]{2}$"
+                      },
+                      "icms_rate": {
+                        "type": "string",
+                        "pattern": "^(?:0\\.[0-9]{4}|1\\.0000)$"
+                      },
+                      "icms_amount": {
+                        "type": "string",
+                        "pattern": "^-?(?:0|[1-9][0-9]{0,11})\\.[0-9]{2}$"
+                      },
+                      "source_label": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 160,
+                        "pattern": "(?is)^(?!.*\\bDMCR\\b).+$"
+                      }
+                    },
+                    "required": [
+                      "item_type",
+                      "tariff_component",
+                      "time_slot",
+                      "reactive_nature",
+                      "quantity",
+                      "unit",
+                      "unit_price_taxed",
+                      "tariff_rate",
+                      "amount",
+                      "pis_cofins_amount",
+                      "icms_base",
+                      "icms_rate",
+                      "icms_amount",
+                      "source_label"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "item_type": {
+                        "type": "string",
+                        "enum": [
+                          "idle_demand",
+                          "other_charge"
+                        ]
+                      },
+                      "tariff_component": {
+                        "type": "string",
+                        "enum": [
+                          "demand",
+                          "energy_te",
+                          "energy_tusd",
+                          "other"
+                        ]
+                      },
+                      "time_slot": {
+                        "type": "string",
+                        "enum": [
+                          "peak",
+                          "off_peak",
+                          "unique",
+                          "late_night_weekend",
+                          "not_applicable",
+                          "unresolved"
+                        ]
+                      },
+                      "reactive_nature": {
+                        "type": "string",
+                        "enum": [
+                          "inductive",
+                          "capacitive",
+                          "not_applicable"
+                        ]
+                      },
+                      "quantity": {
+                        "anyOf": [
+                          {
+                            "type": "string",
+                            "pattern": "^(?:0|[1-9][0-9]{0,10})\\.[0-9]{3}$"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      },
+                      "unit": {
+                        "anyOf": [
+                          {
+                            "type": "string",
+                            "enum": [
+                              "kW",
+                              "kWh"
+                            ]
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      },
+                      "unit_price_taxed": {
+                        "anyOf": [
+                          {
+                            "type": "string",
+                            "pattern": "^(?:0|[1-9][0-9]{0,8})\\.[0-9]{5}$"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      },
+                      "tariff_rate": {
+                        "anyOf": [
+                          {
+                            "type": "string",
+                            "pattern": "^(?:0|[1-9][0-9]{0,8})\\.[0-9]{5}$"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      },
+                      "amount": {
+                        "type": "string",
+                        "pattern": "^-?(?:0|[1-9][0-9]{0,11})\\.[0-9]{2}$"
+                      },
+                      "pis_cofins_amount": {
+                        "type": "string",
+                        "pattern": "^-?(?:0|[1-9][0-9]{0,11})\\.[0-9]{2}$"
+                      },
+                      "icms_base": {
+                        "type": "string",
+                        "pattern": "^-?(?:0|[1-9][0-9]{0,11})\\.[0-9]{2}$"
+                      },
+                      "icms_rate": {
+                        "type": "string",
+                        "pattern": "^(?:0\\.[0-9]{4}|1\\.0000)$"
+                      },
+                      "icms_amount": {
+                        "type": "string",
+                        "pattern": "^-?(?:0|[1-9][0-9]{0,11})\\.[0-9]{2}$"
+                      },
+                      "source_label": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 160,
+                        "pattern": "(?is)^(?!.*\\bDMCR\\b).+$"
+                      }
+                    },
+                    "required": [
+                      "item_type",
+                      "tariff_component",
+                      "time_slot",
+                      "reactive_nature",
+                      "quantity",
+                      "unit",
+                      "unit_price_taxed",
+                      "tariff_rate",
+                      "amount",
+                      "pis_cofins_amount",
+                      "icms_base",
+                      "icms_rate",
+                      "icms_amount",
+                      "source_label"
+                    ],
+                    "additionalProperties": false
+                  }
+                ]
+              }
+            }
+          },
+          "required": [
+            "reference_month",
+            "consumer_unit",
+            "subgroup",
+            "tariff_modality",
+            "total_paid",
+            "items"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "pattern": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "header_labels": {
+              "type": "object",
+              "properties": {
+                "reference_month": {
+                  "type": "string"
+                },
+                "consumer_unit": {
+                  "type": "string"
+                },
+                "subgroup": {
+                  "type": "string"
+                },
+                "tariff_modality": {
+                  "type": "string"
+                },
+                "total_paid": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "reference_month",
+                "consumer_unit",
+                "subgroup",
+                "tariff_modality",
+                "total_paid"
+              ],
+              "additionalProperties": false
+            },
+            "regular_columns": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "quantity",
+                  "unit_price_taxed",
+                  "amount",
+                  "pis_cofins_amount",
+                  "icms_base",
+                  "icms_rate",
+                  "icms_amount",
+                  "tariff_rate"
+                ]
+              }
+            },
+            "short_columns": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "amount",
+                  "pis_cofins_amount",
+                  "icms_base",
+                  "icms_rate",
+                  "icms_amount"
+                ]
+              }
+            },
+            "rows": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "anchor": {
+                    "type": "string",
+                    "pattern": "(?is)^(?!.*\\bDMCR\\b).+$"
+                  },
+                  "slot": {
+                    "type": "string",
+                    "enum": [
+                      "peak",
+                      "off_peak",
+                      "unique",
+                      "late_night_weekend",
+                      "not_applicable",
+                      "unresolved"
+                    ]
+                  },
+                  "item_type": {
+                    "type": "string",
+                    "enum": [
+                      "measured_demand",
+                      "active_consumption",
+                      "idle_demand",
+                      "demand_overrun",
+                      "reactive_energy_excess",
+                      "reactive_demand_excess",
+                      "other_charge"
+                    ]
+                  },
+                  "component": {
+                    "type": "string",
+                    "enum": [
+                      "demand",
+                      "energy_te",
+                      "energy_tusd",
+                      "other"
+                    ]
+                  },
+                  "nature": {
+                    "type": "string",
+                    "enum": [
+                      "inductive",
+                      "capacitive",
+                      "not_applicable"
+                    ]
+                  },
+                  "unit": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "enum": [
+                          "kW",
+                          "kWh"
+                        ]
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "short": {
+                    "type": "boolean"
+                  }
+                },
+                "required": [
+                  "anchor",
+                  "slot",
+                  "item_type",
+                  "component",
+                  "nature",
+                  "unit",
+                  "short"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "contracted": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "anchor": {
+                    "type": "string",
+                    "pattern": "(?is)^(?!.*\\bDMCR\\b).+$"
+                  },
+                  "slot": {
+                    "type": "string",
+                    "enum": [
+                      "peak",
+                      "off_peak",
+                      "unique",
+                      "late_night_weekend",
+                      "not_applicable",
+                      "unresolved"
+                    ]
+                  }
+                },
+                "required": [
+                  "anchor",
+                  "slot"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "metered": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "anchor": {
+                    "type": "string",
+                    "pattern": "(?is)^(?!.*\\bDMCR\\b).+$"
+                  },
+                  "slot": {
+                    "type": "string",
+                    "enum": [
+                      "peak",
+                      "off_peak",
+                      "unique",
+                      "late_night_weekend",
+                      "not_applicable",
+                      "unresolved"
+                    ]
+                  }
+                },
+                "required": [
+                  "anchor",
+                  "slot"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "signature": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "header_labels",
+            "regular_columns",
+            "short_columns",
+            "rows",
+            "contracted",
+            "metered",
+            "signature"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "status",
+    "invoice",
+    "pattern"
+  ],
+  "additionalProperties": false
+}

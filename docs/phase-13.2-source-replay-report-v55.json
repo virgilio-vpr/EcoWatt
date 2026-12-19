@@ -1,0 +1,46 @@
+{
+  "version": "13.2-source-replay-v55",
+  "status": "completed_offline_diagnostic",
+  "external_calls": 0,
+  "credentials_loaded": false,
+  "evaluation_or_negative_assets_processed": false,
+  "ledger_sha256_before": "d7d6ef74dffa822e51a5c64eeca12b1d7dcde3002ebc3c72ed9135413908264e",
+  "ledger_sha256_after": "d7d6ef74dffa822e51a5c64eeca12b1d7dcde3002ebc3c72ed9135413908264e",
+  "donor_patterns_sha256": "0f2888a0e2d2fbb37ce85431778e0b2da421a6f044a814ddf587e4e60ec23c7b",
+  "files_sha256": {
+    "extraction_poc_source_snapshot_v55.py": "942c3e0cb808b832a4050b271a5cae81f46e085ee611b320af51c6f7d47cc710",
+    "test_extraction_poc_source_snapshot_v55.py": "598f13d5401e6b67940a61ca3fd71f1f68ac8b05d013ac2dd37c2568eff0179d",
+    "extraction_poc_source_replay_v55.py": "d79c01cd5023dae36de3078e425369398d2f2b00fa73661d80fad8e2771c3517"
+  },
+  "architecture_approved": false,
+  "task_13_2_complete": false,
+  "advance_13_3": false,
+  "date": "2026-12-12",
+  "documents": 12,
+  "reused_exact": 5,
+  "financial_equal": 5,
+  "rejected": 7,
+  "critical_error_accepted": false,
+  "outcomes_equal_to_v54": true,
+  "source_reads_per_document": {
+    "text": 1,
+    "ocr": 1
+  },
+  "latency_observation": {
+    "v54_total_seconds": "320.321020108996894",
+    "v55_total_seconds": "63.0794682790074150",
+    "v54_p95_seconds": "32.76450149900484",
+    "v55_p95_seconds": "6.573870473999705",
+    "total_time_reduction_percent": "80.30742151809359369977978181"
+  },
+  "tests_passed": 6,
+  "unique_pattern_entries": 5,
+  "generation_admission_observations": 6,
+  "private_evidence": "/home/vpr/projetos/EcoWatt/backend/storage/app/private/phase-13.2/source-replay-v55",
+  "limitations": [
+    "Somente desenvolvimento observado, não avaliação final/cega.",
+    "Comparação de latência descritiva: processos de regressão rodaram em parte da janela v54; não prova capacidade de produção ou meta financeira final.",
+    "Snapshot guarda somente observações originais text/ocr; validação e cálculos financeiros continuam executados.",
+    "Uma pré-condição local inicialmente esperava seis entradas únicas; corrigida para cinco antes de medir, pois seis admissões incluem deduplicação por chave. Nenhuma chamada externa."
+  ]
+}

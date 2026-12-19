@@ -1,0 +1,199 @@
+{
+  "version": "13.2-generation-development-report-v49",
+  "date": "2026-12-12",
+  "status": "completed_diagnostic",
+  "plan_sha256": "a14ddd328dabfabe650251ff920f8779eab47a92fd4d9376954236b27219440e",
+  "authorization_consumed": true,
+  "continuation_authorization": "phase-13.2-continuation-authorization-2026-12-12.json",
+  "external_calls": 10,
+  "retries": 0,
+  "generation": {
+    "documents": 6,
+    "exact": 5,
+    "financial_equal": 5,
+    "patterns_admitted": 4,
+    "donor_v48_included_as_historical_baseline_not_new_call": true,
+    "rows": [
+      {
+        "document": "v11r2-family-01-case-01",
+        "status": "extracted",
+        "exact": true,
+        "financial_equal": true,
+        "pattern_admitted": true,
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "document": "v11r2-family-02-case-01",
+        "status": "extracted",
+        "exact": true,
+        "financial_equal": true,
+        "pattern_admitted": true,
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "document": "v11r2-family-03-case-01",
+        "status": "extracted",
+        "exact": true,
+        "financial_equal": true,
+        "pattern_admitted": false,
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "document": "v11r2-family-04-case-01",
+        "status": "rejected",
+        "exact": false,
+        "financial_equal": false,
+        "pattern_admitted": false,
+        "reason": "billing_source_or_contract_validation_failed",
+        "diagnostic": "source_billing_fields_mismatch"
+      },
+      {
+        "document": "v11r2-family-05-case-01",
+        "status": "extracted",
+        "exact": true,
+        "financial_equal": true,
+        "pattern_admitted": true,
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "document": "v11r2-family-06-case-01",
+        "status": "extracted",
+        "exact": true,
+        "financial_equal": true,
+        "pattern_admitted": true,
+        "reason": null,
+        "diagnostic": null
+      }
+    ]
+  },
+  "development": {
+    "documents": 12,
+    "reused_exact": 3,
+    "financial_equal": 3,
+    "llm_calls": 0,
+    "rejected": 9,
+    "rows": [
+      {
+        "document": "v11r2-family-01-case-02",
+        "format": "scanned_pdf",
+        "status": "extracted",
+        "exact": true,
+        "financial_equal": true,
+        "reason": null
+      },
+      {
+        "document": "v11r2-family-01-case-03",
+        "format": "hybrid_pdf",
+        "status": "rejected",
+        "exact": false,
+        "financial_equal": false,
+        "reason": "local_reuse_failed_no_fallback_authorized"
+      },
+      {
+        "document": "v11r2-family-02-case-02",
+        "format": "scanned_pdf",
+        "status": "rejected",
+        "exact": false,
+        "financial_equal": false,
+        "reason": "local_reuse_failed_no_fallback_authorized"
+      },
+      {
+        "document": "v11r2-family-02-case-03",
+        "format": "hybrid_pdf",
+        "status": "extracted",
+        "exact": true,
+        "financial_equal": true,
+        "reason": null
+      },
+      {
+        "document": "v11r2-family-03-case-02",
+        "format": "scanned_pdf",
+        "status": "rejected",
+        "exact": false,
+        "financial_equal": false,
+        "reason": "local_reuse_failed_no_fallback_authorized"
+      },
+      {
+        "document": "v11r2-family-03-case-03",
+        "format": "hybrid_pdf",
+        "status": "rejected",
+        "exact": false,
+        "financial_equal": false,
+        "reason": "local_reuse_failed_no_fallback_authorized"
+      },
+      {
+        "document": "v11r2-family-04-case-02",
+        "format": "scanned_pdf",
+        "status": "rejected",
+        "exact": false,
+        "financial_equal": false,
+        "reason": "local_reuse_failed_no_fallback_authorized"
+      },
+      {
+        "document": "v11r2-family-04-case-03",
+        "format": "hybrid_pdf",
+        "status": "rejected",
+        "exact": false,
+        "financial_equal": false,
+        "reason": "local_reuse_failed_no_fallback_authorized"
+      },
+      {
+        "document": "v11r2-family-05-case-02",
+        "format": "scanned_pdf",
+        "status": "extracted",
+        "exact": true,
+        "financial_equal": true,
+        "reason": null
+      },
+      {
+        "document": "v11r2-family-05-case-03",
+        "format": "hybrid_pdf",
+        "status": "rejected",
+        "exact": false,
+        "financial_equal": false,
+        "reason": "local_reuse_failed_no_fallback_authorized"
+      },
+      {
+        "document": "v11r2-family-06-case-02",
+        "format": "scanned_pdf",
+        "status": "rejected",
+        "exact": false,
+        "financial_equal": false,
+        "reason": "local_reuse_failed_no_fallback_authorized"
+      },
+      {
+        "document": "v11r2-family-06-case-03",
+        "format": "hybrid_pdf",
+        "status": "rejected",
+        "exact": false,
+        "financial_equal": false,
+        "reason": "local_reuse_failed_no_fallback_authorized"
+      }
+    ]
+  },
+  "critical_error_accepted": false,
+  "ledger": {
+    "attempts_before": 596,
+    "attempts_after": 606,
+    "sha256_before": "f608906a9fb53ec8b1ba43fa6fba06111198a120bca3f4d7aac697f12eb046ec",
+    "sha256_after": "65abe3180addf69296a657d763ddc50cfa8b5764dad7609032bac0565e7bdd49",
+    "history_preserved": true,
+    "old_flags_preserved": true,
+    "pending_attempts": 0
+  },
+  "private_evidence": "/home/vpr/projetos/EcoWatt/backend/storage/app/private/phase-13.2/generation-development-v49",
+  "evaluation_or_negative_assets_processed": false,
+  "architecture_approved": false,
+  "task_13_2_complete": false,
+  "advance_13_3": false,
+  "limitations": [
+    "Geração/desenvolvimento observados, sem avaliação cega.",
+    "Recusas locais por cobranças ausentes continuam recusas; não há fallback LLM neste diagnóstico.",
+    "Assinatura sem prefixo bloqueou padrão da família03; família04 recusada por erro numérico de PIS/COFINS.",
+    "Revisão independente da referência e auditoria de custo final continuam pendentes."
+  ]
+}

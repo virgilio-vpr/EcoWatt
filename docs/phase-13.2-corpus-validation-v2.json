@@ -1,0 +1,422 @@
+{
+  "status": "local_sample_prepared_pending_independent_review",
+  "date": "2026-12-05",
+  "base_commit": "f286352",
+  "version": "13.2-synthetic-v2",
+  "materialized_directory": "/tmp/ecowatt-13.2-synthetic-corpus-v2",
+  "external_calls": 0,
+  "ledger_attempts_before": 184,
+  "ledger_attempts_after": 184,
+  "ledger_sha256": "ac4e3dfdd4ce22fd35507107fb4a2f75ee753a367d544a2d5645a8b0291ee8c0",
+  "ledger_unchanged": true,
+  "active_limits": {
+    "provider": 200,
+    "arm": 100
+  },
+  "proposed_400_200_approved": false,
+  "reference_approved": false,
+  "architecture_approved": false,
+  "task_13_2_complete": false,
+  "references_validated": 48,
+  "extraction_documents_measured": 0,
+  "negative_rejections_measured": 0,
+  "prior_asset_overlap": 0,
+  "prior_text_overlap": 0,
+  "summary": {
+    "documents": 60,
+    "splits": {
+      "generation": 6,
+      "development": 12,
+      "evaluation": 30,
+      "negative": 12
+    },
+    "positive_formats": {
+      "native_pdf": 12,
+      "scanned_pdf": 12,
+      "hybrid_pdf": 12,
+      "png": 6,
+      "jpeg": 6
+    }
+  },
+  "limitations": [
+    "New synthetic instances reuse rendering and layout primitives from v1; this is not evidence of generalization to unseen commercial layouts.",
+    "References are generated from decimal fixture parameters, not reader output; independent human review is pending.",
+    "DTO validation is not extraction accuracy, OCR accuracy or financial comparison."
+  ],
+  "files_sha256": {
+    "extraction_poc_corpus_v2.py": "9c4d00b11bff953ff9baabc7e7c57c72fb0a37e387cf86eb789025513b7d3b7a",
+    "extraction_poc_corpus.py": "99527eba5db369aade892d4fdadeaa4711754a38b0259f444ba6b427f56a3aa8",
+    "test_extraction_poc_corpus_v2.py": "4d6a21ae617448fbb572e2ffca0547264f5bb3f7e50ca5225886d2a70bc2918a",
+    "phase-13.2-synthetic-manifest-v2.json": "1ebcfbcd0a6d39136a0ad3f621f1c1ea2f174f4d4257a13633f516ec6989fab8",
+    "phase-13.2-synthetic-reference-v2.json": "b0869f7e82814d00dbaa7f788736c1cbd4079f1a4cb8766cb7ccfe35326b9d18",
+    "phase-13.2-synthetic-items-v2.csv": "e6b32b48a91f48e6a55e710081c94c5a9932a61145bc443c985dffb757a1ea39"
+  },
+  "documents": [
+    {
+      "id": "v2-family-01-case-01",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-01-case-02",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-01-case-03",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-01-case-04",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-01-case-05",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-01-case-06",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-01-case-07",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-01-case-08",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-02-case-01",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-02-case-02",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-02-case-03",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-02-case-04",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-02-case-05",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-02-case-06",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-02-case-07",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-02-case-08",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-03-case-01",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-03-case-02",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-03-case-03",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-03-case-04",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-03-case-05",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-03-case-06",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-03-case-07",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-03-case-08",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-04-case-01",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-04-case-02",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-04-case-03",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-04-case-04",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-04-case-05",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-04-case-06",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-04-case-07",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-04-case-08",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-05-case-01",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-05-case-02",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-05-case-03",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-05-case-04",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-05-case-05",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-05-case-06",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-05-case-07",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-05-case-08",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-06-case-01",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-06-case-02",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-06-case-03",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-06-case-04",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-06-case-05",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-06-case-06",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-06-case-07",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-family-06-case-08",
+      "reference_validation": "extracted",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-negative-01",
+      "reference_validation": "expected_rejection_not_measured",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-negative-02",
+      "reference_validation": "expected_rejection_not_measured",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-negative-03",
+      "reference_validation": "expected_rejection_not_measured",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-negative-04",
+      "reference_validation": "expected_rejection_not_measured",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-negative-05",
+      "reference_validation": "expected_rejection_not_measured",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-negative-06",
+      "reference_validation": "expected_rejection_not_measured",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-negative-07",
+      "reference_validation": "expected_rejection_not_measured",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-negative-08",
+      "reference_validation": "expected_rejection_not_measured",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-negative-09",
+      "reference_validation": "expected_rejection_not_measured",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-negative-10",
+      "reference_validation": "expected_rejection_not_measured",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-negative-11",
+      "reference_validation": "expected_rejection_not_measured",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    },
+    {
+      "id": "v2-negative-12",
+      "reference_validation": "expected_rejection_not_measured",
+      "asset_hash_verified": true,
+      "reference_hash_verified": true
+    }
+  ],
+  "local_tests": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s docs -p 'test_*.py'",
+    "passed": 66,
+    "skipped": 0,
+    "production_regressions_rerun": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "version": "13.2-v2-observation-status",
+  "date": "2026-12-05",
+  "corpus_sha256": "924d0b23af2f69c3450fda4c8770354f21658956184c57998bc98f3df19ce986",
+  "status": "evaluation_observed",
+  "blind_evaluation_claim_allowed": false,
+  "architecture_approved": false,
+  "task_13_2_complete": false,
+  "measured_results_sha256": "1907241beb1ad75d2113acd7ed63117b199b3916a274add0a5ddac7afe765fa6",
+  "compressed_artifact_sha256": "efa2768e8da5a28b037685dfc99ad951a09340e00d8b95cbfe914df5bdc88845",
+  "ledger_attempts": 368,
+  "attributed_by_arm": {
+    "full": 183,
+    "adaptive": 181
+  },
+  "full_new_round_within_remaining_provider_limit": false
+}

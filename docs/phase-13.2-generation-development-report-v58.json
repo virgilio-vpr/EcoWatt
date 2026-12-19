@@ -1,0 +1,66 @@
+{
+  "version": "13.2-generation-development-report-v58",
+  "date": "2026-12-12",
+  "status": "completed_diagnostic",
+  "plan_sha256": "f07e5cc51e52fbb66c8e625b05319ef4486a685b0b7ff965ee332fcca37ba6e7",
+  "authorization_consumed": true,
+  "continuation_authorization": "phase-13.2-continuation-authorization-2026-12-12.json",
+  "external_calls": 6,
+  "retries": 0,
+  "development": {
+    "documents": 3,
+    "fallback_exact": 1,
+    "financial_equal": 1,
+    "reused_exact": 0,
+    "llm_calls": 3,
+    "rejected": 2,
+    "rows": [
+      {
+        "document": "v11r2-family-01-case-03",
+        "status": "rejected",
+        "exact": false,
+        "financial_equal": false,
+        "reason": "source_or_contract_validation_failed",
+        "diagnostic": "source_charge_fields_or_count_mismatch"
+      },
+      {
+        "document": "v11r2-family-03-case-03",
+        "status": "rejected",
+        "exact": false,
+        "financial_equal": false,
+        "reason": "source_or_contract_validation_failed",
+        "diagnostic": "source_charge_fields_or_count_mismatch"
+      },
+      {
+        "document": "v11r2-family-05-case-03",
+        "status": "extracted",
+        "exact": true,
+        "financial_equal": true,
+        "reason": null,
+        "diagnostic": null
+      }
+    ]
+  },
+  "critical_error_accepted": false,
+  "ledger": {
+    "attempts_before": 628,
+    "attempts_after": 634,
+    "sha256_before": "5d68bf314ac4fc59700665ec079678353fdd9ec971bdbd26678fccd07e7d9426",
+    "sha256_after": "2b2ac508f042b227fcc101b84051d38da29157a1ed97d53736962b37ab3e8b1a",
+    "history_preserved": true,
+    "old_flags_preserved": true,
+    "pending_attempts": 0,
+    "snapshot_metadata_note": "state-before.json preservado: seu history_sha256 cobria614 por engano de metadado. Prefixo628 foi verificado integralmente contra usage-before.sqlite com SHA inicial confirmado; nenhum registro foi alterado."
+  },
+  "private_evidence": "/home/vpr/projetos/EcoWatt/backend/storage/app/private/phase-13.2/generation-development-v58",
+  "evaluation_or_negative_assets_processed": false,
+  "architecture_approved": false,
+  "task_13_2_complete": false,
+  "advance_13_3": false,
+  "limitations": [
+    "Somente fallback nos três desenvolvimentos observados, sem medição final/cega.",
+    "Respostas v56 permanecem recusadas; v58 é nova contagem e nova geração com plano próprio.",
+    "Entrada nativa incompleta foi recusada na preparação; o plano executado usa os PDFs originais e todas as guardas PDF/OCR.",
+    "Revisão independente da referência e custo total final continuam pendentes."
+  ]
+}

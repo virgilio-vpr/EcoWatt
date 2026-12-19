@@ -1,0 +1,23 @@
+{
+  "version": "13.2-generation-development-report-v56-addendum",
+  "date": "2026-12-12",
+  "original_report": "phase-13.2-generation-development-report-v56.json",
+  "original_report_sha256": "2c6b0e36b9997050bdcc6706ed1b66f454442e242cf917e54f328692f1f194bb",
+  "original_preserved": true,
+  "reason": "O consolidador herdado de replay sem LLM registrou development.llm_calls=0; este ensaio fez 7 gerações e 7 contagens, como indicado nos 14 external_calls originais. Corrigir somente a leitura da métrica por este adendo.",
+  "corrected_development_metrics": {
+    "llm_calls": 7,
+    "external_calls": 14,
+    "fresh_counts": 7,
+    "reused_exact": 0,
+    "fallback_exact": 0
+  },
+  "generation_bank": {
+    "historical_admission_observations": 6,
+    "unique_pattern_entries": 5
+  },
+  "new_external_calls": 0,
+  "architecture_approved": false,
+  "task_13_2_complete": false,
+  "advance_13_3": false
+}

@@ -1,0 +1,79 @@
+{
+  "version": "13.2-direct-dto-test-summary-v64",
+  "date": "2026-12-15",
+  "user_requested_test": true,
+  "status": "passed_on_one_native_pdf_hybrid_still_rejected",
+  "synthetic_only": true,
+  "real_document_sent": false,
+  "production_reader_changed": false,
+  "existing_dto_shape_used": true,
+  "existing_source_guards_preserved": true,
+  "v62": {
+    "case_id": "v11r2-family-03-case-03",
+    "format": "hybrid_pdf",
+    "calls": 2,
+    "http_status": 200,
+    "json_schema_valid": true,
+    "usable": false,
+    "reason": "Duas demandas ociosas com unit null em vez de kW; valores exatos no diagnostico apos resolvedor original, mas contrato recusado e nenhum arquivo admitido.",
+    "diagnostic": "phase-13.2-direct-dto-diagnostic-v62.json"
+  },
+  "v63": {
+    "case_id": "v11r2-family-03-case-03",
+    "format": "hybrid_pdf",
+    "calls": 2,
+    "http_status": 200,
+    "usable": false,
+    "reason": "Schema refinou unidade por grupo semantico mantendo DTO; resposta omitiu duas leituras tecnicas e deslocou tributos para quantidade.",
+    "diagnostic": "phase-13.2-direct-dto-diagnostic-v63.json"
+  },
+  "v64": {
+    "case_id": "v11r2-family-01-case-01",
+    "format": "native_pdf",
+    "calls": 2,
+    "http_status": 200,
+    "same_prompt_and_schema_as_v63": true,
+    "exact": true,
+    "items": 17,
+    "php_dto_accepted": true,
+    "financial_equal": true,
+    "database_isolation": "sqlite_memory",
+    "usable_file": "backend/storage/app/private/phase-13.2/direct-dto-pilot-v64/invoice.dto.json",
+    "usable_file_sha256": "2faad182e3ec90a9ccedb80b0a7396e52ab660edfa970a3df4cdb00d84959269",
+    "raw_response": "backend/storage/app/private/phase-13.2/direct-dto-pilot-v64/gemini-response.json",
+    "numeric_values_repaired": false
+  },
+  "total_external_calls": 6,
+  "hidden_retry": false,
+  "finite_plans": 3,
+  "schema_and_transport_tests": {
+    "v62": 6,
+    "v63": 7,
+    "v64": 7
+  },
+  "ledger": {
+    "initial_attempts": 638,
+    "final_attempts": 644,
+    "sha256": "b93b0083d4405f428e20a9aedea2f9f47741276032ccf8c2c8dfbe5ea550dbdd",
+    "prefix638_and_flags_preserved": true,
+    "pending_attempts": 0,
+    "cumulative_equivalent_api_reserve_usd": "5.1816"
+  },
+  "preservation": {
+    "baseline_files_checked": 969,
+    "all_baseline_files_unchanged_before_spec_insert": true,
+    "head": "22e3e1b94573de9cbf70b7c5ff536385ad327de3",
+    "old_responses_reports_authorizations_preserved": true
+  },
+  "limitations": [
+    "Um caso nativo aprovado, sem demonstrar cobertura comercial ou generalizacao.",
+    "O hibrido e o nativo sao documentos de familias/condicoes diferentes; nao atribuir causalmente toda a diferenca ao formato PDF.",
+    "Referencia usada apenas apos extracao/validacao; nenhum gabarito foi enviado ao modelo.",
+    "Nenhuma avaliacao/negativo processado para ajuste; nenhum dado real enviado.",
+    "Schema continua no escopo existente GrupoA Azul/Verde A4/AS; contrato universal futuro nao foi implementado.",
+    "Nao e importacao automatica em producao, homologacao de arquitetura, fechamento13.2 ou inicio13.3."
+  ],
+  "architecture_approved": false,
+  "task_13_2_complete": false,
+  "advance_13_3": false
+}

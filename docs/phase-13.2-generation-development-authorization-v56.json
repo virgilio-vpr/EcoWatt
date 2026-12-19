@@ -1,0 +1,14 @@
+{
+  "version": "13.2-generation-development-authorization-v56",
+  "authorized_by": "user",
+  "user_message": "Estou dando todas as autorizações para continuar até conseguir passar para finalizar 13.2",
+  "continuation_authorization": "phase-13.2-continuation-authorization-2026-12-12.json",
+  "plan_sha256": "a374b342410cb83091bb5964ab8c86c45d1c10801f37578e337c18e91863d3d7",
+  "max_new_requests": 14,
+  "free_tier_only": true,
+  "synthetic_only": true,
+  "retry_authorized": false,
+  "paid_service_authorized": false,
+  "final_comparison_authorized": false,
+  "advance_13_3": false
+}

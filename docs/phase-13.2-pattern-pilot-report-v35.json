@@ -1,0 +1,135 @@
+{
+  "version": "13.2-pattern-pilot-report-v35",
+  "date": "2026-12-12",
+  "status": "stopped_provider_unavailable",
+  "authorization": {
+    "file": "phase-13.2-pattern-pilot-authorization-v35.json",
+    "user_message": "Autorizado podendo seguir",
+    "plan_sha256": "da7dcb8bd8fdb5e752833f789eff2c41bfacc14620e93496fb833e6a0bfe47fc",
+    "consumed": true,
+    "new_execution_approval_required": true
+  },
+  "scope": {
+    "generation_document": "v11r2-family-01-case-01",
+    "development_document": "v11r2-family-01-case-02",
+    "model": "gemini-3.5-flash-lite",
+    "free_tier_only": true,
+    "synthetic_only": true,
+    "retry_performed": false,
+    "count_complete_request": true,
+    "compact_json_requested": true,
+    "local_adapter": "13.2-executor-grounded-v11"
+  },
+  "requests": {
+    "max_new": 2,
+    "external_calls": 2,
+    "records": [
+      {
+        "id": 581,
+        "method": "countTokens",
+        "status": "counted",
+        "http_status": 200,
+        "document_tokens": 1693,
+        "duration_ms_client": 419.307,
+        "private_response_file": "provider-response-581.bin",
+        "response_bytes": 188,
+        "response_sha256": "b7a27e9ca830f3c124e5f7af782e933776a755a6e971828946eed0e8cb2a51a4"
+      },
+      {
+        "id": 582,
+        "method": "generateContent",
+        "status": "http_error",
+        "http_status": 503,
+        "document_tokens": null,
+        "duration_ms_client": 7483.995,
+        "private_response_file": "provider-response-582.bin",
+        "response_bytes": 198,
+        "response_sha256": "01f5c7d4e4d8ec06c8098777e731b3d552ba518feb02b681f6c569edcd9c6f6d"
+      }
+    ]
+  },
+  "provider_diagnostic": {
+    "http_status": 503,
+    "code": 503,
+    "status": "UNAVAILABLE",
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "interpretation": "Indisponibilidade do provedor por alta demanda. Não houve candidato de geração; esta falha não mede a correção v35.",
+    "candidate_count": null,
+    "finish_reasons": null,
+    "usage": null,
+    "raw_response_preserved_privately": true
+  },
+  "outcome": {
+    "pattern_generated": false,
+    "pattern_admitted": false,
+    "invoice_admitted": false,
+    "local_replay_executed": false,
+    "financial_calculation": false,
+    "provider_quality_measured": false,
+    "architecture_approved": false,
+    "task_13_2_complete": false,
+    "advance_13_3": false
+  },
+  "ledger": {
+    "attempts_before": 580,
+    "attempts_after": 582,
+    "sha256_before": "e563f66faad568b0791807ff6e574f72882a988f4d53183abb081c08c4d51487",
+    "sha256_after": "44405a1f1f7d29d237d4b23d8c081ae9abe8ce7751a4a5c4a7206facb42110ae",
+    "historical_580_rows_sha256": "18a1cf8165df84b338e149eeef907301116c32fb9d8fad01bbeadfbbe5f4a0e8",
+    "historical_580_rows_preserved": true,
+    "old_flags_preserved": true,
+    "pending_attempts": 0,
+    "phase_consumed": true,
+    "by_arm_raw": {
+      "adaptive": 154,
+      "full": 198,
+      "historical": 4,
+      "shared_context": 226
+    },
+    "by_arm_attributed": {
+      "full": 311,
+      "adaptive": 267
+    }
+  },
+  "cost": {
+    "additional_api_equivalent_reserved_usd": "0.0136",
+    "accumulated_api_equivalent_reserved_usd": "4.7600",
+    "free_tier_expected_usd": "0.00",
+    "billing_independently_verified": false,
+    "total_cost_conclusive": false,
+    "global_budget_usd": "20.00",
+    "api_budget_usd": "15.00"
+  },
+  "preservation": {
+    "preexisting_repository_files": 863,
+    "all_preserved_before_spec_append": true,
+    "frozen_code_and_plan_preserved": true,
+    "old_v30_v31_v32_v33_v34_artifacts_preserved": true,
+    "production_rc_d1_d24_changed": false
+  },
+  "private_evidence": {
+    "runtime_directory": "/tmp/ecowatt-pattern-pilot-v35",
+    "directory_mode": "0700",
+    "provider_response_mode": "0600",
+    "result_sha256": "98d0d84bb7a24646d12884d75ddd7d6bd946977ecb1c6608f05b9ebae4490886",
+    "credential_exposed": false,
+    "credential_copied": false,
+    "credential_source": "existing_windows_dotenv_read_by_authorized_client_only",
+    "durable_directory": "backend/storage/app/private/phase-13.2/pattern-pilot-v35",
+    "historical_before_snapshot_preserved_privately": true
+  },
+  "validation": {
+    "pre_execution_targeted_tests_passed": 36,
+    "post_execution_targeted_tests": "passed_on_isolated_580_snapshot_without_resetting_real_582_ledger",
+    "full_api_frontend_regression_run": false,
+    "post_execution_targeted_tests_passed": 36,
+    "post_execution_code_identical_to_frozen_release": true
+  },
+  "limitations": [
+    "HTTP 503 UNAVAILABLE não permite concluir sobre truncamento, conformidade, qualidade ou reutilização do provedor.",
+    "Nenhum retry, retomada, nova variante ou comparação final foi executado.",
+    "A autorização v35 está consumida; nova chamada exige plano e autorização explícitos próprios.",
+    "Avaliação e negativos não foram usados para ajustes; referência independente, comparação completa, regressão e decisão de encerramento continuam pendentes."
+  ],
+  "next_step": "Preservar o candidato e os resultados; nenhuma alteração de payload é justificada pelo erro de disponibilidade. Nova execução somente após plano e autorização específicos."
+}

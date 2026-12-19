@@ -1,0 +1,49 @@
+{
+  "status": "exploratory_reference_review_complete_external_execution_blocked",
+  "reference_ready_for_exploratory_use": true,
+  "independent_reference_approval": false,
+  "human_reviewed": false,
+  "blind_evaluation_claim_allowed": false,
+  "architecture_approved": false,
+  "task_13_2_complete": false,
+  "measurement_enabled": false,
+  "external_calls": 0,
+  "credentials_loaded": false,
+  "active_limits": {
+    "provider": 200,
+    "arm": 100
+  },
+  "ledger": {
+    "attempts": 184,
+    "by_arm": {
+      "adaptive": 60,
+      "full": 60,
+      "historical": 4,
+      "shared_context": 60
+    },
+    "sha256": "ac4e3dfdd4ce22fd35507107fb4a2f75ee753a367d544a2d5645a8b0291ee8c0",
+    "reserved_cost_equivalent_usd": "1.6728",
+    "interrupted": 0,
+    "paused": false
+  },
+  "next_round_max_requests": 180,
+  "projected_provider_attempts": 364,
+  "projected_attributed_by_arm": {
+    "full": 180,
+    "adaptive": 180
+  },
+  "blockers": [
+    "full_round_exceeds_active_200_100_limits",
+    "external_round_authorization_pending",
+    "provider_model_quota_preflight_pending",
+    "exploratory_executor_release_and_final_freeze_pending"
+  ],
+  "files_sha256": {
+    "phase-13.2-exploratory-protocol-v2.json": "95bfa7ca2694168e7cf394db8b7da5cf3bbfc50ceac3148af48e1f6e08e9c25f",
+    "phase-13.2-technical-review-v2.json": "2a5dc6101399f57ca0e373f07dfb90a3de1a0cf630281f70afee3f1181b30e38"
+  },
+  "local_tests_passed": 90,
+  "new_gate_tests_passed": 4,
+  "date": "2026-12-05",
+  "gate_code_sha256": "34d55a7e0b27a33bbe687dd588bb28902a8c2a207e16e7274fbb3a28adc761f7"
+}

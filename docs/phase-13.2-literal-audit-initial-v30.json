@@ -1,0 +1,767 @@
+{
+  "version": "13.2-literal-source-rules-v30",
+  "external_calls": 0,
+  "credentials_loaded": false,
+  "ledger_sha256_before": "2f2dbec57ab63bd0bf62d6014ad9d0251fe109b3c17d68a7346dbdb455799ffc",
+  "ledger_sha256_after": "2f2dbec57ab63bd0bf62d6014ad9d0251fe109b3c17d68a7346dbdb455799ffc",
+  "documents": 18,
+  "exact": 6,
+  "financial_equal": 6,
+  "development_reused_exact": 5,
+  "development_rejected_new_anchor": 7,
+  "rows": [
+    {
+      "document": "v11r2-family-01-case-01",
+      "split": "generation",
+      "format": "native_pdf",
+      "modality": "blue",
+      "asset_sha256": "7af540aa57a4d25c3053507caec3ad93bf484c8d947d75251673da0d8fac0aca",
+      "literal_origin": "manual_fixture_not_model",
+      "status": "extracted",
+      "reason": null,
+      "diagnostic": null,
+      "exact": true,
+      "financial_equal_by_item_identity": true,
+      "source_modes": [
+        "text"
+      ],
+      "source_replay": [
+        {
+          "mode": "text",
+          "source_text_sha256": "4de55943b552eaa082b6b8718c8e3549c536bd6105aeade8e1958cf035d54913"
+        }
+      ],
+      "reuse": "generation_source_replay",
+      "wall_seconds": "0.46565903499868",
+      "resources": {
+        "scope": "python_and_descendants_extraction_only",
+        "cpu_seconds": "0.47428500000000001",
+        "sampled_rss_gib_hours": "0.000007903976381079700890356699625",
+        "sampled_tree_peak_rss_kib": 84892,
+        "samples": 23,
+        "requested_interval_ms": "20.00",
+        "maximum_sample_gap_seconds": "0.04029160500067519",
+        "estimated_local_equivalent_usd": "0.000013253623",
+        "rate_convention": {
+          "cpu_hour_usd": "0.10",
+          "rss_gib_hour_usd": "0.01"
+        },
+        "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+        "limitations": [
+          "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+          "Polling overhead is included; benchmark financial oracle is excluded."
+        ]
+      },
+      "pattern_sha256": "e836690aa18294532b741284c81dce02988ddc65e29577ce9682666d071862f0"
+    },
+    {
+      "document": "v11r2-family-01-case-02",
+      "split": "development",
+      "format": "scanned_pdf",
+      "modality": "blue",
+      "asset_sha256": "7a6b24f528b58e64524e41debb46f88a7cab4f5a8d97b7e0dab1a141fdef1023",
+      "literal_origin": "manual_fixture_not_model",
+      "status": "rejected",
+      "reason": "literal_candidate_rejected",
+      "diagnostic": "literal_full_source_mismatch",
+      "exact": false,
+      "financial_equal_by_item_identity": false,
+      "source_modes": [
+        "ocr"
+      ],
+      "source_replay": [],
+      "reuse": "reused_exact",
+      "wall_seconds": "6.474247788999492",
+      "resources": {
+        "scope": "python_and_descendants_extraction_only",
+        "cpu_seconds": "6.64575779999999997",
+        "sampled_rss_gib_hours": "0.0003516035912298131329052029717",
+        "sampled_tree_peak_rss_kib": 277604,
+        "samples": 312,
+        "requested_interval_ms": "20.00",
+        "maximum_sample_gap_seconds": "0.021918501999607543",
+        "estimated_local_equivalent_usd": "0.000188120419",
+        "rate_convention": {
+          "cpu_hour_usd": "0.10",
+          "rss_gib_hour_usd": "0.01"
+        },
+        "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+        "limitations": [
+          "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+          "Polling overhead is included; benchmark financial oracle is excluded."
+        ]
+      },
+      "pattern_sha256": null
+    },
+    {
+      "document": "v11r2-family-01-case-03",
+      "split": "development",
+      "format": "hybrid_pdf",
+      "modality": "blue",
+      "asset_sha256": "56290f87c351666bd26e7ff26b5aecf4d922f66d03c01c2722399e47125075dd",
+      "literal_origin": "manual_fixture_not_model",
+      "status": "rejected",
+      "reason": "literal_candidate_rejected",
+      "diagnostic": "literal_full_source_mismatch",
+      "exact": false,
+      "financial_equal_by_item_identity": false,
+      "source_modes": [
+        "text",
+        "ocr"
+      ],
+      "source_replay": [],
+      "reuse": "new_anchor_rejected_requires_new_reading",
+      "wall_seconds": "4.548389691999546",
+      "resources": {
+        "scope": "python_and_descendants_extraction_only",
+        "cpu_seconds": "4.68805720000000096",
+        "sampled_rss_gib_hours": "0.0002375474075201374137148369683",
+        "sampled_tree_peak_rss_kib": 273548,
+        "samples": 220,
+        "requested_interval_ms": "20.00",
+        "maximum_sample_gap_seconds": "0.02154280399918207",
+        "estimated_local_equivalent_usd": "0.000132599285",
+        "rate_convention": {
+          "cpu_hour_usd": "0.10",
+          "rss_gib_hour_usd": "0.01"
+        },
+        "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+        "limitations": [
+          "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+          "Polling overhead is included; benchmark financial oracle is excluded."
+        ]
+      },
+      "pattern_sha256": null
+    },
+    {
+      "document": "v11r2-family-02-case-01",
+      "split": "generation",
+      "format": "native_pdf",
+      "modality": "green",
+      "asset_sha256": "772cfac17bfd278634b36037264001ad9be7c83697d344087bbf841006ca74d7",
+      "literal_origin": "manual_fixture_not_model",
+      "status": "extracted",
+      "reason": null,
+      "diagnostic": null,
+      "exact": true,
+      "financial_equal_by_item_identity": true,
+      "source_modes": [
+        "text"
+      ],
+      "source_replay": [
+        {
+          "mode": "text",
+          "source_text_sha256": "6870f5eba4b687d8ee40722f9a31b66dc71eb1f4833733b1bff93205f9b575c5"
+        }
+      ],
+      "reuse": "generation_source_replay",
+      "wall_seconds": "0.4304753039996285",
+      "resources": {
+        "scope": "python_and_descendants_extraction_only",
+        "cpu_seconds": "0.439607899999999716",
+        "sampled_rss_gib_hours": "0.000007829772445651569863939285278",
+        "sampled_tree_peak_rss_kib": 86732,
+        "samples": 21,
+        "requested_interval_ms": "20.00",
+        "maximum_sample_gap_seconds": "0.034450925999408355",
+        "estimated_local_equivalent_usd": "0.000012289628",
+        "rate_convention": {
+          "cpu_hour_usd": "0.10",
+          "rss_gib_hour_usd": "0.01"
+        },
+        "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+        "limitations": [
+          "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+          "Polling overhead is included; benchmark financial oracle is excluded."
+        ]
+      },
+      "pattern_sha256": "124b3b84bbf060f564c26158fbd478ca79645f41c945732959ad6dc1d5f73b78"
+    },
+    {
+      "document": "v11r2-family-02-case-02",
+      "split": "development",
+      "format": "scanned_pdf",
+      "modality": "green",
+      "asset_sha256": "e40f258650954631bae83ffae964e858afd694273f7f02ce237ea301d102f8c9",
+      "literal_origin": "manual_fixture_not_model",
+      "status": "rejected",
+      "reason": "literal_candidate_rejected",
+      "diagnostic": "literal_full_source_mismatch",
+      "exact": false,
+      "financial_equal_by_item_identity": false,
+      "source_modes": [
+        "ocr"
+      ],
+      "source_replay": [],
+      "reuse": "new_anchor_rejected_requires_new_reading",
+      "wall_seconds": "5.5713091359994",
+      "resources": {
+        "scope": "python_and_descendants_extraction_only",
+        "cpu_seconds": "5.7378525999999981",
+        "sampled_rss_gib_hours": "0.0002958898428685700523069249258",
+        "sampled_tree_peak_rss_kib": 275464,
+        "samples": 268,
+        "requested_interval_ms": "20.00",
+        "maximum_sample_gap_seconds": "0.02233084600084112",
+        "estimated_local_equivalent_usd": "0.000162343693",
+        "rate_convention": {
+          "cpu_hour_usd": "0.10",
+          "rss_gib_hour_usd": "0.01"
+        },
+        "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+        "limitations": [
+          "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+          "Polling overhead is included; benchmark financial oracle is excluded."
+        ]
+      },
+      "pattern_sha256": null
+    },
+    {
+      "document": "v11r2-family-02-case-03",
+      "split": "development",
+      "format": "hybrid_pdf",
+      "modality": "green",
+      "asset_sha256": "dd005a55b8d832c2200af2c7c955b3099ef973821fff0615b7d526246908e75f",
+      "literal_origin": "manual_fixture_not_model",
+      "status": "rejected",
+      "reason": "literal_candidate_rejected",
+      "diagnostic": "literal_full_source_mismatch",
+      "exact": false,
+      "financial_equal_by_item_identity": false,
+      "source_modes": [
+        "text",
+        "ocr"
+      ],
+      "source_replay": [],
+      "reuse": "reused_exact",
+      "wall_seconds": "4.351183258999299",
+      "resources": {
+        "scope": "python_and_descendants_extraction_only",
+        "cpu_seconds": "4.48864590000000103",
+        "sampled_rss_gib_hours": "0.0002257265752953624384874921375",
+        "sampled_tree_peak_rss_kib": 273400,
+        "samples": 210,
+        "requested_interval_ms": "20.00",
+        "maximum_sample_gap_seconds": "0.02125831599914818",
+        "estimated_local_equivalent_usd": "0.000126941874",
+        "rate_convention": {
+          "cpu_hour_usd": "0.10",
+          "rss_gib_hour_usd": "0.01"
+        },
+        "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+        "limitations": [
+          "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+          "Polling overhead is included; benchmark financial oracle is excluded."
+        ]
+      },
+      "pattern_sha256": null
+    },
+    {
+      "document": "v11r2-family-03-case-01",
+      "split": "generation",
+      "format": "native_pdf",
+      "modality": "blue",
+      "asset_sha256": "c9e1b563a85f889853ca1a40695a4187a53d485a20eaebccfcb1b177548cceba",
+      "literal_origin": "manual_fixture_not_model",
+      "status": "extracted",
+      "reason": null,
+      "diagnostic": null,
+      "exact": true,
+      "financial_equal_by_item_identity": true,
+      "source_modes": [
+        "text"
+      ],
+      "source_replay": [
+        {
+          "mode": "text",
+          "source_text_sha256": "feffde3817a23cbc8f705658fbcf064563bb5ff59cdfe403ace2a8be7c9ad267"
+        }
+      ],
+      "reuse": "generation_source_replay",
+      "wall_seconds": "0.49734833000002254",
+      "resources": {
+        "scope": "python_and_descendants_extraction_only",
+        "cpu_seconds": "0.51332819999999791",
+        "sampled_rss_gib_hours": "0.000009128500174522242283123864067",
+        "sampled_tree_peak_rss_kib": 86684,
+        "samples": 24,
+        "requested_interval_ms": "20.00",
+        "maximum_sample_gap_seconds": "0.04119908600114286",
+        "estimated_local_equivalent_usd": "0.000014350402",
+        "rate_convention": {
+          "cpu_hour_usd": "0.10",
+          "rss_gib_hour_usd": "0.01"
+        },
+        "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+        "limitations": [
+          "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+          "Polling overhead is included; benchmark financial oracle is excluded."
+        ]
+      },
+      "pattern_sha256": "aefcb85ce54547cd292b6d30dd349dc405fe32f7073fc3820135eefe81e7c81f"
+    },
+    {
+      "document": "v11r2-family-03-case-02",
+      "split": "development",
+      "format": "scanned_pdf",
+      "modality": "blue",
+      "asset_sha256": "25fd8b070763836c277e5f2d14b3abae90e47489669e12b8a76d7c805b551523",
+      "literal_origin": "manual_fixture_not_model",
+      "status": "rejected",
+      "reason": "literal_candidate_rejected",
+      "diagnostic": "literal_full_source_mismatch",
+      "exact": false,
+      "financial_equal_by_item_identity": false,
+      "source_modes": [
+        "ocr"
+      ],
+      "source_replay": [],
+      "reuse": "reused_exact",
+      "wall_seconds": "6.742084509000051",
+      "resources": {
+        "scope": "python_and_descendants_extraction_only",
+        "cpu_seconds": "6.99748189999999696",
+        "sampled_rss_gib_hours": "0.0003678850389462351876927285725",
+        "sampled_tree_peak_rss_kib": 280740,
+        "samples": 324,
+        "requested_interval_ms": "20.00",
+        "maximum_sample_gap_seconds": "0.02146141100092791",
+        "estimated_local_equivalent_usd": "0.000198053348",
+        "rate_convention": {
+          "cpu_hour_usd": "0.10",
+          "rss_gib_hour_usd": "0.01"
+        },
+        "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+        "limitations": [
+          "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+          "Polling overhead is included; benchmark financial oracle is excluded."
+        ]
+      },
+      "pattern_sha256": null
+    },
+    {
+      "document": "v11r2-family-03-case-03",
+      "split": "development",
+      "format": "hybrid_pdf",
+      "modality": "blue",
+      "asset_sha256": "67d5032cd0f15221a4285e54f047b25302cc7608b0b52240f068195b3376a7f9",
+      "literal_origin": "manual_fixture_not_model",
+      "status": "rejected",
+      "reason": "literal_candidate_rejected",
+      "diagnostic": "literal_full_source_mismatch",
+      "exact": false,
+      "financial_equal_by_item_identity": false,
+      "source_modes": [
+        "text",
+        "ocr"
+      ],
+      "source_replay": [],
+      "reuse": "new_anchor_rejected_requires_new_reading",
+      "wall_seconds": "5.171742174999963",
+      "resources": {
+        "scope": "python_and_descendants_extraction_only",
+        "cpu_seconds": "5.32822420000000015",
+        "sampled_rss_gib_hours": "0.0002702241444936309781669346491",
+        "sampled_tree_peak_rss_kib": 279224,
+        "samples": 250,
+        "requested_interval_ms": "20.00",
+        "maximum_sample_gap_seconds": "0.0211358790002123",
+        "estimated_local_equivalent_usd": "0.000150708469",
+        "rate_convention": {
+          "cpu_hour_usd": "0.10",
+          "rss_gib_hour_usd": "0.01"
+        },
+        "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+        "limitations": [
+          "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+          "Polling overhead is included; benchmark financial oracle is excluded."
+        ]
+      },
+      "pattern_sha256": null
+    },
+    {
+      "document": "v11r2-family-04-case-01",
+      "split": "generation",
+      "format": "native_pdf",
+      "modality": "green",
+      "asset_sha256": "1c6272ab6e43b10291b5daf8b517211089c2bc6a04aa597bfbdf5c55409e202d",
+      "literal_origin": "manual_fixture_not_model",
+      "status": "extracted",
+      "reason": null,
+      "diagnostic": null,
+      "exact": true,
+      "financial_equal_by_item_identity": true,
+      "source_modes": [
+        "text"
+      ],
+      "source_replay": [
+        {
+          "mode": "text",
+          "source_text_sha256": "f1aac2a68ae492afda29893901f6e01b55dc9ab0cca2d61d85dc7a270955552c"
+        }
+      ],
+      "reuse": "generation_source_replay",
+      "wall_seconds": "0.43110946900014824",
+      "resources": {
+        "scope": "python_and_descendants_extraction_only",
+        "cpu_seconds": "0.438797400000003224",
+        "sampled_rss_gib_hours": "0.000007833166662944997484689818489",
+        "sampled_tree_peak_rss_kib": 86440,
+        "samples": 21,
+        "requested_interval_ms": "20.00",
+        "maximum_sample_gap_seconds": "0.03246993600077985",
+        "estimated_local_equivalent_usd": "0.000012267148",
+        "rate_convention": {
+          "cpu_hour_usd": "0.10",
+          "rss_gib_hour_usd": "0.01"
+        },
+        "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+        "limitations": [
+          "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+          "Polling overhead is included; benchmark financial oracle is excluded."
+        ]
+      },
+      "pattern_sha256": "5858f8df4af567349184b151263a3a6326fca1cefff4f0004cfd0a2463007f00"
+    },
+    {
+      "document": "v11r2-family-04-case-02",
+      "split": "development",
+      "format": "scanned_pdf",
+      "modality": "green",
+      "asset_sha256": "7395ef4a3f90316d10686057fbf5865aa8f1694c259a725980131db97f95d2b8",
+      "literal_origin": "manual_fixture_not_model",
+      "status": "rejected",
+      "reason": "literal_candidate_rejected",
+      "diagnostic": "literal_full_source_mismatch",
+      "exact": false,
+      "financial_equal_by_item_identity": false,
+      "source_modes": [
+        "ocr"
+      ],
+      "source_replay": [],
+      "reuse": "new_anchor_rejected_requires_new_reading",
+      "wall_seconds": "5.694844085999648",
+      "resources": {
+        "scope": "python_and_descendants_extraction_only",
+        "cpu_seconds": "5.8639965999999993",
+        "sampled_rss_gib_hours": "0.0003054703277333197354336892233",
+        "sampled_tree_peak_rss_kib": 278496,
+        "samples": 275,
+        "requested_interval_ms": "20.00",
+        "maximum_sample_gap_seconds": "0.02108383000086178",
+        "estimated_local_equivalent_usd": "0.000165943498",
+        "rate_convention": {
+          "cpu_hour_usd": "0.10",
+          "rss_gib_hour_usd": "0.01"
+        },
+        "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+        "limitations": [
+          "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+          "Polling overhead is included; benchmark financial oracle is excluded."
+        ]
+      },
+      "pattern_sha256": null
+    },
+    {
+      "document": "v11r2-family-04-case-03",
+      "split": "development",
+      "format": "hybrid_pdf",
+      "modality": "green",
+      "asset_sha256": "6bf2caf2e69bb52ec5b77f2dc7b094f7008fca5e7977bb77143abe4773ab4d22",
+      "literal_origin": "manual_fixture_not_model",
+      "status": "rejected",
+      "reason": "literal_candidate_rejected",
+      "diagnostic": "literal_full_source_mismatch",
+      "exact": false,
+      "financial_equal_by_item_identity": false,
+      "source_modes": [
+        "text",
+        "ocr"
+      ],
+      "source_replay": [],
+      "reuse": "reused_exact",
+      "wall_seconds": "4.3119105599998875",
+      "resources": {
+        "scope": "python_and_descendants_extraction_only",
+        "cpu_seconds": "4.4379045000000007",
+        "sampled_rss_gib_hours": "0.0002259680538173505122067451477",
+        "sampled_tree_peak_rss_kib": 277524,
+        "samples": 208,
+        "requested_interval_ms": "20.00",
+        "maximum_sample_gap_seconds": "0.021252668999295565",
+        "estimated_local_equivalent_usd": "0.000125534806",
+        "rate_convention": {
+          "cpu_hour_usd": "0.10",
+          "rss_gib_hour_usd": "0.01"
+        },
+        "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+        "limitations": [
+          "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+          "Polling overhead is included; benchmark financial oracle is excluded."
+        ]
+      },
+      "pattern_sha256": null
+    },
+    {
+      "document": "v11r2-family-05-case-01",
+      "split": "generation",
+      "format": "native_pdf",
+      "modality": "blue",
+      "asset_sha256": "480b4ec2e5b6a71467efaf9d3aea8cad79e78d086c5761b84f1443a8a5c5fccd",
+      "literal_origin": "manual_fixture_not_model",
+      "status": "extracted",
+      "reason": null,
+      "diagnostic": null,
+      "exact": true,
+      "financial_equal_by_item_identity": true,
+      "source_modes": [
+        "text"
+      ],
+      "source_replay": [
+        {
+          "mode": "text",
+          "source_text_sha256": "3bdbc40e4be5b8c43852d4554d2bf42be628746d91d2915dc77b612690e0a254"
+        }
+      ],
+      "reuse": "generation_source_replay",
+      "wall_seconds": "0.45684198699927947",
+      "resources": {
+        "scope": "python_and_descendants_extraction_only",
+        "cpu_seconds": "0.46634770000000625",
+        "sampled_rss_gib_hours": "0.000008193626603873465479047987197",
+        "sampled_tree_peak_rss_kib": 86496,
+        "samples": 23,
+        "requested_interval_ms": "20.00",
+        "maximum_sample_gap_seconds": "0.030940159000238054",
+        "estimated_local_equivalent_usd": "0.000013036039",
+        "rate_convention": {
+          "cpu_hour_usd": "0.10",
+          "rss_gib_hour_usd": "0.01"
+        },
+        "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+        "limitations": [
+          "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+          "Polling overhead is included; benchmark financial oracle is excluded."
+        ]
+      },
+      "pattern_sha256": "88b2811537a5676089b844b219b72ff73d56d41b13d2464dbc1ad0c16c2c3ec2"
+    },
+    {
+      "document": "v11r2-family-05-case-02",
+      "split": "development",
+      "format": "scanned_pdf",
+      "modality": "blue",
+      "asset_sha256": "521a7859b990390f49f396d0351a669a37dcfa6084a6e38299f244ffab2f9de2",
+      "literal_origin": "manual_fixture_not_model",
+      "status": "rejected",
+      "reason": "literal_candidate_rejected",
+      "diagnostic": "literal_full_source_mismatch",
+      "exact": false,
+      "financial_equal_by_item_identity": false,
+      "source_modes": [
+        "ocr"
+      ],
+      "source_replay": [],
+      "reuse": "reused_exact",
+      "wall_seconds": "6.699146311999357",
+      "resources": {
+        "scope": "python_and_descendants_extraction_only",
+        "cpu_seconds": "6.96686360000000394",
+        "sampled_rss_gib_hours": "0.0003710781284845574480664279725",
+        "sampled_tree_peak_rss_kib": 282840,
+        "samples": 321,
+        "requested_interval_ms": "20.00",
+        "maximum_sample_gap_seconds": "0.02172583599895006",
+        "estimated_local_equivalent_usd": "0.000197234770",
+        "rate_convention": {
+          "cpu_hour_usd": "0.10",
+          "rss_gib_hour_usd": "0.01"
+        },
+        "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+        "limitations": [
+          "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+          "Polling overhead is included; benchmark financial oracle is excluded."
+        ]
+      },
+      "pattern_sha256": null
+    },
+    {
+      "document": "v11r2-family-05-case-03",
+      "split": "development",
+      "format": "hybrid_pdf",
+      "modality": "blue",
+      "asset_sha256": "f1dab773f8b8a93f2cd95655215dd78b33dca2cbc44ec6ed14fa56b0af27df84",
+      "literal_origin": "manual_fixture_not_model",
+      "status": "rejected",
+      "reason": "literal_candidate_rejected",
+      "diagnostic": "literal_full_source_mismatch",
+      "exact": false,
+      "financial_equal_by_item_identity": false,
+      "source_modes": [
+        "text",
+        "ocr"
+      ],
+      "source_replay": [],
+      "reuse": "new_anchor_rejected_requires_new_reading",
+      "wall_seconds": "5.264736637000169",
+      "resources": {
+        "scope": "python_and_descendants_extraction_only",
+        "cpu_seconds": "5.40550340000000058",
+        "sampled_rss_gib_hours": "0.0002779219138071769263792975744",
+        "sampled_tree_peak_rss_kib": 280460,
+        "samples": 252,
+        "requested_interval_ms": "20.00",
+        "maximum_sample_gap_seconds": "0.031469515999560826",
+        "estimated_local_equivalent_usd": "0.000152932091",
+        "rate_convention": {
+          "cpu_hour_usd": "0.10",
+          "rss_gib_hour_usd": "0.01"
+        },
+        "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+        "limitations": [
+          "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+          "Polling overhead is included; benchmark financial oracle is excluded."
+        ]
+      },
+      "pattern_sha256": null
+    },
+    {
+      "document": "v11r2-family-06-case-01",
+      "split": "generation",
+      "format": "native_pdf",
+      "modality": "green",
+      "asset_sha256": "e0605bfd4e789069f4211ee06dd359031517008ea668ee85a646a3b639be352f",
+      "literal_origin": "manual_fixture_not_model",
+      "status": "extracted",
+      "reason": null,
+      "diagnostic": null,
+      "exact": true,
+      "financial_equal_by_item_identity": true,
+      "source_modes": [
+        "text"
+      ],
+      "source_replay": [
+        {
+          "mode": "text",
+          "source_text_sha256": "6ca4ceb10d4e5bff2c5a2e064739f21e37b0b4f523bfa29f5ebfb78e1ad38e1e"
+        }
+      ],
+      "reuse": "generation_source_replay",
+      "wall_seconds": "0.4414037360002112",
+      "resources": {
+        "scope": "python_and_descendants_extraction_only",
+        "cpu_seconds": "0.45480839999999700",
+        "sampled_rss_gib_hours": "0.000008004837472612678002205424839",
+        "sampled_tree_peak_rss_kib": 86372,
+        "samples": 22,
+        "requested_interval_ms": "20.00",
+        "maximum_sample_gap_seconds": "0.03516090999983135",
+        "estimated_local_equivalent_usd": "0.000012713615",
+        "rate_convention": {
+          "cpu_hour_usd": "0.10",
+          "rss_gib_hour_usd": "0.01"
+        },
+        "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+        "limitations": [
+          "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+          "Polling overhead is included; benchmark financial oracle is excluded."
+        ]
+      },
+      "pattern_sha256": "124b3b84bbf060f564c26158fbd478ca79645f41c945732959ad6dc1d5f73b78"
+    },
+    {
+      "document": "v11r2-family-06-case-02",
+      "split": "development",
+      "format": "scanned_pdf",
+      "modality": "green",
+      "asset_sha256": "036ae6b9e4f181e0d65573b213a0cca88d51167293cae5967635063fdb36e495",
+      "literal_origin": "manual_fixture_not_model",
+      "status": "rejected",
+      "reason": "literal_candidate_rejected",
+      "diagnostic": "literal_full_source_mismatch",
+      "exact": false,
+      "financial_equal_by_item_identity": false,
+      "source_modes": [
+        "ocr"
+      ],
+      "source_replay": [],
+      "reuse": "new_anchor_rejected_requires_new_reading",
+      "wall_seconds": "5.853059334000136",
+      "resources": {
+        "scope": "python_and_descendants_extraction_only",
+        "cpu_seconds": "6.04339250000000401",
+        "sampled_rss_gib_hours": "0.0003191642082500338721890068056",
+        "sampled_tree_peak_rss_kib": 279676,
+        "samples": 282,
+        "requested_interval_ms": "20.00",
+        "maximum_sample_gap_seconds": "0.02133885500006727",
+        "estimated_local_equivalent_usd": "0.000171063656",
+        "rate_convention": {
+          "cpu_hour_usd": "0.10",
+          "rss_gib_hour_usd": "0.01"
+        },
+        "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+        "limitations": [
+          "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+          "Polling overhead is included; benchmark financial oracle is excluded."
+        ]
+      },
+      "pattern_sha256": null
+    },
+    {
+      "document": "v11r2-family-06-case-03",
+      "split": "development",
+      "format": "hybrid_pdf",
+      "modality": "green",
+      "asset_sha256": "69924aabc7d78ab524195b54aeaa256a93d6a4c77a45457200fe8955e2583bb3",
+      "literal_origin": "manual_fixture_not_model",
+      "status": "rejected",
+      "reason": "literal_candidate_rejected",
+      "diagnostic": "literal_full_source_mismatch",
+      "exact": false,
+      "financial_equal_by_item_identity": false,
+      "source_modes": [
+        "text",
+        "ocr"
+      ],
+      "source_replay": [],
+      "reuse": "new_anchor_rejected_requires_new_reading",
+      "wall_seconds": "4.4619330300010915",
+      "resources": {
+        "scope": "python_and_descendants_extraction_only",
+        "cpu_seconds": "4.5947749999999961",
+        "sampled_rss_gib_hours": "0.0002393097635869524591295644972",
+        "sampled_tree_peak_rss_kib": 279336,
+        "samples": 215,
+        "requested_interval_ms": "20.00",
+        "maximum_sample_gap_seconds": "0.021329944000171963",
+        "estimated_local_equivalent_usd": "0.000130025737",
+        "rate_convention": {
+          "cpu_hour_usd": "0.10",
+          "rss_gib_hour_usd": "0.01"
+        },
+        "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+        "limitations": [
+          "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+          "Polling overhead is included; benchmark financial oracle is excluded."
+        ]
+      },
+      "pattern_sha256": null
+    }
+  ],
+  "task_13_2_complete": false,
+  "architecture_approved": false,
+  "limitations": [
+    "Manual literal fixtures: no evidence of future model reading accuracy.",
+    "Observed generation/development only: no independent evaluation or negative-set measurement.",
+    "Known synthetic vocabulary and source-declared columns only; no commercial coverage claim.",
+    "Rules reuse existing source analyzers: guard agreement is not an independent accuracy oracle.",
+    "Patterns are compiled by rules, not proposed by an LLM; architecture variation needs explicit final protocol.",
+    "Financial item factors use existing identity normalization, preserving every financial value."
+  ],
+  "code_sha256": {
+    "extraction_poc_literal_candidate_v30.py": "9171510c60c1b45d131f3f5114d9d60dfc308a1d9d13640872e75555dbfd7511",
+    "extraction_poc_literal_audit_v30.py": "53111ed69d7c2a3842dae177478c556b745ec296eac4514bbd40ae030d5edd87",
+    "test_extraction_poc_literal_candidate_v30.py": "a2247e219cc3fd549956900c4d79c277b52d9016615f74d8de3d87ee6935167b"
+  }
+}

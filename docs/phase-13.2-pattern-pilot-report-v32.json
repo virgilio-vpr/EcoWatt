@@ -1,0 +1,68 @@
+{
+  "version": "13.2-pattern-pilot-report-v32",
+  "status": "stopped_http_400",
+  "date": "2026-12-12",
+  "authorization": {
+    "file": "phase-13.2-pattern-pilot-authorization-v32.json",
+    "plan_sha256": "92ea323dea43ed48e2fc56ffd0f8ef4d5be226cc9a83b1a10cb4912afec0e48d",
+    "consumed": true,
+    "new_execution_approval_required": true
+  },
+  "scope": {
+    "generation_document": "v11r2-family-01-case-01",
+    "development_document": "v11r2-family-01-case-02",
+    "pattern_generation_requested": true,
+    "local_replay_requested": true,
+    "retry_performed": false
+  },
+  "requests": {
+    "max_new": 2,
+    "external_calls": 2,
+    "count_tokens": {
+      "id": 578,
+      "status": "counted",
+      "http_status": 200
+    },
+    "generate_pattern": {
+      "id": 579,
+      "status": "http_error",
+      "http_status": 400
+    }
+  },
+  "outcome": {
+    "pattern_generated": false,
+    "pattern_admitted": false,
+    "local_replay_executed": false,
+    "invoice_admitted": false,
+    "financial_calculation": false,
+    "architecture_approved": false,
+    "task_13_2_complete": false,
+    "advance_13_3": false
+  },
+  "ledger": {
+    "attempts_before": 577,
+    "attempts_after": 579,
+    "sha256_before": "2f2dbec57ab63bd0bf62d6014ad9d0251fe109b3c17d68a7346dbdb455799ffc",
+    "sha256_after": "3d5f2f42c5d919b7bdcc82a3b3dff8a094d255d79908fb1e62890a23f190f6c1",
+    "historical_577_rows_preserved": true,
+    "phase_consumed": true
+  },
+  "offline_diagnostic": {
+    "wire_schema": "provider_schema(GENERATION_SCHEMA)",
+    "array_bounds_present": true,
+    "array_bound_path": "properties/invoice/anyOf/0/properties/items",
+    "provider_cause_confirmed": false,
+    "retry_not_performed": true
+  },
+  "credential": {
+    "source": "existing_windows_dotenv_read_only",
+    "copied": false,
+    "exposed": false
+  },
+  "limitations": [
+    "HTTP 400 is a provider rejection; no pattern or invoice was admitted.",
+    "The current wire schema still carries minItems/maxItems on invoice items; this is a local hypothesis, not a confirmed provider error cause.",
+    "A retry or a new schema variant requires a new specific authorization and plan.",
+    "No evaluation or negative document was used."
+  ]
+}

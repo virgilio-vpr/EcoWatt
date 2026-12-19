@@ -1,0 +1,25 @@
+{
+  "version": "13.2-exploratory-protocol-v2",
+  "date": "2026-12-05",
+  "authorized_by": "user",
+  "user_message": "sim pode seguir.",
+  "approved_proposal": "Agent technical and visual review of the synthetic reference; next comparison exploratory, without blind-evaluation claims or architecture approval; task 13.2 stays open; budget increase separate.",
+  "scope": "exploratory_synthetic_comparison_only",
+  "author_agent_review_allowed": true,
+  "independent_human_review_completed": false,
+  "blind_evaluation_claim_allowed": false,
+  "architecture_approved": false,
+  "advance_to_13_3_authorized": false,
+  "external_round_authorized": false,
+  "budget_increase_approved": false,
+  "active_limits": {
+    "provider": 200,
+    "arm": 100
+  },
+  "ledger_attempts": 184,
+  "files_sha256": {
+    "phase-13.2-synthetic-manifest-v2.json": "1ebcfbcd0a6d39136a0ad3f621f1c1ea2f174f4d4257a13633f516ec6989fab8",
+    "phase-13.2-synthetic-reference-v2.json": "b0869f7e82814d00dbaa7f788736c1cbd4079f1a4cb8766cb7ccfe35326b9d18",
+    "phase-13.2-synthetic-items-v2.csv": "e6b32b48a91f48e6a55e710081c94c5a9932a61145bc443c985dffb757a1ea39"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "version": "13.2-pattern-offline-diagnostic-v34",
+  "date": "2026-12-12",
+  "status": "offline_diagnosis_cause_unconfirmed",
+  "external_calls": 0,
+  "credentials_loaded": false,
+  "evaluation_or_negative_documents_opened": false,
+  "ledger": {
+    "attempts": 580,
+    "sha256": "e563f66faad568b0791807ff6e574f72882a988f4d53183abb081c08c4d51487",
+    "access": "read_only_immutable"
+  },
+  "preserved_sha256": {
+    "phase-13.2-pattern-pilot-plan-v33.json": "b9410bafba1325cf245fa1a4429b7ba5b4c528bc54c2309883f77f26a27af835",
+    "phase-13.2-pattern-pilot-authorization-v33.json": "8cd811239eaf71708217be0ffe50deb7a9897f2996c06ed20d3546e2b9e8cfe9",
+    "phase-13.2-pattern-pilot-report-v33.json": "2c34f968f71a08d3cf74925468e1fad2c4c9d61cb33e5806fc0b4c9912050515",
+    "extraction_poc_pattern_pilot_v33.py": "8f90db9a58200a2a348659b9f3a2fd5a0802de9511853617d89bede2bed1b17c",
+    "test_extraction_poc_pattern_pilot_v33.py": "91b2c8231c10865247c53f30c93a0a71a85ac2c8087631dc81df873606781706"
+  },
+  "provider_evidence": {
+    "attempt_id": 580,
+    "http_status": 200,
+    "normalized_status": "rejected_incomplete_or_blocked",
+    "usage": {
+      "promptTokenCount": 1590,
+      "candidatesTokenCount": 3984,
+      "totalTokenCount": 5574
+    },
+    "configured_max_output_tokens": 4000,
+    "candidate_tokens_below_output_limit": 16,
+    "finish_reason_recorded": false,
+    "candidate_count_recorded": false,
+    "raw_response_available_in_pilot_runtime": false,
+    "thinking_tokens": null
+  },
+  "wire_local_validation": {
+    "comparison_base": "provider_schema(GENERATION_SCHEMA)",
+    "changes": [
+      {
+        "path": "/properties/invoice/anyOf/0/properties/items/description",
+        "change": "added",
+        "value": "Quantidade de itens: minimo 1, maximo 120. Validacao local obrigatoria."
+      },
+      {
+        "path": "/properties/invoice/anyOf/0/properties/items/maxItems",
+        "change": "removed",
+        "value": 120
+      },
+      {
+        "path": "/properties/invoice/anyOf/0/properties/items/minItems",
+        "change": "removed",
+        "value": 1
+      }
+    ],
+    "local_schema_unchanged": true,
+    "provider_grammar_acceptance_proven_by_http_200": false,
+    "note": "HTTP 200 isolado não comprova conformidade ao schema nem candidato completo."
+  },
+  "diagnosis": {
+    "confirmed": "O cliente recusa antes de interpretar o JSON salvo quando há exatamente um candidato terminado em STOP.",
+    "hypothesis": "Esgotamento da saída é plausível: 3.984 tokens de candidato para limite configurado de 4.000.",
+    "cause_confirmed": false,
+    "limitations": [
+      "O resultado persistido não permite distinguir MAX_TOKENS, bloqueio e quantidade de candidatos.",
+      "thoughtsTokenCount ausente significa desconhecido, não zero medido.",
+      "Contagens agregadas não permitem recuperar ou admitir candidato."
+    ]
+  },
+  "decision": {
+    "new_generation_variant_prepared": false,
+    "reason": "Evidência insuficiente para mudar payload ou limite de tokens; preservar a versão consumida.",
+    "future_plan_requirements": [
+      "Plano separado e autorização explícita antes de qualquer chamada externa.",
+      "Congelar prompt, schemas wire/local, envelope de tokens, custo e ativos selecionados de geração/desenvolvimento.",
+      "Registrar quantidade de candidatos, finishReason, motivo de bloqueio e uso antes da admissão; preservar resposta bruta limitada em armazenamento privado.",
+      "Manter validação local estrita, admissão por roundtrip, ausência de retries e ledger histórico persistente."
+    ],
+    "pattern_admitted": false,
+    "local_replay_executed": false,
+    "final_comparison_started": false,
+    "architecture_approved": false,
+    "task_13_2_complete": false,
+    "advance_13_3": false
+  }
+}

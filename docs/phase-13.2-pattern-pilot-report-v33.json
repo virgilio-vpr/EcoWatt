@@ -1,0 +1,77 @@
+{
+  "version": "13.2-pattern-pilot-report-v33",
+  "status": "stopped_incomplete_or_blocked",
+  "date": "2026-12-12",
+  "authorization": {
+    "file": "phase-13.2-pattern-pilot-authorization-v33.json",
+    "plan_sha256": "5aec83de28c4b5d7e3b4d088ea3978004c4052a22b2d936f9d4167582abe89e7",
+    "consumed": true,
+    "new_execution_approval_required": true
+  },
+  "scope": {
+    "generation_document": "v11r2-family-01-case-01",
+    "development_document": "v11r2-family-01-case-02",
+    "pattern_generation_requested": true,
+    "local_replay_requested": true,
+    "retry_performed": false
+  },
+  "wire_schema": {
+    "policy": "remove_array_bounds_keep_local_validation",
+    "array_bounds_removed": true,
+    "local_validation_keeps_min_items_and_max_items": true,
+    "array_bound_path": "properties/invoice/anyOf/0/properties/items"
+  },
+  "requests": {
+    "max_new": 1,
+    "external_calls": 1,
+    "count_tokens_reused": {
+      "id": 578,
+      "status": "counted",
+      "http_status": 200,
+      "new_external_call": false
+    },
+    "generate_pattern": {
+      "id": 580,
+      "status": "rejected_incomplete_or_blocked",
+      "http_status": 200,
+      "new_external_call": true
+    }
+  },
+  "outcome": {
+    "pattern_generated": false,
+    "pattern_admitted": false,
+    "local_replay_executed": false,
+    "invoice_admitted": false,
+    "financial_calculation": false,
+    "architecture_approved": false,
+    "task_13_2_complete": false,
+    "advance_13_3": false
+  },
+  "ledger": {
+    "attempts_before": 579,
+    "attempts_after": 580,
+    "sha256_before": "3d5f2f42c5d919b7bdcc82a3b3dff8a094d255d79908fb1e62890a23f190f6c1",
+    "sha256_after": "e563f66faad568b0791807ff6e574f72882a988f4d53183abb081c08c4d51487",
+    "historical_579_rows_preserved": true,
+    "phase_consumed": true
+  },
+  "provider_diagnostic": {
+    "http_status": 200,
+    "normalized_status": "rejected_incomplete_or_blocked",
+    "meaning": "candidate_count_not_one_or_finish_reason_not_STOP",
+    "provider_message_not_recorded": true,
+    "provider_cause_confirmed": false
+  },
+  "credential": {
+    "source": "existing_windows_dotenv_read_only",
+    "copied": false,
+    "exposed": false
+  },
+  "limitations": [
+    "HTTP 200 did not produce a usable candidate; no pattern or invoice was admitted.",
+    "The provider response was not preserved as raw content in this pilot; the normalized status cannot distinguish candidate count from finish reason.",
+    "No retry or second external call was performed.",
+    "A new schema variant requires a new specific authorization and plan.",
+    "No evaluation or negative document was used."
+  ]
+}

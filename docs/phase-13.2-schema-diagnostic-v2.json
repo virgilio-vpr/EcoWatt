@@ -1,0 +1,12 @@
+{
+  "provider_error_status": "INVALID_ARGUMENT",
+  "provider_error_message": "The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)",
+  "status": "provider_stop_400",
+  "ledger_attempt_id": 247,
+  "document_id": "v2-family-01-case-01",
+  "split": "generation",
+  "scope": "schema_compatibility_diagnostic_only",
+  "same_payload_attempt_number": 2,
+  "reference_changed": false,
+  "evaluation_outputs_used": false
+}

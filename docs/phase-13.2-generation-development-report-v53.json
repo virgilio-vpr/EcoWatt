@@ -1,0 +1,102 @@
+{
+  "version": "13.2-generation-development-report-v53",
+  "date": "2026-12-12",
+  "status": "stopped_ValueError",
+  "plan_sha256": "79ebeccd38890664b49ef222ffc687aa3f035e1fdbea988a803dbb3748de7750",
+  "authorization_consumed": true,
+  "continuation_authorization": "phase-13.2-continuation-authorization-2026-12-12.json",
+  "external_calls": 2,
+  "retries": 0,
+  "generation": {
+    "documents": 6,
+    "exact": 5,
+    "financial_equal": 5,
+    "patterns_admitted": 5,
+    "mixed_v48_v49_v51_donor_bank_not_new_calls": true,
+    "rows": [
+      {
+        "document": "v11r2-family-01-case-01",
+        "status": "extracted",
+        "exact": true,
+        "financial_equal": true,
+        "pattern_admitted": true,
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "document": "v11r2-family-02-case-01",
+        "status": "extracted",
+        "exact": true,
+        "financial_equal": true,
+        "pattern_admitted": true,
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "document": "v11r2-family-04-case-01",
+        "status": "extracted",
+        "exact": true,
+        "financial_equal": true,
+        "pattern_admitted": true,
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "document": "v11r2-family-05-case-01",
+        "status": "extracted",
+        "exact": true,
+        "financial_equal": true,
+        "pattern_admitted": true,
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "document": "v11r2-family-06-case-01",
+        "status": "extracted",
+        "exact": true,
+        "financial_equal": true,
+        "pattern_admitted": true,
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "document": "v11r2-family-03-case-01",
+        "status": "rejected",
+        "exact": false,
+        "financial_equal": false,
+        "pattern_admitted": false,
+        "reason": "http_error",
+        "diagnostic": null
+      }
+    ]
+  },
+  "development": {
+    "documents": 0,
+    "reused_exact": 0,
+    "financial_equal": 0,
+    "llm_calls": 0,
+    "rejected": 0,
+    "rows": []
+  },
+  "critical_error_accepted": false,
+  "ledger": {
+    "attempts_before": 610,
+    "attempts_after": 612,
+    "sha256_before": "cfc40e7fe3d03e7d43e8a4d93e4c3573584030f006bc0d552875cc2c6b7b882b",
+    "sha256_after": "edda133c456060cb22699a0702c2f4ab040e1420db142ecdea991150a6167be6",
+    "history_preserved": true,
+    "old_flags_preserved": true,
+    "pending_attempts": 0
+  },
+  "private_evidence": "/home/vpr/projetos/EcoWatt/backend/storage/app/private/phase-13.2/generation-development-v53",
+  "evaluation_or_negative_assets_processed": false,
+  "architecture_approved": false,
+  "task_13_2_complete": false,
+  "advance_13_3": false,
+  "limitations": [
+    "Geração/desenvolvimento observados, sem avaliação cega.",
+    "Recusas locais por cobranças ausentes continuam recusas; não há fallback LLM neste diagnóstico.",
+    "A nova geração da família03 recebeu HTTP503 após contagem HTTP200; teste interrompido sem retry e sem replay de desenvolvimento.",
+    "Revisão independente da referência e auditoria de custo final continuam pendentes."
+  ]
+}

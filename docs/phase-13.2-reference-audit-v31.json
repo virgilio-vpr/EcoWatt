@@ -1,0 +1,336 @@
+{
+  "version": "13.2-reference-preparation-v31",
+  "documents": 60,
+  "references_validated_by_php": 48,
+  "negative_expectations": 12,
+  "corpus_sha256": "f8420112b3dbeb0eb23702731fd8d0e55a3e09ac6104a30c59b8eee4f67c8f34",
+  "reference_file_sha256": "755df9ec6835851dc4caa09a53228e5ae07f97d6e24556a0ed79c50e0005e995",
+  "human_reviewed": false,
+  "external_calls": 0,
+  "credentials_loaded": false,
+  "extraction_performed": false,
+  "execution_authorized": false,
+  "ledger_sha256_before": "2f2dbec57ab63bd0bf62d6014ad9d0251fe109b3c17d68a7346dbdb455799ffc",
+  "ledger_sha256_after": "2f2dbec57ab63bd0bf62d6014ad9d0251fe109b3c17d68a7346dbdb455799ffc",
+  "resources": {
+    "scope": "python_and_descendants_extraction_only",
+    "cpu_seconds": "10.210107099999999",
+    "sampled_rss_gib_hours": "0.0001904299816852554404601483875",
+    "sampled_tree_peak_rss_kib": 86292,
+    "samples": 486,
+    "requested_interval_ms": "20.00",
+    "maximum_sample_gap_seconds": "0.02120628899865551",
+    "estimated_local_equivalent_usd": "0.000285518386",
+    "rate_convention": {
+      "cpu_hour_usd": "0.10",
+      "rss_gib_hour_usd": "0.01"
+    },
+    "memory_method": "trapezoidal_process_tree_rss_samples_shared_pages_counted_per_process",
+    "limitations": [
+      "Sampling can miss short-lived children; RSS is not PSS or an exact memory integral.",
+      "Polling overhead is included; benchmark financial oracle is excluded."
+    ]
+  },
+  "rows": [
+    {
+      "document": "v31-family-01-case-01",
+      "split": "generation",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-01-case-02",
+      "split": "development",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-01-case-03",
+      "split": "development",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-01-case-04",
+      "split": "evaluation",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-01-case-05",
+      "split": "evaluation",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-01-case-06",
+      "split": "evaluation",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-01-case-07",
+      "split": "evaluation",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-01-case-08",
+      "split": "evaluation",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-02-case-01",
+      "split": "generation",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-02-case-02",
+      "split": "development",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-02-case-03",
+      "split": "development",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-02-case-04",
+      "split": "evaluation",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-02-case-05",
+      "split": "evaluation",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-02-case-06",
+      "split": "evaluation",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-02-case-07",
+      "split": "evaluation",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-02-case-08",
+      "split": "evaluation",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-03-case-01",
+      "split": "generation",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-03-case-02",
+      "split": "development",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-03-case-03",
+      "split": "development",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-03-case-04",
+      "split": "evaluation",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-03-case-05",
+      "split": "evaluation",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-03-case-06",
+      "split": "evaluation",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-03-case-07",
+      "split": "evaluation",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-03-case-08",
+      "split": "evaluation",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-04-case-01",
+      "split": "generation",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-04-case-02",
+      "split": "development",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-04-case-03",
+      "split": "development",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-04-case-04",
+      "split": "evaluation",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-04-case-05",
+      "split": "evaluation",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-04-case-06",
+      "split": "evaluation",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-04-case-07",
+      "split": "evaluation",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-04-case-08",
+      "split": "evaluation",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-05-case-01",
+      "split": "generation",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-05-case-02",
+      "split": "development",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-05-case-03",
+      "split": "development",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-05-case-04",
+      "split": "evaluation",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-05-case-05",
+      "split": "evaluation",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-05-case-06",
+      "split": "evaluation",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-05-case-07",
+      "split": "evaluation",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-05-case-08",
+      "split": "evaluation",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-06-case-01",
+      "split": "generation",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-06-case-02",
+      "split": "development",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-06-case-03",
+      "split": "development",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-06-case-04",
+      "split": "evaluation",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-06-case-05",
+      "split": "evaluation",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-06-case-06",
+      "split": "evaluation",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-06-case-07",
+      "split": "evaluation",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-family-06-case-08",
+      "split": "evaluation",
+      "reference_validation": "extracted"
+    },
+    {
+      "document": "v31-reject-01",
+      "split": "negative",
+      "reference_validation": "negative_expected_rejection"
+    },
+    {
+      "document": "v31-reject-02",
+      "split": "negative",
+      "reference_validation": "negative_expected_rejection"
+    },
+    {
+      "document": "v31-reject-03",
+      "split": "negative",
+      "reference_validation": "negative_expected_rejection"
+    },
+    {
+      "document": "v31-reject-04",
+      "split": "negative",
+      "reference_validation": "negative_expected_rejection"
+    },
+    {
+      "document": "v31-reject-05",
+      "split": "negative",
+      "reference_validation": "negative_expected_rejection"
+    },
+    {
+      "document": "v31-reject-06",
+      "split": "negative",
+      "reference_validation": "negative_expected_rejection"
+    },
+    {
+      "document": "v31-reject-07",
+      "split": "negative",
+      "reference_validation": "negative_expected_rejection"
+    },
+    {
+      "document": "v31-reject-08",
+      "split": "negative",
+      "reference_validation": "negative_expected_rejection"
+    },
+    {
+      "document": "v31-reject-09",
+      "split": "negative",
+      "reference_validation": "negative_expected_rejection"
+    },
+    {
+      "document": "v31-reject-10",
+      "split": "negative",
+      "reference_validation": "negative_expected_rejection"
+    },
+    {
+      "document": "v31-reject-11",
+      "split": "negative",
+      "reference_validation": "negative_expected_rejection"
+    },
+    {
+      "document": "v31-reject-12",
+      "split": "negative",
+      "reference_validation": "negative_expected_rejection"
+    }
+  ]
+}

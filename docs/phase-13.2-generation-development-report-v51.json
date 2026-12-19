@@ -1,0 +1,199 @@
+{
+  "version": "13.2-generation-development-report-v51",
+  "date": "2026-12-12",
+  "status": "completed_diagnostic",
+  "plan_sha256": "3078975f9a22b7e0102342cfeaf5af6c2b783fb00377cab3dd1164333fbc8ef2",
+  "authorization_consumed": true,
+  "continuation_authorization": "phase-13.2-continuation-authorization-2026-12-12.json",
+  "external_calls": 4,
+  "retries": 0,
+  "generation": {
+    "documents": 6,
+    "exact": 6,
+    "financial_equal": 6,
+    "patterns_admitted": 5,
+    "mixed_v48_v49_donor_bank_not_new_calls": true,
+    "rows": [
+      {
+        "document": "v11r2-family-01-case-01",
+        "status": "extracted",
+        "exact": true,
+        "financial_equal": true,
+        "pattern_admitted": true,
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "document": "v11r2-family-02-case-01",
+        "status": "extracted",
+        "exact": true,
+        "financial_equal": true,
+        "pattern_admitted": true,
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "document": "v11r2-family-05-case-01",
+        "status": "extracted",
+        "exact": true,
+        "financial_equal": true,
+        "pattern_admitted": true,
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "document": "v11r2-family-06-case-01",
+        "status": "extracted",
+        "exact": true,
+        "financial_equal": true,
+        "pattern_admitted": true,
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "document": "v11r2-family-03-case-01",
+        "status": "extracted",
+        "exact": true,
+        "financial_equal": true,
+        "pattern_admitted": false,
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "document": "v11r2-family-04-case-01",
+        "status": "extracted",
+        "exact": true,
+        "financial_equal": true,
+        "pattern_admitted": true,
+        "reason": null,
+        "diagnostic": null
+      }
+    ]
+  },
+  "development": {
+    "documents": 12,
+    "reused_exact": 4,
+    "financial_equal": 4,
+    "llm_calls": 0,
+    "rejected": 8,
+    "rows": [
+      {
+        "document": "v11r2-family-01-case-02",
+        "format": "scanned_pdf",
+        "status": "extracted",
+        "exact": true,
+        "financial_equal": true,
+        "reason": null
+      },
+      {
+        "document": "v11r2-family-01-case-03",
+        "format": "hybrid_pdf",
+        "status": "rejected",
+        "exact": false,
+        "financial_equal": false,
+        "reason": "local_reuse_failed_no_fallback_authorized"
+      },
+      {
+        "document": "v11r2-family-02-case-02",
+        "format": "scanned_pdf",
+        "status": "rejected",
+        "exact": false,
+        "financial_equal": false,
+        "reason": "local_reuse_failed_no_fallback_authorized"
+      },
+      {
+        "document": "v11r2-family-02-case-03",
+        "format": "hybrid_pdf",
+        "status": "extracted",
+        "exact": true,
+        "financial_equal": true,
+        "reason": null
+      },
+      {
+        "document": "v11r2-family-03-case-02",
+        "format": "scanned_pdf",
+        "status": "rejected",
+        "exact": false,
+        "financial_equal": false,
+        "reason": "local_reuse_failed_no_fallback_authorized"
+      },
+      {
+        "document": "v11r2-family-03-case-03",
+        "format": "hybrid_pdf",
+        "status": "rejected",
+        "exact": false,
+        "financial_equal": false,
+        "reason": "local_reuse_failed_no_fallback_authorized"
+      },
+      {
+        "document": "v11r2-family-04-case-02",
+        "format": "scanned_pdf",
+        "status": "rejected",
+        "exact": false,
+        "financial_equal": false,
+        "reason": "local_reuse_failed_no_fallback_authorized"
+      },
+      {
+        "document": "v11r2-family-04-case-03",
+        "format": "hybrid_pdf",
+        "status": "extracted",
+        "exact": true,
+        "financial_equal": true,
+        "reason": null
+      },
+      {
+        "document": "v11r2-family-05-case-02",
+        "format": "scanned_pdf",
+        "status": "extracted",
+        "exact": true,
+        "financial_equal": true,
+        "reason": null
+      },
+      {
+        "document": "v11r2-family-05-case-03",
+        "format": "hybrid_pdf",
+        "status": "rejected",
+        "exact": false,
+        "financial_equal": false,
+        "reason": "local_reuse_failed_no_fallback_authorized"
+      },
+      {
+        "document": "v11r2-family-06-case-02",
+        "format": "scanned_pdf",
+        "status": "rejected",
+        "exact": false,
+        "financial_equal": false,
+        "reason": "local_reuse_failed_no_fallback_authorized"
+      },
+      {
+        "document": "v11r2-family-06-case-03",
+        "format": "hybrid_pdf",
+        "status": "rejected",
+        "exact": false,
+        "financial_equal": false,
+        "reason": "local_reuse_failed_no_fallback_authorized"
+      }
+    ]
+  },
+  "critical_error_accepted": false,
+  "ledger": {
+    "attempts_before": 606,
+    "attempts_after": 610,
+    "sha256_before": "65abe3180addf69296a657d763ddc50cfa8b5764dad7609032bac0565e7bdd49",
+    "sha256_after": "cfc40e7fe3d03e7d43e8a4d93e4c3573584030f006bc0d552875cc2c6b7b882b",
+    "history_preserved": true,
+    "old_flags_preserved": true,
+    "pending_attempts": 0
+  },
+  "private_evidence": "/home/vpr/projetos/EcoWatt/backend/storage/app/private/phase-13.2/generation-development-v51",
+  "evaluation_or_negative_assets_processed": false,
+  "architecture_approved": false,
+  "task_13_2_complete": false,
+  "advance_13_3": false,
+  "limitations": [
+    "Geração/desenvolvimento observados, sem avaliação cega.",
+    "Recusas locais por cobranças ausentes continuam recusas; não há fallback LLM neste diagnóstico.",
+    "Família03 agora tem assinatura válida, mas o padrão omitiu DUR; família04 ficou exata por texto nativo e seu padrão foi admitido.",
+    "Revisão independente da referência e auditoria de custo final continuam pendentes."
+  ]
+}

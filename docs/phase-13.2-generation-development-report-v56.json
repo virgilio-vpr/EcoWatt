@@ -1,0 +1,159 @@
+{
+  "version": "13.2-generation-development-report-v56",
+  "date": "2026-12-12",
+  "status": "completed_diagnostic",
+  "plan_sha256": "a374b342410cb83091bb5964ab8c86c45d1c10801f37578e337c18e91863d3d7",
+  "authorization_consumed": true,
+  "continuation_authorization": "phase-13.2-continuation-authorization-2026-12-12.json",
+  "external_calls": 14,
+  "retries": 0,
+  "generation": {
+    "documents": 6,
+    "exact": 6,
+    "financial_equal": 6,
+    "patterns_admitted": 6,
+    "mixed_v48_v49_v51_v54_donor_bank_not_new_calls": true,
+    "rows": [
+      {
+        "document": "v11r2-family-01-case-01",
+        "status": "extracted",
+        "exact": true,
+        "financial_equal": true,
+        "pattern_admitted": true,
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "document": "v11r2-family-02-case-01",
+        "status": "extracted",
+        "exact": true,
+        "financial_equal": true,
+        "pattern_admitted": true,
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "document": "v11r2-family-04-case-01",
+        "status": "extracted",
+        "exact": true,
+        "financial_equal": true,
+        "pattern_admitted": true,
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "document": "v11r2-family-05-case-01",
+        "status": "extracted",
+        "exact": true,
+        "financial_equal": true,
+        "pattern_admitted": true,
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "document": "v11r2-family-06-case-01",
+        "status": "extracted",
+        "exact": true,
+        "financial_equal": true,
+        "pattern_admitted": true,
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "document": "v11r2-family-03-case-01",
+        "status": "extracted",
+        "exact": true,
+        "financial_equal": true,
+        "pattern_admitted": true,
+        "reason": null,
+        "diagnostic": null
+      }
+    ]
+  },
+  "development": {
+    "documents": 7,
+    "reused_exact": 0,
+    "financial_equal": 0,
+    "llm_calls": 0,
+    "rejected": 7,
+    "rows": [
+      {
+        "document": "v11r2-family-01-case-03",
+        "format": null,
+        "status": "rejected",
+        "exact": false,
+        "financial_equal": false,
+        "reason": "rejected_v52_contract"
+      },
+      {
+        "document": "v11r2-family-02-case-02",
+        "format": null,
+        "status": "rejected",
+        "exact": false,
+        "financial_equal": false,
+        "reason": "technical_source_or_contract_validation_failed"
+      },
+      {
+        "document": "v11r2-family-03-case-03",
+        "format": null,
+        "status": "rejected",
+        "exact": false,
+        "financial_equal": false,
+        "reason": "rejected_v52_contract"
+      },
+      {
+        "document": "v11r2-family-04-case-02",
+        "format": null,
+        "status": "rejected",
+        "exact": false,
+        "financial_equal": false,
+        "reason": "rejected_v52_contract"
+      },
+      {
+        "document": "v11r2-family-05-case-03",
+        "format": null,
+        "status": "rejected",
+        "exact": false,
+        "financial_equal": false,
+        "reason": "rejected_v52_contract"
+      },
+      {
+        "document": "v11r2-family-06-case-02",
+        "format": null,
+        "status": "rejected",
+        "exact": false,
+        "financial_equal": false,
+        "reason": "billing_source_or_contract_validation_failed"
+      },
+      {
+        "document": "v11r2-family-06-case-03",
+        "format": null,
+        "status": "rejected",
+        "exact": false,
+        "financial_equal": false,
+        "reason": "structure_source_or_contract_validation_failed"
+      }
+    ]
+  },
+  "critical_error_accepted": false,
+  "ledger": {
+    "attempts_before": 614,
+    "attempts_after": 628,
+    "sha256_before": "d7d6ef74dffa822e51a5c64eeca12b1d7dcde3002ebc3c72ed9135413908264e",
+    "sha256_after": "5d68bf314ac4fc59700665ec079678353fdd9ec971bdbd26678fccd07e7d9426",
+    "history_preserved": true,
+    "old_flags_preserved": true,
+    "pending_attempts": 0
+  },
+  "private_evidence": "/home/vpr/projetos/EcoWatt/backend/storage/app/private/phase-13.2/generation-development-v56",
+  "evaluation_or_negative_assets_processed": false,
+  "architecture_approved": false,
+  "task_13_2_complete": false,
+  "advance_13_3": false,
+  "limitations": [
+    "Geração/desenvolvimento observados, sem avaliação cega.",
+    "Este diagnóstico mede somente o fallback LLM previamente planejado nos sete recusados; as cinco reutilizações corretas permanecem no relatório v54.",
+    "Sete PDFs originais de desenvolvimento tiveram uma contagem e uma extração cada, sem padrão; todos recusados pelas guardas preservadas. Banco doador tem seis admissões históricas e cinco entradas únicas.",
+    "Revisão independente da referência e auditoria de custo final continuam pendentes."
+  ]
+}

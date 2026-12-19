@@ -1,0 +1,75 @@
+{
+  "version": "13.2-pattern-pilot-readiness-v38",
+  "date": "2026-12-12",
+  "status": "ready_for_specific_authorization_not_external_execution",
+  "head": "22e3e1b94573de9cbf70b7c5ff536385ad327de3",
+  "plan_sha256": "871314fc84c6350e8f278a2373d4cf01c6f62da9c074b49af97786444c20c83e",
+  "candidate_contract": {
+    "version": "13.2-pattern-offline-correction-v37",
+    "local_schema_sha256": "ff1cb4016e63d161ee4106248fdfce2837242d7234bf637c6574c519f839f027",
+    "wire_schema_sha256": "2ad76f8816e9199000b116e2b3c2f57497c08f0f9f10570d1b48bc627eb31624",
+    "instruction_sha256": "da3e9301bdffb939bbeb2ecd9d370b6c84dacb0711b0da5cab1d252f8e7e2417"
+  },
+  "generation_request_sha256": "d61a79c2293a9aa12412c1d0b710da6c3d9e347395bf1ab6a2dcc42504c440c6",
+  "frozen_dependency_files": 47,
+  "external_calls": 0,
+  "credentials_loaded": false,
+  "execution_authorized": false,
+  "ready_for_external_execution": false,
+  "authorization_created": false,
+  "tests": {
+    "targeted_passed": 168,
+    "new_v38_tests": 19,
+    "full_api_frontend_regression_run": false
+  },
+  "mock_rehearsal": {
+    "transport": "injected_http_with_synthetic_manual_candidate",
+    "ledger": "temporary_copy_of_real_584_state",
+    "provider_operations_simulated": 2,
+    "external_calls": 0,
+    "generation_and_scanned_reuse_exact": true,
+    "generation_and_reuse_financial_equal": true,
+    "reuse_llm_used": false,
+    "source_guards_v5_through_v11_preserved": true,
+    "original_v36_response_replayed_only_as_a_mock_rejection": true,
+    "v36_response_repaired": false,
+    "v36_pattern_admitted": false,
+    "old_authorization_rejected": true,
+    "first_request_must_match_frozen_payload": true
+  },
+  "cli_execute": {
+    "status": "blocked_or_stopped",
+    "reason": "specific_pattern_pilot_v38_authorization_required",
+    "credentials_loaded": false,
+    "real_ledger_written": false
+  },
+  "projection": {
+    "attempts_after_max": 586,
+    "by_arm_attributed_after_max": {
+      "full": 312,
+      "adaptive": 270
+    },
+    "additional_api_equivalent_usd": "0.0136",
+    "accumulated_api_equivalent_usd_max": "4.7872",
+    "free_tier_expected_billing_usd": "0.00",
+    "billing_independently_verified": false
+  },
+  "preservation": {
+    "preexisting_files": 876,
+    "all_preserved_before_spec_append": true,
+    "ledger_attempts": 584,
+    "ledger_sha256": "f6b31ab8a99ba34afa823cbeb9bedab5311584376a878d39cfffd99102e2e41b",
+    "old_v30_to_v37_artifacts_preserved": true,
+    "production_rc_d1_d24_changed": false
+  },
+  "limitations": {
+    "provider_grammar_compatibility_verified": false,
+    "real_complete_request_tokens_measured": false,
+    "evaluation_or_negative_assets_used_for_adjustment": false,
+    "final_comparison_authorized": false,
+    "architecture_approved": false,
+    "task_13_2_complete": false,
+    "advance_13_3": false
+  },
+  "approval_required": "Autorização explícita específica para o plano v38: até uma contagem completa e uma geração, somente Gemini Free Tier/sintéticos, sem retries, mantendo caps e orçamento atuais."
+}

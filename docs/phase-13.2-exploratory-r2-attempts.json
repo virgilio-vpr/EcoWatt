@@ -1,0 +1,1009 @@
+[
+  {
+    "id": 185,
+    "operation": "live-v2:models.get:gemini-3.5-flash-lite:400b631e972fc6fe6692a58d8ba36dc6d120b8379cde7ee7be0f99a1a3ba69ef",
+    "arm": "shared_context",
+    "method": "models.get",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "available",
+      "http_status": 200,
+      "method": "models.get",
+      "duration_ms": 347.015,
+      "model_version": "3.5-flash-lite-07-2026"
+    }
+  },
+  {
+    "id": 186,
+    "operation": "context:55f4398762cb38f527cbdca610bc0ffb115443cf1f85188a345ffd685d9d20bb",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5989.929,
+      "duration_ms": 383.186,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 187,
+    "operation": "context:e22d48e1572b5e9a229c8b7a7e841e0a659bcf670ba28ac24445ecffb5750a30",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5605.217,
+      "duration_ms": 858.501,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 188,
+    "operation": "context:731b4c74e096a0a504dbf9462871ff9faef5b9a253adb5a543c5584d40857639",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5131.11,
+      "duration_ms": 686.043,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 189,
+    "operation": "context:93ed54d3a515116159a298829fabec50d04afbc57ebddcfd32641331ab3eb92d",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5301.421,
+      "duration_ms": 797.591,
+      "document_tokens": 1102
+    }
+  },
+  {
+    "id": 190,
+    "operation": "context:b49a50d73ee7b800c8ee128ea05f85346cdf3bb895c152be46328048598bc40c",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5191.383,
+      "duration_ms": 353.808,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 191,
+    "operation": "context:64ba95385796dd2075ef56fd8c31a648d80c4c14e66246d01816c46760d8705c",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5631.44,
+      "duration_ms": 887.743,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 192,
+    "operation": "context:a97c128c05079ac0c9503e2971ebf14500acdf1e77087504dc8a41917ec03e98",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5101.591,
+      "duration_ms": 685.275,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 193,
+    "operation": "context:b44f42cd5c65e1a658174449d5b20c51f7fd5b6129f6d605e3a8e7b701b88b91",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5301.472,
+      "duration_ms": 847.531,
+      "document_tokens": 1102
+    }
+  },
+  {
+    "id": 194,
+    "operation": "context:a1c2a0dd9bdd9059114551563ed6134a6566605dcb770dae302a7949b5a9da93",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5140.072,
+      "duration_ms": 406.174,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 195,
+    "operation": "context:b91ad34a90742f9f6420c5314d13109bbce8a68c3de85327555bc11552276e21",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5580.364,
+      "duration_ms": 854.99,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 196,
+    "operation": "context:d60572a8523df862e426978e5f7dfd5d8f37c79ebaf85022110ed6355815451e",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5131.318,
+      "duration_ms": 705.413,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 197,
+    "operation": "context:a17e7c3102017d4bcf5dd59c3dc9b8a0ed93945e1e4f6c27f4a0efaf625724ad",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5282.119,
+      "duration_ms": 792.188,
+      "document_tokens": 1102
+    }
+  },
+  {
+    "id": 198,
+    "operation": "context:a6866f7f941f8e00950a4f5fbde3397e5b19cfafdd257ea6968cb375b6f1b2e4",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5197.806,
+      "duration_ms": 408.797,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 199,
+    "operation": "context:b54a41a4af80b21c68112e095e1149aefd7afa54afbcc373d3c665ff9815497e",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5578.192,
+      "duration_ms": 871.846,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 200,
+    "operation": "context:47e56d82de6f0c5b1ee713e9fdfead347ef1998d76515bc9d0fb1266d76bb4a3",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5117.54,
+      "duration_ms": 689.858,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 201,
+    "operation": "context:e4d3782f6d4aaa76fe1d4c4c1a56ac44a451fc10c1cc164faf55913519df878a",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5296.882,
+      "duration_ms": 977.066,
+      "document_tokens": 1102
+    }
+  },
+  {
+    "id": 202,
+    "operation": "context:8b9dea4b1813d3274b6269ee475ffdcbe595a846e8fb13a193a24b4c34602c90",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5010.767,
+      "duration_ms": 339.917,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 203,
+    "operation": "context:b75e06b1585f7412cad884ec0adf495d1d818e6f14c0f87626a8a0b55900f6c3",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5648.153,
+      "duration_ms": 928.646,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 204,
+    "operation": "context:129c216a67a6258bd9808d141081f2b94e429c393c75fb566c0586860577211c",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5061.281,
+      "duration_ms": 698.248,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 205,
+    "operation": "context:0c60775cf73481ec5488dad9ec6d5fea57602b4e643f5498e4e9d04d96b41bb9",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5285.934,
+      "duration_ms": 835.584,
+      "document_tokens": 1102
+    }
+  },
+  {
+    "id": 206,
+    "operation": "context:dd430bff5483cbb85901f8b19ec77b3d6759de688bed3a03e5883ad3f63056b8",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5153.34,
+      "duration_ms": 443.918,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 207,
+    "operation": "context:b4103d23e37828e8d7f88f3f22a06d30a6d8eb8444e230d862b42745f286fb6a",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5541.988,
+      "duration_ms": 829.46,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 208,
+    "operation": "context:b725289f2210c29436e52c655ff0a92c74018e1a1c570d5afabca7f62652dede",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5159.206,
+      "duration_ms": 689.285,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 209,
+    "operation": "context:83fd24a1207020d5739ffee9ff96356120e94e327f403d65c9a9d189f474fcf6",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5299.567,
+      "duration_ms": 879.444,
+      "document_tokens": 1102
+    }
+  },
+  {
+    "id": 210,
+    "operation": "context:439745e14ef042a773868b239c86e902e876afcd494bf7a2e0c68f9313dcb4c7",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5108.455,
+      "duration_ms": 345.132,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 211,
+    "operation": "context:cacc3b4970907e25be4e36e862ea4ba421d9926b472adc2230e9d9bc54f9f7ee",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5641.31,
+      "duration_ms": 964.898,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 212,
+    "operation": "context:2cccd9db9fd9479670949ed2835bb8335b8cbe2888adf49dccfd1b5a2e10f69c",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5021.725,
+      "duration_ms": 687.945,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 213,
+    "operation": "context:1aa9f00217a2586e3e8d28a07d0692bd6591f13a15c1c3f293f8daf3f9b4b3bb",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5298.242,
+      "duration_ms": 912.914,
+      "document_tokens": 1102
+    }
+  },
+  {
+    "id": 214,
+    "operation": "context:d0d7567730fdef903ea43f6bdf1112f5966cd40c2602404656f7cc5395ceee4b",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5075.963,
+      "duration_ms": 322.427,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 215,
+    "operation": "context:37cc7e85948048c7726cc24cedd6c913dd9ebcbd57150d96d84ec110b2d3cfe7",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5664.631,
+      "duration_ms": 822.027,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 216,
+    "operation": "context:7c9a8adb4f88d3602aa0a3c9dba9f5469f5a54f7a1d0ac20540ab2e3a9fb65a1",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5165.358,
+      "duration_ms": 707.644,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 217,
+    "operation": "context:411e8b2918c316a72f72bb646255d2f7f55819c337be4c67916ac0e7b0052d2a",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5279.104,
+      "duration_ms": 800.236,
+      "document_tokens": 1102
+    }
+  },
+  {
+    "id": 218,
+    "operation": "context:07c2193d0df77ccbf4cf1ca02f1cb5c80ef8e97d1c3eefdd6f79bf0ff840d639",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5188.694,
+      "duration_ms": 412.137,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 219,
+    "operation": "context:235a019b72f2c79fec8c725314dd1ce5d7dd903ae575644395f9662b2dd29bc2",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5574.557,
+      "duration_ms": 904.18,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 220,
+    "operation": "context:a423cd7ccca43cc4587007a7b09d8cfc80c97afe9ceb1ac0250e65a5f7f4303d",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5082.762,
+      "duration_ms": 679.964,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 221,
+    "operation": "context:13617e197103faaf54b458ad1400a9725cce54b099a4e0bab5ad7143895269cc",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5306.119,
+      "duration_ms": 901.216,
+      "document_tokens": 1102
+    }
+  },
+  {
+    "id": 222,
+    "operation": "context:4dc257aa96f3f50ff2b406647fd2b31a4c044e76f179372a557114abd90c55e9",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5087.232,
+      "duration_ms": 320.974,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 223,
+    "operation": "context:613cd564066ddaf04f0cad2c762e5f75ab2d46d620d0d8eaa6fe7b72a5131bd3",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5667.396,
+      "duration_ms": 916.229,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 224,
+    "operation": "context:e6e7c3252331c0db728c01c4b09a4f53697771e94f900315da6a895ee775c3b1",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5069.098,
+      "duration_ms": 718.733,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 225,
+    "operation": "context:d55a70bba97c68cd2f90c3cb5485d935f2e74b23793c704d4a10870b07bbb908",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5265.278,
+      "duration_ms": 820.241,
+      "document_tokens": 1102
+    }
+  },
+  {
+    "id": 226,
+    "operation": "context:fd71ebcb420aeadb7eb7fc8f2ee673409758607cef4198dae3800009c3a6b5b9",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5164.629,
+      "duration_ms": 420.658,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 227,
+    "operation": "context:923a39ceb16a8a4a476ce85c79a2f090c3969f734975779a204d7a7a83e7cbe9",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5563.253,
+      "duration_ms": 855.132,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 228,
+    "operation": "context:473566ee2e6d84e761062acdee387abd39cca71b02106bac4420785aa73fd12b",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5133.526,
+      "duration_ms": 679.841,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 229,
+    "operation": "context:c3fc52a056b67eed077f2bbc8824511911278259128e2f2cc15fe4db8dbe1ff1",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5306.644,
+      "duration_ms": 826.855,
+      "document_tokens": 1102
+    }
+  },
+  {
+    "id": 230,
+    "operation": "context:37afdb03368c7417936697c6c691f77ce59a22bfd4aaacaf878bb84e5a16d534",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5161.563,
+      "duration_ms": 378.665,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 231,
+    "operation": "context:d1734b3b10c26bb4750d531e7ddacf2f7e7b7db521f46557ab95674d5f3f236b",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5608.862,
+      "duration_ms": 905.814,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 232,
+    "operation": "context:5b1f28f0988cd7a30fb6ceeb92c781f794cff09d93bf14f3daee63cbda37d2c4",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5081.361,
+      "duration_ms": 652.02,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 233,
+    "operation": "context:259d43b98c9cfd505d72e42df0e933d5f4bc80b20a60144367d69a00963404b3",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5335.366,
+      "duration_ms": 851.157,
+      "document_tokens": 1102
+    }
+  },
+  {
+    "id": 234,
+    "operation": "context:f1d81ebb9c6e1563a3a8728415d658ebb528018abfe2b545073c94a452d09983",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5136.932,
+      "duration_ms": 380.718,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 235,
+    "operation": "context:cba46183e41e26b0b1c0a31d2d0f476a3df124bd215557695339c9968644ee62",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5605.534,
+      "duration_ms": 880.601,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 236,
+    "operation": "context:a1c1dc093c8df4f414b8dd459558e45d3dfd6481a9f41889009e55fb1c3fed6b",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5106.246,
+      "duration_ms": 728.296,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 237,
+    "operation": "context:14dbb8479755bd3280b77e2de435e9d575ff3c2971c9c09cc9d92afd4b52f5b4",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5257.843,
+      "duration_ms": 769.819,
+      "document_tokens": 1102
+    }
+  },
+  {
+    "id": 238,
+    "operation": "context:8857f4130be34eeac3f8740eba172419118a731c10ff3acbfc68aa86d62b4b3b",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5218.889,
+      "duration_ms": 386.139,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 239,
+    "operation": "context:b339b2a99f3f0a91ac635f4c30e180eafac1b559c15d6ea56ba74e6c54df626c",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5600.408,
+      "duration_ms": 846.263,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 240,
+    "operation": "context:6dd9bf998c41bbaefc35954f6a664f625ee07b67c92d81b15e1d205bd4f930da",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5142.382,
+      "duration_ms": 665.909,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 241,
+    "operation": "context:830676660d1bdcdf149a7b338aba60c43ee2f0fd2b4b3ba0ce3c6ed69fc5ca04",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5321.315,
+      "duration_ms": 846.111,
+      "document_tokens": 1102
+    }
+  },
+  {
+    "id": 242,
+    "operation": "context:ad1da2fced9a04be2ae20c0869e34465177ce10c24295393123cdedb23b1f6ef",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5143.313,
+      "duration_ms": 348.328,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 243,
+    "operation": "context:a84ef0cbe476cff98a55f3ea78b9c0be4f6bbc06bc7d4d1187c87ecd55104003",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5638.741,
+      "duration_ms": 856.168,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 244,
+    "operation": "context:6e0ebe079b1e973e4bbf0daddf563ac26fb615509cbe3a4b7cc9eaeb72d44b22",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5130.512,
+      "duration_ms": 685.193,
+      "document_tokens": 560
+    }
+  },
+  {
+    "id": 245,
+    "operation": "context:a99d58945bca59cda9d61e94e3bbc17bf0a05496ac3228f099c53dc8fb6db17e",
+    "arm": "shared_context",
+    "method": "countTokens",
+    "reserved_cost_equivalent_usd": "0",
+    "pending": false,
+    "result_metadata": {
+      "status": "counted",
+      "http_status": 200,
+      "method": "countTokens",
+      "wait_ms": 5301.025,
+      "duration_ms": 799.88,
+      "document_tokens": 1102
+    }
+  },
+  {
+    "id": 246,
+    "operation": "400b631e972fc6fe6692a58d8ba36dc6d120b8379cde7ee7be0f99a1a3ba69ef/full/v2-family-01-case-01:258a045d6380338a3ea8db0eaa9e32e854bd7cb688a29c8716fddc42b6706e45",
+    "arm": "full",
+    "method": "generateContent",
+    "reserved_cost_equivalent_usd": "0.0136",
+    "pending": false,
+    "result_metadata": {
+      "status": "http_error",
+      "http_status": 400,
+      "method": "generateContent",
+      "wait_ms": 0,
+      "duration_ms": 1256.276
+    }
+  },
+  {
+    "id": 247,
+    "operation": "schema-diagnostic-v2/full/generation/v2-family-01-case-01/explicit-second-attempt:258a045d6380338a3ea8db0eaa9e32e854bd7cb688a29c8716fddc42b6706e45",
+    "arm": "full",
+    "method": "generateContent",
+    "reserved_cost_equivalent_usd": "0.0136",
+    "pending": false,
+    "result_metadata": {
+      "status": "provider_stop_400",
+      "http_status": 400,
+      "method": "generateContent",
+      "wait_ms": 0,
+      "duration_ms": 1252.078,
+      "provider_error_status": "INVALID_ARGUMENT",
+      "provider_error_message": "The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)"
+    }
+  }
+]

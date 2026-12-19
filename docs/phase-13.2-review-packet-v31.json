@@ -1,0 +1,14 @@
+{
+  "version": "13.2-reference-review-v31",
+  "documents": 60,
+  "corpus_sha256": "f8420112b3dbeb0eb23702731fd8d0e55a3e09ac6104a30c59b8eee4f67c8f34",
+  "reference_file_sha256": "755df9ec6835851dc4caa09a53228e5ae07f97d6e24556a0ed79c50e0005e995",
+  "archive_sha256": "8515cb97a0c3974cc393a454d46349550eb4bdf89c5d6a966893ca06b0dcd4a4",
+  "archive_bytes": 5356927,
+  "archive_path": "backend/storage/app/private/phase-13.2/review-v31.zip",
+  "review_entry": "backend/storage/app/private/phase-13.2/review-v31/LEIA-ME.html",
+  "human_reviewed": false,
+  "independent_review_required": true,
+  "external_calls": 0,
+  "execution_authorized": false
+}

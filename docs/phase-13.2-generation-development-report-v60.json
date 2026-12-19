@@ -1,0 +1,57 @@
+{
+  "version": "13.2-generation-development-report-v60",
+  "date": "2026-12-12",
+  "status": "completed_diagnostic",
+  "plan_sha256": "1d3843883b783e746dbbf121c465223a926b442265394d5206ae32ebf5a8e320",
+  "authorization_consumed": true,
+  "continuation_authorization": "phase-13.2-continuation-authorization-2026-12-12.json",
+  "external_calls": 4,
+  "retries": 0,
+  "development": {
+    "documents": 2,
+    "fallback_exact": 1,
+    "financial_equal": 1,
+    "reused_exact": 0,
+    "llm_calls": 2,
+    "rejected": 1,
+    "rows": [
+      {
+        "document": "v11r2-family-01-case-03",
+        "status": "extracted",
+        "exact": true,
+        "financial_equal": true,
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "document": "v11r2-family-03-case-03",
+        "status": "rejected",
+        "exact": false,
+        "financial_equal": false,
+        "reason": "technical_source_or_contract_validation_failed",
+        "diagnostic": "technical_source_fields_mismatch"
+      }
+    ]
+  },
+  "critical_error_accepted": false,
+  "ledger": {
+    "attempts_before": 634,
+    "attempts_after": 638,
+    "sha256_before": "2b2ac508f042b227fcc101b84051d38da29157a1ed97d53736962b37ab3e8b1a",
+    "sha256_after": "431fdb80fe9a183b6beb8b2a528dd18b55b443952e469dbb086719f941329ace",
+    "history_preserved": true,
+    "old_flags_preserved": true,
+    "pending_attempts": 0
+  },
+  "private_evidence": "/home/vpr/projetos/EcoWatt/backend/storage/app/private/phase-13.2/generation-development-v60",
+  "evaluation_or_negative_assets_processed": false,
+  "architecture_approved": false,
+  "task_13_2_complete": false,
+  "advance_13_3": false,
+  "limitations": [
+    "Somente fallback nos dois desenvolvimentos observados, sem medição final/cega.",
+    "Respostas v56/v58 permanecem recusadas; v60 é nova contagem e nova geração com plano próprio.",
+    "Candidato v59 suporta demanda ociosa curta explícita; outros formatos ficam fora deste escopo sintético. PDFs e guardas originais preservados.",
+    "Revisão independente da referência e custo total final continuam pendentes."
+  ]
+}

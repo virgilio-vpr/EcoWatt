@@ -1,0 +1,106 @@
+{
+  "version": "13.2-pattern-pilot-report-v46",
+  "date": "2026-12-12",
+  "status": "stopped",
+  "authorization": {
+    "file": "phase-13.2-pattern-pilot-authorization-v46.json",
+    "plan_sha256": "3428f3949c1a9f20c583a1ef26f8100723fdbdc39507c83d3395a4c78b5b3a6c",
+    "consumed": true,
+    "continuation_authorization": "phase-13.2-continuation-authorization-2026-12-12.json",
+    "further_finite_plans_within_existing_limits_authorized": true
+  },
+  "external_calls": 2,
+  "retry_performed": false,
+  "requests": [
+    {
+      "id": 593,
+      "method": "countTokens",
+      "status": "counted",
+      "http_status": 200,
+      "document_tokens": 2184,
+      "candidate_count": null,
+      "finish_reasons": null,
+      "usage": null,
+      "private_response_file": "provider-response-593.bin",
+      "response_bytes": 188,
+      "response_sha256": "455c7369e9004f2ff0929ce1dbad4dfedee75fdde361cb12785f9bd455b44f8b"
+    },
+    {
+      "id": 594,
+      "method": "generateContent",
+      "status": "generated",
+      "http_status": 200,
+      "document_tokens": null,
+      "candidate_count": 1,
+      "finish_reasons": [
+        "STOP"
+      ],
+      "usage": {
+        "input_tokens": 2144,
+        "output_tokens": 3270,
+        "thinking_tokens": null,
+        "output_including_thinking_bound": 3270,
+        "accounting_basis": "reported_total_minus_prompt_upper_bound"
+      },
+      "private_response_file": "provider-response-594.bin",
+      "response_bytes": 11384,
+      "response_sha256": "c29b05146cf76b67069d7d2104a9b9c4c4137ead7f620835373ff7a8534107ea"
+    }
+  ],
+  "generation": {
+    "status": "rejected",
+    "reason": "rejected_v45_contract",
+    "diagnostic": null,
+    "wire_status": "rejected_v45_contract",
+    "local_diagnostic": "missing_or_duplicate_critical_item",
+    "local_errors": [
+      {
+        "path": "$",
+        "code": "missing_or_duplicate_critical_item"
+      },
+      {
+        "path": "pattern",
+        "code": "Observed personal/numeric value in pattern"
+      }
+    ],
+    "pattern_status": null
+  },
+  "outcome": {
+    "pattern_admitted": false,
+    "local_replay_executed": false,
+    "generation_exact": false,
+    "generation_financial_equal": false,
+    "reuse_exact": false,
+    "reuse_financial_equal": false
+  },
+  "offline_diagnostic": {
+    "response_repaired": false,
+    "errors": [
+      "missing_or_duplicate_critical_item",
+      "Observed personal/numeric value in pattern"
+    ],
+    "observed_problems": [
+      "memory readings declared as additional measured_demand, no metered_demand",
+      "pattern row anchor DIC 01/2026 contains observed month"
+    ],
+    "next_change": "new explicit wire groups for contracts/memory/bills, mechanical projection to unchanged canonical DTO, bounded nonpersonal DIC/COSIP anchors"
+  },
+  "ledger": {
+    "attempts_before": 592,
+    "attempts_after": 594,
+    "sha256_before": "05c354c09ac4e23b1e92008ae6ca55016a3f7d7eff10772c56b097ac8ceb2765",
+    "sha256_after": "fcae768ac2b302ea3a994c0206a6b2f12082bd437aa882007635fe4500010889",
+    "historical_prefix_preserved": true,
+    "old_flags_preserved": true,
+    "pending_attempts": 0
+  },
+  "cost": {
+    "additional_equivalent_reserve_usd": "0.0136",
+    "accumulated_equivalent_reserve_usd": "4.8416",
+    "billing_independently_verified": false
+  },
+  "private_evidence": "/home/vpr/projetos/EcoWatt/backend/storage/app/private/phase-13.2/pattern-pilot-v46",
+  "architecture_approved": false,
+  "task_13_2_complete": false,
+  "advance_13_3": false
+}

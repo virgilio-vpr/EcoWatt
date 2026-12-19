@@ -1,0 +1,196 @@
+{
+  "version": "13.2-final-comparison-preparation-v31",
+  "date": "2026-12-12",
+  "status": "prepared_not_authorized",
+  "ready_for_external_execution": false,
+  "repository": {
+    "branch": "fase-13",
+    "head": "22e3e1b94573de9cbf70b7c5ff536385ad327de3",
+    "active_workspace": "/home/vpr/projetos/EcoWatt"
+  },
+  "preservation": {
+    "ledger_attempts": 577,
+    "ledger_sha256": "2f2dbec57ab63bd0bf62d6014ad9d0251fe109b3c17d68a7346dbdb455799ffc",
+    "preexisting_untracked_files": 51,
+    "new_v30_v31_untracked_files": 16,
+    "git_add_all_prohibited": true,
+    "git_clean_prohibited": true
+  },
+  "protocol": {
+    "original_plan_b": "LLM proposes a declarative pattern, then extracts on demand.",
+    "prepared_variant": "v30 deterministic observed-source rules compile patterns without an LLM.",
+    "variant_explicit": true,
+    "variant_equivalent_to_original_plan_b": false,
+    "original_llm_pattern_proposal_measured": false,
+    "final_comparison_label": "Plano B adaptativo — variante v30 determinística",
+    "rule": "Use this variant only with the explicit label, or preserve the original LLM pattern-proposal stage before measurement."
+  },
+  "corpus": {
+    "manifest": "phase-13.2-final-manifest-v31.json",
+    "reference": "phase-13.2-final-reference-v31.json",
+    "review_packet": "phase-13.2-review-packet-v31.json",
+    "corpus_sha256": "f8420112b3dbeb0eb23702731fd8d0e55a3e09ac6104a30c59b8eee4f67c8f34",
+    "reference_file_sha256": "755df9ec6835851dc4caa09a53228e5ae07f97d6e24556a0ed79c50e0005e995",
+    "archive_sha256": "8515cb97a0c3974cc393a454d46349550eb4bdf89c5d6a966893ca06b0dcd4a4",
+    "documents": 60,
+    "splits": {
+      "generation": 6,
+      "development": 12,
+      "evaluation": 30,
+      "negative": 12
+    },
+    "php_references_validated": 48,
+    "negative_expectations": 12,
+    "human_reviewed": false,
+    "independent_review_required": true,
+    "evaluation_executed": false,
+    "generation_development_audit": {
+      "report": "phase-13.2-literal-audit-v31.json",
+      "status": "passed_offline_diagnostic",
+      "documents": 18,
+      "exact": 17,
+      "financial_equal": 17,
+      "development_reused_exact": 5,
+      "development_pattern_rejected": 7,
+      "rejected_document": "v31-family-05-case-02",
+      "rejection": "literal_technical_evidence_mismatch",
+      "ocr_artifact": "203,102 was rendered as 203, 102",
+      "evaluation_and_negative_used": false,
+      "ledger_unchanged": true
+    },
+    "adjustment_scope": [
+      "generation",
+      "development"
+    ],
+    "evaluation_and_negative_adjustment_prohibited": true
+  },
+  "comparison_freeze": {
+    "file": "phase-13.2-final-comparison-freeze-v31-r2.json",
+    "status": "prepared_not_authorized",
+    "ready_for_external_execution": false,
+    "reference_confirmed": false,
+    "specific_execution_authorization": false,
+    "external_runner": "pending"
+  },
+  "arms": [
+    {
+      "id": "current",
+      "label": "Leitor atual inalterado",
+      "external_call": false,
+      "code": "backend/app/Invoices/Readers/EnelInvoiceReader.php",
+      "code_sha256": "034dcc7fd0d1fff5e21259ef7173e87110b2566554af6dfc34656f89df839566"
+    },
+    {
+      "id": "full",
+      "label": "LLM integral",
+      "external_call": true
+    },
+    {
+      "id": "adaptive",
+      "label": "Plano B adaptativo — variante v30 determinística",
+      "external_call": true,
+      "pattern_origin": "deterministic_observed_source_rules",
+      "candidate": "docs/extraction_poc_literal_candidate_v30.py",
+      "candidate_sha256": "cb2c62a971fb3571ac1dbf07a1dd91dfcafcd42eb02900a67a57424e80e6f891"
+    }
+  ],
+  "code_hashes": {
+    "docs/extraction_poc_literal_candidate_v30.py": "cb2c62a971fb3571ac1dbf07a1dd91dfcafcd42eb02900a67a57424e80e6f891",
+    "docs/extraction_poc_literal_audit_v30.py": "70903074ae3db573971388b5b2123bdc97d6a61b4f7bfa5989f8f3cb53188fb8",
+    "docs/test_extraction_poc_literal_candidate_v30.py": "d1723f93bcdba84d5141ecd6b8b80fbbb1a6c936c84612ad12c9ca992c45e7f7",
+    "docs/extraction_poc_literal_audit_v31.py": "647858acc958746b3738d5c61ee8d42eb85d78fb97cf96f4991a87cf87b6f0c8",
+    "docs/extraction_poc_final_comparison_v31.py": "27c2cc037fb54909e8ff8b85e81ac99861d9bb2e07e193af3e9f22073cc952ce",
+    "docs/test_extraction_poc_final_comparison_v31.py": "914eba30e6a020ec07f778d66a16a4a790681135220494be619a8f97b609f0d5",
+    "docs/extraction_poc_final_corpus_v31.py": "fa20a8284d48edc9b1766dfbd56e1f174a3ce7e2578b257cda10ab152475c042",
+    "docs/extraction_poc_reference_audit_v31.py": "56e00910d9251a586468a26b2726829ebaefb270eccb0d510501765fbe2c821c",
+    "docs/extraction_poc_reference_packet_v31.py": "1052f8e0deb16be5feefe186d3c6c4286df39696712f36586c3487a78730745b",
+    "docs/test_extraction_poc_final_corpus_v31.py": "89b6b69b466043312d1320dcda3b36863a47dea7dbf47f102287adaa085c2b27"
+  },
+  "budget": {
+    "approved_cap_authorization": "phase-13.2-completion-cap-authorization-v28.json",
+    "approved_caps": {
+      "global_provider": 1100,
+      "arm": 600
+    },
+    "budget_usd": {
+      "global": "20.00",
+      "api": "15.00",
+      "local": "3.00",
+      "fees": "2.00"
+    },
+    "route": {
+      "diagnostic_requests": 33,
+      "comparison_requests": 493,
+      "new_requests": 526,
+      "worst_after": {
+        "global_provider": 1094,
+        "integral": 575,
+        "adaptive": 516
+      }
+    },
+    "free_tier_only": true,
+    "synthetic_only": true,
+    "paid_service_authorized": false,
+    "retry_authorized": false,
+    "execution_authorized": false,
+    "specific_execution_authorization_required": true
+  },
+  "gates": [
+    {
+      "id": "v31_generation_development_audit",
+      "status": "passed",
+      "requirement": "Audit only v31 generation/development with real PDF/OCR and preserve the rejected case."
+    },
+    {
+      "id": "reference_confirmed",
+      "status": "pending",
+      "requirement": "User or independent responsible confirms the v31 reference."
+    },
+    {
+      "id": "protocol_variant_accepted",
+      "status": "pending",
+      "requirement": "Accept the explicit v30 deterministic variant or preserve the original LLM pattern-proposal stage."
+    },
+    {
+      "id": "code_frozen",
+      "status": "pending",
+      "requirement": "Freeze the candidate, executor, schemas, prompts, and comparison runner at recorded hashes."
+    },
+    {
+      "id": "budget_frozen",
+      "status": "pending",
+      "requirement": "Freeze the route, caps, accounting, model, tier, and USD budget."
+    },
+    {
+      "id": "specific_authorization",
+      "status": "pending",
+      "requirement": "Obtain a new specific authorization for the exact external execution packet."
+    },
+    {
+      "id": "regression_passed",
+      "status": "pending",
+      "requirement": "Pass the API, frontend, E2E, and documentation regressions before marking 13.2 complete."
+    }
+  ],
+  "criteria": [
+    "At least 99.5% precision before rejection.",
+    "100% critical fields correct in accepted documents.",
+    "At least 29/30 blind legible documents accepted correctly.",
+    "At least 80% per modality and format.",
+    "12/12 negative documents rejected with zero critical error accepted.",
+    "Cent-level financial equality and applicable warnings on accepted documents.",
+    "At least 15/18 known documents reused without an external call.",
+    "Adaptive known-call reduction >=50%; total adaptive cost <=80% of integral.",
+    "Latency targets from the 13.1 assessment.",
+    "Existing API/frontend/E2E regression passes and architecture decision is explicit."
+  ],
+  "execution": {
+    "external_calls": 0,
+    "credentials_loaded": false,
+    "execution_authorized": false,
+    "retry_authorized": false,
+    "paid_service_authorized": false,
+    "mark_13_2_done": false,
+    "advance_13_3": false
+  }
+}

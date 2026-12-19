@@ -1,0 +1,80 @@
+{
+  "version": "13.2-pattern-pilot-readiness-v35",
+  "date": "2026-12-12",
+  "status": "offline_validated_specific_authorization_pending",
+  "head": "22e3e1b94573de9cbf70b7c5ff536385ad327de3",
+  "plan_sha256": "da7dcb8bd8fdb5e752833f789eff2c41bfacc14620e93496fb833e6a0bfe47fc",
+  "frozen_code_files": 46,
+  "external_calls": 0,
+  "credentials_loaded": false,
+  "execution_authorized": false,
+  "ready_for_external_execution": false,
+  "new_authorization_created": false,
+  "tests": {
+    "targeted_passed": 36,
+    "new_v35_tests": 16,
+    "api_frontend_full_regression_run": false
+  },
+  "mock_rehearsal": {
+    "transport": "injected_http_with_synthetic_candidate",
+    "provider_operations": 2,
+    "external_calls": 0,
+    "ledger": "temporary_copy_with_580_historical_rows",
+    "php_and_pdf_ocr": "real_local_tools",
+    "generation_exact": true,
+    "generation_financial_equal": true,
+    "pattern_roundtrip_verified": true,
+    "development_scanned_reuse_exact": true,
+    "development_financial_equal": true,
+    "reuse_llm_used": false,
+    "source_guards_v5_through_v11_preserved": true,
+    "provider_improvement_measured": false
+  },
+  "corrections": [
+    "private_bounded_capture_before_normalization",
+    "termination_and_block_metadata",
+    "full_request_fresh_count_bound_to_generation",
+    "compact_json_without_contract_reduction",
+    "connect_existing_grounded_v11_and_equivalent_column_labels",
+    "no_external_fallback",
+    "persist_failed_result",
+    "hash_ledger_after_sqlite_close",
+    "distinguish_mock_operations_from_external_calls"
+  ],
+  "cli_execute_without_authorization": {
+    "status": "blocked_or_stopped",
+    "reason": "specific_pattern_pilot_v35_authorization_required",
+    "credentials_loaded": false,
+    "ledger_written": false
+  },
+  "preservation": {
+    "baseline_files": 857,
+    "baseline_files_preserved_before_spec_entry": true,
+    "ledger_attempts": 580,
+    "ledger_sha256": "e563f66faad568b0791807ff6e574f72882a988f4d53183abb081c08c4d51487",
+    "historical_51_untracked_and_v30_v31_v32_v33_v34_preserved": true,
+    "production_rc_d1_d24_changed": false
+  },
+  "projection": {
+    "attempts_after_max": 582,
+    "by_arm_attributed_after_max": {
+      "full": 311,
+      "adaptive": 267
+    },
+    "additional_api_equivalent_usd": "0.0136",
+    "accumulated_api_equivalent_usd_max": "4.7600",
+    "free_tier_expected_billing_usd": "0.00",
+    "billing_independently_verified": false
+  },
+  "pending": [
+    "autorização explícita específica para até duas chamadas do piloto v35",
+    "medição do provedor sem alterar o contrato durante o piloto",
+    "candidato estável, referência independente revisada e plano próprio da comparação completa",
+    "critérios aprovados, custo total, regressão de encerramento e decisão registrada"
+  ],
+  "evaluation_or_negative_documents_used_for_adjustment": false,
+  "final_comparison_started": false,
+  "architecture_approved": false,
+  "task_13_2_complete": false,
+  "advance_13_3": false
+}

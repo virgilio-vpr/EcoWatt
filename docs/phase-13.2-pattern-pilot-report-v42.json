@@ -1,0 +1,93 @@
+{
+  "version": "13.2-pattern-pilot-report-v42",
+  "date": "2026-12-12",
+  "status": "stopped",
+  "authorization": {
+    "file": "phase-13.2-pattern-pilot-authorization-v42.json",
+    "plan_sha256": "a791d051d5f4420106cc9c8ecd2368306fcfc75ee8c50cd7cadb0cd78f60edc5",
+    "consumed": true,
+    "continuation_authorization": "phase-13.2-continuation-authorization-2026-12-12.json",
+    "further_finite_plans_within_existing_limits_authorized": true
+  },
+  "external_calls": 2,
+  "retry_performed": false,
+  "requests": [
+    {
+      "id": 589,
+      "method": "countTokens",
+      "status": "counted",
+      "http_status": 200,
+      "document_tokens": 1978,
+      "candidate_count": null,
+      "finish_reasons": null,
+      "usage": null,
+      "private_response_file": "provider-response-589.bin",
+      "response_bytes": 188,
+      "response_sha256": "05e288ff90f04a591df0847313b39bd8630c93acaab467a39065f5cac6c0aa56"
+    },
+    {
+      "id": 590,
+      "method": "generateContent",
+      "status": "generated",
+      "http_status": 200,
+      "document_tokens": null,
+      "candidate_count": 1,
+      "finish_reasons": [
+        "STOP"
+      ],
+      "usage": {
+        "input_tokens": 1938,
+        "output_tokens": 3206,
+        "thinking_tokens": null,
+        "output_including_thinking_bound": 3206,
+        "accounting_basis": "reported_total_minus_prompt_upper_bound"
+      },
+      "private_response_file": "provider-response-590.bin",
+      "response_bytes": 11294,
+      "response_sha256": "7b1c9a73059c5420181a0aa1373300a493718b098d5a5967bdf3952b43a2e024"
+    }
+  ],
+  "generation": {
+    "status": "rejected",
+    "reason": "optional_source_or_contract_validation_failed",
+    "diagnostic": "source_optional_role_or_count_mismatch",
+    "wire_status": "generated",
+    "local_diagnostic": null,
+    "local_errors": null,
+    "pattern_status": null
+  },
+  "outcome": {
+    "pattern_admitted": false,
+    "local_replay_executed": false,
+    "generation_exact": false,
+    "generation_financial_equal": false,
+    "reuse_exact": false,
+    "reuse_financial_equal": false
+  },
+  "offline_diagnostic": {
+    "contract_valid": true,
+    "response_repaired": false,
+    "source_rejection": "UFER MADRUGADA CAP was assigned off_peak instead of late_night_weekend",
+    "ufdr_nature_now_correct": true,
+    "all_other_generation_field_values_exact_in_diagnostic": true,
+    "next_change": "typed UFER inductive/peak-offpeak versus capacitive/late-night within frozen source-v9 grammar"
+  },
+  "ledger": {
+    "attempts_before": 588,
+    "attempts_after": 590,
+    "sha256_before": "01c41c1545ff31548ecd2258db0fa2c3355c75a5c29b77ab547c3202ce6f3c04",
+    "sha256_after": "7d7884a72b7b00f4abf6b4bc0666640420c88e67409b9cd7511d64c5a8e9671b",
+    "historical_prefix_preserved": true,
+    "old_flags_preserved": true,
+    "pending_attempts": 0
+  },
+  "cost": {
+    "additional_equivalent_reserve_usd": "0.0136",
+    "accumulated_equivalent_reserve_usd": "4.8144",
+    "billing_independently_verified": false
+  },
+  "private_evidence": "/home/vpr/projetos/EcoWatt/backend/storage/app/private/phase-13.2/pattern-pilot-v42",
+  "architecture_approved": false,
+  "task_13_2_complete": false,
+  "advance_13_3": false
+}

@@ -1,0 +1,171 @@
+{
+  "version": "13.2-completion-readiness-v61",
+  "date": "2026-12-12",
+  "repository": {
+    "path": "/home/vpr/projetos/EcoWatt",
+    "branch": "fase-13",
+    "head": "22e3e1b94573de9cbf70b7c5ff536385ad327de3"
+  },
+  "status": "open_not_ready_for_final_comparison",
+  "continuation_authorization": "phase-13.2-continuation-authorization-2026-12-12.json",
+  "standing_authorization_remains_valid": true,
+  "new_per_pilot_user_confirmation_required": false,
+  "ledger": {
+    "attempts": 638,
+    "sha256": "431fdb80fe9a183b6beb8b2a528dd18b55b443952e469dbb086719f941329ace",
+    "original_prefix580_preserved": true,
+    "prefix584_preserved": true,
+    "old_flags_preserved": true,
+    "pending_attempts": 0,
+    "approved_caps": {
+      "global_provider": 1100,
+      "arm": 600
+    },
+    "attempts_by_arm": {
+      "adaptive": 182,
+      "full": 198,
+      "historical": 4,
+      "shared_context": 254
+    },
+    "cumulative_api_equivalent_reserve_usd": "5.1408",
+    "free_tier_expected_actual_api_usd": "0.00",
+    "billing_audited": false
+  },
+  "generation_development": {
+    "v49": {
+      "calls": 10,
+      "exact_generation_observations": 5,
+      "pattern_admission_observations": 4,
+      "development_reused_exact": 3
+    },
+    "v51": {
+      "calls": 4,
+      "exact_generation_observations": 6,
+      "pattern_admission_observations": 5,
+      "development_reused_exact": 4
+    },
+    "v53": {
+      "calls": 2,
+      "generation_http_status": 503,
+      "retry": false,
+      "development_replay_performed": false
+    },
+    "v54": {
+      "calls": 2,
+      "exact_generation_observations": 6,
+      "pattern_admission_observations": 6,
+      "unique_pattern_entries": 5,
+      "development_reused_exact": 5,
+      "development_documents": 12,
+      "mixed_donor_bank": true
+    },
+    "v55": {
+      "calls": 0,
+      "development_reused_exact": 5,
+      "outcomes_equal_to_v54": true,
+      "observed_total_seconds_before": "320.321020108996894",
+      "observed_total_seconds_after": "63.0794682790074150",
+      "not_controlled_final_latency_measurement": true
+    },
+    "v56": {
+      "calls": 14,
+      "fallback_exact": 0,
+      "documents": 7,
+      "report_addendum": "phase-13.2-generation-development-report-v56-addendum.json"
+    },
+    "v58": {
+      "calls": 6,
+      "fallback_exact": 1,
+      "documents": 3
+    },
+    "v60": {
+      "calls": 4,
+      "fallback_exact": 1,
+      "documents": 2
+    },
+    "critical_error_accepted": false,
+    "single_frozen_candidate_comparison": false,
+    "evaluation_or_negative_assets_processed": false
+  },
+  "candidate_components": {
+    "wire": "extraction_poc_pattern_correction_v59.py",
+    "source_snapshot": "extraction_poc_source_snapshot_v55.py",
+    "reader_and_guards": "preserved_original_v11",
+    "scope": "synthetic_known_protocol_only_short_idle_demand",
+    "final_runner_ready": false
+  },
+  "regression": {
+    "contract_tests_passed": 171,
+    "source_snapshot_tests_passed": 6,
+    "v60_transport_and_wire_tests_passed": 10,
+    "api_passed": 384,
+    "api_skipped": 1,
+    "api_assertions": 5035,
+    "frontend_tests_passed": 140,
+    "frontend_lint": "passed",
+    "frontend_build": "passed",
+    "node": "24.22.1",
+    "e2e_passed": 2,
+    "e2e_harness": "temporary_copy_ports19761_to19764_original_sources_and_services_preserved",
+    "scribe_generated_artifacts_restored": true
+  },
+  "preservation": {
+    "baseline_files": 881,
+    "only_preexisting_files_modified": [
+      "docs/AGENT.md",
+      "docs/PROJECT_SPEC.md"
+    ],
+    "only_insertions_in_these_documents": true,
+    "original_untracked_files_preserved": true,
+    "v30_v31_v32_v33_preserved": true,
+    "production_rc_d1_d24_unchanged": true,
+    "historical_responses_reports_plans_authorizations_preserved": true,
+    "git_add_dot_used": false,
+    "git_clean_used": false
+  },
+  "reference_review": {
+    "packet": "phase-13.2-review-packet-v31.json",
+    "review_entry": "backend/storage/app/private/phase-13.2/review-v31/LEIA-ME.html",
+    "human_reviewed": false,
+    "independent_review_required": true,
+    "reviewer_method_pending_user_response": true,
+    "do_not_reuse_old_v1_v2_approval_for_v31": true
+  },
+  "remaining_gates": [
+    "Resolver em geração/desenvolvimento as recusas restantes, sobretudo leitura técnica e campos monetários; não ajustar com avaliação/negativos.",
+    "Definir e realizar revisão independente da referência v31; autorização geral não é atestado de revisão.",
+    "Implementar e congelar executor completo atual/integral/adaptativo com candidato estabilizado, isolamento, contagem/custo/latência e todas as guardas; preparação não é execução.",
+    "Somente após revisão, medir todos os60 documentos sem reduzir amostra ou reusar avaliação observada; projeção conservadora241 chamadas cabe no teto, não constitui autorização de gate dispensado.",
+    "Confrontar todos os critérios13.1, incluindo custo total e regressão; registrar decisão antes de marcar13.2 concluída."
+  ],
+  "next_external_execution": {
+    "new_finite_plan_required": true,
+    "standing_user_authorization_available": true,
+    "automatic_retry_for_semantic_rejection": false,
+    "comparison_allowed_before_review": false
+  },
+  "architecture_approved": false,
+  "task_13_2_complete": false,
+  "advance_13_3": false,
+  "candidate_component_sha256": {
+    "extraction_poc_pattern_correction_v59.py": "a0885ca6f0a49fe0b8b351a8657fae3eef3f414ad06a4155b42f61e83d8fd58e",
+    "test_extraction_poc_pattern_correction_v59.py": "aa1bfb242422a3197b27ea1ae10d75243f49421b8f05d5c1b281eab1c518a364",
+    "extraction_poc_source_snapshot_v55.py": "942c3e0cb808b832a4050b271a5cae81f46e085ee611b320af51c6f7d47cc710",
+    "test_extraction_poc_source_snapshot_v55.py": "598f13d5401e6b67940a61ca3fd71f1f68ac8b05d013ac2dd37c2568eff0179d"
+  },
+  "candidate_component_set_sha256": "9215feaf863b4a8f5746c86a2507d7adee1217a690738174cbf7023481028721",
+  "regression_evidence_sha256": {
+    "contract-regression.log": "2a8e8c29538f4e0f16eb993a9ee4670864ce38fddd49e9fcf840c52461e2adea",
+    "api.log": "3458dda47f3c4a441be782b324e7893d96f35d54fb9050c1124864b31cbea9da",
+    "frontend-tests.log": "869b4b8c2deb53f8532084fc4ba3107ba29f08012833395b37bae65e8b2595e4",
+    "frontend-lint.log": "0d4695f4da2780a75fa8d28ae5fabe88093b7de3774417c514e2ecd90774e01f",
+    "frontend-build.log": "6ab436ac3a877a1c65490f71f9dcb910873c02264e60dc31be6df1aedc84cc30",
+    "e2e.log": "ee363126bd27000cd5d76c39f1fe84158dbd99ab9e9d9e9d7e32311114d94a0e",
+    "diagnostic-v56.json": "168dd12afe0136ac1277de1095e84bb1c02c5b8434f1703a8a69481d4ea59451",
+    "diagnostic-v58.json": "46b16509bdc73e55141e1931724703bcc076fcff4f5945365de583578f447683",
+    "diagnostic-v60.json": "402cd4c889b5a7a1ceda2118b6c1b31c0b32d68f32c64c3aba8d2999a6adfc3f",
+    "source-snapshot-tests.log": "d1a3bdcaa925bbf92cc120237c5ab1078f911832e5f3bbdd16fd82aab85d59fa",
+    "wire-v57-tests-final.log": "d9f2ee2fe4a74010fb52e904472faf959c38fc7349a627bfd2d7e86dbc4a2a56",
+    "wire-v59-tests.log": "457146f259bfd6a59d12ce3f56e3de29a2db938afebed5a1ecdc18827f5003a6"
+  }
+}

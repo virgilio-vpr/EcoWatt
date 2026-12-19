@@ -1,0 +1,82 @@
+{
+  "version": "13.2-pattern-pilot-report-v38",
+  "date": "2026-12-12",
+  "status": "stopped_pattern_contract_rejection",
+  "authorization": {
+    "file": "phase-13.2-pattern-pilot-authorization-v38.json",
+    "plan_sha256": "871314fc84c6350e8f278a2373d4cf01c6f62da9c074b49af97786444c20c83e",
+    "consumed": true,
+    "continuation_authorization": "phase-13.2-continuation-authorization-2026-12-12.json",
+    "further_finite_plans_within_existing_limits_authorized": true
+  },
+  "external_calls": 2,
+  "requests": [
+    {
+      "id": 585,
+      "method": "countTokens",
+      "status": "counted",
+      "http_status": 200,
+      "document_tokens": 1774,
+      "private_response_file": "provider-response-585.bin",
+      "response_bytes": 188,
+      "response_sha256": "4b3f372ed3d115d5d94ed7be4a57b4bb552636752fff3ebc4c800c1730b81dd7",
+      "candidate_count": null,
+      "finish_reasons": null,
+      "usage": null
+    },
+    {
+      "id": 586,
+      "method": "generateContent",
+      "status": "generated",
+      "http_status": 200,
+      "document_tokens": null,
+      "private_response_file": "provider-response-586.bin",
+      "response_bytes": 11294,
+      "response_sha256": "6093860f31b393610017eaa0030a3d2442ce9167630b37b5aaee8dc8ddf74ed0",
+      "candidate_count": 1,
+      "finish_reasons": [
+        "STOP"
+      ],
+      "usage": {
+        "input_tokens": 1734,
+        "output_tokens": 3201,
+        "thinking_tokens": null,
+        "output_including_thinking_bound": 3201,
+        "accounting_basis": "reported_total_minus_prompt_upper_bound"
+      }
+    }
+  ],
+  "outcome": {
+    "joint_admission": false,
+    "pattern_admitted": false,
+    "local_replay_executed": false,
+    "financial_calculation": false,
+    "raw_invoice_canonical_valid_diagnostic_only": true,
+    "raw_invoice_not_promoted_to_admitted": true
+  },
+  "local_diagnostic": {
+    "code": "Incomplete contracted anchor or post",
+    "contracted_anchors_missing_kw": true,
+    "response_repaired": false,
+    "invoice_errors_empty_does_not_mean_pattern_valid": true
+  },
+  "ledger": {
+    "attempts_before": 584,
+    "attempts_after": 586,
+    "sha256_before": "f6b31ab8a99ba34afa823cbeb9bedab5311584376a878d39cfffd99102e2e41b",
+    "sha256_after": "0e3a797896a75182045a23fee7adce18026189c24e66183a044f8ada1897ce10",
+    "historical_prefix_preserved": true,
+    "old_flags_preserved": true,
+    "pending_attempts": 0
+  },
+  "cost": {
+    "additional_equivalent_reserve_usd": "0.0136",
+    "accumulated_equivalent_reserve_usd": "4.7872",
+    "billing_independently_verified": false
+  },
+  "private_evidence": "backend/storage/app/private/phase-13.2/pattern-pilot-v38",
+  "architecture_approved": false,
+  "task_13_2_complete": false,
+  "advance_13_3": false,
+  "next_step": "Correção offline de âncoras contratadas completas com enum conhecido e diagnóstico de padrão; novo plano finito antes da próxima execução sob a autorização de continuidade."
+}

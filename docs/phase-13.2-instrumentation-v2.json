@@ -1,0 +1,64 @@
+{
+  "status": "offline_preparation_only",
+  "external_calls": 0,
+  "credentials_loaded": false,
+  "reference_approved": false,
+  "architecture_approved": false,
+  "task_13_2_complete": false,
+  "measurement_enabled": false,
+  "blockers": [
+    "independent_v2_reference_review_pending",
+    "complete_round_exceeds_active_limits_explicit_revision_required",
+    "total_cost_pending_real_measurement_and_human_review_hours",
+    "provider_model_quota_preflight_pending"
+  ],
+  "ledger": {
+    "attempts": 184,
+    "by_arm": {
+      "adaptive": 60,
+      "full": 60,
+      "historical": 4,
+      "shared_context": 60
+    },
+    "sha256": "ac4e3dfdd4ce22fd35507107fb4a2f75ee753a367d544a2d5645a8b0291ee8c0",
+    "reserved_cost_equivalent_usd": "1.6728",
+    "interrupted": 0,
+    "paused": false
+  },
+  "active_limits": {
+    "provider": 200,
+    "arm": 100
+  },
+  "worst_case_next_round": {
+    "shared_counts": 60,
+    "full": 60,
+    "adaptive": 60,
+    "requests": 180,
+    "projected_provider_attempts": 364,
+    "projected_attributed_by_arm": {
+      "full": 180,
+      "adaptive": 180
+    }
+  },
+  "review_files_sha256": {
+    "phase-13.2-synthetic-manifest-v2.json": "1ebcfbcd0a6d39136a0ad3f621f1c1ea2f174f4d4257a13633f516ec6989fab8",
+    "phase-13.2-synthetic-reference-v2.json": "b0869f7e82814d00dbaa7f788736c1cbd4079f1a4cb8766cb7ccfe35326b9d18",
+    "phase-13.2-synthetic-items-v2.csv": "e6b32b48a91f48e6a55e710081c94c5a9932a61145bc443c985dffb757a1ea39"
+  },
+  "freeze_sha256": "de1d8abc62724a84a681f19dc53a760963513104751298a2444d793b5101e838",
+  "date": "2026-12-05",
+  "base_commit": "f286352",
+  "local_tests_passed": 82,
+  "local_tests_skipped": 0,
+  "new_instrumentation_tests": 16,
+  "measured_gemini_documents": 0,
+  "blind_extractions_executed": 0,
+  "mocked_three_arm_test": "generation_fixture_only",
+  "production_regressions_rerun": false,
+  "ledger_unchanged": true,
+  "tested_guard": {
+    "status": "measurement_refused",
+    "external_execution_started": false,
+    "reason": "measurement_gates_not_satisfied_no_credentials_loaded"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "version": "13.2-continuation-authorization-2026-12-12",
+  "date": "2026-12-12",
+  "authorized_by": "user",
+  "user_message": "Estou dando todas as autorizações para continuar até conseguir passar para finalizar 13.2",
+  "scope": "prosseguir autonomamente com correções, planos finitos e medições necessárias da 13.2 dentro dos limites atuais",
+  "per_plan_confirmation_required": false,
+  "finite_plan_required_before_each_execution": true,
+  "preserve_all_historical_attempts_and_rejections": true,
+  "approved_caps": {
+    "global_provider": 1100,
+    "arm": 600
+  },
+  "budget_usd": {
+    "global": "20.00",
+    "api": "15.00",
+    "local": "3.00",
+    "fees": "2.00"
+  },
+  "free_tier_only": true,
+  "synthetic_only": true,
+  "paid_service_authorized": false,
+  "real_customer_data_authorized": false,
+  "waive_acceptance_criteria": false,
+  "fabricate_independent_review_authorized": false,
+  "architecture_approved_without_evidence": false,
+  "advance_13_3": false,
+  "initial_ledger_attempts": 584,
+  "initial_ledger_sha256": "f6b31ab8a99ba34afa823cbeb9bedab5311584376a878d39cfffd99102e2e41b"
+}

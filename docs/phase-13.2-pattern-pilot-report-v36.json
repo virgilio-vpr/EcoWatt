@@ -1,0 +1,187 @@
+{
+  "version": "13.2-pattern-pilot-report-v36",
+  "date": "2026-12-12",
+  "status": "stopped_semantic_rejection",
+  "authorization": {
+    "file": "phase-13.2-pattern-pilot-authorization-v36.json",
+    "user_message": "Então fazer o novo plano e segir com o teste do LLM já está autorizado.",
+    "plan_sha256": "ffc7f3c108534575f9cb89829e28c1c86170b3e88dd059c0d01c1dc558d39d77",
+    "consumed": true,
+    "new_execution_approval_required": true
+  },
+  "scope": {
+    "repeat_of": "v35_after_http_503_with_new_specific_authorization",
+    "generation_document": "v11r2-family-01-case-01",
+    "development_document": "v11r2-family-01-case-02",
+    "model": "gemini-3.5-flash-lite",
+    "free_tier_only": true,
+    "synthetic_only": true,
+    "retry_performed": false,
+    "count_complete_request": true,
+    "compact_json_requested": true,
+    "local_adapter": "13.2-executor-grounded-v11",
+    "payload_unchanged_from_v35": true,
+    "generation_request_sha256": "114321d81424f852701c3e2887cfca86769a6473cc95216c341ebaf9d8b7848c"
+  },
+  "requests": {
+    "max_new": 2,
+    "external_calls": 2,
+    "records": [
+      {
+        "id": 583,
+        "method": "countTokens",
+        "status": "counted",
+        "http_status": 200,
+        "document_tokens": 1693,
+        "duration_ms_client": 412.482,
+        "private_response_file": "provider-response-583.bin",
+        "response_bytes": 188,
+        "response_sha256": "b7a27e9ca830f3c124e5f7af782e933776a755a6e971828946eed0e8cb2a51a4"
+      },
+      {
+        "id": 584,
+        "method": "generateContent",
+        "status": "generated",
+        "http_status": 200,
+        "document_tokens": null,
+        "duration_ms_client": 12953.144,
+        "private_response_file": "provider-response-584.bin",
+        "response_bytes": 12316,
+        "response_sha256": "d5da6f3bcfeddd9a2b29e258584e145ce4861d8d3cbab1486f2994cf2e586f80"
+      }
+    ]
+  },
+  "provider_diagnostic": {
+    "http_status": 200,
+    "normalized_status": "generated",
+    "candidate_count": 1,
+    "finish_reasons": [
+      "STOP"
+    ],
+    "block_reason": null,
+    "usage": {
+      "input_tokens": 1653,
+      "output_tokens": 3529,
+      "thinking_tokens": null,
+      "output_including_thinking_bound": 3529,
+      "accounting_basis": "reported_total_minus_prompt_upper_bound"
+    },
+    "raw_response_preserved_privately": true,
+    "json_complete": true,
+    "output_bound_respected": true,
+    "causal_improvement_over_v33_proven": false
+  },
+  "local_diagnostic": {
+    "status": "rejected",
+    "reason": "structure_source_or_contract_validation_failed",
+    "first_diagnostic": "missing_quantity",
+    "field_errors": [
+      {
+        "path": "$",
+        "code": "missing_quantity"
+      },
+      {
+        "path": "invoice.items[15].quantity",
+        "code": "missing_quantity"
+      },
+      {
+        "path": "invoice.items[16].quantity",
+        "code": "missing_quantity"
+      },
+      {
+        "path": "invoice.items[17]",
+        "code": "post_semantics_conflict"
+      },
+      {
+        "path": "invoice.items[17].quantity",
+        "code": "missing_quantity"
+      }
+    ],
+    "raw_pattern_proposed": true,
+    "pattern_structural_validation": "post_semantics_conflict",
+    "pattern_first_invalid_row": {
+      "index": 15,
+      "anchor": "DMCR",
+      "item_type": "measured_demand",
+      "slot": "unresolved"
+    },
+    "interpretation": "Quantity ausente nas duas leituras por posto; DMCR também foi incluído indevidamente como item de demanda. O padrão bruto inclui DMCR em rows. A validação preservada recusa ambos; nenhum campo foi reparado ou reclassificado.",
+    "response_repaired": false,
+    "pattern_rehabilitated": false,
+    "standalone_pattern_replay_performed": false
+  },
+  "outcome": {
+    "invoice_admitted": false,
+    "pattern_admitted": false,
+    "local_replay_executed": false,
+    "financial_calculation": false,
+    "generation_exact_accepted": false,
+    "reusable_pattern_obtained": false,
+    "architecture_approved": false,
+    "task_13_2_complete": false,
+    "advance_13_3": false
+  },
+  "ledger": {
+    "attempts_before": 582,
+    "attempts_after": 584,
+    "sha256_before": "44405a1f1f7d29d237d4b23d8c081ae9abe8ce7751a4a5c4a7206facb42110ae",
+    "sha256_after": "f6b31ab8a99ba34afa823cbeb9bedab5311584376a878d39cfffd99102e2e41b",
+    "historical_582_rows_sha256": "b909bee115991253b3160539ea4fca9921d9970c74f758b42df03a4094ca81e4",
+    "historical_582_rows_preserved": true,
+    "old_flags_preserved": true,
+    "pending_attempts": 0,
+    "phase_consumed": true,
+    "by_arm_raw": {
+      "adaptive": 155,
+      "full": 198,
+      "historical": 4,
+      "shared_context": 227
+    },
+    "by_arm_attributed": {
+      "full": 312,
+      "adaptive": 269
+    }
+  },
+  "cost": {
+    "additional_api_equivalent_reserved_usd": "0.0136",
+    "accumulated_api_equivalent_reserved_usd": "4.7736",
+    "free_tier_expected_usd": "0.00",
+    "billing_independently_verified": false,
+    "total_cost_conclusive": false,
+    "global_budget_usd": "20.00",
+    "api_budget_usd": "15.00"
+  },
+  "preservation": {
+    "preexisting_repository_files": 865,
+    "all_preserved_before_spec_append": true,
+    "frozen_code_and_plan_preserved": true,
+    "prior_pilots_including_v35_503_preserved": true,
+    "production_rc_d1_d24_changed": false
+  },
+  "private_evidence": {
+    "runtime_directory": "/tmp/ecowatt-pattern-pilot-v36",
+    "durable_directory": "backend/storage/app/private/phase-13.2/pattern-pilot-v36",
+    "directory_mode": "0700",
+    "provider_response_mode": "0600",
+    "result_sha256": "2d487a5434f94c80256dba859491f7f4b8a82c8d1ca010a6eb821cc6642d870c",
+    "credential_exposed": false,
+    "credential_copied": false,
+    "credential_source": "existing_windows_dotenv_read_by_authorized_client_only",
+    "historical_before_snapshot_preserved_privately": true
+  },
+  "validation": {
+    "pre_execution_targeted_tests_passed": 31,
+    "post_execution_targeted_tests_passed": 31,
+    "post_execution_context": "isolated_582_snapshot_without_resetting_real_584_ledger",
+    "full_api_frontend_regression_run": false,
+    "post_execution_code_identical_to_frozen_release": true
+  },
+  "limitations": [
+    "Um candidato HTTP 200/STOP e completo não comprova generalização, correção semântica ou melhora causal da formatação.",
+    "A geração foi recusada; reutilização real e impacto financeiro não foram medidos.",
+    "Thinking ausente permanece desconhecido; limite de saída usa total menos prompt como teto conservador.",
+    "Nenhuma resposta recusada foi reparada/admitida e nenhum retry foi feito.",
+    "Nenhuma avaliação ou negativo usado para ajuste; comparação final não iniciada."
+  ],
+  "next_step": "Continuar offline em geração/desenvolvimento: explicitar e testar quantidade obrigatória de leituras por posto e exclusão de DMCR de invoice.items/pattern.rows, preservando a resposta recusada. Nova medição exige novo plano/autorização; critérios, referência independente, comparação completa, regressão e decisão continuam necessários para concluir 13.2."
+}

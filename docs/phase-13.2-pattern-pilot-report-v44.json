@@ -1,0 +1,96 @@
+{
+  "version": "13.2-pattern-pilot-report-v44",
+  "date": "2026-12-12",
+  "status": "stopped",
+  "authorization": {
+    "file": "phase-13.2-pattern-pilot-authorization-v44.json",
+    "plan_sha256": "e54856302d8110f9de2c446cd240a0b9f0d0087addb6c15cb48e0424c54a093c",
+    "consumed": true,
+    "continuation_authorization": "phase-13.2-continuation-authorization-2026-12-12.json",
+    "further_finite_plans_within_existing_limits_authorized": true
+  },
+  "external_calls": 2,
+  "retry_performed": false,
+  "requests": [
+    {
+      "id": 591,
+      "method": "countTokens",
+      "status": "counted",
+      "http_status": 200,
+      "document_tokens": 2073,
+      "candidate_count": null,
+      "finish_reasons": null,
+      "usage": null,
+      "private_response_file": "provider-response-591.bin",
+      "response_bytes": 188,
+      "response_sha256": "210501400ac16c2ac45908e8562f33c5b8e6be9e0b9b04cd9844a46a430f828e"
+    },
+    {
+      "id": 592,
+      "method": "generateContent",
+      "status": "generated",
+      "http_status": 200,
+      "document_tokens": null,
+      "candidate_count": 1,
+      "finish_reasons": [
+        "STOP"
+      ],
+      "usage": {
+        "input_tokens": 2033,
+        "output_tokens": 3240,
+        "thinking_tokens": null,
+        "output_including_thinking_bound": 3240,
+        "accounting_basis": "reported_total_minus_prompt_upper_bound"
+      },
+      "private_response_file": "provider-response-592.bin",
+      "response_bytes": 11395,
+      "response_sha256": "05409bc1e9cc09379387dde5722d399ea1239f4e6c532d4c58b0b09d6e353999"
+    }
+  ],
+  "generation": {
+    "status": "rejected",
+    "reason": "rejected_v43_contract",
+    "diagnostic": null,
+    "wire_status": "rejected_v43_contract",
+    "local_diagnostic": "missing_price_or_tariff",
+    "local_errors": [
+      {
+        "path": "$",
+        "code": "missing_price_or_tariff"
+      }
+    ],
+    "pattern_status": null
+  },
+  "outcome": {
+    "pattern_admitted": false,
+    "local_replay_executed": false,
+    "generation_exact": false,
+    "generation_financial_equal": false,
+    "reuse_exact": false,
+    "reuse_financial_equal": false
+  },
+  "offline_diagnostic": {
+    "response_repaired": false,
+    "contract_error": "missing_price_or_tariff",
+    "observed_problem": "two memory readings declared measured_demand with null prices, rather than metered_demand",
+    "next_change": "typed technical monetary zero/null versus billed nonnullable prices, keeping source and canonical guards"
+  },
+  "ledger": {
+    "attempts_before": 590,
+    "attempts_after": 592,
+    "sha256_before": "7d7884a72b7b00f4abf6b4bc0666640420c88e67409b9cd7511d64c5a8e9671b",
+    "sha256_after": "05c354c09ac4e23b1e92008ae6ca55016a3f7d7eff10772c56b097ac8ceb2765",
+    "historical_prefix_preserved": true,
+    "old_flags_preserved": true,
+    "pending_attempts": 0
+  },
+  "cost": {
+    "additional_equivalent_reserve_usd": "0.0136",
+    "accumulated_equivalent_reserve_usd": "4.8280",
+    "billing_independently_verified": false
+  },
+  "private_evidence": "/home/vpr/projetos/EcoWatt/backend/storage/app/private/phase-13.2/pattern-pilot-v44",
+  "architecture_approved": false,
+  "task_13_2_complete": false,
+  "advance_13_3": false
+}

@@ -1,0 +1,18 @@
+{
+  "version": "13.2-direct-dto-authorization-v63",
+  "date": "2026-12-15",
+  "authorized_by": "user",
+  "user_message": "Então vamos seguir essa minha ideia e da forma como você sugeriu e fazer um teste para ver se o GEMINI LLM consegue ler e devolver um arquivo que seja possível utilizar no processo?",
+  "continuation_authorization": "phase-13.2-continuation-authorization-2026-12-12.json",
+  "plan_sha256": "705be589cf1592bfc0899c7f6a0beef9917f094ffcc2cfc0a5ff4eb26b14de06",
+  "max_new_requests": 2,
+  "synthetic_only": true,
+  "free_tier_only": true,
+  "paid_service_authorized": false,
+  "retry_authorized": false,
+  "real_pdf_sent": false,
+  "comparison_authorized": false,
+  "advance_13_3": false,
+  "selection_note": "Primeiro teste sintetico com referencia verificavel; oferta de fatura real nao utilizada neste ensaio.",
+  "reason": "Segundo ensaio com schema que explicita unidades ja obrigatorias no contrato, apos v62 retornar apenas duas unidades incoerentes; sem reparar a resposta antiga e sem retry interno."
+}

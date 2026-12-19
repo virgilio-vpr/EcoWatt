@@ -1,0 +1,27 @@
+{
+  "version": "13.2-pattern-pilot-authorization-v36",
+  "authorized_by": "user",
+  "user_message": "Então fazer o novo plano e segir com o teste do LLM já está autorizado.",
+  "date": "2026-12-12",
+  "plan_sha256": "ffc7f3c108534575f9cb89829e28c1c86170b3e88dd059c0d01c1dc558d39d77",
+  "max_new_requests": 2,
+  "free_tier_only": true,
+  "synthetic_only": true,
+  "retry_authorized": false,
+  "paid_service_authorized": false,
+  "pattern_generation_authorized": true,
+  "local_replay_required": true,
+  "count_reused": false,
+  "count_complete_request": true,
+  "compact_json_requested": true,
+  "wire_schema_policy": "remove_array_bounds_keep_local_validation",
+  "approved_caps": {
+    "global_provider": 1100,
+    "arm": 600
+  },
+  "ledger_initial_attempts": 582,
+  "ledger_initial_sha256": "44405a1f1f7d29d237d4b23d8c081ae9abe8ce7751a4a5c4a7206facb42110ae",
+  "architecture_approved": false,
+  "final_comparison_authorized": false,
+  "advance_13_3": false
+}

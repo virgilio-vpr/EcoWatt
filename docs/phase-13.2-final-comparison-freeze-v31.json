@@ -1,0 +1,107 @@
+{
+  "version": "13.2-final-comparison-freeze-v31",
+  "status": "prepared_not_authorized",
+  "repository": {
+    "branch": "fase-13",
+    "head": "22e3e1b94573de9cbf70b7c5ff536385ad327de3",
+    "active_workspace": "/home/vpr/projetos/EcoWatt"
+  },
+  "code_hashes": {
+    "docs/extraction_poc_literal_candidate_v30.py": "cb2c62a971fb3571ac1dbf07a1dd91dfcafcd42eb02900a67a57424e80e6f891",
+    "docs/extraction_poc_literal_audit_v30.py": "70903074ae3db573971388b5b2123bdc97d6a61b4f7bfa5989f8f3cb53188fb8",
+    "docs/test_extraction_poc_literal_candidate_v30.py": "d1723f93bcdba84d5141ecd6b8b80fbbb1a6c936c84612ad12c9ca992c45e7f7",
+    "docs/extraction_poc_literal_audit_v31.py": "647858acc958746b3738d5c61ee8d42eb85d78fb97cf96f4991a87cf87b6f0c8",
+    "docs/extraction_poc_final_comparison_v31.py": "27c2cc037fb54909e8ff8b85e81ac99861d9bb2e07e193af3e9f22073cc952ce",
+    "docs/test_extraction_poc_final_comparison_v31.py": "914eba30e6a020ec07f778d66a16a4a790681135220494be619a8f97b609f0d5",
+    "docs/extraction_poc_final_corpus_v31.py": "fa20a8284d48edc9b1766dfbd56e1f174a3ce7e2578b257cda10ab152475c042",
+    "docs/extraction_poc_reference_audit_v31.py": "56e00910d9251a586468a26b2726829ebaefb270eccb0d510501765fbe2c821c",
+    "docs/extraction_poc_reference_packet_v31.py": "1052f8e0deb16be5feefe186d3c6c4286df39696712f36586c3487a78730745b",
+    "docs/test_extraction_poc_final_corpus_v31.py": "89b6b69b466043312d1320dcda3b36863a47dea7dbf47f102287adaa085c2b27"
+  },
+  "input_hashes": {
+    "docs/phase-13.2-final-comparison-plan-v31.json": "684be879663cc631eddcd4a3ecd9b0ce987b7b2188547a5da77843dce631f592",
+    "docs/phase-13.2-final-manifest-v31.json": "46f3caad66cec8591cb97f6d4c9ba6bcc909da7f8011bc11c3fd6c567c588cc7",
+    "docs/phase-13.2-final-reference-v31.json": "755df9ec6835851dc4caa09a53228e5ae07f97d6e24556a0ed79c50e0005e995",
+    "docs/phase-13.2-review-packet-v31.json": "8149f02fc41fb4d8767b63df86eebc000d80c5411a4d97fcc850737d2f7f416d",
+    "docs/phase-13.2-literal-audit-v31.json": "7ac300a88abff5eb71c9a9cc688651653352306e91d0b15ab44e8850218f2ae3"
+  },
+  "budget": {
+    "approved_cap_authorization": "phase-13.2-completion-cap-authorization-v28.json",
+    "approved_caps": {
+      "global_provider": 1100,
+      "arm": 600
+    },
+    "budget_usd": {
+      "global": "20.00",
+      "api": "15.00",
+      "local": "3.00",
+      "fees": "2.00"
+    },
+    "route": {
+      "diagnostic_requests": 33,
+      "comparison_requests": 493,
+      "new_requests": 526,
+      "worst_after": {
+        "global_provider": 1094,
+        "integral": 575,
+        "adaptive": 516
+      }
+    },
+    "free_tier_only": true,
+    "synthetic_only": true,
+    "paid_service_authorized": false,
+    "retry_authorized": false,
+    "execution_authorized": false,
+    "specific_execution_authorization_required": true
+  },
+  "corpus": {
+    "manifest": "phase-13.2-final-manifest-v31.json",
+    "reference": "phase-13.2-final-reference-v31.json",
+    "review_packet": "phase-13.2-review-packet-v31.json",
+    "corpus_sha256": "f8420112b3dbeb0eb23702731fd8d0e55a3e09ac6104a30c59b8eee4f67c8f34",
+    "reference_file_sha256": "755df9ec6835851dc4caa09a53228e5ae07f97d6e24556a0ed79c50e0005e995",
+    "archive_sha256": "8515cb97a0c3974cc393a454d46349550eb4bdf89c5d6a966893ca06b0dcd4a4",
+    "documents": 60,
+    "splits": {
+      "generation": 6,
+      "development": 12,
+      "evaluation": 30,
+      "negative": 12
+    },
+    "php_references_validated": 48,
+    "negative_expectations": 12,
+    "human_reviewed": false,
+    "independent_review_required": true,
+    "evaluation_executed": false,
+    "generation_development_audit": {
+      "report": "phase-13.2-literal-audit-v31.json",
+      "status": "passed_offline_diagnostic",
+      "documents": 18,
+      "exact": 17,
+      "financial_equal": 17,
+      "development_reused_exact": 5,
+      "development_pattern_rejected": 7,
+      "rejected_document": "v31-family-05-case-02",
+      "rejection": "literal_technical_evidence_mismatch",
+      "ocr_artifact": "203,102 was rendered as 203, 102",
+      "evaluation_and_negative_used": false,
+      "ledger_unchanged": true
+    },
+    "adjustment_scope": [
+      "generation",
+      "development"
+    ],
+    "evaluation_and_negative_adjustment_prohibited": true
+  },
+  "ledger_sha256": "2f2dbec57ab63bd0bf62d6014ad9d0251fe109b3c17d68a7346dbdb455799ffc",
+  "ledger_attempts": 577,
+  "reference_confirmed": false,
+  "specific_execution_authorization": false,
+  "external_calls": 0,
+  "credentials_loaded": false,
+  "execution_authorized": false,
+  "ready_for_external_execution": false,
+  "architecture_approved": false,
+  "advance_13_3": false,
+  "code_and_inputs_sha256": "71c6977fa08be0b087881cec520100d908de7f5cf1d0a71281e166f3fa88534e"
+}
